@@ -1,3 +1,10 @@
+## 29.11.2026 18:30 — Trade Agent App
+- Yapılan: Altında "kırılım + takip eden stop" hızlı işlem fikri son 3 ayın saniyelik verisinde test edildi (backtest-breakout.yml, reports/backtest_breakout_1s.md): 0,30 $ masrafla başabaş, 0,15 $ masrafla 3 ayda 1 ons başına +1.860 $ (63 günün 55'i kârlı); veri Binance PAXG, XM'in kendi fiyatıyla doğrulanmadı.
+- Durum: yarım
+- Yarım kalan: XM'in kendi tick verisiyle doğrulama, XM'de düşük masraflı hesap araştırması
+- Erdem'den beklenen: XM tick verisini dışa aktaracak dosyayı bilgisayarda bir kez çalıştırmak
+- Yeni ajan/otomasyon: araç: backtest-breakout.yml (elle çalışır)
+
 ## 29.11.2026 18:05 — Trade Agent App
 - Yapılan: Erdem'in "artıya geçince kapat, eksiye geçince kapat, yönü mumdan oku" fikri 5 günlük 1 saniyelik altın verisinde 8 yön kuralıyla test edildi: hiçbir kural kâra geçmiyor, en iyisi yazı-turadan ~2,5 puan iyi ama başabaşın (%50) çok altında (reports/backtest_flip_gold.md).
 - Durum: bitti
