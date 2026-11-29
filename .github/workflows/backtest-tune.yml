@@ -1,0 +1,44 @@
+# jarvis: ad=Altın kırılım ayar testi | bolum=Nam Trade | gorev=Altın kırılımında masrafa göre en iyi kâr al/stop ayarını ve lot büyütmeyi 3 aylık saniyelik veride test eder | tip=arac
+name: Backtest altın kırılım ayar
+
+# Research only (Erdem 29.11): tunes take-profit / stop for a given cost on 3 months of 1-second gold prices,
+# then simulates growing the lot with the account (max 0.20 lot) from 50 USD. No AI calls, no orders.
+on:
+  workflow_dispatch:
+    inputs:
+      cost: {description: "Ons başına masraf ($)", default: "0.30"}
+      days: {description: "Kaç iş günü", default: "63"}
+
+permissions:
+  contents: write
+
+concurrency:
+  group: trade-lab-backtest
+  cancel-in-progress: false
+
+env:
+  PYTHONPATH: ${{ github.workspace }}/usage   # Jarvis usage meter (usage/sitecustomize.py)
+
+jobs:
+  backtest:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 150
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - run: pip install -q -r requirements.txt
+      - run: python lab/backtest_breakout_tune.py
+        env:
+          BT_COST: ${{ inputs.cost }}
+          BT_DAYS: ${{ inputs.days }}
+      - name: Save report
+        run: |
+          git config user.name "trade-lab-bot"
+          git config user.email "trade-lab-bot@users.noreply.github.com"
+          git add reports/backtest_breakout_tune.md reports/backtest_breakout_tune.json
+          git diff --cached --quiet && exit 0
+          git commit -q -m "backtest altın kırılım ayar"
+          for i in 1 2 3; do git pull --rebase -q origin main && git push -q && break; sleep 5; done
