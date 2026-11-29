@@ -96,10 +96,6 @@
   },
   "equity_curve": [
    [
-    1795372351,
-    5104.97
-   ],
-   [
     1795372531,
     5104.97
    ],
@@ -12094,6 +12090,10 @@
    [
     1795961626,
     5145.97
+   ],
+   [
+    1795961805,
+    5145.97
    ]
   ],
   "archive": [
@@ -15168,10 +15168,6 @@
   },
   "equity_curve": [
    [
-    1795372351,
-    4868.5
-   ],
-   [
     1795372531,
     4868.5
    ],
@@ -27165,6 +27161,10 @@
    ],
    [
     1795961626,
+    4868.5
+   ],
+   [
+    1795961805,
     4868.5
    ]
   ],
@@ -29939,7 +29939,6 @@
   ]
  },
  "log": [
-  "27.11 13:57 N  GPT news failed: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.",
   "27.11 13:57 N  NEWS (8 new) score -0.25 conf 0.40: Ba\u015fl\u0131klar\u0131n \u00e7o\u011fu faiz art\u0131\u015f\u0131 beklentilerini ve g\u00fc\u00e7l\u00fc ABD verilerini \u00f6ne \u00e7\u0131kar\u0131yor; PCE'nin %3,8 olmas\u0131 ve Fed'in y\u0131l sonuna kadar art\u0131r\u0131m beklentisi alt\u0131n i\u00e7in bask\u0131lay\u0131c\u0131. Petrol fiyatlar\u0131ndaki y\u00fckseli\u015f ve dolar/rupi hareketleri de s\u0131n\u0131rl\u0131 bir negatif etki yarat\u0131yor. Buna kar\u015f\u0131l\u0131k Ukrayna-Rusya ve \u0130ran sava\u015f\u0131na ili\u015fkin jeopolitik gerilim ile merkez bankalar\u0131n\u0131n alt\u0131n al\u0131mlar\u0131 destekleyici, bu nedenle etki hafif negatif kal\u0131yor ve g\u00fcven d\u00fc\u015f\u00fck.",
   "27.11 14:09 N  GPT news failed: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.",
   "27.11 14:09 N  NEWS (19 new) score -0.20 conf 0.40: Haberlerde jeopolitik risk (\u0130ran, Rusya-Ukrayna, Hindistan-Pakistan) alt\u0131n i\u00e7in g\u00fcvenli liman talebi yarat\u0131yor, ancak PCE'nin %3,8'e \u00e7\u0131kmas\u0131 ve Fed'in y\u0131lsonuna kadar faiz art\u0131rabilece\u011fi beklentileri ile DXY'deki g\u00fc\u00e7lenme alt\u0131n a\u00e7\u0131s\u0131ndan bask\u0131lay\u0131c\u0131. Bu nedenle k\u0131sa vadede hafif negatif bir g\u00f6r\u00fcn\u00fcm var; haberlerin \u00e7o\u011fu eski veya zaten fiyatlanm\u0131\u015f oldu\u011fu i\u00e7in g\u00fcven d\u00fc\u015f\u00fck.",
@@ -30238,7 +30237,8 @@
   "29.11 17:07 ERROR B5P: No market data for BZ=F: https://query2.finance.yahoo.com: HTTP 200 {\"chart\":{\"result\":[{\"meta\":{\"currency\":\"USD\",\"symbol\":\"BZ=F\",\"exchangeName\":\"NYM\",\"fullExchangeName\":\"NY Mercantile\",\"i",
   "29.11 17:10 ERROR B5P: No market data for BZ=F: https://query2.finance.yahoo.com: HTTP 200 {\"chart\":{\"result\":[{\"meta\":{\"currency\":\"USD\",\"symbol\":\"BZ=F\",\"exchangeName\":\"NYM\",\"fullExchangeName\":\"NY Mercantile\",\"i",
   "29.11 17:10 ERROR B5P: No market data for BZ=F: https://query2.finance.yahoo.com: HTTP 200 {\"chart\":{\"result\":[{\"meta\":{\"currency\":\"USD\",\"symbol\":\"BZ=F\",\"exchangeName\":\"NYM\",\"fullExchangeName\":\"NY Mercantile\",\"i",
-  "29.11 17:13 ERROR B5P: No market data for BZ=F: https://query2.finance.yahoo.com: HTTP 200 {\"chart\":{\"result\":[{\"meta\":{\"currency\":\"USD\",\"symbol\":\"BZ=F\",\"exchangeName\":\"NYM\",\"fullExchangeName\":\"NY Mercantile\",\"i"
+  "29.11 17:13 ERROR B5P: No market data for BZ=F: https://query2.finance.yahoo.com: HTTP 200 {\"chart\":{\"result\":[{\"meta\":{\"currency\":\"USD\",\"symbol\":\"BZ=F\",\"exchangeName\":\"NYM\",\"fullExchangeName\":\"NY Mercantile\",\"i",
+  "29.11 17:16 ERROR B5P: No market data for BZ=F: https://query2.finance.yahoo.com: HTTP 200 {\"chart\":{\"result\":[{\"meta\":{\"currency\":\"USD\",\"symbol\":\"BZ=F\",\"exchangeName\":\"NYM\",\"fullExchangeName\":\"NY Mercantile\",\"i"
  ],
  "gold_big": {
   "account": {
@@ -30425,10 +30425,6 @@
   },
   "equity_curve": [
    [
-    1795372351,
-    4963.78
-   ],
-   [
     1795372531,
     4963.78
    ],
@@ -42422,6 +42418,10 @@
    ],
    [
     1795961626,
+    4963.78
+   ],
+   [
+    1795961805,
     4963.78
    ]
   ],
@@ -42537,10 +42537,6 @@
   },
   "equity_curve": [
    [
-    1795372351,
-    4975.18
-   ],
-   [
     1795372531,
     4975.18
    ],
@@ -54534,6 +54530,10 @@
    ],
    [
     1795961626,
+    4975.18
+   ],
+   [
+    1795961805,
     4975.18
    ]
   ],
@@ -54619,10 +54619,6 @@
   },
   "equity_curve": [
    [
-    1795372351,
-    4993.28
-   ],
-   [
     1795372531,
     4993.28
    ],
@@ -66616,6 +66612,10 @@
    ],
    [
     1795961626,
+    4993.28
+   ],
+   [
+    1795961805,
     4993.28
    ]
   ]
@@ -66826,10 +66826,6 @@
   },
   "equity_curve": [
    [
-    1795372351,
-    4969.22
-   ],
-   [
     1795372531,
     4969.22
    ],
@@ -78823,6 +78819,10 @@
    ],
    [
     1795961626,
+    4969.22
+   ],
+   [
+    1795961805,
     4969.22
    ]
   ],
@@ -82901,10 +82901,6 @@
   },
   "equity_curve": [
    [
-    1795372351,
-    5297.35
-   ],
-   [
     1795372531,
     5297.35
    ],
@@ -94898,6 +94894,10 @@
    ],
    [
     1795961626,
+    5297.35
+   ],
+   [
+    1795961805,
     5297.35
    ]
   ],
@@ -96544,10 +96544,6 @@
   },
   "equity_curve": [
    [
-    1795372351,
-    128183.18
-   ],
-   [
     1795372531,
     128183.18
    ],
@@ -108541,6 +108537,10 @@
    ],
    [
     1795961626,
+    128183.18
+   ],
+   [
+    1795961805,
     128183.18
    ]
   ],
@@ -108725,10 +108725,6 @@
   },
   "equity_curve": [
    [
-    1795372351,
-    4876.96
-   ],
-   [
     1795372531,
     4876.96
    ],
@@ -120722,6 +120718,10 @@
    ],
    [
     1795961626,
+    4876.96
+   ],
+   [
+    1795961805,
     4876.96
    ]
   ],
@@ -127141,6 +127141,10 @@
    ],
    [
     1795961626,
+    100
+   ],
+   [
+    1795961805,
     100
    ]
   ],
