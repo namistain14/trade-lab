@@ -1,7 +1,7 @@
 # trade-lab — SANAL işlem denemesi
 
 > ⚠️ Bu tamamen **sanal (paper) trading**. Hiçbir borsaya emir gitmez, gerçek para yoktur.
-> Son güncelleme: 29.11.2026 07:57 (İstanbul)
+> Son güncelleme: 29.11.2026 08:00 (İstanbul)
 
 ## Bot A — Kripto 1 saatlik trend (x1)
 
@@ -103,7 +103,6 @@ Son işlemler:
 ## Son olaylar
 
 ```
-27.11 19:44 B6  karar turu: Claude «Piyasa teknoloji öncülüğünde güçlü pozitif seyrediyor ve öğle saatlerinde zirveye yakın konsolide oluyor.» / GPT «-»
 27.11 19:47 S3  GPT: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.
 27.11 19:47 S3  KURUL WTI: işlem yok, üç üyeden biri cevap vermedi
 27.11 19:49 N  GPT news failed: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.
@@ -118,6 +117,7 @@ Son işlemler:
 27.11 20:14 N  NEWS (16 new) score -0.45 conf 0.50: Yeni başlıkların çoğu altın için baskılayıcı: ABD doları ve Treasury getirileri yükseliyor, Fed faiz artırımı beklentileri güçleniyor, çekirdek enflasyon sıcak kalıyor ve altın yakın dönemde sert kayıp yaşadı. Bunlara karşın jeopolitik risk (İran savaşı) ve Pekin'in destek vaadi gibi destekleyici unsurlar eski ve kısmen fiyatlanmış olduğu için etkisi sınırlı; bu nedenle güven orta düzeyde.
 27.11 21:00 N  GPT news failed: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.
 27.11 21:00 B5P  NEWS (45 new) score +0.15 conf 0.40: 
+29.11 08:00 ERROR B5P: No market data for BZ=F: https://query2.finance.yahoo.com: HTTP 200 {"chart":{"result":[{"meta":{"currency":"USD","symbol":"BZ=F","exchangeName":"NYM","fullExchangeName":"NY Mercantile","i
 ```
 
 Günlük analiz raporları: `reports/` klasörü. Ayarlar: `config.yaml`.
