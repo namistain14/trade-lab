@@ -103,7 +103,6 @@ Son işlemler:
 ## Son olaylar
 
 ```
-27.11 19:56 B6  karar turu: Claude «Piyasa teknoloji öncülüğünde güçlü bir yükseliş gününde ve öğleden sonra trendin sürmesi olası görünüyor.» / GPT «-»
 27.11 20:02 N  GPT news failed: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.
 27.11 20:02 N  NEWS (6 new) score -0.10 conf 0.30: Başlıkların çoğu gürültü niteliğinde. İran savaşının sürmesi ve Rusya-Ukrayna gerilimi güvenli liman talebini destekliyor, ancak bu haberler büyük ölçüde fiyatlanmış durumda. Piyasadaki Fed faiz artırımı beklentileri ve güçlü dolar ihtimali altın için hafif baskı oluşturuyor. Ayrıca 15:33'teki %3,4'lük sıçrama ve Çin borsasını destekleme haberi eski kaldığı için güven düşük.
 27.11 20:08 B6  GPT cevap vermedi: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.
@@ -117,6 +116,7 @@ Son işlemler:
 29.11 08:06 ERROR B5P: No market data for BZ=F: https://query2.finance.yahoo.com: HTTP 200 {"chart":{"result":[{"meta":{"currency":"USD","symbol":"BZ=F","exchangeName":"NYM","fullExchangeName":"NY Mercantile","i
 29.11 08:09 ERROR B5P: No market data for BZ=F: https://query2.finance.yahoo.com: HTTP 200 {"chart":{"result":[{"meta":{"currency":"USD","symbol":"BZ=F","exchangeName":"NYM","fullExchangeName":"NY Mercantile","i
 29.11 08:12 ERROR B5P: No market data for BZ=F: https://query2.finance.yahoo.com: HTTP 200 {"chart":{"result":[{"meta":{"currency":"USD","symbol":"BZ=F","exchangeName":"NYM","fullExchangeName":"NY Mercantile","i
+29.11 08:15 ERROR B5P: No market data for BZ=F: https://query2.finance.yahoo.com: HTTP 200 {"chart":{"result":[{"meta":{"currency":"USD","symbol":"BZ=F","exchangeName":"NYM","fullExchangeName":"NY Mercantile","i
 29.11 08:15 ERROR B5P: No market data for BZ=F: https://query2.finance.yahoo.com: HTTP 200 {"chart":{"result":[{"meta":{"currency":"USD","symbol":"BZ=F","exchangeName":"NYM","fullExchangeName":"NY Mercantile","i
 ```
 
