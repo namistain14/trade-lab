@@ -1,0 +1,44 @@
+# jarvis: ad=Altın küçük kâr testi | bolum=Nam Trade | gorev=Altında "küçük kârda kapat" yöntemini 1 yıllık dakikalık veride test eder | tip=arac
+name: Backtest altın küçük kâr
+
+# Research only (Erdem 29.11): replays "close at +1-2 USD, no stop" and the stacked social-media style on one year
+# of 1-minute gold prices with a 100 USD account. No AI calls, no orders. Writes reports/backtest_scalp_gold.md + .json.
+on:
+  workflow_dispatch:
+    inputs:
+      days: {description: "Kaç günlük veri", default: "365"}
+      spread: {description: "Ons başına spread ($)", default: "0.30"}
+
+permissions:
+  contents: write
+
+concurrency:
+  group: trade-lab-backtest
+  cancel-in-progress: false
+
+env:
+  PYTHONPATH: ${{ github.workspace }}/usage   # Jarvis usage meter (usage/sitecustomize.py)
+
+jobs:
+  backtest:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - run: pip install -q -r requirements.txt
+      - run: python lab/backtest_scalp.py
+        env:
+          BT_DAYS: ${{ inputs.days }}
+          BT_SPREAD: ${{ inputs.spread }}
+      - name: Save report
+        run: |
+          git config user.name "trade-lab-bot"
+          git config user.email "trade-lab-bot@users.noreply.github.com"
+          git add reports/backtest_scalp_gold.md reports/backtest_scalp_gold.json
+          git diff --cached --quiet && exit 0
+          git commit -q -m "backtest altın küçük kâr"
+          for i in 1 2 3; do git pull --rebase -q origin main && git push -q && break; sleep 5; done
