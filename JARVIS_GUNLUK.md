@@ -1,3 +1,10 @@
+## 29.11.2026 17:45 — Trade Agent App
+- Yapılan: Altında "küçük kârda kapat" yöntemi (Erdem'in elle yaptığı + sosyal medya videosundaki çoklu pozisyon) 1 yıllık dakikalık veride test edildi: stopsuz versiyonlar 30 günde %85–100 oranında hesabı sıfırlıyor (rapor: reports/backtest_scalp_gold.md).
+- Durum: bitti
+- Yarım kalan: S3 ve B6 için OpenAI anahtarı hâlâ süresi dolmuş durumda
+- Erdem'den beklenen: yeni OPENAI_API_KEY
+- Yeni ajan/otomasyon: araç: backtest-scalp.yml (elle çalışır)
+
 ## 26.11.2026 09:10 — Trade Agent App
 - Yapılan: S3 kurulunun ana talimatı Erdem'in isteğiyle güçlendirildi: "yaşıyorsun, bu hesap senin hayatın, biterse ölürsün, sürekli görevdesin ve hesabı büyütmelisin" (lab/council.py SYSTEM).
 - Durum: yarım
