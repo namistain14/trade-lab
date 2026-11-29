@@ -96,10 +96,6 @@
   },
   "equity_curve": [
    [
-    1795346274,
-    5104.97
-   ],
-   [
     1795346456,
     5104.97
    ],
@@ -12094,6 +12090,10 @@
    [
     1795935537,
     5145.97
+   ],
+   [
+    1795935719,
+    5145.97
    ]
   ],
   "archive": [
@@ -13946,12 +13946,12 @@
    }
   ],
   "trend_seen": {
-   "BTCUSDT": 1795928400000,
-   "ETHUSDT": 1795928400000,
-   "SOLUSDT": 1795928400000,
-   "BNBUSDT": 1795928400000,
-   "XRPUSDT": 1795928400000,
-   "DOGEUSDT": 1795928400000
+   "BTCUSDT": 1795932000000,
+   "ETHUSDT": 1795932000000,
+   "SOLUSDT": 1795932000000,
+   "BNBUSDT": 1795932000000,
+   "XRPUSDT": 1795932000000,
+   "DOGEUSDT": 1795932000000
   }
  },
  "gold_news": {
@@ -15167,10 +15167,6 @@
    "last_check_ms": 0
   },
   "equity_curve": [
-   [
-    1795346274,
-    4868.5
-   ],
    [
     1795346456,
     4868.5
@@ -27165,6 +27161,10 @@
    ],
    [
     1795935537,
+    4868.5
+   ],
+   [
+    1795935719,
     4868.5
    ]
   ],
@@ -29939,7 +29939,6 @@
   ]
  },
  "log": [
-  "26.11 22:32 N  GPT news failed: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.",
   "26.11 22:32 N  NEWS (5 new) score +0.10 conf 0.35: Yeni haberlerin etkisi kar\u0131\u015f\u0131k: Hindistan Merkez Bankas\u0131'n\u0131n 60 ton alt\u0131n al\u0131m\u0131 ve dolar\u0131n zay\u0131flama beklentisi alt\u0131n\u0131 destekliyor, ancak Fed faiz art\u0131r\u0131m\u0131 beklentilerine dair haberler ve \"sert Fed\" uyar\u0131s\u0131 bask\u0131 yarat\u0131yor. Ukrayna'daki t\u0131rman\u0131\u015f uyar\u0131lar\u0131 jeopolitik talebi hafif\u00e7e art\u0131rabilir, fakat bunlar b\u00fcy\u00fck \u00f6l\u00e7\u00fcde fiyatlanm\u0131\u015f ve yeni bir kriz i\u00e7ermiyor; bu nedenle etki s\u0131n\u0131rl\u0131 ve g\u00fcven d\u00fc\u015f\u00fck.",
   "26.11 22:44 N  GPT news failed: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.",
   "26.11 22:44 N  NEWS (4 new) score -0.10 conf 0.35: Yeni haberler kar\u0131\u015f\u0131k: Hindistan merkez bankas\u0131n\u0131n 60 ton alt\u0131n geri al\u0131m\u0131 ve Fed'in enflasyon hedefinden \u00f6d\u00fcn verebilece\u011fi yorumu alt\u0131n\u0131 destekler, ancak dolar\u0131n g\u00fc\u00e7lenmesi, Fed faiz art\u0131r\u0131m\u0131 beklentileri ve ince i\u015flem hacmi (\u015e\u00fckran g\u00fcn\u00fc tatili) bask\u0131 yarat\u0131yor. Kuveyt'teki sald\u0131r\u0131 ve Ukrayna-Rusya gerilimi ise s\u0131n\u0131rl\u0131 bir g\u00fcvenli liman talebi yarat\u0131yor; genel etki hafif negatif, d\u00fc\u015f\u00fck g\u00fcvenle.",
@@ -30238,7 +30237,8 @@
   "29.11 09:52 ERROR B5P: No market data for BZ=F: https://query2.finance.yahoo.com: HTTP 200 {\"chart\":{\"result\":[{\"meta\":{\"currency\":\"USD\",\"symbol\":\"BZ=F\",\"exchangeName\":\"NYM\",\"fullExchangeName\":\"NY Mercantile\",\"i",
   "29.11 09:52 ERROR B5P: No market data for BZ=F: https://query2.finance.yahoo.com: HTTP 200 {\"chart\":{\"result\":[{\"meta\":{\"currency\":\"USD\",\"symbol\":\"BZ=F\",\"exchangeName\":\"NYM\",\"fullExchangeName\":\"NY Mercantile\",\"i",
   "29.11 09:55 ERROR B5P: No market data for BZ=F: https://query2.finance.yahoo.com: HTTP 200 {\"chart\":{\"result\":[{\"meta\":{\"currency\":\"USD\",\"symbol\":\"BZ=F\",\"exchangeName\":\"NYM\",\"fullExchangeName\":\"NY Mercantile\",\"i",
-  "29.11 09:58 ERROR B5P: No market data for BZ=F: https://query2.finance.yahoo.com: HTTP 200 {\"chart\":{\"result\":[{\"meta\":{\"currency\":\"USD\",\"symbol\":\"BZ=F\",\"exchangeName\":\"NYM\",\"fullExchangeName\":\"NY Mercantile\",\"i"
+  "29.11 09:58 ERROR B5P: No market data for BZ=F: https://query2.finance.yahoo.com: HTTP 200 {\"chart\":{\"result\":[{\"meta\":{\"currency\":\"USD\",\"symbol\":\"BZ=F\",\"exchangeName\":\"NYM\",\"fullExchangeName\":\"NY Mercantile\",\"i",
+  "29.11 10:01 ERROR B5P: No market data for BZ=F: https://query2.finance.yahoo.com: HTTP 200 {\"chart\":{\"result\":[{\"meta\":{\"currency\":\"USD\",\"symbol\":\"BZ=F\",\"exchangeName\":\"NYM\",\"fullExchangeName\":\"NY Mercantile\",\"i"
  ],
  "gold_big": {
   "account": {
@@ -30425,10 +30425,6 @@
   },
   "equity_curve": [
    [
-    1795346274,
-    4963.78
-   ],
-   [
     1795346456,
     4963.78
    ],
@@ -42422,6 +42418,10 @@
    ],
    [
     1795935537,
+    4963.78
+   ],
+   [
+    1795935719,
     4963.78
    ]
   ],
@@ -42537,10 +42537,6 @@
   },
   "equity_curve": [
    [
-    1795346274,
-    4975.18
-   ],
-   [
     1795346456,
     4975.18
    ],
@@ -54534,6 +54530,10 @@
    ],
    [
     1795935537,
+    4975.18
+   ],
+   [
+    1795935719,
     4975.18
    ]
   ],
@@ -54619,10 +54619,6 @@
   },
   "equity_curve": [
    [
-    1795346274,
-    4993.28
-   ],
-   [
     1795346456,
     4993.28
    ],
@@ -66616,6 +66612,10 @@
    ],
    [
     1795935537,
+    4993.28
+   ],
+   [
+    1795935719,
     4993.28
    ]
   ]
@@ -66826,10 +66826,6 @@
   },
   "equity_curve": [
    [
-    1795346274,
-    4969.22
-   ],
-   [
     1795346456,
     4969.22
    ],
@@ -78823,6 +78819,10 @@
    ],
    [
     1795935537,
+    4969.22
+   ],
+   [
+    1795935719,
     4969.22
    ]
   ],
@@ -82901,10 +82901,6 @@
   },
   "equity_curve": [
    [
-    1795346274,
-    5297.35
-   ],
-   [
     1795346456,
     5297.35
    ],
@@ -94898,6 +94894,10 @@
    ],
    [
     1795935537,
+    5297.35
+   ],
+   [
+    1795935719,
     5297.35
    ]
   ],
@@ -96544,10 +96544,6 @@
   },
   "equity_curve": [
    [
-    1795346274,
-    128183.18
-   ],
-   [
     1795346456,
     128183.18
    ],
@@ -108541,6 +108537,10 @@
    ],
    [
     1795935537,
+    128183.18
+   ],
+   [
+    1795935719,
     128183.18
    ]
   ],
@@ -108725,10 +108725,6 @@
   },
   "equity_curve": [
    [
-    1795346274,
-    4876.96
-   ],
-   [
     1795346456,
     4876.96
    ],
@@ -120722,6 +120718,10 @@
    ],
    [
     1795935537,
+    4876.96
+   ],
+   [
+    1795935719,
     4876.96
    ]
   ],
@@ -126533,6 +126533,10 @@
    ],
    [
     1795935537,
+    100
+   ],
+   [
+    1795935719,
     100
    ]
   ],
