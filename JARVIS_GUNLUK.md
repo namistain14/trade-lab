@@ -1,3 +1,10 @@
+## 29.11.2026 17:50 — Trade Agent App
+- Yapılan: Cuma 27.11 altın fiyatlarının 1 saniyelik verisi indirildi (veri-indir.yml) ve Erdem'in "+1 $'da kapat, stop yok" yöntemini 50 $ sanal hesapla saniye saniye oynatan bir sayfa yayınlandı: hesap 05:07'de sıfırlanıyor.
+- Durum: bitti
+- Yarım kalan: S3 ve B6 için OpenAI anahtarı
+- Erdem'den beklenen: yeni OPENAI_API_KEY
+- Yeni ajan/otomasyon: araç: veri-indir.yml (elle çalışır)
+
 ## 29.11.2026 17:45 — Trade Agent App
 - Yapılan: Altında "küçük kârda kapat" yöntemi (Erdem'in elle yaptığı + sosyal medya videosundaki çoklu pozisyon) 1 yıllık dakikalık veride test edildi: stopsuz versiyonlar 30 günde %85–100 oranında hesabı sıfırlıyor (rapor: reports/backtest_scalp_gold.md).
 - Durum: bitti
