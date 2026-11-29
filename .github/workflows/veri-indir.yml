@@ -7,6 +7,7 @@ on:
     inputs:
       symbol: {description: "Binance sembolü", default: "PAXGUSDT"}
       day: {description: "Gün (YYYY-AA-GG), boşsa son iş günü", default: ""}
+      interval: {description: "1m ya da 1s", default: "1m"}
 
 permissions:
   contents: write
@@ -29,6 +30,7 @@ jobs:
         env:
           SYMBOL: ${{ inputs.symbol }}
           DAY: ${{ inputs.day }}
+          INTERVAL: ${{ inputs.interval }}
       - name: Save
         run: |
           git config user.name "trade-lab-bot"
