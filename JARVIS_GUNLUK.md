@@ -1,3 +1,10 @@
+## 29.11.2026 18:05 — Trade Agent App
+- Yapılan: Erdem'in "artıya geçince kapat, eksiye geçince kapat, yönü mumdan oku" fikri 5 günlük 1 saniyelik altın verisinde 8 yön kuralıyla test edildi: hiçbir kural kâra geçmiyor, en iyisi yazı-turadan ~2,5 puan iyi ama başabaşın (%50) çok altında (reports/backtest_flip_gold.md).
+- Durum: bitti
+- Yarım kalan: S3 ve B6 için OpenAI anahtarı
+- Erdem'den beklenen: yeni OPENAI_API_KEY
+- Yeni ajan/otomasyon: yok
+
 ## 29.11.2026 17:50 — Trade Agent App
 - Yapılan: Cuma 27.11 altın fiyatlarının 1 saniyelik verisi indirildi (veri-indir.yml) ve Erdem'in "+1 $'da kapat, stop yok" yöntemini 50 $ sanal hesapla saniye saniye oynatan bir sayfa yayınlandı: hesap 05:07'de sıfırlanıyor.
 - Durum: bitti
