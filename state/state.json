@@ -87,7 +87,7 @@
     }
    ],
    "day": {
-    "date": "2026-11-29",
+    "date": "2026-11-30",
     "trades": 0,
     "pnl": 0.0,
     "stopped": false
@@ -95,10 +95,6 @@
    "last_check_ms": 0
   },
   "equity_curve": [
-   [
-    1795396671,
-    5104.97
-   ],
    [
     1795396704,
     5104.97
@@ -12094,6 +12090,10 @@
    [
     1795985863,
     5145.97
+   ],
+   [
+    1795986043,
+    5145.97
    ]
   ],
   "archive": [
@@ -13946,12 +13946,12 @@
    }
   ],
   "trend_seen": {
-   "BTCUSDT": 1795978800000,
-   "ETHUSDT": 1795978800000,
-   "SOLUSDT": 1795978800000,
-   "BNBUSDT": 1795978800000,
-   "XRPUSDT": 1795978800000,
-   "DOGEUSDT": 1795978800000
+   "BTCUSDT": 1795982400000,
+   "ETHUSDT": 1795982400000,
+   "SOLUSDT": 1795982400000,
+   "BNBUSDT": 1795982400000,
+   "XRPUSDT": 1795982400000,
+   "DOGEUSDT": 1795982400000
   }
  },
  "gold_news": {
@@ -15167,10 +15167,6 @@
    "last_check_ms": 0
   },
   "equity_curve": [
-   [
-    1795396671,
-    4868.5
-   ],
    [
     1795396704,
     4868.5
@@ -27165,6 +27161,10 @@
    ],
    [
     1795985863,
+    4868.5
+   ],
+   [
+    1795986043,
     4868.5
    ]
   ],
@@ -29887,7 +29887,7 @@
    }
   ],
   "news_calls": {
-   "date": "2026-11-29",
+   "date": "2026-11-30",
    "n": 0
   },
   "news_seen": [
@@ -29939,7 +29939,6 @@
   ]
  },
  "log": [
-  "29.11 09:43 ERROR B5P: No market data for BZ=F: https://query2.finance.yahoo.com: HTTP 200 {\"chart\":{\"result\":[{\"meta\":{\"currency\":\"USD\",\"symbol\":\"BZ=F\",\"exchangeName\":\"NYM\",\"fullExchangeName\":\"NY Mercantile\",\"i",
   "29.11 09:46 ERROR B5P: No market data for BZ=F: https://query2.finance.yahoo.com: HTTP 200 {\"chart\":{\"result\":[{\"meta\":{\"currency\":\"USD\",\"symbol\":\"BZ=F\",\"exchangeName\":\"NYM\",\"fullExchangeName\":\"NY Mercantile\",\"i",
   "29.11 09:49 ERROR B5P: No market data for BZ=F: https://query2.finance.yahoo.com: HTTP 200 {\"chart\":{\"result\":[{\"meta\":{\"currency\":\"USD\",\"symbol\":\"BZ=F\",\"exchangeName\":\"NYM\",\"fullExchangeName\":\"NY Mercantile\",\"i",
   "29.11 09:52 ERROR B5P: No market data for BZ=F: https://query2.finance.yahoo.com: HTTP 200 {\"chart\":{\"result\":[{\"meta\":{\"currency\":\"USD\",\"symbol\":\"BZ=F\",\"exchangeName\":\"NYM\",\"fullExchangeName\":\"NY Mercantile\",\"i",
@@ -30238,7 +30237,8 @@
   "29.11 23:48 ERROR B5P: No market data for BZ=F: https://query2.finance.yahoo.com: HTTP 200 {\"chart\":{\"result\":[{\"meta\":{\"currency\":\"USD\",\"symbol\":\"BZ=F\",\"exchangeName\":\"NYM\",\"fullExchangeName\":\"NY Mercantile\",\"i",
   "29.11 23:51 ERROR B5P: No market data for BZ=F: https://query2.finance.yahoo.com: HTTP 200 {\"chart\":{\"result\":[{\"meta\":{\"currency\":\"USD\",\"symbol\":\"BZ=F\",\"exchangeName\":\"NYM\",\"fullExchangeName\":\"NY Mercantile\",\"i",
   "29.11 23:54 ERROR B5P: No market data for BZ=F: https://query2.finance.yahoo.com: HTTP 200 {\"chart\":{\"result\":[{\"meta\":{\"currency\":\"USD\",\"symbol\":\"BZ=F\",\"exchangeName\":\"NYM\",\"fullExchangeName\":\"NY Mercantile\",\"i",
-  "29.11 23:57 ERROR B5P: No market data for BZ=F: https://query2.finance.yahoo.com: HTTP 200 {\"chart\":{\"result\":[{\"meta\":{\"currency\":\"USD\",\"symbol\":\"BZ=F\",\"exchangeName\":\"NYM\",\"fullExchangeName\":\"NY Mercantile\",\"i"
+  "29.11 23:57 ERROR B5P: No market data for BZ=F: https://query2.finance.yahoo.com: HTTP 200 {\"chart\":{\"result\":[{\"meta\":{\"currency\":\"USD\",\"symbol\":\"BZ=F\",\"exchangeName\":\"NYM\",\"fullExchangeName\":\"NY Mercantile\",\"i",
+  "30.11 00:00 ERROR B5P: No market data for BZ=F: https://query2.finance.yahoo.com: HTTP 200 {\"chart\":{\"result\":[{\"meta\":{\"currency\":\"USD\",\"symbol\":\"BZ=F\",\"exchangeName\":\"NYM\",\"fullExchangeName\":\"NY Mercantile\",\"i"
  ],
  "gold_big": {
   "account": {
@@ -30425,10 +30425,6 @@
   },
   "equity_curve": [
    [
-    1795396671,
-    4963.78
-   ],
-   [
     1795396704,
     4963.78
    ],
@@ -42422,6 +42418,10 @@
    ],
    [
     1795985863,
+    4963.78
+   ],
+   [
+    1795986043,
     4963.78
    ]
   ],
@@ -42537,10 +42537,6 @@
   },
   "equity_curve": [
    [
-    1795396671,
-    4975.18
-   ],
-   [
     1795396704,
     4975.18
    ],
@@ -54534,6 +54530,10 @@
    ],
    [
     1795985863,
+    4975.18
+   ],
+   [
+    1795986043,
     4975.18
    ]
   ],
@@ -54619,10 +54619,6 @@
   },
   "equity_curve": [
    [
-    1795396671,
-    4993.28
-   ],
-   [
     1795396704,
     4993.28
    ],
@@ -66616,6 +66612,10 @@
    ],
    [
     1795985863,
+    4993.28
+   ],
+   [
+    1795986043,
     4993.28
    ]
   ]
@@ -66826,10 +66826,6 @@
   },
   "equity_curve": [
    [
-    1795396671,
-    4969.22
-   ],
-   [
     1795396704,
     4969.22
    ],
@@ -78823,6 +78819,10 @@
    ],
    [
     1795985863,
+    4969.22
+   ],
+   [
+    1795986043,
     4969.22
    ]
   ],
@@ -82892,7 +82892,7 @@
     }
    ],
    "day": {
-    "date": "2026-11-29",
+    "date": "2026-11-30",
     "trades": 0,
     "pnl": 0.0,
     "stopped": false
@@ -82900,10 +82900,6 @@
    "last_check_ms": 0
   },
   "equity_curve": [
-   [
-    1795396671,
-    5297.35
-   ],
    [
     1795396704,
     5297.35
@@ -94898,6 +94894,10 @@
    ],
    [
     1795985863,
+    5297.35
+   ],
+   [
+    1795986043,
     5297.35
    ]
   ],
@@ -96544,10 +96544,6 @@
   },
   "equity_curve": [
    [
-    1795396671,
-    128183.18
-   ],
-   [
     1795396704,
     128183.18
    ],
@@ -108541,6 +108537,10 @@
    ],
    [
     1795985863,
+    128183.18
+   ],
+   [
+    1795986043,
     128183.18
    ]
   ],
@@ -108725,10 +108725,6 @@
   },
   "equity_curve": [
    [
-    1795396671,
-    4876.96
-   ],
-   [
     1795396704,
     4876.96
    ],
@@ -120722,6 +120718,10 @@
    ],
    [
     1795985863,
+    4876.96
+   ],
+   [
+    1795986043,
     4876.96
    ]
   ],
@@ -120939,7 +120939,7 @@
    "positions": [],
    "trades": [],
    "day": {
-    "date": "2026-11-29",
+    "date": "2026-11-30",
     "trades": 0,
     "pnl": 0.0,
     "stopped": false
@@ -127706,6 +127706,10 @@
    [
     1795985863,
     100
+   ],
+   [
+    1795986043,
+    100
    ]
   ],
   "score": {},
@@ -127744,7 +127748,7 @@
   ],
   "block_note": null,
   "day": {
-   "date": "2026-11-29",
+   "date": "2026-11-30",
    "councils": 0
   },
   "seen": {
