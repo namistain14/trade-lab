@@ -1,3 +1,10 @@
+## 29.11.2026 19:15 — Trade Agent App
+- Yapılan: 0,30 $ masraf için 145 kâr al/stop ayarı 3 aylık saniyelik altın verisinde denendi (backtest-tune.yml, reports/backtest_breakout_tune.md): hiçbiri ilk 2 ayda kârlı değil, 50 $ ekimde sıfırlanıyor; 0,15 $ masrafla 0,20 lot sınırlı büyütme 50 $'ı 3 ayda ~23–33 bin $'a çıkarıyor (doğrulanmadı).
+- Durum: bitti
+- Yarım kalan: XM'in kendi tick verisiyle doğrulama; XM Zero hesabının gerçek altın maliyetini ölçme
+- Erdem'den beklenen: XM tick verisini dışa aktaracak dosyayı bilgisayarda çalıştırmak
+- Yeni ajan/otomasyon: araç: backtest-tune.yml (elle çalışır)
+
 ## 29.11.2026 18:30 — Trade Agent App
 - Yapılan: Altında "kırılım + takip eden stop" hızlı işlem fikri son 3 ayın saniyelik verisinde test edildi (backtest-breakout.yml, reports/backtest_breakout_1s.md): 0,30 $ masrafla başabaş, 0,15 $ masrafla 3 ayda 1 ons başına +1.860 $ (63 günün 55'i kârlı); veri Binance PAXG, XM'in kendi fiyatıyla doğrulanmadı.
 - Durum: yarım
