@@ -96,10 +96,6 @@
   },
   "equity_curve": [
    [
-    1795351926,
-    5104.97
-   ],
-   [
     1795352107,
     5104.97
    ],
@@ -12094,6 +12090,10 @@
    [
     1795941200,
     5145.97
+   ],
+   [
+    1795941379,
+    5145.97
    ]
   ],
   "archive": [
@@ -15168,10 +15168,6 @@
   },
   "equity_curve": [
    [
-    1795351926,
-    4868.5
-   ],
-   [
     1795352107,
     4868.5
    ],
@@ -27165,6 +27161,10 @@
    ],
    [
     1795941200,
+    4868.5
+   ],
+   [
+    1795941379,
     4868.5
    ]
   ],
@@ -29939,7 +29939,6 @@
   ]
  },
  "log": [
-  "27.11 01:47 N  NEWS (13 new) score -0.35 conf 0.50: Fed faiz art\u0131r\u0131m\u0131 beklentilerinin s\u00fcrmesi, ABD enflasyonunun %3,8'e y\u00fckselmesi ve dolar\u0131n tatil sezonunda toparlanmas\u0131 alt\u0131n i\u00e7in bask\u0131 olu\u015fturuyor. Kitco'nun 'alt\u0131n d\u00fc\u015ferken g\u00fcm\u00fc\u015f y\u00fckseliyor' notu ve FXEmpire'\u0131n k\u00e2r realizasyonu yorumu da zay\u0131f e\u011filimi destekliyor. \u0130ran sava\u015f\u0131 ve Ukrayna haberleri g\u00fcvenli liman talebini s\u0131n\u0131rl\u0131 da olsa destekleyebilir, ancak bu haberler yeni ve belirgin bir t\u0131rman\u0131\u015f i\u00e7ermiyor; d\u00fc\u015f\u00fck hacimli tatil piyasas\u0131 da sinyali zay\u0131flat\u0131yor.",
   "27.11 01:59 N  GPT news failed: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.",
   "27.11 01:59 N  NEWS (3 new) score -0.30 conf 0.45: Fed faiz art\u0131r\u0131m\u0131 beklentilerinin s\u00fcrmesi ve ABD enflasyonunun %3,8'e y\u00fckselmesi, dolar\u0131n tatil d\u00f6neminde toparlanmas\u0131yla birlikte alt\u0131n \u00fczerinde bask\u0131 yarat\u0131yor. \u0130ran sava\u015f\u0131 ve Ukrayna'daki geli\u015fmeler g\u00fcvenli liman talebini destekleyebilir, ancak bu haberler b\u00fcy\u00fck \u00f6l\u00e7\u00fcde fiyatlanm\u0131\u015f ve ince piyasa ko\u015fullar\u0131nda etkisi s\u0131n\u0131rl\u0131 kalabilir.",
   "27.11 02:12 N  GPT news failed: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.",
@@ -30238,7 +30237,8 @@
   "29.11 11:26 ERROR B5P: No market data for BZ=F: https://query2.finance.yahoo.com: HTTP 200 {\"chart\":{\"result\":[{\"meta\":{\"currency\":\"USD\",\"symbol\":\"BZ=F\",\"exchangeName\":\"NYM\",\"fullExchangeName\":\"NY Mercantile\",\"i",
   "29.11 11:29 ERROR B5P: No market data for BZ=F: https://query2.finance.yahoo.com: HTTP 200 {\"chart\":{\"result\":[{\"meta\":{\"currency\":\"USD\",\"symbol\":\"BZ=F\",\"exchangeName\":\"NYM\",\"fullExchangeName\":\"NY Mercantile\",\"i",
   "29.11 11:30 ERROR B5P: No market data for BZ=F: https://query2.finance.yahoo.com: HTTP 200 {\"chart\":{\"result\":[{\"meta\":{\"currency\":\"USD\",\"symbol\":\"BZ=F\",\"exchangeName\":\"NYM\",\"fullExchangeName\":\"NY Mercantile\",\"i",
-  "29.11 11:33 ERROR B5P: No market data for BZ=F: https://query2.finance.yahoo.com: HTTP 200 {\"chart\":{\"result\":[{\"meta\":{\"currency\":\"USD\",\"symbol\":\"BZ=F\",\"exchangeName\":\"NYM\",\"fullExchangeName\":\"NY Mercantile\",\"i"
+  "29.11 11:33 ERROR B5P: No market data for BZ=F: https://query2.finance.yahoo.com: HTTP 200 {\"chart\":{\"result\":[{\"meta\":{\"currency\":\"USD\",\"symbol\":\"BZ=F\",\"exchangeName\":\"NYM\",\"fullExchangeName\":\"NY Mercantile\",\"i",
+  "29.11 11:36 ERROR B5P: No market data for BZ=F: https://query2.finance.yahoo.com: HTTP 200 {\"chart\":{\"result\":[{\"meta\":{\"currency\":\"USD\",\"symbol\":\"BZ=F\",\"exchangeName\":\"NYM\",\"fullExchangeName\":\"NY Mercantile\",\"i"
  ],
  "gold_big": {
   "account": {
@@ -30425,10 +30425,6 @@
   },
   "equity_curve": [
    [
-    1795351926,
-    4963.78
-   ],
-   [
     1795352107,
     4963.78
    ],
@@ -42422,6 +42418,10 @@
    ],
    [
     1795941200,
+    4963.78
+   ],
+   [
+    1795941379,
     4963.78
    ]
   ],
@@ -42537,10 +42537,6 @@
   },
   "equity_curve": [
    [
-    1795351926,
-    4975.18
-   ],
-   [
     1795352107,
     4975.18
    ],
@@ -54534,6 +54530,10 @@
    ],
    [
     1795941200,
+    4975.18
+   ],
+   [
+    1795941379,
     4975.18
    ]
   ],
@@ -54619,10 +54619,6 @@
   },
   "equity_curve": [
    [
-    1795351926,
-    4993.28
-   ],
-   [
     1795352107,
     4993.28
    ],
@@ -66616,6 +66612,10 @@
    ],
    [
     1795941200,
+    4993.28
+   ],
+   [
+    1795941379,
     4993.28
    ]
   ]
@@ -66826,10 +66826,6 @@
   },
   "equity_curve": [
    [
-    1795351926,
-    4969.22
-   ],
-   [
     1795352107,
     4969.22
    ],
@@ -78823,6 +78819,10 @@
    ],
    [
     1795941200,
+    4969.22
+   ],
+   [
+    1795941379,
     4969.22
    ]
   ],
@@ -82901,10 +82901,6 @@
   },
   "equity_curve": [
    [
-    1795351926,
-    5297.35
-   ],
-   [
     1795352107,
     5297.35
    ],
@@ -94898,6 +94894,10 @@
    ],
    [
     1795941200,
+    5297.35
+   ],
+   [
+    1795941379,
     5297.35
    ]
   ],
@@ -96544,10 +96544,6 @@
   },
   "equity_curve": [
    [
-    1795351926,
-    128183.18
-   ],
-   [
     1795352107,
     128183.18
    ],
@@ -108541,6 +108537,10 @@
    ],
    [
     1795941200,
+    128183.18
+   ],
+   [
+    1795941379,
     128183.18
    ]
   ],
@@ -108725,10 +108725,6 @@
   },
   "equity_curve": [
    [
-    1795351926,
-    4876.96
-   ],
-   [
     1795352107,
     4876.96
    ],
@@ -120722,6 +120718,10 @@
    ],
    [
     1795941200,
+    4876.96
+   ],
+   [
+    1795941379,
     4876.96
    ]
   ],
@@ -126665,6 +126665,10 @@
    ],
    [
     1795941200,
+    100
+   ],
+   [
+    1795941379,
     100
    ]
   ],
