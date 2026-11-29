@@ -2,26 +2,26 @@
 name: Backtest çoklu ürün kırılım
 
 # Research only (Erdem 30.11): the same fast breakout test on gold, indices, oil and crypto. No AI calls, no orders.
+# One job per market (the single-job version did not finish in 150 minutes), then one job builds the report.
 on:
   workflow_dispatch:
     inputs:
       days: {description: "Kaç iş günü", default: "63"}
-      only: {description: "Sadece şu ürünler (virgülle, boş = hepsi)", default: ""}
 
 permissions:
   contents: write
-
-concurrency:
-  group: trade-lab-backtest
-  cancel-in-progress: false
 
 env:
   PYTHONPATH: ${{ github.workspace }}/usage   # Jarvis usage meter (usage/sitecustomize.py)
 
 jobs:
-  backtest:
+  market:
     runs-on: ubuntu-24.04
-    timeout-minutes: 150
+    timeout-minutes: 60
+    strategy:
+      fail-fast: false
+      matrix:
+        key: [GOLD_T, BTC, ETH, SOL]   # GOLD, US100, GER40, OIL, BRENT: Dukascopy throttles GitHub runners, run those from another source
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -29,15 +29,39 @@ jobs:
           python-version: "3.12"
           cache: pip
       - run: pip install -q -r requirements.txt
-      - run: python lab/backtest_multi.py
+      - run: python -u lab/backtest_multi.py
         env:
           BT_DAYS: ${{ inputs.days }}
-          BT_ONLY: ${{ inputs.only }}
+          BT_ONLY: ${{ matrix.key }}
+      - uses: actions/upload-artifact@v4
+        with:
+          name: multi-${{ matrix.key }}
+          path: reports/multi/${{ matrix.key }}.json
+  report:
+    needs: market
+    if: always()
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - run: pip install -q -r requirements.txt
+      - uses: actions/download-artifact@v4
+        with:
+          path: reports/multi
+          pattern: multi-*
+          merge-multiple: true
+      - run: python lab/backtest_multi.py
+        env:
+          BT_REPORT: "1"
       - name: Save report
         run: |
           git config user.name "trade-lab-bot"
           git config user.email "trade-lab-bot@users.noreply.github.com"
-          git add reports/backtest_multi.md reports/backtest_multi.json
+          git add reports/backtest_multi.md reports/multi
           git diff --cached --quiet && exit 0
           git commit -q -m "backtest çoklu ürün kırılım"
           for i in 1 2 3; do git pull --rebase -q origin main && git push -q && break; sleep 5; done

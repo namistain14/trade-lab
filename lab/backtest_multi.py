@@ -14,7 +14,7 @@ Costs: trades are simulated on the mid price WITHOUT spread, so "gross per trade
 spread+commission can this market carry": net per trade = gross per trade - cost. That number is the break-even cost.
 Honesty: the setting is picked on the OLDER 2 months and judged on the NEWEST month (21 weekdays). A coin-flip entry
 with the same exit is the yardstick (it must come out at about minus the slippage).
-Run: python lab/backtest_multi.py -> reports/backtest_multi.md (+ .json)
+Run: python lab/backtest_multi.py -> reports/multi/<KEY>.json and reports/backtest_multi.md
 """
 import datetime as dt
 import json
@@ -297,12 +297,25 @@ def fmt(x):
 
 
 def main():
-    assets = [a for a in ASSETS if not ONLY or a[0] in ONLY]
-    with Pool(len(assets)) as p:
-        results = p.map(work, assets)
-    os.makedirs(os.path.join(ROOT, "reports"), exist_ok=True)
-    with open(os.path.join(ROOT, "reports", "backtest_multi.json"), "w") as f:
-        json.dump({"assets": results}, f, separators=(",", ":"))
+    """BT_ONLY=KEY[,KEY]: download and simulate those markets, one file each in reports/multi/.
+    BT_REPORT=1: build the report from whatever files are there (no downloads)."""
+    out_dir = os.path.join(ROOT, "reports", "multi")
+    os.makedirs(out_dir, exist_ok=True)
+    if not os.environ.get("BT_REPORT"):
+        assets = [a for a in ASSETS if not ONLY or a[0] in ONLY]
+        with Pool(len(assets)) as p:
+            for res in p.imap_unordered(work, assets):
+                with open(os.path.join(out_dir, res["key"] + ".json"), "w") as f:
+                    json.dump(res, f, separators=(",", ":"))
+                print(res["key"], "bitti:", len(res["days"]), "gün", flush=True)
+        if ONLY:
+            return
+    results = []
+    for a in ASSETS:
+        fp = os.path.join(out_dir, a[0] + ".json")
+        if os.path.exists(fp):
+            with open(fp) as f:
+                results.append(json.load(f))
 
     def summ(rows, k):
         g = sum(r["res"][k][0] for r in rows)
