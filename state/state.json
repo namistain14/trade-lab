@@ -96,10 +96,6 @@
   },
   "equity_curve": [
    [
-    1795353228,
-    5104.97
-   ],
-   [
     1795353409,
     5104.97
    ],
@@ -12094,6 +12090,10 @@
    [
     1795942639,
     5145.97
+   ],
+   [
+    1795942820,
+    5145.97
    ]
   ],
   "archive": [
@@ -13946,12 +13946,12 @@
    }
   ],
   "trend_seen": {
-   "BTCUSDT": 1795935600000,
-   "ETHUSDT": 1795935600000,
-   "SOLUSDT": 1795935600000,
-   "BNBUSDT": 1795935600000,
-   "XRPUSDT": 1795935600000,
-   "DOGEUSDT": 1795935600000
+   "BTCUSDT": 1795939200000,
+   "ETHUSDT": 1795939200000,
+   "SOLUSDT": 1795939200000,
+   "BNBUSDT": 1795939200000,
+   "XRPUSDT": 1795939200000,
+   "DOGEUSDT": 1795939200000
   }
  },
  "gold_news": {
@@ -15167,10 +15167,6 @@
    "last_check_ms": 0
   },
   "equity_curve": [
-   [
-    1795353228,
-    4868.5
-   ],
    [
     1795353409,
     4868.5
@@ -27165,6 +27161,10 @@
    ],
    [
     1795942639,
+    4868.5
+   ],
+   [
+    1795942820,
     4868.5
    ]
   ],
@@ -29939,7 +29939,6 @@
   ]
  },
  "log": [
-  "27.11 02:36 N  NEWS (11 new) score -0.35 conf 0.50: Haberlerin a\u011f\u0131rl\u0131\u011f\u0131 alt\u0131n i\u00e7in bask\u0131lay\u0131c\u0131: Fed faiz art\u0131r\u0131m\u0131 beklentileri g\u00fc\u00e7leniyor, dolar tatil seyrek i\u015flemlerinde toparlan\u0131yor ve alt\u0131n k\u00e2r realizasyonu nedeniyle geri \u00e7ekiliyor. \u0130ran sava\u015f\u0131 finansman\u0131 ve Ukrayna'daki f\u00fcze sald\u0131r\u0131lar\u0131 gibi jeopolitik haberler g\u00fcvenli liman talebini art\u0131rabilir, ancak bunlar\u0131n \u00e7o\u011fu eski veya fiyatlanm\u0131\u015f ve yeni bir t\u0131rman\u0131\u015f sinyali g\u00f6r\u00fcnm\u00fcyor; bu nedenle etkileri s\u0131n\u0131rl\u0131 kal\u0131yor.",
   "27.11 02:48 N  GPT news failed: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.",
   "27.11 02:48 N  NEWS (3 new) score -0.45 conf 0.60: Yeni haberler alt\u0131n i\u00e7in net bask\u0131lay\u0131c\u0131: Fed faiz art\u0131r\u0131m\u0131 beklentileri g\u00fc\u00e7leniyor, alt\u0131n yakla\u015f\u0131k 3.550 dolara geriledi ve ABD dolar\u0131 holiday ortam\u0131nda toparlan\u0131yor. Enflasyonun 3 y\u0131l\u0131n zirvesine \u00e7\u0131kmas\u0131 da faiz art\u0131r\u0131m\u0131 ihtimalini canl\u0131 tutuyor; jeopolitik geli\u015fmeler (\u0130ran/Ukrayna) ise g\u00fcvenli liman talebini s\u0131n\u0131rl\u0131 destekliyor, bu y\u00fczden etki a\u011f\u0131rl\u0131kl\u0131 olarak d\u00fc\u015f\u00fc\u015f y\u00f6n\u00fcnde.",
   "27.11 03:00 N  GPT news failed: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.",
@@ -30238,7 +30237,8 @@
   "29.11 11:48 ERROR B5P: No market data for BZ=F: https://query2.finance.yahoo.com: HTTP 200 {\"chart\":{\"result\":[{\"meta\":{\"currency\":\"USD\",\"symbol\":\"BZ=F\",\"exchangeName\":\"NYM\",\"fullExchangeName\":\"NY Mercantile\",\"i",
   "29.11 11:51 ERROR B5P: No market data for BZ=F: https://query2.finance.yahoo.com: HTTP 200 {\"chart\":{\"result\":[{\"meta\":{\"currency\":\"USD\",\"symbol\":\"BZ=F\",\"exchangeName\":\"NYM\",\"fullExchangeName\":\"NY Mercantile\",\"i",
   "29.11 11:54 ERROR B5P: No market data for BZ=F: https://query2.finance.yahoo.com: HTTP 200 {\"chart\":{\"result\":[{\"meta\":{\"currency\":\"USD\",\"symbol\":\"BZ=F\",\"exchangeName\":\"NYM\",\"fullExchangeName\":\"NY Mercantile\",\"i",
-  "29.11 11:57 ERROR B5P: No market data for BZ=F: https://query2.finance.yahoo.com: HTTP 200 {\"chart\":{\"result\":[{\"meta\":{\"currency\":\"USD\",\"symbol\":\"BZ=F\",\"exchangeName\":\"NYM\",\"fullExchangeName\":\"NY Mercantile\",\"i"
+  "29.11 11:57 ERROR B5P: No market data for BZ=F: https://query2.finance.yahoo.com: HTTP 200 {\"chart\":{\"result\":[{\"meta\":{\"currency\":\"USD\",\"symbol\":\"BZ=F\",\"exchangeName\":\"NYM\",\"fullExchangeName\":\"NY Mercantile\",\"i",
+  "29.11 12:00 ERROR B5P: No market data for BZ=F: https://query2.finance.yahoo.com: HTTP 200 {\"chart\":{\"result\":[{\"meta\":{\"currency\":\"USD\",\"symbol\":\"BZ=F\",\"exchangeName\":\"NYM\",\"fullExchangeName\":\"NY Mercantile\",\"i"
  ],
  "gold_big": {
   "account": {
@@ -30425,10 +30425,6 @@
   },
   "equity_curve": [
    [
-    1795353228,
-    4963.78
-   ],
-   [
     1795353409,
     4963.78
    ],
@@ -42422,6 +42418,10 @@
    ],
    [
     1795942639,
+    4963.78
+   ],
+   [
+    1795942820,
     4963.78
    ]
   ],
@@ -42537,10 +42537,6 @@
   },
   "equity_curve": [
    [
-    1795353228,
-    4975.18
-   ],
-   [
     1795353409,
     4975.18
    ],
@@ -54534,6 +54530,10 @@
    ],
    [
     1795942639,
+    4975.18
+   ],
+   [
+    1795942820,
     4975.18
    ]
   ],
@@ -54619,10 +54619,6 @@
   },
   "equity_curve": [
    [
-    1795353228,
-    4993.28
-   ],
-   [
     1795353409,
     4993.28
    ],
@@ -66616,6 +66612,10 @@
    ],
    [
     1795942639,
+    4993.28
+   ],
+   [
+    1795942820,
     4993.28
    ]
   ]
@@ -66826,10 +66826,6 @@
   },
   "equity_curve": [
    [
-    1795353228,
-    4969.22
-   ],
-   [
     1795353409,
     4969.22
    ],
@@ -78823,6 +78819,10 @@
    ],
    [
     1795942639,
+    4969.22
+   ],
+   [
+    1795942820,
     4969.22
    ]
   ],
@@ -82901,10 +82901,6 @@
   },
   "equity_curve": [
    [
-    1795353228,
-    5297.35
-   ],
-   [
     1795353409,
     5297.35
    ],
@@ -94898,6 +94894,10 @@
    ],
    [
     1795942639,
+    5297.35
+   ],
+   [
+    1795942820,
     5297.35
    ]
   ],
@@ -96544,10 +96544,6 @@
   },
   "equity_curve": [
    [
-    1795353228,
-    128183.18
-   ],
-   [
     1795353409,
     128183.18
    ],
@@ -108541,6 +108537,10 @@
    ],
    [
     1795942639,
+    128183.18
+   ],
+   [
+    1795942820,
     128183.18
    ]
   ],
@@ -108725,10 +108725,6 @@
   },
   "equity_curve": [
    [
-    1795353228,
-    4876.96
-   ],
-   [
     1795353409,
     4876.96
    ],
@@ -120722,6 +120718,10 @@
    ],
    [
     1795942639,
+    4876.96
+   ],
+   [
+    1795942820,
     4876.96
    ]
   ],
@@ -126697,6 +126697,10 @@
    ],
    [
     1795942639,
+    100
+   ],
+   [
+    1795942820,
     100
    ]
   ],
