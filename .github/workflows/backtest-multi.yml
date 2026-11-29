@@ -1,0 +1,43 @@
+# jarvis: ad=Çoklu ürün kırılım testi | bolum=Nam Trade | gorev=Kırılım + takip eden stop stratejisini altın, Nasdaq, DAX, petrol ve kriptoda 3 aylık saniyelik veride karşılaştırır | tip=arac
+name: Backtest çoklu ürün kırılım
+
+# Research only (Erdem 30.11): the same fast breakout test on gold, indices, oil and crypto. No AI calls, no orders.
+on:
+  workflow_dispatch:
+    inputs:
+      days: {description: "Kaç iş günü", default: "63"}
+      only: {description: "Sadece şu ürünler (virgülle, boş = hepsi)", default: ""}
+
+permissions:
+  contents: write
+
+concurrency:
+  group: trade-lab-backtest
+  cancel-in-progress: false
+
+env:
+  PYTHONPATH: ${{ github.workspace }}/usage   # Jarvis usage meter (usage/sitecustomize.py)
+
+jobs:
+  backtest:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 150
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - run: pip install -q -r requirements.txt
+      - run: python lab/backtest_multi.py
+        env:
+          BT_DAYS: ${{ inputs.days }}
+          BT_ONLY: ${{ inputs.only }}
+      - name: Save report
+        run: |
+          git config user.name "trade-lab-bot"
+          git config user.email "trade-lab-bot@users.noreply.github.com"
+          git add reports/backtest_multi.md reports/backtest_multi.json
+          git diff --cached --quiet && exit 0
+          git commit -q -m "backtest çoklu ürün kırılım"
+          for i in 1 2 3; do git pull --rebase -q origin main && git push -q && break; sleep 5; done
