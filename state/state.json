@@ -96,10 +96,6 @@
   },
   "equity_curve": [
    [
-    1795464878,
-    5111.65
-   ],
-   [
     1795465058,
     5109.2
    ],
@@ -12094,6 +12090,10 @@
    [
     1796053957,
     5145.97
+   ],
+   [
+    1796054146,
+    5145.97
    ]
   ],
   "archive": [
@@ -15168,10 +15168,6 @@
   },
   "equity_curve": [
    [
-    1795464878,
-    4868.5
-   ],
-   [
     1795465058,
     4868.5
    ],
@@ -27165,6 +27161,10 @@
    ],
    [
     1796053957,
+    4868.5
+   ],
+   [
+    1796054146,
     4868.5
    ]
   ],
@@ -29939,8 +29939,6 @@
   ]
  },
  "log": [
-  "29.11 18:47 ERROR B5P: No market data for BZ=F: https://query2.finance.yahoo.com: HTTP 200 {\"chart\":{\"result\":[{\"meta\":{\"currency\":\"USD\",\"symbol\":\"BZ=F\",\"exchangeName\":\"NYM\",\"fullExchangeName\":\"NY Mercantile\",\"i",
-  "29.11 18:47 ERROR B5P: No market data for BZ=F: https://query2.finance.yahoo.com: HTTP 200 {\"chart\":{\"result\":[{\"meta\":{\"currency\":\"USD\",\"symbol\":\"BZ=F\",\"exchangeName\":\"NYM\",\"fullExchangeName\":\"NY Mercantile\",\"i",
   "29.11 18:50 ERROR B5P: No market data for BZ=F: https://query2.finance.yahoo.com: HTTP 200 {\"chart\":{\"result\":[{\"meta\":{\"currency\":\"USD\",\"symbol\":\"BZ=F\",\"exchangeName\":\"NYM\",\"fullExchangeName\":\"NY Mercantile\",\"i",
   "29.11 18:53 ERROR B5P: No market data for BZ=F: https://query2.finance.yahoo.com: HTTP 200 {\"chart\":{\"result\":[{\"meta\":{\"currency\":\"USD\",\"symbol\":\"BZ=F\",\"exchangeName\":\"NYM\",\"fullExchangeName\":\"NY Mercantile\",\"i",
   "29.11 18:56 ERROR B5P: No market data for BZ=F: https://query2.finance.yahoo.com: HTTP 200 {\"chart\":{\"result\":[{\"meta\":{\"currency\":\"USD\",\"symbol\":\"BZ=F\",\"exchangeName\":\"NYM\",\"fullExchangeName\":\"NY Mercantile\",\"i",
@@ -30238,7 +30236,9 @@
   "30.11 18:43 B6  GPT cevap vermedi: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.",
   "30.11 18:43 B6  karar turu: Claude \u00abPiyasa hafif pozitif ama \u00f6\u011fle saatlerinde yatay; teknoloji i\u00e7inde hisse bazl\u0131 ayr\u0131\u015fma \u00f6ne \u00e7\u0131k\u0131yor.\u00bb / GPT \u00ab-\u00bb",
   "30.11 18:46 N  GPT news failed: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.",
-  "30.11 18:46 N  NEWS (11 new) score -0.25 conf 0.40: Bask\u0131n sinyal faiz art\u0131r\u0131m\u0131 beklentilerinin y\u00fckselmesi ve dolar g\u00fc\u00e7lenmesi y\u00f6n\u00fcnde, bu da alt\u0131n i\u00e7in bask\u0131lay\u0131c\u0131. Jeopolitik gerilim (\u0130ran, Rusya-Ukrayna) g\u00fcvenli liman talebini destekliyor ancak haberler b\u00fcy\u00fck \u00f6l\u00e7\u00fcde eski ve fiyatlanm\u0131\u015f; \"alt\u0131n g\u00fcvenli liman stat\u00fcs\u00fcn\u00fc kaybetti mi\" gibi ba\u015fl\u0131klar da kar\u0131\u015f\u0131k bir tablo \u00e7iziyor. Bu nedenle hafif negatif, d\u00fc\u015f\u00fck g\u00fcvenli bir g\u00f6r\u00fc\u015f."
+  "30.11 18:46 N  NEWS (11 new) score -0.25 conf 0.40: Bask\u0131n sinyal faiz art\u0131r\u0131m\u0131 beklentilerinin y\u00fckselmesi ve dolar g\u00fc\u00e7lenmesi y\u00f6n\u00fcnde, bu da alt\u0131n i\u00e7in bask\u0131lay\u0131c\u0131. Jeopolitik gerilim (\u0130ran, Rusya-Ukrayna) g\u00fcvenli liman talebini destekliyor ancak haberler b\u00fcy\u00fck \u00f6l\u00e7\u00fcde eski ve fiyatlanm\u0131\u015f; \"alt\u0131n g\u00fcvenli liman stat\u00fcs\u00fcn\u00fc kaybetti mi\" gibi ba\u015fl\u0131klar da kar\u0131\u015f\u0131k bir tablo \u00e7iziyor. Bu nedenle hafif negatif, d\u00fc\u015f\u00fck g\u00fcvenli bir g\u00f6r\u00fc\u015f.",
+  "30.11 18:55 B6  GPT cevap vermedi: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.",
+  "30.11 18:55 B6  karar turu: Claude \u00abTeknoloji a\u011f\u0131rl\u0131kl\u0131 risk i\u015ftah\u0131 g\u00fc\u00e7l\u00fc, QQQ \u00f6nc\u00fcl\u00fc\u011f\u00fcnde piyasa yukar\u0131 y\u00f6nl\u00fc seyrediyor.\u00bb / GPT \u00ab-\u00bb"
  ],
  "gold_big": {
   "account": {
@@ -30425,10 +30425,6 @@
   },
   "equity_curve": [
    [
-    1795464878,
-    4963.78
-   ],
-   [
     1795465058,
     4963.78
    ],
@@ -42422,6 +42418,10 @@
    ],
    [
     1796053957,
+    4963.78
+   ],
+   [
+    1796054146,
     4963.78
    ]
   ],
@@ -42537,10 +42537,6 @@
   },
   "equity_curve": [
    [
-    1795464878,
-    4975.18
-   ],
-   [
     1795465058,
     4975.18
    ],
@@ -54534,6 +54530,10 @@
    ],
    [
     1796053957,
+    4975.18
+   ],
+   [
+    1796054146,
     4975.18
    ]
   ],
@@ -54619,10 +54619,6 @@
   },
   "equity_curve": [
    [
-    1795464878,
-    4993.28
-   ],
-   [
     1795465058,
     4993.28
    ],
@@ -66616,6 +66612,10 @@
    ],
    [
     1796053957,
+    4993.28
+   ],
+   [
+    1796054146,
     4993.28
    ]
   ]
@@ -66826,10 +66826,6 @@
   },
   "equity_curve": [
    [
-    1795464878,
-    4969.22
-   ],
-   [
     1795465058,
     4969.22
    ],
@@ -78823,6 +78819,10 @@
    ],
    [
     1796053957,
+    4969.22
+   ],
+   [
+    1796054146,
     4969.22
    ]
   ],
@@ -82901,10 +82901,6 @@
   },
   "equity_curve": [
    [
-    1795464878,
-    5297.35
-   ],
-   [
     1795465058,
     5297.35
    ],
@@ -94898,6 +94894,10 @@
    ],
    [
     1796053957,
+    5297.35
+   ],
+   [
+    1796054146,
     5297.35
    ]
   ],
@@ -96544,10 +96544,6 @@
   },
   "equity_curve": [
    [
-    1795464878,
-    128183.18
-   ],
-   [
     1795465058,
     128183.18
    ],
@@ -108542,15 +108538,19 @@
    [
     1796053957,
     128183.18
+   ],
+   [
+    1796054146,
+    128183.18
    ]
   ],
   "open": {},
   "started": "2026-10-23T14:50:15+00:00",
   "market_open": true,
-  "last_decision_ms": 1796053416159,
+  "last_decision_ms": 1796054134100,
   "view": {
-   "ts": 1796053416159,
-   "claude": "Piyasa hafif pozitif ama \u00f6\u011fle saatlerinde yatay; teknoloji i\u00e7inde hisse bazl\u0131 ayr\u0131\u015fma \u00f6ne \u00e7\u0131k\u0131yor.",
+   "ts": 1796054134100,
+   "claude": "Teknoloji a\u011f\u0131rl\u0131kl\u0131 risk i\u015ftah\u0131 g\u00fc\u00e7l\u00fc, QQQ \u00f6nc\u00fcl\u00fc\u011f\u00fcnde piyasa yukar\u0131 y\u00f6nl\u00fc seyrediyor.",
    "gpt": "",
    "gpt_model": null,
    "claude_model": "claude-opus-5-5",
@@ -108577,8 +108577,8 @@
     },
     "NVDA": {
      "claude": [
-      "none",
-      0.4
+      "long",
+      0.6
      ],
      "gpt": [
       null,
@@ -108587,8 +108587,8 @@
     },
     "AAPL": {
      "claude": [
-      "short",
-      0.5
+      "none",
+      0.3
      ],
      "gpt": [
       null,
@@ -108598,7 +108598,7 @@
     "TSLA": {
      "claude": [
       "long",
-      0.55
+      0.45
      ],
      "gpt": [
       null,
@@ -108725,10 +108725,6 @@
   },
   "equity_curve": [
    [
-    1795464878,
-    4876.96
-   ],
-   [
     1795465058,
     4876.96
    ],
@@ -120722,6 +120718,10 @@
    ],
    [
     1796053957,
+    4876.96
+   ],
+   [
+    1796054146,
     4876.96
    ]
   ],
@@ -129293,6 +129293,10 @@
    ],
    [
     1796053957,
+    100
+   ],
+   [
+    1796054146,
     100
    ]
   ],
