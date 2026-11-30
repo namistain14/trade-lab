@@ -1,3 +1,10 @@
+## 30.11.2026 13:20 — Trade Agent App
+- Yapılan: XM'in kendi 3 aylık tick verisi bilgisayardan alındı (bridge/xm_veri.bat, yalnızca okur) ve kırılım + takip eden stop testi XM fiyatı ve spread'iyle 8 üründe tekrarlandı (lab/backtest_xm.py, reports/backtest_xm.md). Hiçbir üründe kâr yok: altın spread'i 0,55 $ çıktı, XM fiyatında kırılım yazı-turadan farksız; önceki altın kârı Binance token verisinin yanılgısıydı.
+- Durum: bitti
+- Yarım kalan: aynı XM verisiyle daha yavaş (saatlik) strateji testi
+- Erdem'den beklenen: yavaş strateji testine onay
+- Yeni ajan/otomasyon: yok
+
 ## 30.11.2026 03:17 — Trade Agent App
 - Yapılan: Kırılım + takip eden stop testi kriptoya genişletildi (backtest-multi.yml, reports/backtest_multi.md); stop dolumu en kötü fiyata çekildi. Kaldırabildiği masraf: altın 0,11–0,22 $/ons, Bitcoin 2–8 $, Ethereum ve Solana son ayda ekside; kripto XM masrafını (BTC ~50–80 $) taşımıyor, önceki altın kâr rakamları iyimserdi.
 - Durum: yarım
