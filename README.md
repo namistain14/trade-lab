@@ -1,7 +1,7 @@
 # trade-lab — SANAL işlem denemesi
 
 > ⚠️ Bu tamamen **sanal (paper) trading**. Hiçbir borsaya emir gitmez, gerçek para yoktur.
-> Son güncelleme: 01.12.2026 01:24 (İstanbul)
+> Son güncelleme: 01.12.2026 01:27 (İstanbul)
 
 ## Bot A — Kripto 1 saatlik trend (x1)
 
@@ -34,7 +34,7 @@ Son işlemler:
 
 **Hesap değeri: 5,297.35 $** (başlangıç 5,000 $, +297.35 $ / %+5.95)
 
-Son haber analizi (01.12 01:15): Claude puan **-0.50**, güven 0.60 — Piyasa, Aralık'taki Fed toplantısında faiz artırımını %100 fiyatlamış durumda ve dolar güçleniyor; bu sıkılaşma beklentisi ve güçlü dolar altın için baskı yaratıyor. Jeopolitik haberlerin (İran savaşı, Ukrayna) çoğu eski ve zaten fiyatlanmış olduğundan güvenli liman talebini artıracak yeni bir şok görünmüyor.
+Son haber analizi (01.12 01:27): Claude puan **-0.50**, güven 0.60 — Başlıkların ağırlığı Fed'in 9 Aralık'ta faiz artırma olasılığının %100 fiyatlandığı ve doların güçlendiği yönünde; bu, reel faizleri yükselterek altını baskılıyor. Jeopolitik haberler (Ukrayna, İran riyali, Kübа) güvenli liman talebini sınırlı destekliyor, ancak etkisi zayıf ve çoğu fiyatlanmış durumda.
 
 Son işlemler:
 
@@ -103,8 +103,6 @@ Son işlemler:
 ## Son olaylar
 
 ```
-30.11 23:50 N  NEWS (12 new) score -0.35 conf 0.50: Dolar güçleniyor (20 aylık zirve, ayın en güçlü performansı beklentisi) ve piyasa Fed'in Aralık sonrası da faiz artırabileceğini fiyatlıyor; bu, altın için baskı oluşturan bir faktör. Savaş ve jeopolitik haberleri (Ukrayna, Odesa ablukası, İran) güvenli liman talebini destekliyor olsa da çoğu zaten fiyatlanmış ve yeni bir şok yok. Net görünüm hafif negatif, güven orta düzeyde.
-01.12 00:03 N  GPT news failed: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.
 01.12 00:03 N  NEWS (10 new) score -0.40 conf 0.50: Yeni gelen başlıklar altın için baskılayıcı: Fed beklentilerinin sertleştiği ve doların güçlendiği bildiriliyor, piyasa Aralık sonrası ek faiz artışı fiyatlıyor. Savaş ve jeopolitik haberler (İran, Ukrayna) büyük ölçüde eski ve fiyatlanmış olduğundan güvenli liman talebini artıracak yeni bir şok görünmüyor; bu nedenle skor orta düzeyde negatif, güven ise sınırlı.
 01.12 00:15 N  GPT news failed: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.
 01.12 00:15 N  NEWS (13 new) score -0.30 conf 0.45: Piyasa haberleri ağırlıklı olarak altın için baskı yönünde: güçlü dolar ve Fed'in daha fazla faiz artırımı beklentisi (Aralık sonrası) reel faizleri yükselterek altın üzerinde negatif etki yaratıyor. Jeopolitik haberler (İran, Ukrayna, Baltık/Karadeniz gerilimi) çok sayıda olsa da genel nitelikte ve zaten fiyatlanmış görünüyor, bu nedenle güvenli liman talebini belirgin biçimde desteklemiyor.
@@ -118,6 +116,8 @@ Son işlemler:
 01.12 01:03 N  NEWS (8 new) score -0.40 conf 0.50: Piyasa, Aralık'ta Fed faiz artırımı olasılığının %100 fiyatlanmasıyla ve doların güçlenmesiyle altın üzerinde baskı yaratıyor; bu, kısa vadede altın için negatif bir sinyal. Jeopolitik başlıklar (İran riyali, Ukrayna, Yemen) ise çoğunlukla eski veya zaten fiyatlanmış haberler, bu nedenle güvenli liman talebini belirgin biçimde artırmıyor.
 01.12 01:15 N  GPT news failed: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.
 01.12 01:15 N  NEWS (7 new) score -0.50 conf 0.60: Piyasa, Aralık'taki Fed toplantısında faiz artırımını %100 fiyatlamış durumda ve dolar güçleniyor; bu sıkılaşma beklentisi ve güçlü dolar altın için baskı yaratıyor. Jeopolitik haberlerin (İran savaşı, Ukrayna) çoğu eski ve zaten fiyatlanmış olduğundan güvenli liman talebini artıracak yeni bir şok görünmüyor.
+01.12 01:27 N  GPT news failed: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.
+01.12 01:27 N  NEWS (8 new) score -0.50 conf 0.60: Başlıkların ağırlığı Fed'in 9 Aralık'ta faiz artırma olasılığının %100 fiyatlandığı ve doların güçlendiği yönünde; bu, reel faizleri yükselterek altını baskılıyor. Jeopolitik haberler (Ukrayna, İran riyali, Kübа) güvenli liman talebini sınırlı destekliyor, ancak etkisi zayıf ve çoğu fiyatlanmış durumda.
 ```
 
 Günlük analiz raporları: `reports/` klasörü. Ayarlar: `config.yaml`.
