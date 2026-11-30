@@ -1,7 +1,7 @@
 # trade-lab — SANAL işlem denemesi
 
 > ⚠️ Bu tamamen **sanal (paper) trading**. Hiçbir borsaya emir gitmez, gerçek para yoktur.
-> Son güncelleme: 01.12.2026 00:24 (İstanbul)
+> Son güncelleme: 01.12.2026 00:27 (İstanbul)
 
 ## Bot A — Kripto 1 saatlik trend (x1)
 
@@ -34,7 +34,7 @@ Son işlemler:
 
 **Hesap değeri: 5,297.35 $** (başlangıç 5,000 $, +297.35 $ / %+5.95)
 
-Son haber analizi (01.12 00:15): Claude puan **-0.30**, güven 0.45 — Piyasa haberleri ağırlıklı olarak altın için baskı yönünde: güçlü dolar ve Fed'in daha fazla faiz artırımı beklentisi (Aralık sonrası) reel faizleri yükselterek altın üzerinde negatif etki yaratıyor. Jeopolitik haberler (İran, Ukrayna, Baltık/Karadeniz gerilimi) çok sayıda olsa da genel nitelikte ve zaten fiyatlanmış görünüyor, bu nedenle güvenli liman talebini belirgin biçimde desteklemiyor.
+Son haber analizi (01.12 00:27): Claude puan **-0.60**, güven 0.70 — Piyasalar 9 Aralık'ta faiz artırımını %100 fiyatlıyor ve tahvil yatırımcıları Aralık sonrası da ek artırım bahsediyor; bu sıkılaşma beklentisi reel faizleri ve doları yukarı iterek altın için net olumsuz. Dolar ayın en güçlü ayına gidiyor, savaş ve jeopolitik haberler ise çoğunlukla eski ve fiyatlanmış olduğundan güvenli liman talebini belirgin biçimde artırmıyor.
 
 Son işlemler:
 
@@ -103,8 +103,6 @@ Son işlemler:
 ## Son olaylar
 
 ```
-30.11 23:01 N  NEWS (8 new) score -0.60 conf 0.60: Dolar 20 aylık zirvesinde ve Fed'in faiz artırımı beklentileri yüzde 95'e yükseldi; bu, altın için reel faiz ve dolar kanalından net baskı anlamına geliyor. İran savaşı ve jeopolitik gerilim güvenli liman talebini destekliyor olsa da, haberlerde altının bu riske rağmen $3.700 altında geri çekildiği görülüyor, bu yüzden etki sınırlı kalabilir.
-30.11 23:11 B6  GPT cevap vermedi: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.
 30.11 23:11 B6  karar turu: Claude «Normal seans kapandığından, ince likiditeli seans sonrası saatlerde braket emirlerle yeni pozisyon açmak için yeterli avantaj yok; piyasa hafif pozitif ama yatay kapandı.» / GPT «-»
 30.11 23:14 N  GPT news failed: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.
 30.11 23:14 N  NEWS (14 new) score -0.50 conf 0.60: Fed'in 9 Aralık'ta faiz artırımına yüksek olasılıkla gideceği ve tahvil piyasasının daha fazla artırım bahis yaptığı haberleri, doların 20 aylık zirvesine yakın güçlenmesiyle birleşince altın üzerinde baskı oluşturuyor. İran ve Ukrayna savaşlarına ilişkin jeopolitik risk haberleri güvenli liman talebini destekleyebilir, ancak bu gelişmeler büyük ölçüde fiyatlanmış görünüyor.
@@ -118,6 +116,8 @@ Son işlemler:
 01.12 00:03 N  NEWS (10 new) score -0.40 conf 0.50: Yeni gelen başlıklar altın için baskılayıcı: Fed beklentilerinin sertleştiği ve doların güçlendiği bildiriliyor, piyasa Aralık sonrası ek faiz artışı fiyatlıyor. Savaş ve jeopolitik haberler (İran, Ukrayna) büyük ölçüde eski ve fiyatlanmış olduğundan güvenli liman talebini artıracak yeni bir şok görünmüyor; bu nedenle skor orta düzeyde negatif, güven ise sınırlı.
 01.12 00:15 N  GPT news failed: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.
 01.12 00:15 N  NEWS (13 new) score -0.30 conf 0.45: Piyasa haberleri ağırlıklı olarak altın için baskı yönünde: güçlü dolar ve Fed'in daha fazla faiz artırımı beklentisi (Aralık sonrası) reel faizleri yükselterek altın üzerinde negatif etki yaratıyor. Jeopolitik haberler (İran, Ukrayna, Baltık/Karadeniz gerilimi) çok sayıda olsa da genel nitelikte ve zaten fiyatlanmış görünüyor, bu nedenle güvenli liman talebini belirgin biçimde desteklemiyor.
+01.12 00:27 N  GPT news failed: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.
+01.12 00:27 N  NEWS (8 new) score -0.60 conf 0.70: Piyasalar 9 Aralık'ta faiz artırımını %100 fiyatlıyor ve tahvil yatırımcıları Aralık sonrası da ek artırım bahsediyor; bu sıkılaşma beklentisi reel faizleri ve doları yukarı iterek altın için net olumsuz. Dolar ayın en güçlü ayına gidiyor, savaş ve jeopolitik haberler ise çoğunlukla eski ve fiyatlanmış olduğundan güvenli liman talebini belirgin biçimde artırmıyor.
 ```
 
 Günlük analiz raporları: `reports/` klasörü. Ayarlar: `config.yaml`.
