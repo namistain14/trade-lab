@@ -96,10 +96,6 @@
   },
   "equity_curve": [
    [
-    1795478160,
-    5120.53
-   ],
-   [
     1795478347,
     5120.91
    ],
@@ -12094,6 +12090,10 @@
    [
     1796067103,
     5145.97
+   ],
+   [
+    1796067292,
+    5145.97
    ]
   ],
   "archive": [
@@ -15168,10 +15168,6 @@
   },
   "equity_curve": [
    [
-    1795478160,
-    4868.5
-   ],
-   [
     1795478347,
     4868.5
    ],
@@ -27165,6 +27161,10 @@
    ],
    [
     1796067103,
+    4868.5
+   ],
+   [
+    1796067292,
     4868.5
    ]
   ],
@@ -29939,8 +29939,6 @@
   ]
  },
  "log": [
-  "29.11 22:35 ERROR B5P: No market data for BZ=F: https://query2.finance.yahoo.com: HTTP 200 {\"chart\":{\"result\":[{\"meta\":{\"currency\":\"USD\",\"symbol\":\"BZ=F\",\"exchangeName\":\"NYM\",\"fullExchangeName\":\"NY Mercantile\",\"i",
-  "29.11 22:38 ERROR B5P: No market data for BZ=F: https://query2.finance.yahoo.com: HTTP 200 {\"chart\":{\"result\":[{\"meta\":{\"currency\":\"USD\",\"symbol\":\"BZ=F\",\"exchangeName\":\"NYM\",\"fullExchangeName\":\"NY Mercantile\",\"i",
   "29.11 22:41 ERROR B5P: No market data for BZ=F: https://query2.finance.yahoo.com: HTTP 200 {\"chart\":{\"result\":[{\"meta\":{\"currency\":\"USD\",\"symbol\":\"BZ=F\",\"exchangeName\":\"NYM\",\"fullExchangeName\":\"NY Mercantile\",\"i",
   "29.11 22:44 ERROR B5P: No market data for BZ=F: https://query2.finance.yahoo.com: HTTP 200 {\"chart\":{\"result\":[{\"meta\":{\"currency\":\"USD\",\"symbol\":\"BZ=F\",\"exchangeName\":\"NYM\",\"fullExchangeName\":\"NY Mercantile\",\"i",
   "29.11 22:47 ERROR B5P: No market data for BZ=F: https://query2.finance.yahoo.com: HTTP 200 {\"chart\":{\"result\":[{\"meta\":{\"currency\":\"USD\",\"symbol\":\"BZ=F\",\"exchangeName\":\"NYM\",\"fullExchangeName\":\"NY Mercantile\",\"i",
@@ -30238,7 +30236,9 @@
   "30.11 22:22 B6  GPT cevap vermedi: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.",
   "30.11 22:22 B6  karar turu: Claude \u00abPiyasa teknoloji \u00f6nc\u00fcl\u00fc\u011f\u00fcnde pozitif ama kapan\u0131\u015fa yakla\u015f\u0131rken yatay ve yorgun; seans sonuna kadar yaln\u0131zca k\u0131sa bir s\u00fcre kald\u0131\u011f\u0131 i\u00e7in 1-3 saatlik pozisyon tutma imk\u00e2n\u0131 yok, bu y\u00fczden se\u00e7ici ve d\u00fc\u015f\u00fck riskli kalmak gerekiyor.\u00bb / GPT \u00ab-\u00bb",
   "30.11 22:25 N  GPT news failed: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.",
-  "30.11 22:25 N  NEWS (10 new) score -0.60 conf 0.60: Dolar 20 ayl\u0131k zirvesine \u00e7\u0131karken alt\u0131n 3.700 dolar\u0131n alt\u0131na geriledi ve Fed faiz art\u0131r\u0131m\u0131 olas\u0131l\u0131\u011f\u0131 yakla\u015f\u0131k %95 seviyesinde, bu da k\u0131sa vadede alt\u0131n i\u00e7in bask\u0131 yarat\u0131yor. \u0130ran sava\u015f\u0131 ile ilgili haberlerin \u00e7o\u011fu bilinen ve fiyatlanm\u0131\u015f geli\u015fmeler oldu\u011fundan g\u00fcvenli liman talebini art\u0131ran yeni bir tetikleyici s\u0131n\u0131rl\u0131."
+  "30.11 22:25 N  NEWS (10 new) score -0.60 conf 0.60: Dolar 20 ayl\u0131k zirvesine \u00e7\u0131karken alt\u0131n 3.700 dolar\u0131n alt\u0131na geriledi ve Fed faiz art\u0131r\u0131m\u0131 olas\u0131l\u0131\u011f\u0131 yakla\u015f\u0131k %95 seviyesinde, bu da k\u0131sa vadede alt\u0131n i\u00e7in bask\u0131 yarat\u0131yor. \u0130ran sava\u015f\u0131 ile ilgili haberlerin \u00e7o\u011fu bilinen ve fiyatlanm\u0131\u015f geli\u015fmeler oldu\u011fundan g\u00fcvenli liman talebini art\u0131ran yeni bir tetikleyici s\u0131n\u0131rl\u0131.",
+  "30.11 22:34 B6  GPT cevap vermedi: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.",
+  "30.11 22:34 B6  karar turu: Claude \u00abPiyasa g\u00fcn i\u00e7i kazan\u00e7lar\u0131n\u0131 yatay bir konsolidasyonla koruyor; kapan\u0131\u015fa yakla\u015f\u0131k 26 dakika kald\u0131\u011f\u0131 i\u00e7in %1,5 k\u00e2r hedefine ula\u015fmak zor, bu y\u00fczden yaln\u0131zca taze habere sahip NVDA'da k\u00fc\u00e7\u00fck bir long mant\u0131kl\u0131.\u00bb / GPT \u00ab-\u00bb"
  ],
  "gold_big": {
   "account": {
@@ -30425,10 +30425,6 @@
   },
   "equity_curve": [
    [
-    1795478160,
-    4963.78
-   ],
-   [
     1795478347,
     4963.78
    ],
@@ -42422,6 +42418,10 @@
    ],
    [
     1796067103,
+    4963.78
+   ],
+   [
+    1796067292,
     4963.78
    ]
   ],
@@ -42537,10 +42537,6 @@
   },
   "equity_curve": [
    [
-    1795478160,
-    4975.18
-   ],
-   [
     1795478347,
     4975.18
    ],
@@ -54534,6 +54530,10 @@
    ],
    [
     1796067103,
+    4975.18
+   ],
+   [
+    1796067292,
     4975.18
    ]
   ],
@@ -54619,10 +54619,6 @@
   },
   "equity_curve": [
    [
-    1795478160,
-    4993.28
-   ],
-   [
     1795478347,
     4993.28
    ],
@@ -66616,6 +66612,10 @@
    ],
    [
     1796067103,
+    4993.28
+   ],
+   [
+    1796067292,
     4993.28
    ]
   ]
@@ -66826,10 +66826,6 @@
   },
   "equity_curve": [
    [
-    1795478160,
-    4969.22
-   ],
-   [
     1795478347,
     4969.22
    ],
@@ -78823,6 +78819,10 @@
    ],
    [
     1796067103,
+    4969.22
+   ],
+   [
+    1796067292,
     4969.22
    ]
   ],
@@ -82901,10 +82901,6 @@
   },
   "equity_curve": [
    [
-    1795478160,
-    5297.35
-   ],
-   [
     1795478347,
     5297.35
    ],
@@ -94898,6 +94894,10 @@
    ],
    [
     1796067103,
+    5297.35
+   ],
+   [
+    1796067292,
     5297.35
    ]
   ],
@@ -96544,10 +96544,6 @@
   },
   "equity_curve": [
    [
-    1795478160,
-    128183.18
-   ],
-   [
     1795478347,
     128183.18
    ],
@@ -108542,15 +108538,19 @@
    [
     1796067103,
     128183.18
+   ],
+   [
+    1796067292,
+    128183.18
    ]
   ],
   "open": {},
   "started": "2026-10-23T14:50:15+00:00",
   "market_open": true,
-  "last_decision_ms": 1796066561534,
+  "last_decision_ms": 1796067281377,
   "view": {
-   "ts": 1796066561534,
-   "claude": "Piyasa teknoloji \u00f6nc\u00fcl\u00fc\u011f\u00fcnde pozitif ama kapan\u0131\u015fa yakla\u015f\u0131rken yatay ve yorgun; seans sonuna kadar yaln\u0131zca k\u0131sa bir s\u00fcre kald\u0131\u011f\u0131 i\u00e7in 1-3 saatlik pozisyon tutma imk\u00e2n\u0131 yok, bu y\u00fczden se\u00e7ici ve d\u00fc\u015f\u00fck riskli kalmak gerekiyor.",
+   "ts": 1796067281377,
+   "claude": "Piyasa g\u00fcn i\u00e7i kazan\u00e7lar\u0131n\u0131 yatay bir konsolidasyonla koruyor; kapan\u0131\u015fa yakla\u015f\u0131k 26 dakika kald\u0131\u011f\u0131 i\u00e7in %1,5 k\u00e2r hedefine ula\u015fmak zor, bu y\u00fczden yaln\u0131zca taze habere sahip NVDA'da k\u00fc\u00e7\u00fck bir long mant\u0131kl\u0131.",
    "gpt": "",
    "gpt_model": null,
    "claude_model": "claude-opus-5-5",
@@ -108578,7 +108578,7 @@
     "NVDA": {
      "claude": [
       "long",
-      0.4
+      0.52
      ],
      "gpt": [
       null,
@@ -108588,7 +108588,7 @@
     "AAPL": {
      "claude": [
       "none",
-      0.25
+      0.3
      ],
      "gpt": [
       null,
@@ -108598,7 +108598,7 @@
     "TSLA": {
      "claude": [
       "none",
-      0.3
+      0.35
      ],
      "gpt": [
       null,
@@ -108725,10 +108725,6 @@
   },
   "equity_curve": [
    [
-    1795478160,
-    4876.96
-   ],
-   [
     1795478347,
     4876.96
    ],
@@ -120722,6 +120718,10 @@
    ],
    [
     1796067103,
+    4876.96
+   ],
+   [
+    1796067292,
     4876.96
    ]
   ],
@@ -129601,6 +129601,10 @@
    ],
    [
     1796067103,
+    100
+   ],
+   [
+    1796067292,
     100
    ]
   ],
