@@ -1,7 +1,7 @@
 # trade-lab — SANAL işlem denemesi
 
 > ⚠️ Bu tamamen **sanal (paper) trading**. Hiçbir borsaya emir gitmez, gerçek para yoktur.
-> Son güncelleme: 30.11.2026 14:52 (İstanbul)
+> Son güncelleme: 30.11.2026 14:55 (İstanbul)
 
 ## Bot A — Kripto 1 saatlik trend (x1)
 
@@ -34,7 +34,7 @@ Son işlemler:
 
 **Hesap değeri: 5,297.35 $** (başlangıç 5,000 $, +297.35 $ / %+5.95)
 
-Son haber analizi (30.11 14:43): Claude puan **-0.50**, güven 0.60 — Altın üzerindeki baskı ağırlıklı olarak Fed'in faiz artırımı beklentilerinden ve güçlü dolardan geliyor: dolar endeksi 20 aylık zirveye yakın, ABD istihdamı dirençli ve altın üst üste üçüncü aylık düşüş arayışında. Jeopolitik haberler (İran tehdidi, Ukrayna, Rusya) güvenli liman talebini destekleyebilir, ancak bunların çoğu eski veya fiyatlanmış haberler olduğu için etkileri sınırlı kalıyor.
+Son haber analizi (30.11 14:55): Claude puan **-0.40**, güven 0.60 — Fed faiz artırımı beklentileri ve güçlü ABD istihdam verisi doları destekleyip altın üzerinde baskı yaratıyor; AI kaynaklı toparlanma da dolar yanlısı. İran ve Ukrayna savaşı haberleri güvenli liman talebini destekleyebilir ancak bunlar büyük ölçüde fiyatlanmış ve yeni bir tırmanma sinyali net değil, bu yüzden etki sınırlı kalıyor.
 
 Son işlemler:
 
@@ -103,8 +103,6 @@ Son işlemler:
 ## Son olaylar
 
 ```
-30.11 13:31 N  NEWS (14 new) score -0.15 conf 0.30: 
-30.11 13:43 N  GPT news failed: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.
 30.11 13:43 N  NEWS (8 new) score -0.45 conf 0.60: Faiz artışı beklentileri ve güçlü dolar altın için baskı yaratıyor: çekirdek PCE %3,3 ile Aralık Fed sıkılaştırma bahisleri yükseliyor, "Gold set for 5.3% monthly fall" başlığı ve "Gold prices dip" haberleri zayıf fiyat momentumunu gösteriyor. İran ve Lavrov'un savaş tehditleri jeopolitik risk primini destekliyor ancak bu haberler büyük ölçüde fiyatlanmış ve güvenli liman talebi faiz/dolar etkisini dengelemeye yetmiyor. Net etki 1-4 saat için hafif-orta düzeyde negatif.
 30.11 13:55 N  GPT news failed: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.
 30.11 13:55 N  NEWS (11 new) score -0.50 conf 0.60: Dolar endeksi 20 aylık zirveye yakın seviyede ve Fed'de sıkılaştırma (Aralık faiz artırımı) beklentileri güçleniyor; yüksek çekirdek PCE (%3,3) bu beklentiyi destekliyor. Bu durum reel faiz ve dolar kanalıyla altı baskılar. Houthi saldırıları gibi jeopolitik gelişmeler sınırlı bir güvenli liman talebi yaratabilir ancak etkisi daha zayıf kalıyor.
@@ -118,6 +116,8 @@ Son işlemler:
 30.11 14:32 S3  KURUL BRENT: işlem yok, üç üyeden biri cevap vermedi
 30.11 14:43 N  GPT news failed: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.
 30.11 14:43 N  NEWS (7 new) score -0.50 conf 0.60: Altın üzerindeki baskı ağırlıklı olarak Fed'in faiz artırımı beklentilerinden ve güçlü dolardan geliyor: dolar endeksi 20 aylık zirveye yakın, ABD istihdamı dirençli ve altın üst üste üçüncü aylık düşüş arayışında. Jeopolitik haberler (İran tehdidi, Ukrayna, Rusya) güvenli liman talebini destekleyebilir, ancak bunların çoğu eski veya fiyatlanmış haberler olduğu için etkileri sınırlı kalıyor.
+30.11 14:55 N  GPT news failed: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.
+30.11 14:55 N  NEWS (20 new) score -0.40 conf 0.60: Fed faiz artırımı beklentileri ve güçlü ABD istihdam verisi doları destekleyip altın üzerinde baskı yaratıyor; AI kaynaklı toparlanma da dolar yanlısı. İran ve Ukrayna savaşı haberleri güvenli liman talebini destekleyebilir ancak bunlar büyük ölçüde fiyatlanmış ve yeni bir tırmanma sinyali net değil, bu yüzden etki sınırlı kalıyor.
 ```
 
 Günlük analiz raporları: `reports/` klasörü. Ayarlar: `config.yaml`.
