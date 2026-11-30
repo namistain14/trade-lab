@@ -96,10 +96,6 @@
   },
   "equity_curve": [
    [
-    1795457862,
-    5108.35
-   ],
-   [
     1795458059,
     5108.18
    ],
@@ -12094,6 +12090,10 @@
    [
     1796046864,
     5145.97
+   ],
+   [
+    1796047049,
+    5145.97
    ]
   ],
   "archive": [
@@ -15168,10 +15168,6 @@
   },
   "equity_curve": [
    [
-    1795457862,
-    4868.5
-   ],
-   [
     1795458059,
     4868.5
    ],
@@ -27166,34 +27162,29 @@
    [
     1796046864,
     4868.5
+   ],
+   [
+    1796047049,
+    4868.5
    ]
   ],
   "news": {
-   "score": -0.35,
-   "confidence": 0.5,
-   "reason": "Ba\u015fl\u0131klarda Fed'de faiz art\u0131r\u0131m\u0131 beklentileri ve dolarda g\u00fc\u00e7lenme (20 ayl\u0131k zirveye yak\u0131n) a\u011f\u0131rl\u0131kl\u0131; bu, alt\u0131n i\u00e7in 1-4 saatlik vadede bask\u0131lay\u0131c\u0131. Sava\u015f ve yapt\u0131r\u0131m haberleri ise \u00e7o\u011funlukla eski ve fiyatlanm\u0131\u015f oldu\u011fu i\u00e7in g\u00fcvenli liman talebini belirgin bi\u00e7imde art\u0131rm\u0131yor; bu nedenle g\u00fcven orta seviyede.",
+   "score": -0.6,
+   "confidence": 0.7,
+   "reason": "Dolar 20 ayl\u0131k zirveye yak\u0131n seviyede ve Fed'de faiz art\u0131r\u0131m\u0131 beklentileri g\u00fc\u00e7leniyor (Deutsche Bank: \u00fc\u00e7 ek art\u0131r\u0131m). Bu, reel faizleri ve dolar\u0131 yukar\u0131 \u00e7ekerek alt\u0131n i\u00e7in bask\u0131 olu\u015fturuyor. Jeopolitik haberler (Ukrayna, \u0130ran sava\u015f\u0131, Polonya) g\u00fcvenli liman talebini destekliyor olsa da bu etki, y\u00fckselen dolar ve s\u0131k\u0131la\u015fma beklentisinin gerisinde kal\u0131yor.",
    "n": 45,
-   "ts": 1796046327563,
-   "new_headlines": 13,
+   "ts": 1796047047351,
+   "new_headlines": 15,
    "key_events": [
-    "Fed faiz art\u0131r\u0131m\u0131 beklentileri ve dolar g\u00fc\u00e7lenmesi (20 ayl\u0131k zirveye yak\u0131n)",
-    "Yeni OFAC yapt\u0131r\u0131m tasar\u0131m\u0131 ve Polonya/Trump haberleri: s\u0131n\u0131rl\u0131 jeopolitik etki",
-    "Hindistan rupisinin g\u00fc\u00e7lenmesiyle yerel alt\u0131n fiyatlar\u0131nda d\u00fc\u015f\u00fc\u015f"
+    "Dolar 20 ayl\u0131k zirveye yak\u0131n; AI rallisi ve Fed faiz art\u0131r\u0131m\u0131 bahisleri dolara destek veriyor",
+    "Deutsche Bank: Fed'in \u00fc\u00e7 ek faiz art\u0131r\u0131m\u0131 bekleniyor",
+    "Jeopolitik gerilimler (Ukrayna, \u0130ran sava\u015f\u0131) g\u00fcvenli liman talebini s\u0131n\u0131rl\u0131 destekliyor"
    ],
    "gpt": null,
    "score_placeholder": "none",
    "score_note": "none"
   },
   "news_history": [
-   {
-    "ts": 1795456609616,
-    "score": -0.3,
-    "confidence": 0.5,
-    "reason": "Fed faiz art\u0131r\u0131m\u0131 beklentileri y\u00fckseldi ve dolar y\u0131ll\u0131k zirvelere yakla\u015f\u0131yor; bu, alt\u0131n i\u00e7in k\u0131sa vadede bask\u0131 yarat\u0131r. \u0130ran ve Rusya yapt\u0131r\u0131mlar\u0131 ile sava\u015f haberleri g\u00fcvenli liman talebini bir miktar destekleyebilir, ancak \u00e7o\u011fu haber zaten fiyatlanm\u0131\u015f ve etkisi s\u0131n\u0131rl\u0131 kal\u0131yor.",
-    "new": 8,
-    "gpt_score": null,
-    "gpt_confidence": null
-   },
    {
     "ts": 1795457329520,
     "score": -0.3,
@@ -29884,63 +29875,70 @@
     "new": 13,
     "gpt_score": null,
     "gpt_confidence": null
+   },
+   {
+    "ts": 1796047047351,
+    "score": -0.6,
+    "confidence": 0.7,
+    "reason": "Dolar 20 ayl\u0131k zirveye yak\u0131n seviyede ve Fed'de faiz art\u0131r\u0131m\u0131 beklentileri g\u00fc\u00e7leniyor (Deutsche Bank: \u00fc\u00e7 ek art\u0131r\u0131m). Bu, reel faizleri ve dolar\u0131 yukar\u0131 \u00e7ekerek alt\u0131n i\u00e7in bask\u0131 olu\u015fturuyor. Jeopolitik haberler (Ukrayna, \u0130ran sava\u015f\u0131, Polonya) g\u00fcvenli liman talebini destekliyor olsa da bu etki, y\u00fckselen dolar ve s\u0131k\u0131la\u015fma beklentisinin gerisinde kal\u0131yor.",
+    "new": 15,
+    "gpt_score": null,
+    "gpt_confidence": null
    }
   ],
   "news_calls": {
    "date": "2026-11-30",
-   "n": 49
+   "n": 50
   },
   "news_seen": [
+   "Federal Reserve: Three further hikes expected - Deutsche Bank - FXStreet",
+   "Ex-Philippine leader Duterte led \"slaughter of civilians,\" prosecutors say at ICC trial opening - The Detroit News",
    "Treasury OFAC Issues Blocking Sanctions Designation Under Executive Order 14059 Authority - CASRAI",
    "US Dollar: Could the Greenback face pressure from renewed tech volatility? - HSBC - www.tmgm.com",
    "Trump Tells Poland It \"Is and Will Remain Safe\", but Warsaw Isn't Waiting for Guarantees - Kyiv Post",
    "Trump and Kagame: A relationship strained by sanctions - The Africa Report",
    "Gold falls Rs 800 to Rs 1.29 lakh per 10 gram as stronger rupee drags bullion - Deccan Herald",
+   "Ex-Philippine leader Duterte denies ordering murder of thousands during 'war on drugs' - The National",
    "Can Eisenkot end Netanyahu\u2019s politics of perpetual war and division? - Arab News",
+   "Drug war victim's mother believes evidence against Duterte is strong WATCH: Sally Ramos, whose daughter Cristeta was killed in 2017 during Rodrigo Duterte\u2019s drug war, believes the prosecution\u2019s evidence against the former president is strong. Ramos also - Facebook",
    "Consequences of the expansion of the war in Ukraine - eKathimerini.com",
    "Kim Jong Un Curbs Arms Deliveries to Russia | Geopolitics Weekly - Geopolitical Monitor",
    "5 lessons from the World Liberty USD1 pool freeze that trapped Dolomite lenders - qz.com",
    "US Dollar: Renewed tech volatility could weigh on Greenback - HSBC - FXStreet",
+   "Iran's Bank Sepah closes UK arm after sanctions pressure - The National",
    "Gold & Silver Prices: Why You Need to Zoom Out Gold and silver prices can swing sharply in the short term. Adam from Money Metals explains why zooming out to the 2-, 3-, and 5-year charts can put precious metals volatility in perspective\u2014and why gold and - LinkedIn",
    "Dollar gains as AI stock rally and Fed expectations support US currency - AzerNews",
    "Russia's war crimes against Ukrainian children keep growing: up to 38,601 deported, Yale finds. As many as 3,285 are trained to fly drones, assemble guns, and operate military vehicles - Euromaidan Press",
-   "Indian Rupee: How is domestic demand supporting gains against the US Dollar? - HSBC - www.tmgm.com",
    "The Iran war is squeezing British households. It must be ended - Middle East Eye",
+   "How Much Of Kinross Gold\u2019s Gain Was Its Own? - Trefis",
    "The Economy Just Grew a Stunning 4.3%. The Fed\u2019s Latest Report Reveals Why Families Aren\u2019t Giving Thanks. - 24/7 Wall St.",
    "Euro: 1.0880 support under pressure against US Dollar - ING - FXStreet",
    "Pass Christian's War Memorial Park renovations completed ahead of Christmas - KCRG",
-   "Did Agnico Eagle Stock Jump On Its Own? - Trefis",
+   "US Dollar Near 20-Month High Amid AI Rally and Fed Rate Hike Bets - KuCoin",
    "Rodrigo Duterte, accused of atrocities in drug war, pleads not guilty at ICC trial - The Washington Post",
    "The war remains the main character for the oil market right now, says RBC's Helima Croft - CNBC",
    "Poland's amber industry faces fight for survival after EU sanctions cut off Russian supplies - DW.com",
    "Gold Rate Today, Nov 30: Precious Metal Near \u20b91.28 Lakh - APAC Media",
    "Federal Reserve: Policy divisions cloud December decision - Rabobank - FXStreet",
+   "Texas homeowner wins HOA war over backyard dispute, leaving board with six-figure bill - Fox News",
    "Russian T-90s head off to a new war. Moscow arms the bloody junta - Defence24.com",
-   "Can Duterte's 'drug war' trial restore faith in international justice? - KRCU",
+   "VTIP and STIP are under-appreciated (and reliable) bond ETFs \u2013 Treasury Inflation-Protected Securities - tipswatch.com",
    "Blood, oil, and drones: The next Congress must ask who is profiting from the Iran war - The Hill",
+   "FL man beaten to death for his bike, San Diego \"civil war\" predicted over bike plan, and Critical Mass honors NoHo victims - BikinginLA",
    "Gold Rebounds November 27 as Dollar Holds Firm - Demokratis.co.id",
+   "Dollar nears 20-month peak; US data, stocks in focus - \u0634\u0628\u0643\u0629 \u062a\u0648\u0627\u0635\u0644 \u0627\u0644\u0625\u062e\u0628\u0627\u0631\u064a\u0629",
+   "Conference Examines Impact of War, Terrorism on Children in West Asia - Tasnim",
+   "TRX Gold Reports Record Fiscal 2026 Production & Revenue, Advances Buckreef Plant Expansion - Crux Investor",
    "US Dollar: Fed hike bets support year-end strength - MUFG - FXStreet",
-   "Ukraine plans $700 mn for war risk insurance in 2027, seeks $2-3 bn from partners - Beinsure",
    "Global Stocks Rise as AI Trade Extends Comeback: Markets Wrap - Bloomberg.com",
-   "Dollar nears 20-month peak; US data, stocks in focus - The Lufkin Daily News",
+   "Under sanctions from Washington, ICC holds its annual meeting - Egyptian Gazette",
+   "US dollar hovers near 20-month high on AI rally, hawkish Fed bets - The Business Times",
    "War in Ukraine is pushing Britain's future officers back to basics: compasses, camouflage, and carrying heavy loads - Yahoo",
    "Why Gold Loans Are Becoming a Bigger Part of Indias Lending Story - TheWire.in",
-   "Ghana limits bank withdrawals over cyber-attack targeting financial system",
-   "US Dollar Forecast: Gradual AI Slowdown Could Weaken The Currency - Exchange Rates UK",
-   "US Dollar Rises Early Monday, Focus on November Employment Data - marketscreener.com",
-   "Indian Rupee: Domestic demand supports gains against US Dollar - HSBC - FXStreet",
-   "The Fed Is About to Raise Rates Again. There\u2019s an $11 Trillion Problem That Comes With It - 24/7 Wall St.",
-   "Canadian Dollar dives further against US Dollar with all eyes on Q3 GDP - FXStreet",
-   "Civil War Army Captain's Lost Military Marker Finally Reaches His Ohio Grave After 153 Years and a Historian's Search - Military.com",
-   "US Dollar and Chinese Yuan Rise on BCSE on the Last Day of November - REFORM.news",
-   "Pound Sterling Price News and Forecast: GBP weakens against US Dollar amid hawkish Fed bets - FXStreet",
-   "US Dollar: Jobs data to sustain Fed hike bets - ING - FXStreet",
-   "Gold prices today, Monday, November 30, 2026: Gold prices finally post weekly gain despite expected Fed plans - Yahoo Finance"
+   "Ghana limits bank withdrawals over cyber-attack targeting financial system"
   ]
  },
  "log": [
-  "29.11 17:10 ERROR B5P: No market data for BZ=F: https://query2.finance.yahoo.com: HTTP 200 {\"chart\":{\"result\":[{\"meta\":{\"currency\":\"USD\",\"symbol\":\"BZ=F\",\"exchangeName\":\"NYM\",\"fullExchangeName\":\"NY Mercantile\",\"i",
-  "29.11 17:10 ERROR B5P: No market data for BZ=F: https://query2.finance.yahoo.com: HTTP 200 {\"chart\":{\"result\":[{\"meta\":{\"currency\":\"USD\",\"symbol\":\"BZ=F\",\"exchangeName\":\"NYM\",\"fullExchangeName\":\"NY Mercantile\",\"i",
   "29.11 17:13 ERROR B5P: No market data for BZ=F: https://query2.finance.yahoo.com: HTTP 200 {\"chart\":{\"result\":[{\"meta\":{\"currency\":\"USD\",\"symbol\":\"BZ=F\",\"exchangeName\":\"NYM\",\"fullExchangeName\":\"NY Mercantile\",\"i",
   "29.11 17:16 ERROR B5P: No market data for BZ=F: https://query2.finance.yahoo.com: HTTP 200 {\"chart\":{\"result\":[{\"meta\":{\"currency\":\"USD\",\"symbol\":\"BZ=F\",\"exchangeName\":\"NYM\",\"fullExchangeName\":\"NY Mercantile\",\"i",
   "29.11 17:19 ERROR B5P: No market data for BZ=F: https://query2.finance.yahoo.com: HTTP 200 {\"chart\":{\"result\":[{\"meta\":{\"currency\":\"USD\",\"symbol\":\"BZ=F\",\"exchangeName\":\"NYM\",\"fullExchangeName\":\"NY Mercantile\",\"i",
@@ -30238,7 +30236,9 @@
   "30.11 16:32 N  NEWS (14 new) score -0.40 conf 0.60: Dolar 20 ayl\u0131k zirveye yak\u0131n seyrediyor ve Fed faiz art\u0131r\u0131m\u0131 beklentileri g\u00fc\u00e7leniyor; bu, reel faizler ve dolar \u00fczerinden alt\u0131n i\u00e7in bask\u0131 yarat\u0131yor. Risk i\u015ftah\u0131n\u0131n toparlanmas\u0131 ve AI rallisi g\u00fcvenli liman talebini azalt\u0131yor; Ukrayna/\u0130ran sava\u015f\u0131 ba\u015fl\u0131klar\u0131n\u0131n ise yeni bir t\u0131rman\u0131\u015f sinyali olmamas\u0131 ve b\u00fcy\u00fck \u00f6l\u00e7\u00fcde fiyatlanm\u0131\u015f olmas\u0131 nedeniyle etkisi s\u0131n\u0131rl\u0131.",
   "30.11 16:32 B6  seans \u00f6ncesi g\u00f6r\u00fc\u015f: Piyasa g\u00fc\u00e7l\u00fc bir bo\u015flukla y\u00fckseli\u015f e\u011filiminde ancak a\u00e7\u0131l\u0131\u015f \u00f6ncesi momentum zay\u0131fl\u0131yor; b\u00fcy\u00fck hareketleri kovalamak yerine geride kalan hisseler ve a\u015f\u0131r\u0131 uzam\u0131\u015f fiyatlardaki d\u00f6n\u00fc\u015fler tercih edilmeli.",
   "30.11 16:45 N  GPT news failed: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.",
-  "30.11 16:45 N  NEWS (13 new) score -0.35 conf 0.50: Ba\u015fl\u0131klarda Fed'de faiz art\u0131r\u0131m\u0131 beklentileri ve dolarda g\u00fc\u00e7lenme (20 ayl\u0131k zirveye yak\u0131n) a\u011f\u0131rl\u0131kl\u0131; bu, alt\u0131n i\u00e7in 1-4 saatlik vadede bask\u0131lay\u0131c\u0131. Sava\u015f ve yapt\u0131r\u0131m haberleri ise \u00e7o\u011funlukla eski ve fiyatlanm\u0131\u015f oldu\u011fu i\u00e7in g\u00fcvenli liman talebini belirgin bi\u00e7imde art\u0131rm\u0131yor; bu nedenle g\u00fcven orta seviyede."
+  "30.11 16:45 N  NEWS (13 new) score -0.35 conf 0.50: Ba\u015fl\u0131klarda Fed'de faiz art\u0131r\u0131m\u0131 beklentileri ve dolarda g\u00fc\u00e7lenme (20 ayl\u0131k zirveye yak\u0131n) a\u011f\u0131rl\u0131kl\u0131; bu, alt\u0131n i\u00e7in 1-4 saatlik vadede bask\u0131lay\u0131c\u0131. Sava\u015f ve yapt\u0131r\u0131m haberleri ise \u00e7o\u011funlukla eski ve fiyatlanm\u0131\u015f oldu\u011fu i\u00e7in g\u00fcvenli liman talebini belirgin bi\u00e7imde art\u0131rm\u0131yor; bu nedenle g\u00fcven orta seviyede.",
+  "30.11 16:57 N  GPT news failed: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.",
+  "30.11 16:57 N  NEWS (15 new) score -0.60 conf 0.70: Dolar 20 ayl\u0131k zirveye yak\u0131n seviyede ve Fed'de faiz art\u0131r\u0131m\u0131 beklentileri g\u00fc\u00e7leniyor (Deutsche Bank: \u00fc\u00e7 ek art\u0131r\u0131m). Bu, reel faizleri ve dolar\u0131 yukar\u0131 \u00e7ekerek alt\u0131n i\u00e7in bask\u0131 olu\u015fturuyor. Jeopolitik haberler (Ukrayna, \u0130ran sava\u015f\u0131, Polonya) g\u00fcvenli liman talebini destekliyor olsa da bu etki, y\u00fckselen dolar ve s\u0131k\u0131la\u015fma beklentisinin gerisinde kal\u0131yor."
  ],
  "gold_big": {
   "account": {
@@ -30425,10 +30425,6 @@
   },
   "equity_curve": [
    [
-    1795457862,
-    4963.78
-   ],
-   [
     1795458059,
     4963.78
    ],
@@ -42422,6 +42418,10 @@
    ],
    [
     1796046864,
+    4963.78
+   ],
+   [
+    1796047049,
     4963.78
    ]
   ],
@@ -42537,10 +42537,6 @@
   },
   "equity_curve": [
    [
-    1795457862,
-    4975.18
-   ],
-   [
     1795458059,
     4975.18
    ],
@@ -54534,6 +54530,10 @@
    ],
    [
     1796046864,
+    4975.18
+   ],
+   [
+    1796047049,
     4975.18
    ]
   ],
@@ -54619,10 +54619,6 @@
   },
   "equity_curve": [
    [
-    1795457862,
-    4993.28
-   ],
-   [
     1795458059,
     4993.28
    ],
@@ -66616,6 +66612,10 @@
    ],
    [
     1796046864,
+    4993.28
+   ],
+   [
+    1796047049,
     4993.28
    ]
   ]
@@ -66826,10 +66826,6 @@
   },
   "equity_curve": [
    [
-    1795457862,
-    4969.22
-   ],
-   [
     1795458059,
     4969.22
    ],
@@ -78823,6 +78819,10 @@
    ],
    [
     1796046864,
+    4969.22
+   ],
+   [
+    1796047049,
     4969.22
    ]
   ],
@@ -82901,10 +82901,6 @@
   },
   "equity_curve": [
    [
-    1795457862,
-    5297.35
-   ],
-   [
     1795458059,
     5297.35
    ],
@@ -94898,6 +94894,10 @@
    ],
    [
     1796046864,
+    5297.35
+   ],
+   [
+    1796047049,
     5297.35
    ]
   ],
@@ -96544,10 +96544,6 @@
   },
   "equity_curve": [
    [
-    1795457862,
-    128183.18
-   ],
-   [
     1795458059,
     128183.18
    ],
@@ -108541,6 +108537,10 @@
    ],
    [
     1796046864,
+    128183.18
+   ],
+   [
+    1796047049,
     128183.18
    ]
   ],
@@ -108673,10 +108673,6 @@
   },
   "equity_curve": [
    [
-    1795457862,
-    4876.96
-   ],
-   [
     1795458059,
     4876.96
    ],
@@ -120670,6 +120666,10 @@
    ],
    [
     1796046864,
+    4876.96
+   ],
+   [
+    1796047049,
     4876.96
    ]
   ],
@@ -129077,6 +129077,10 @@
    ],
    [
     1796046864,
+    100
+   ],
+   [
+    1796047049,
     100
    ]
   ],
