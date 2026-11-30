@@ -1,7 +1,7 @@
 # trade-lab — SANAL işlem denemesi
 
 > ⚠️ Bu tamamen **sanal (paper) trading**. Hiçbir borsaya emir gitmez, gerçek para yoktur.
-> Son güncelleme: 30.11.2026 09:37 (İstanbul)
+> Son güncelleme: 30.11.2026 09:40 (İstanbul)
 
 ## Bot A — Kripto 1 saatlik trend (x1)
 
@@ -34,7 +34,7 @@ Son işlemler:
 
 **Hesap değeri: 5,297.35 $** (başlangıç 5,000 $, +297.35 $ / %+5.95)
 
-Son haber analizi (30.11 09:28): Claude puan **-0.30**, güven 0.50 — Fed faiz artırımı beklentileri ve 20 aylık zirveye yakın seyreden dolar, altın için baskı oluşturuyor; altın 3.650-3.700 dolar bandında üçüncü aylık düşüşe işaret ediyor. Buna karşın küresel hisse yükselişi ve jeopolitik risklerin sürmesi kısa vadede sınırlı bir destek sağlayabilir, ayrıca bekleyen ABD istihdam raporu volatiliteyi artırabilir; bu nedenle sinyal orta düzeyde ve çelişkili.
+Son haber analizi (30.11 09:40): Claude puan **-0.40**, güven 0.60 — Altın, Fed faiz artırımı beklentileri ve yaklaşık 20 aylık zirveye yakın seyreden doların baskısı altında $3,650-3,700 bölgesinde geri çekiliyor; jeopolitik risk haberleri (Ukrayna, Sudan, Kuzey Kore) ise bu baskıyı dengeleyecek kadar güçlü bir güvenli liman talebi yaratmıyor. Yeni gelen haberlerin çoğu düşük etkili olduğu ve ABD işsizlik verisi öncesinde oynaklık yüksek olduğu için güven orta düzeyde tutuldu.
 
 Son işlemler:
 
@@ -103,8 +103,6 @@ Son işlemler:
 ## Son olaylar
 
 ```
-30.11 08:15 N  NEWS (16 new) score -0.35 conf 0.50: Altın 3.700 dolar civarında direnç görüyor; Fed faiz artırımı beklentileri ve güçlenen doların (DXY ~104,25) etkisi baskı yaratıyor. Jeopolitik riskler (İran savaşı tehditleri) güvenli liman talebini destekliyor olsa da, bu etki doları da yukarı çektiği için altı tam olarak desteklemiyor; ABD işsizlik verisi öncesinde belirsizlik yüksek.
-30.11 08:27 N  GPT news failed: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.
 30.11 08:27 N  NEWS (19 new) score -0.45 conf 0.60: Fed faiz artırımı beklentileri ve güçlenen doların altın üzerindeki baskısı, İran savaşı kaynaklı jeopolitik risk talebinin önüne geçiyor; altın üçüncü aylık düşüşe gidiyor. ABD işsizlik verisi öncesi belirsizlik olduğu için güven orta düzeyde tutuldu, çünkü birçok başlık tekrar ve zaten fiyatlanmış haberlerden oluşuyor.
 30.11 08:39 N  GPT news failed: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.
 30.11 08:39 N  NEWS (11 new) score -0.30 conf 0.50: Fed faiz artırımı beklentileri ve güçlenen dolar, jeopolitik risk primini (İran savaşı) baskılayarak altın üzerinde kısa vadede baskı yaratıyor. Altın 3.700 dolar civarında direnç görürken üçüncü aylık düşüşe işaret ediyor; ancak ABD istihdam verisi öncesi belirsizlik ve jeopolitik gerilim, düşüşün sınırlı kalabileceği anlamına geliyor.
@@ -118,6 +116,8 @@ Son işlemler:
 30.11 09:15 N  NEWS (16 new) score -0.40 conf 0.60: Fed faiz artırımı beklentileri ve doların 20 ayın zirvesine yakın seyretmesi altın için baskı oluşturuyor; altın üst üste aylık kayıp yaşıyor ve jeopolitik riskler (İran, Sudan) bu baskıyı dengeleyemiyor. Yaklaşan ABD istihdam raporu büyük bir oynaklık kaynağı olduğu için güven orta seviyede tutuldu.
 30.11 09:28 N  GPT news failed: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.
 30.11 09:28 N  NEWS (13 new) score -0.30 conf 0.50: Fed faiz artırımı beklentileri ve 20 aylık zirveye yakın seyreden dolar, altın için baskı oluşturuyor; altın 3.650-3.700 dolar bandında üçüncü aylık düşüşe işaret ediyor. Buna karşın küresel hisse yükselişi ve jeopolitik risklerin sürmesi kısa vadede sınırlı bir destek sağlayabilir, ayrıca bekleyen ABD istihdam raporu volatiliteyi artırabilir; bu nedenle sinyal orta düzeyde ve çelişkili.
+30.11 09:40 N  GPT news failed: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.
+30.11 09:40 N  NEWS (10 new) score -0.40 conf 0.60: Altın, Fed faiz artırımı beklentileri ve yaklaşık 20 aylık zirveye yakın seyreden doların baskısı altında $3,650-3,700 bölgesinde geri çekiliyor; jeopolitik risk haberleri (Ukrayna, Sudan, Kuzey Kore) ise bu baskıyı dengeleyecek kadar güçlü bir güvenli liman talebi yaratmıyor. Yeni gelen haberlerin çoğu düşük etkili olduğu ve ABD işsizlik verisi öncesinde oynaklık yüksek olduğu için güven orta düzeyde tutuldu.
 ```
 
 Günlük analiz raporları: `reports/` klasörü. Ayarlar: `config.yaml`.
