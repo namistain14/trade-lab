@@ -1,7 +1,7 @@
 # trade-lab — SANAL işlem denemesi
 
 > ⚠️ Bu tamamen **sanal (paper) trading**. Hiçbir borsaya emir gitmez, gerçek para yoktur.
-> Son güncelleme: 30.11.2026 23:35 (İstanbul)
+> Son güncelleme: 30.11.2026 23:38 (İstanbul)
 
 ## Bot A — Kripto 1 saatlik trend (x1)
 
@@ -34,7 +34,7 @@ Son işlemler:
 
 **Hesap değeri: 5,297.35 $** (başlangıç 5,000 $, +297.35 $ / %+5.95)
 
-Son haber analizi (30.11 23:26): Claude puan **-0.40**, güven 0.50 — Dolar 20 aylık zirvede ve Fed'in Aralık'ta faiz artırma olasılığı yüksek (%95), bu da altın için baskı yaratıyor. Jeopolitik riskler (İran savaşı, Ukrayna'nın yayılma endişesi, Estonya sınırı) güvenli liman talebini destekleyebilir, ancak bu haberlerin çoğu eski ve fiyatlanmış durumda; yeni gelen haberlerin çoğu da doğrudan altı etkilemiyor.
+Son haber analizi (30.11 23:38): Claude puan **-0.45**, güven 0.60 — Fed faiz artırımı beklentileri (%95 olasılık, Aralık sonrası ek artırım bahisleri) ve doların 20 aylık zirvesi altın üzerinde net baskı yaratıyor; altın $3.700 seviyesinden geri çekiliyor. İran ve Ukrayna savaşlarına dair jeopolitik haberler güvenli liman talebini destekleyebilir, ancak bu haberler büyük ölçüde fiyatlanmış ve sinyal gücü zayıf.
 
 Son işlemler:
 
@@ -103,8 +103,6 @@ Son işlemler:
 ## Son olaylar
 
 ```
-30.11 22:37 N  NEWS (12 new) score -0.50 conf 0.60: Dolar 20 aylık zirvesine çıkarken altın 3.700 dolar altına geriledi ve Fed faiz artırımı olasılığı %95 seviyesinde; bu hem dolar hem de reel faiz kanalıyla altın için baskılayıcı. İran savaşı ve jeopolitik gerilim güvenli liman talebini destekliyor, ancak bu haberler büyük ölçüde fiyatlanmış durumda ve yeni bir tırmanış haberi görünmüyor. Yakında ABD istihdam verisi gelecek; bu veri de Fed beklentilerini değiştirerek kısa vadeli oynaklık yaratabilir.
-30.11 22:46 B6  GPT cevap vermedi: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.
 30.11 22:46 B6  karar turu: Claude «Endeksler gün içi kazançları koruyarak yatay seyrediyor; kapanışa çok az kaldığı için seans sonrası likidite riskine girmeden pozisyon açmamak daha doğru.» / GPT «-»
 30.11 22:49 N  GPT news failed: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.
 30.11 22:49 N  NEWS (10 new) score -0.40 conf 0.55: Dolar 20 aylık zirvesine çıkarken altın 3.700 doların altına geriledi ve Fed faiz artırımı beklentileri çok yüksek (%95 olasılık) görünüyor; bu, altın için kısa vadede baskı yaratıyor. İran savaşı ve jeopolitik gerilim güvenli liman talebini destekliyor, ancak bu etki haberlerde büyük ölçüde fiyatlanmış durumda; yinelenen dolar haberleri de yeni bir etki getirmiyor.
@@ -118,6 +116,8 @@ Son işlemler:
 30.11 23:14 N  NEWS (14 new) score -0.50 conf 0.60: Fed'in 9 Aralık'ta faiz artırımına yüksek olasılıkla gideceği ve tahvil piyasasının daha fazla artırım bahis yaptığı haberleri, doların 20 aylık zirvesine yakın güçlenmesiyle birleşince altın üzerinde baskı oluşturuyor. İran ve Ukrayna savaşlarına ilişkin jeopolitik risk haberleri güvenli liman talebini destekleyebilir, ancak bu gelişmeler büyük ölçüde fiyatlanmış görünüyor.
 30.11 23:26 N  GPT news failed: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.
 30.11 23:26 N  NEWS (7 new) score -0.40 conf 0.50: Dolar 20 aylık zirvede ve Fed'in Aralık'ta faiz artırma olasılığı yüksek (%95), bu da altın için baskı yaratıyor. Jeopolitik riskler (İran savaşı, Ukrayna'nın yayılma endişesi, Estonya sınırı) güvenli liman talebini destekleyebilir, ancak bu haberlerin çoğu eski ve fiyatlanmış durumda; yeni gelen haberlerin çoğu da doğrudan altı etkilemiyor.
+30.11 23:38 N  GPT news failed: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.
+30.11 23:38 N  NEWS (5 new) score -0.45 conf 0.60: Fed faiz artırımı beklentileri (%95 olasılık, Aralık sonrası ek artırım bahisleri) ve doların 20 aylık zirvesi altın üzerinde net baskı yaratıyor; altın $3.700 seviyesinden geri çekiliyor. İran ve Ukrayna savaşlarına dair jeopolitik haberler güvenli liman talebini destekleyebilir, ancak bu haberler büyük ölçüde fiyatlanmış ve sinyal gücü zayıf.
 ```
 
 Günlük analiz raporları: `reports/` klasörü. Ayarlar: `config.yaml`.
