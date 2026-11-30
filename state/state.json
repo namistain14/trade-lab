@@ -96,10 +96,6 @@
   },
   "equity_curve": [
    [
-    1795461210,
-    5108.41
-   ],
-   [
     1795461390,
     5107.56
    ],
@@ -12094,6 +12090,10 @@
    [
     1796050320,
     5145.97
+   ],
+   [
+    1796050508,
+    5145.97
    ]
   ],
   "archive": [
@@ -15168,10 +15168,6 @@
   },
   "equity_curve": [
    [
-    1795461210,
-    4868.5
-   ],
-   [
     1795461390,
     4868.5
    ],
@@ -27165,6 +27161,10 @@
    ],
    [
     1796050320,
+    4868.5
+   ],
+   [
+    1796050508,
     4868.5
    ]
   ],
@@ -29939,8 +29939,6 @@
   ]
  },
  "log": [
-  "29.11 17:49 ERROR B5P: No market data for BZ=F: https://query2.finance.yahoo.com: HTTP 200 {\"chart\":{\"result\":[{\"meta\":{\"currency\":\"USD\",\"symbol\":\"BZ=F\",\"exchangeName\":\"NYM\",\"fullExchangeName\":\"NY Mercantile\",\"i",
-  "29.11 17:52 ERROR B5P: No market data for BZ=F: https://query2.finance.yahoo.com: HTTP 200 {\"chart\":{\"result\":[{\"meta\":{\"currency\":\"USD\",\"symbol\":\"BZ=F\",\"exchangeName\":\"NYM\",\"fullExchangeName\":\"NY Mercantile\",\"i",
   "29.11 17:55 ERROR B5P: No market data for BZ=F: https://query2.finance.yahoo.com: HTTP 200 {\"chart\":{\"result\":[{\"meta\":{\"currency\":\"USD\",\"symbol\":\"BZ=F\",\"exchangeName\":\"NYM\",\"fullExchangeName\":\"NY Mercantile\",\"i",
   "29.11 17:58 ERROR B5P: No market data for BZ=F: https://query2.finance.yahoo.com: HTTP 200 {\"chart\":{\"result\":[{\"meta\":{\"currency\":\"USD\",\"symbol\":\"BZ=F\",\"exchangeName\":\"NYM\",\"fullExchangeName\":\"NY Mercantile\",\"i",
   "29.11 17:59 ERROR B5P: No market data for BZ=F: https://query2.finance.yahoo.com: HTTP 200 {\"chart\":{\"result\":[{\"meta\":{\"currency\":\"USD\",\"symbol\":\"BZ=F\",\"exchangeName\":\"NYM\",\"fullExchangeName\":\"NY Mercantile\",\"i",
@@ -30238,7 +30236,9 @@
   "30.11 17:43 B6  GPT cevap vermedi: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.",
   "30.11 17:43 B6  karar turu: Claude \u00abPiyasa hafif pozitif ve yatay seyrediyor; teknoloji endeksi g\u00fc\u00e7l\u00fc olsa da tek tek hisselerde, \u00f6zellikle TSLA ve NVDA'da, ayr\u0131\u015fma ve zay\u0131fl\u0131k \u00f6ne \u00e7\u0131k\u0131yor.\u00bb / GPT \u00ab-\u00bb",
   "30.11 17:46 N  GPT news failed: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.",
-  "30.11 17:46 N  NEWS (11 new) score -0.45 conf 0.60: Yeni ba\u015fl\u0131klar a\u011f\u0131rl\u0131kl\u0131 olarak alt\u0131n i\u00e7in bask\u0131lay\u0131c\u0131: Fed'in faiz art\u0131r\u0131m\u0131 beklentileri ve g\u00fc\u00e7lenen dolar alt\u0131n\u0131 a\u015fa\u011f\u0131 \u00e7ekiyor, alt\u0131n %1 d\u00fc\u015f\u00fc\u015fte ve \u00fc\u00e7\u00fcnc\u00fc ayl\u0131k kay\u0131p ihtimali konu\u015fuluyor. Ukrayna sava\u015f\u0131n\u0131n geni\u015fleme korkular\u0131 gibi g\u00fcvenli liman destekleyici haberler var ama etkisi zay\u0131f ve b\u00fcy\u00fck \u00f6l\u00e7\u00fcde fiyatlanm\u0131\u015f durumda; bu nedenle orta d\u00fczeyde g\u00fcven veriyorum."
+  "30.11 17:46 N  NEWS (11 new) score -0.45 conf 0.60: Yeni ba\u015fl\u0131klar a\u011f\u0131rl\u0131kl\u0131 olarak alt\u0131n i\u00e7in bask\u0131lay\u0131c\u0131: Fed'in faiz art\u0131r\u0131m\u0131 beklentileri ve g\u00fc\u00e7lenen dolar alt\u0131n\u0131 a\u015fa\u011f\u0131 \u00e7ekiyor, alt\u0131n %1 d\u00fc\u015f\u00fc\u015fte ve \u00fc\u00e7\u00fcnc\u00fc ayl\u0131k kay\u0131p ihtimali konu\u015fuluyor. Ukrayna sava\u015f\u0131n\u0131n geni\u015fleme korkular\u0131 gibi g\u00fcvenli liman destekleyici haberler var ama etkisi zay\u0131f ve b\u00fcy\u00fck \u00f6l\u00e7\u00fcde fiyatlanm\u0131\u015f durumda; bu nedenle orta d\u00fczeyde g\u00fcven veriyorum.",
+  "30.11 17:55 B6  GPT cevap vermedi: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.",
+  "30.11 17:55 B6  karar turu: Claude \u00abPiyasa teknoloji \u00f6nc\u00fcl\u00fc\u011f\u00fcnde \u0131l\u0131ml\u0131 pozitif seyrediyor, ancak hisse baz\u0131nda momentum ayr\u0131\u015fmas\u0131 belirgin.\u00bb / GPT \u00ab-\u00bb"
  ],
  "gold_big": {
   "account": {
@@ -30425,10 +30425,6 @@
   },
   "equity_curve": [
    [
-    1795461210,
-    4963.78
-   ],
-   [
     1795461390,
     4963.78
    ],
@@ -42422,6 +42418,10 @@
    ],
    [
     1796050320,
+    4963.78
+   ],
+   [
+    1796050508,
     4963.78
    ]
   ],
@@ -42537,10 +42537,6 @@
   },
   "equity_curve": [
    [
-    1795461210,
-    4975.18
-   ],
-   [
     1795461390,
     4975.18
    ],
@@ -54534,6 +54530,10 @@
    ],
    [
     1796050320,
+    4975.18
+   ],
+   [
+    1796050508,
     4975.18
    ]
   ],
@@ -54619,10 +54619,6 @@
   },
   "equity_curve": [
    [
-    1795461210,
-    4993.28
-   ],
-   [
     1795461390,
     4993.28
    ],
@@ -66616,6 +66612,10 @@
    ],
    [
     1796050320,
+    4993.28
+   ],
+   [
+    1796050508,
     4993.28
    ]
   ]
@@ -66826,10 +66826,6 @@
   },
   "equity_curve": [
    [
-    1795461210,
-    4969.22
-   ],
-   [
     1795461390,
     4969.22
    ],
@@ -78823,6 +78819,10 @@
    ],
    [
     1796050320,
+    4969.22
+   ],
+   [
+    1796050508,
     4969.22
    ]
   ],
@@ -82901,10 +82901,6 @@
   },
   "equity_curve": [
    [
-    1795461210,
-    5297.35
-   ],
-   [
     1795461390,
     5297.35
    ],
@@ -94898,6 +94894,10 @@
    ],
    [
     1796050320,
+    5297.35
+   ],
+   [
+    1796050508,
     5297.35
    ]
   ],
@@ -96544,10 +96544,6 @@
   },
   "equity_curve": [
    [
-    1795461210,
-    128183.18
-   ],
-   [
     1795461390,
     128183.18
    ],
@@ -108542,15 +108538,19 @@
    [
     1796050320,
     128183.18
+   ],
+   [
+    1796050508,
+    128183.18
    ]
   ],
   "open": {},
   "started": "2026-10-23T14:50:15+00:00",
   "market_open": true,
-  "last_decision_ms": 1796049779112,
+  "last_decision_ms": 1796050498478,
   "view": {
-   "ts": 1796049779112,
-   "claude": "Piyasa hafif pozitif ve yatay seyrediyor; teknoloji endeksi g\u00fc\u00e7l\u00fc olsa da tek tek hisselerde, \u00f6zellikle TSLA ve NVDA'da, ayr\u0131\u015fma ve zay\u0131fl\u0131k \u00f6ne \u00e7\u0131k\u0131yor.",
+   "ts": 1796050498478,
+   "claude": "Piyasa teknoloji \u00f6nc\u00fcl\u00fc\u011f\u00fcnde \u0131l\u0131ml\u0131 pozitif seyrediyor, ancak hisse baz\u0131nda momentum ayr\u0131\u015fmas\u0131 belirgin.",
    "gpt": "",
    "gpt_model": null,
    "claude_model": "claude-opus-5-5",
@@ -108577,8 +108577,8 @@
     },
     "NVDA": {
      "claude": [
-      "none",
-      0.4
+      "long",
+      0.55
      ],
      "gpt": [
       null,
@@ -108598,7 +108598,7 @@
     "TSLA": {
      "claude": [
       "short",
-      0.55
+      0.5
      ],
      "gpt": [
       null,
@@ -108725,10 +108725,6 @@
   },
   "equity_curve": [
    [
-    1795461210,
-    4876.96
-   ],
-   [
     1795461390,
     4876.96
    ],
@@ -120722,6 +120718,10 @@
    ],
    [
     1796050320,
+    4876.96
+   ],
+   [
+    1796050508,
     4876.96
    ]
   ],
@@ -129209,6 +129209,10 @@
    ],
    [
     1796050320,
+    100
+   ],
+   [
+    1796050508,
     100
    ]
   ],
