@@ -1,7 +1,7 @@
 # trade-lab — SANAL işlem denemesi
 
 > ⚠️ Bu tamamen **sanal (paper) trading**. Hiçbir borsaya emir gitmez, gerçek para yoktur.
-> Son güncelleme: 30.11.2026 21:12 (İstanbul)
+> Son güncelleme: 30.11.2026 21:16 (İstanbul)
 
 ## Bot A — Kripto 1 saatlik trend (x1)
 
@@ -103,8 +103,6 @@ Son işlemler:
 ## Son olaylar
 
 ```
-30.11 20:32 B6  karar turu: Claude «Piyasa teknoloji liderliğinde ılımlı pozitif seyrediyor, ancak endekslerde kısa vadeli yorulma işaretleri var.» / GPT «-»
-30.11 20:35 N  GPT news failed: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.
 30.11 20:35 N  NEWS (9 new) score -0.50 conf 0.60: Fed faiz artırımı beklentileri sürüyor, PCE enflasyonu 3 yılın zirvesinde ve dolar yıllık zirvelere yaklaşıyor; bu tablo altın için baskılayıcı. Jeopolitik haberlerin çoğu (İran savaşı, Ukrayna) eski veya fiyatlanmış olduğundan güvenli liman talebini destekleyici bir etki zayıf kalıyor.
 30.11 20:45 B6  GPT cevap vermedi: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.
 30.11 20:45 B6  karar turu: Claude «Teknoloji ağırlıklı pozitif bir seans var; QQQ öncülüğünde ılımlı yükseliş eğilimi sürüyor.» / GPT «-»
@@ -118,6 +116,8 @@ Son işlemler:
 30.11 21:09 B6  karar turu: Claude «Teknoloji öncülüğünde pozitif ve istikrarlı bir seans var; öğleden sonra trend takibi için ortam olumlu.» / GPT «-»
 30.11 21:12 N  GPT news failed: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.
 30.11 21:12 N  NEWS (10 new) score -0.50 conf 0.60: Dolar yıllık zirvelere yaklaşırken Fed faiz artırımı beklentileri güçleniyor; bu da altın için 1-4 saatlik vadede baskılayıcı. Jeopolitik gerilim (İran savaşı, Estonya-Rusya sınırı) güvenli liman talebini destekleyebilir, ancak bu etki haberlerde zaten büyük ölçüde fiyatlanmış görünüyor; NFP verisi belirsizliği ise yön riskini artırıyor.
+30.11 21:16 S3  GPT: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.
+30.11 21:16 S3  KURUL NVDA: işlem yok, üç üyeden biri cevap vermedi
 ```
 
 Günlük analiz raporları: `reports/` klasörü. Ayarlar: `config.yaml`.
