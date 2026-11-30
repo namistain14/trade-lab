@@ -1,7 +1,7 @@
 # trade-lab — SANAL işlem denemesi
 
 > ⚠️ Bu tamamen **sanal (paper) trading**. Hiçbir borsaya emir gitmez, gerçek para yoktur.
-> Son güncelleme: 30.11.2026 11:14 (İstanbul)
+> Son güncelleme: 30.11.2026 11:17 (İstanbul)
 
 ## Bot A — Kripto 1 saatlik trend (x1)
 
@@ -34,7 +34,7 @@ Son işlemler:
 
 **Hesap değeri: 5,297.35 $** (başlangıç 5,000 $, +297.35 $ / %+5.95)
 
-Son haber analizi (30.11 11:05): Claude puan **-0.45**, güven 0.60 — Altın, Fed faiz artırımı beklentileri ve 20 aylık zirveye yakın güçlenen dolar nedeniyle günlük dibe yakın işlem görüyor; ABD istihdam verisi öncesi bu baskı sürebilir. İran ve Ukrayna savaşlarındaki gerilim güvenli liman talebini destekleyebilse de bu etki baskın değil, bu yüzden orta düzeyde negatif görüş veriyorum.
+Son haber analizi (30.11 11:17): Claude puan **-0.35**, güven 0.50 — Faiz artışı beklentileri ve güçlü dolar (DXY 20 aylık zirvesine yakın) altını baskılıyor; ABD büyüme ve enflasyon verileri Fed sıkılaşma beklentisini yeniden canlandırdı ve bu haftaki iş verileri doları destekliyor. İran'ın ekonomik abluka ve savaş tehdidi gibi jeopolitik gelişmeler güvenli liman talebini artırabilir, ancak bu etki şu an fiyatlanmış ve sınırlı görünüyor.
 
 Son işlemler:
 
@@ -103,8 +103,6 @@ Son işlemler:
 ## Son olaylar
 
 ```
-30.11 09:40 N  NEWS (10 new) score -0.40 conf 0.60: Altın, Fed faiz artırımı beklentileri ve yaklaşık 20 aylık zirveye yakın seyreden doların baskısı altında $3,650-3,700 bölgesinde geri çekiliyor; jeopolitik risk haberleri (Ukrayna, Sudan, Kuzey Kore) ise bu baskıyı dengeleyecek kadar güçlü bir güvenli liman talebi yaratmıyor. Yeni gelen haberlerin çoğu düşük etkili olduğu ve ABD işsizlik verisi öncesinde oynaklık yüksek olduğu için güven orta düzeyde tutuldu.
-30.11 09:52 N  GPT news failed: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.
 30.11 09:52 N  NEWS (10 new) score -0.15 conf 0.40: Fed faiz artırımı beklentileri ve doların 20 ayın zirvesine yakın seyretmesi altın için baskı oluşturuyor; İran savaşındaki gerilim ise güvenli liman talebini destekliyor ancak bu risk büyük ölçüde fiyatlanmış durumda. Net etki hafif negatif, çelişkili haberler nedeniyle güven düşük.
 30.11 10:04 N  GPT news failed: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.
 30.11 10:04 N  NEWS (10 new) score -0.35 conf 0.50: Fed faiz artırımı beklentileri ve ABD dolarının 20 aylık zirveye yakın seyretmesi altın için baskılayıcı; İran savaşı ve jeopolitik riskler ise sınırlı bir destek sağlıyor. Başlıklar çelişkili (fiyatların zaten büyük düşüş yaşadığı ve bekleyen ABD istihdam verisi), bu nedenle güven orta düzeyde tutuldu.
@@ -118,6 +116,8 @@ Son işlemler:
 30.11 10:53 N  NEWS (13 new) score -0.20 conf 0.40: Dolar 20 aylık zirveye yakın ve Fed'e yönelik şahin beklentiler altın için baskı yaratıyor; altın üç aylık düşüş eğiliminde. İran savaşındaki tırmanış ve güvenli liman talebi ise destekleyici olabilir, ancak bu haberler kısmen fiyatlanmış durumda ve "risk iştahı toparlanıyor" başlığı karışık bir tablo çiziyor.
 30.11 11:05 N  GPT news failed: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.
 30.11 11:05 N  NEWS (10 new) score -0.45 conf 0.60: Altın, Fed faiz artırımı beklentileri ve 20 aylık zirveye yakın güçlenen dolar nedeniyle günlük dibe yakın işlem görüyor; ABD istihdam verisi öncesi bu baskı sürebilir. İran ve Ukrayna savaşlarındaki gerilim güvenli liman talebini destekleyebilse de bu etki baskın değil, bu yüzden orta düzeyde negatif görüş veriyorum.
+30.11 11:17 N  GPT news failed: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.
+30.11 11:17 N  NEWS (14 new) score -0.35 conf 0.50: Faiz artışı beklentileri ve güçlü dolar (DXY 20 aylık zirvesine yakın) altını baskılıyor; ABD büyüme ve enflasyon verileri Fed sıkılaşma beklentisini yeniden canlandırdı ve bu haftaki iş verileri doları destekliyor. İran'ın ekonomik abluka ve savaş tehdidi gibi jeopolitik gelişmeler güvenli liman talebini artırabilir, ancak bu etki şu an fiyatlanmış ve sınırlı görünüyor.
 ```
 
 Günlük analiz raporları: `reports/` klasörü. Ayarlar: `config.yaml`.
