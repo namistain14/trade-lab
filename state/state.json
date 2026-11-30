@@ -96,10 +96,6 @@
   },
   "equity_curve": [
    [
-    1795469410,
-    5113.46
-   ],
-   [
     1795469596,
     5114.54
    ],
@@ -12094,6 +12090,10 @@
    [
     1796058353,
     5145.97
+   ],
+   [
+    1796058541,
+    5145.97
    ]
   ],
   "archive": [
@@ -15168,10 +15168,6 @@
   },
   "equity_curve": [
    [
-    1795469410,
-    4868.5
-   ],
-   [
     1795469596,
     4868.5
    ],
@@ -27165,6 +27161,10 @@
    ],
    [
     1796058353,
+    4868.5
+   ],
+   [
+    1796058541,
     4868.5
    ]
   ],
@@ -29939,8 +29939,6 @@
   ]
  },
  "log": [
-  "29.11 20:06 ERROR B5P: No market data for BZ=F: https://query2.finance.yahoo.com: HTTP 200 {\"chart\":{\"result\":[{\"meta\":{\"currency\":\"USD\",\"symbol\":\"BZ=F\",\"exchangeName\":\"NYM\",\"fullExchangeName\":\"NY Mercantile\",\"i",
-  "29.11 20:09 ERROR B5P: No market data for BZ=F: https://query2.finance.yahoo.com: HTTP 200 {\"chart\":{\"result\":[{\"meta\":{\"currency\":\"USD\",\"symbol\":\"BZ=F\",\"exchangeName\":\"NYM\",\"fullExchangeName\":\"NY Mercantile\",\"i",
   "29.11 20:12 ERROR B5P: No market data for BZ=F: https://query2.finance.yahoo.com: HTTP 200 {\"chart\":{\"result\":[{\"meta\":{\"currency\":\"USD\",\"symbol\":\"BZ=F\",\"exchangeName\":\"NYM\",\"fullExchangeName\":\"NY Mercantile\",\"i",
   "29.11 20:15 ERROR B5P: No market data for BZ=F: https://query2.finance.yahoo.com: HTTP 200 {\"chart\":{\"result\":[{\"meta\":{\"currency\":\"USD\",\"symbol\":\"BZ=F\",\"exchangeName\":\"NYM\",\"fullExchangeName\":\"NY Mercantile\",\"i",
   "29.11 20:18 ERROR B5P: No market data for BZ=F: https://query2.finance.yahoo.com: HTTP 200 {\"chart\":{\"result\":[{\"meta\":{\"currency\":\"USD\",\"symbol\":\"BZ=F\",\"exchangeName\":\"NYM\",\"fullExchangeName\":\"NY Mercantile\",\"i",
@@ -30238,7 +30236,9 @@
   "30.11 19:59 N  GPT news failed: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.",
   "30.11 19:59 N  NEWS (10 new) score -0.40 conf 0.50: Yeni ba\u015fl\u0131klar a\u011f\u0131rl\u0131kl\u0131 olarak dolar g\u00fc\u00e7lenmesine ve Fed faiz art\u0131r\u0131m\u0131 beklentilerine i\u015faret ediyor; bu, alt\u0131n i\u00e7in k\u0131sa vadede bask\u0131 yarat\u0131yor. Jolts, ISM ve NFP verileri de \u015fahin taraf\u0131 destekliyor. Jeopolitik ba\u015fl\u0131klar (\u0130ran, Ukrayna) g\u00fcvenli liman talebini art\u0131rabilir, ancak bunlar\u0131n \u00e7o\u011fu zaten fiyatlanm\u0131\u015f veya tekrar eden haberler oldu\u011fu i\u00e7in etkisi s\u0131n\u0131rl\u0131 kalabilir.",
   "30.11 20:03 S3  GPT: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.",
-  "30.11 20:03 S3  KURUL AAPL: i\u015flem yok, \u00fc\u00e7 \u00fcyeden biri cevap vermedi"
+  "30.11 20:03 S3  KURUL AAPL: i\u015flem yok, \u00fc\u00e7 \u00fcyeden biri cevap vermedi",
+  "30.11 20:09 B6  GPT cevap vermedi: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.",
+  "30.11 20:09 B6  karar turu: Claude \u00abTeknoloji a\u011f\u0131rl\u0131kl\u0131 al\u0131mlarla piyasa pozitif; \u00f6\u011fle saatlerindeki geri \u00e7ekilme sonras\u0131 endeksler yeniden y\u00fckseli\u015f e\u011filiminde.\u00bb / GPT \u00ab-\u00bb"
  ],
  "gold_big": {
   "account": {
@@ -30425,10 +30425,6 @@
   },
   "equity_curve": [
    [
-    1795469410,
-    4963.78
-   ],
-   [
     1795469596,
     4963.78
    ],
@@ -42422,6 +42418,10 @@
    ],
    [
     1796058353,
+    4963.78
+   ],
+   [
+    1796058541,
     4963.78
    ]
   ],
@@ -42537,10 +42537,6 @@
   },
   "equity_curve": [
    [
-    1795469410,
-    4975.18
-   ],
-   [
     1795469596,
     4975.18
    ],
@@ -54534,6 +54530,10 @@
    ],
    [
     1796058353,
+    4975.18
+   ],
+   [
+    1796058541,
     4975.18
    ]
   ],
@@ -54619,10 +54619,6 @@
   },
   "equity_curve": [
    [
-    1795469410,
-    4993.28
-   ],
-   [
     1795469596,
     4993.28
    ],
@@ -66616,6 +66612,10 @@
    ],
    [
     1796058353,
+    4993.28
+   ],
+   [
+    1796058541,
     4993.28
    ]
   ]
@@ -66826,10 +66826,6 @@
   },
   "equity_curve": [
    [
-    1795469410,
-    4969.22
-   ],
-   [
     1795469596,
     4969.22
    ],
@@ -78823,6 +78819,10 @@
    ],
    [
     1796058353,
+    4969.22
+   ],
+   [
+    1796058541,
     4969.22
    ]
   ],
@@ -82901,10 +82901,6 @@
   },
   "equity_curve": [
    [
-    1795469410,
-    5297.35
-   ],
-   [
     1795469596,
     5297.35
    ],
@@ -94898,6 +94894,10 @@
    ],
    [
     1796058353,
+    5297.35
+   ],
+   [
+    1796058541,
     5297.35
    ]
   ],
@@ -96544,10 +96544,6 @@
   },
   "equity_curve": [
    [
-    1795469410,
-    128183.18
-   ],
-   [
     1795469596,
     128183.18
    ],
@@ -108542,15 +108538,19 @@
    [
     1796058353,
     128183.18
+   ],
+   [
+    1796058541,
+    128183.18
    ]
   ],
   "open": {},
   "started": "2026-10-23T14:50:15+00:00",
   "market_open": true,
-  "last_decision_ms": 1796057811962,
+  "last_decision_ms": 1796058532131,
   "view": {
-   "ts": 1796057811962,
-   "claude": "Teknoloji a\u011f\u0131rl\u0131kl\u0131 \u0131l\u0131ml\u0131 pozitif bir seans var; QQQ, SPY'den g\u00fc\u00e7l\u00fc ve hisse baz\u0131nda ayr\u0131\u015fma belirgin.",
+   "ts": 1796058532131,
+   "claude": "Teknoloji a\u011f\u0131rl\u0131kl\u0131 al\u0131mlarla piyasa pozitif; \u00f6\u011fle saatlerindeki geri \u00e7ekilme sonras\u0131 endeksler yeniden y\u00fckseli\u015f e\u011filiminde.",
    "gpt": "",
    "gpt_model": null,
    "claude_model": "claude-opus-5-5",
@@ -108587,8 +108587,8 @@
     },
     "AAPL": {
      "claude": [
-      "short",
-      0.45
+      "none",
+      0.4
      ],
      "gpt": [
       null,
@@ -108597,8 +108597,8 @@
     },
     "TSLA": {
      "claude": [
-      "none",
-      0.3
+      "long",
+      0.5
      ],
      "gpt": [
       null,
@@ -108725,10 +108725,6 @@
   },
   "equity_curve": [
    [
-    1795469410,
-    4876.96
-   ],
-   [
     1795469596,
     4876.96
    ],
@@ -120722,6 +120718,10 @@
    ],
    [
     1796058353,
+    4876.96
+   ],
+   [
+    1796058541,
     4876.96
    ]
   ],
@@ -129397,6 +129397,10 @@
    ],
    [
     1796058353,
+    100
+   ],
+   [
+    1796058541,
     100
    ]
   ],
