@@ -1,3 +1,10 @@
+## 30.11.2026 15:23 — Trade Agent App
+- Yapılan: US30 botuna telefona anlık bildirim eklendi (ntfy; giriş, çıkış, açık işlem ara durumu, hata) ve bilgisayarda yeni sürüm başlatıldı. Konu adı depoda tutulmuyor, yalnızca bilgisayardaki kopyada.
+- Durum: bitti
+- Yarım kalan: bildirimin telefona ulaştığı Erdem tarafından doğrulanacak
+- Erdem'den beklenen: bildirim sayfasını açıp ilk mesajı görmek
+- Yeni ajan/otomasyon: yok
+
 ## 30.11.2026 15:16 — Trade Agent App
 - Yapılan: Dow Jones (US30Cash) New York açılışı botu yazıldı (bridge/us30_bot.bat), motoru 3 aylık XM verisinde tekrar oynatıldı (lab/replay_us30.py: +722 / +1.982 / +1.207 puan, 331 işlem) ve Erdem'in bilgisayarında başlatıldı. Gerçek hesapta emir göndermiyor; işlemleri gerçek alış/satış fiyatıyla kâğıt üzerinde tutuyor (100 $, 0,1 lot).
 - Durum: yarım
