@@ -1,3 +1,10 @@
+## 30.11.2026 14:53 — Trade Agent App
+- Yapılan: Kâr al ve stop'u spread'in katı (2–20×) olarak koyan seri işlem, XM altın verisinde 100 $'lık hesapla test edildi (lab/backtest_spread_stops.py, reports/backtest_spread_stops.md). 25 kombinasyonun hepsi zararda; hesap 1–8 iş gününde bitiyor.
+- Durum: bitti
+- Yarım kalan: yok
+- Erdem'den beklenen: yok
+- Yeni ajan/otomasyon: yok
+
 ## 30.11.2026 14:24 — Trade Agent App
 - Yapılan: Hayatta Kalan (S3) ajanının kod kısmındaki giriş kuralları XM'in 3 aylık verisinde tekrar oynatıldı (lab/backtest_s3_rules.py, reports/backtest_s3_rules.md). Altın ve Nasdaq'ta 6 ayarın hepsi 3 ayda artıda (+11 ile +24 R), Brent hafif artıda, Dow, DAX ve kripto ekside. S3'ün kendisi bugüne dek 4 kurul topladı, hiç işlem açmadı.
 - Durum: bitti
