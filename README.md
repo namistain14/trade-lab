@@ -1,7 +1,7 @@
 # trade-lab — SANAL işlem denemesi
 
 > ⚠️ Bu tamamen **sanal (paper) trading**. Hiçbir borsaya emir gitmez, gerçek para yoktur.
-> Son güncelleme: 30.11.2026 09:12 (İstanbul)
+> Son güncelleme: 30.11.2026 09:15 (İstanbul)
 
 ## Bot A — Kripto 1 saatlik trend (x1)
 
@@ -34,7 +34,7 @@ Son işlemler:
 
 **Hesap değeri: 5,297.35 $** (başlangıç 5,000 $, +297.35 $ / %+5.95)
 
-Son haber analizi (30.11 09:03): Claude puan **-0.20**, güven 0.40 — Başlıklarda Fed faiz artırımı beklentileri ve güçlü dolar, jeopolitik risklerden (İran savaşı, Sudan, İspanya) kaynaklanan güvenli liman talebini baskılıyor; altın üç aylık düşüş yolunda. Bugünkü ABD istihdam raporu öncesi fiyat 3.700 dolar civarında kritik direnç/destek bölgesinde olduğu için yön belirsiz ve sinyaller çelişkili, bu nedenle güven düşük.
+Son haber analizi (30.11 09:15): Claude puan **-0.40**, güven 0.60 — Fed faiz artırımı beklentileri ve doların 20 ayın zirvesine yakın seyretmesi altın için baskı oluşturuyor; altın üst üste aylık kayıp yaşıyor ve jeopolitik riskler (İran, Sudan) bu baskıyı dengeleyemiyor. Yaklaşan ABD istihdam raporu büyük bir oynaklık kaynağı olduğu için güven orta seviyede tutuldu.
 
 Son işlemler:
 
@@ -103,8 +103,6 @@ Son işlemler:
 ## Son olaylar
 
 ```
-30.11 08:03 ERROR B5P: No market data for BZ=F: https://query2.finance.yahoo.com: HTTP 200 {"chart":{"result":[{"meta":{"currency":"USD","symbol":"BZ=F","exchangeName":"NYM","fullExchangeName":"NY Mercantile","i
-30.11 08:06 ERROR B5P: No market data for BZ=F: https://query2.finance.yahoo.com: HTTP 200 {"chart":{"result":[{"meta":{"currency":"USD","symbol":"BZ=F","exchangeName":"NYM","fullExchangeName":"NY Mercantile","i
 30.11 08:09 ERROR B5P: No market data for BZ=F: https://query2.finance.yahoo.com: HTTP 200 {"chart":{"result":[{"meta":{"currency":"USD","symbol":"BZ=F","exchangeName":"NYM","fullExchangeName":"NY Mercantile","i
 30.11 08:15 N  GPT news failed: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.
 30.11 08:15 N  NEWS (16 new) score -0.35 conf 0.50: Altın 3.700 dolar civarında direnç görüyor; Fed faiz artırımı beklentileri ve güçlenen doların (DXY ~104,25) etkisi baskı yaratıyor. Jeopolitik riskler (İran savaşı tehditleri) güvenli liman talebini destekliyor olsa da, bu etki doları da yukarı çektiği için altı tam olarak desteklemiyor; ABD işsizlik verisi öncesinde belirsizlik yüksek.
@@ -118,6 +116,8 @@ Son işlemler:
 30.11 08:51 N  NEWS (14 new) score -0.20 conf 0.45: Fed faiz artırımı beklentileri ve güçlü dolar, jeopolitik risk primini (İran savaşı, Ukrayna) büyük ölçüde dengeliyor; altın yaklaşık 3.700 dolar civarında direnç görüyor ve aylık düşüş eğiliminde. Yerel piyasalardaki beş günlük yükseliş ve Black Friday satışından dönüş sinyalleri ise kısa vadeli toparlanma ihtimalini gösteriyor, bu yüzden etki hafif negatif ve belirsiz.
 30.11 09:03 N  GPT news failed: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.
 30.11 09:03 N  NEWS (22 new) score -0.20 conf 0.40: Başlıklarda Fed faiz artırımı beklentileri ve güçlü dolar, jeopolitik risklerden (İran savaşı, Sudan, İspanya) kaynaklanan güvenli liman talebini baskılıyor; altın üç aylık düşüş yolunda. Bugünkü ABD istihdam raporu öncesi fiyat 3.700 dolar civarında kritik direnç/destek bölgesinde olduğu için yön belirsiz ve sinyaller çelişkili, bu nedenle güven düşük.
+30.11 09:15 N  GPT news failed: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.
+30.11 09:15 N  NEWS (16 new) score -0.40 conf 0.60: Fed faiz artırımı beklentileri ve doların 20 ayın zirvesine yakın seyretmesi altın için baskı oluşturuyor; altın üst üste aylık kayıp yaşıyor ve jeopolitik riskler (İran, Sudan) bu baskıyı dengeleyemiyor. Yaklaşan ABD istihdam raporu büyük bir oynaklık kaynağı olduğu için güven orta seviyede tutuldu.
 ```
 
 Günlük analiz raporları: `reports/` klasörü. Ayarlar: `config.yaml`.

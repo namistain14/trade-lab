@@ -96,10 +96,6 @@
   },
   "equity_curve": [
    [
-    1795429893,
-    5104.97
-   ],
-   [
     1795430073,
     5104.97
    ],
@@ -12094,6 +12090,10 @@
    [
     1796019172,
     5145.97
+   ],
+   [
+    1796019356,
+    5145.97
    ]
   ],
   "archive": [
@@ -15168,10 +15168,6 @@
   },
   "equity_curve": [
    [
-    1795429893,
-    4868.5
-   ],
-   [
     1795430073,
     4868.5
    ],
@@ -27166,34 +27162,29 @@
    [
     1796019172,
     4868.5
+   ],
+   [
+    1796019356,
+    4868.5
    ]
   ],
   "news": {
-   "score": -0.2,
-   "confidence": 0.4,
-   "reason": "Ba\u015fl\u0131klarda Fed faiz art\u0131r\u0131m\u0131 beklentileri ve g\u00fc\u00e7l\u00fc dolar, jeopolitik risklerden (\u0130ran sava\u015f\u0131, Sudan, \u0130spanya) kaynaklanan g\u00fcvenli liman talebini bask\u0131l\u0131yor; alt\u0131n \u00fc\u00e7 ayl\u0131k d\u00fc\u015f\u00fc\u015f yolunda. Bug\u00fcnk\u00fc ABD istihdam raporu \u00f6ncesi fiyat 3.700 dolar civar\u0131nda kritik diren\u00e7/destek b\u00f6lgesinde oldu\u011fu i\u00e7in y\u00f6n belirsiz ve sinyaller \u00e7eli\u015fkili, bu nedenle g\u00fcven d\u00fc\u015f\u00fck.",
+   "score": -0.4,
+   "confidence": 0.6,
+   "reason": "Fed faiz art\u0131r\u0131m\u0131 beklentileri ve dolar\u0131n 20 ay\u0131n zirvesine yak\u0131n seyretmesi alt\u0131n i\u00e7in bask\u0131 olu\u015fturuyor; alt\u0131n \u00fcst \u00fcste ayl\u0131k kay\u0131p ya\u015f\u0131yor ve jeopolitik riskler (\u0130ran, Sudan) bu bask\u0131y\u0131 dengeleyemiyor. Yakla\u015fan ABD istihdam raporu b\u00fcy\u00fck bir oynakl\u0131k kayna\u011f\u0131 oldu\u011fu i\u00e7in g\u00fcven orta seviyede tutuldu.",
    "n": 45,
-   "ts": 1796018635111,
-   "new_headlines": 22,
+   "ts": 1796019354141,
+   "new_headlines": 16,
    "key_events": [
-    "Fed faiz art\u0131r\u0131m\u0131 beklentileri alt\u0131n\u0131 bask\u0131l\u0131yor",
-    "G\u00fc\u00e7l\u00fc dolar; alt\u0131n\u0131n \u00fc\u00e7 ayl\u0131k kayba gidebilece\u011fi belirtiliyor",
-    "ABD istihdam raporu \u00f6ncesi XAU/USD 3.700 seviyesinde test ediliyor"
+    "Fed faiz art\u0131r\u0131m\u0131 beklentileri dolara destek veriyor, alt\u0131n 3. ayl\u0131k kayba gidiyor",
+    "Dolar 20 ay\u0131n zirvesine yak\u0131n (AI rallisi), alt\u0131n 3.700 dolar civar\u0131nda zay\u0131f",
+    "ABD istihdam verisi (NFP) yak\u0131nda a\u00e7\u0131klanacak, k\u0131sa vadede oynakl\u0131k beklenir"
    ],
    "gpt": null,
    "score_placeholder": "none",
    "score_note": "none"
   },
   "news_history": [
-   {
-    "ts": 1795428056178,
-    "score": 0.1,
-    "confidence": 0.35,
-    "reason": "Alt\u0131n 14 ayl\u0131k dipten toparlan\u0131yor ve Fed faiz art\u0131r\u0131m\u0131 beklentileri biraz geriliyor, bu k\u0131sa vadede hafif destekleyici. Ancak ABD dolar\u0131 ve Fed'in \u015fahin tonu (ING, Core PCE tart\u0131\u015fmas\u0131) alt\u0131n\u0131 bask\u0131l\u0131yor ve ABD enflasyon verisi \u00f6ncesinde y\u00f6n\u00fc belirsiz; sinyaller \u00e7eli\u015fkili oldu\u011fu i\u00e7in g\u00fcven d\u00fc\u015f\u00fck.",
-    "new": 17,
-    "gpt_score": null,
-    "gpt_confidence": null
-   },
    {
     "ts": 1795428776036,
     "score": 0.1,
@@ -29884,19 +29875,38 @@
     "new": 22,
     "gpt_score": null,
     "gpt_confidence": null
+   },
+   {
+    "ts": 1796019354141,
+    "score": -0.4,
+    "confidence": 0.6,
+    "reason": "Fed faiz art\u0131r\u0131m\u0131 beklentileri ve dolar\u0131n 20 ay\u0131n zirvesine yak\u0131n seyretmesi alt\u0131n i\u00e7in bask\u0131 olu\u015fturuyor; alt\u0131n \u00fcst \u00fcste ayl\u0131k kay\u0131p ya\u015f\u0131yor ve jeopolitik riskler (\u0130ran, Sudan) bu bask\u0131y\u0131 dengeleyemiyor. Yakla\u015fan ABD istihdam raporu b\u00fcy\u00fck bir oynakl\u0131k kayna\u011f\u0131 oldu\u011fu i\u00e7in g\u00fcven orta seviyede tutuldu.",
+    "new": 16,
+    "gpt_score": null,
+    "gpt_confidence": null
    }
   ],
   "news_calls": {
    "date": "2026-11-30",
-   "n": 11
+   "n": 12
   },
   "news_seen": [
+   "USD/JPY Price Forecast: Trades flat, but both currencies outperform their peers - www.tmgm.com",
+   "Gold falters near $3,700 as USD gains support from Fed hike bets and geopolitical risks - www.tmgm.com",
+   "India Gold price today: FXStreet data shows Gold prices rising - www.tmgm.com",
+   "President Lee Orders Full-Scale War on Drugs - \uc870\uc120\uc77c\ubcf4",
+   "CPI excluding energy commodities - Federal Reserve Bank of St. Louis",
+   "USD/JPY Price Forecast: Trades flat, but both currencies outperform their peers | FXStreet - \u0634\u0628\u0643\u0629 \u062a\u0648\u0627\u0635\u0644 \u0627\u0644\u0625\u062e\u0628\u0627\u0631\u064a\u0629",
+   "Dollar Nears 20-Month High on AI Rally - Qatar news agency",
+   "Groundup.ai Marks Landmark Year with Eight-Figure US Dollar Contract Bookings and Over Tenfold Growth, Backed by Major Industry Traction with Unilever, Adaro Logistics and SEW-Eurodrive - DagangNews",
    "Spain's far right eyeing role in power for first time in 51 years",
+   "Three questions facing Nvidia's Jensen Huang as he appears before Congress",
    "Gold Price Forecast: XAU/USD Tests $3,703 Pivot Ahead of US Jobs Report - FXLeaders",
    "Warm hub expecting more users after energy bill rise",
+   "TD Securities Says Stock Selloff Has Only Modestly Tightened Financial Conditions - www.tokenpost.com",
+   "Gold and Silver Prices Rise for Second Session as MCX Silver Gains 2%; US Jobs Data in Focus - Kotak Neo",
    "Gold price rises for fifth consecutive day, up Rs 7,700 per tola - OnlineKhabar English News",
    "Lee calls for \u2018all-out war\u2019 on drug crime - The Korea Herald",
-   "Thal Limited submits Shariah compliance disclosures for FY2026 - Investify",
    "Kim Boosts Missile Training, Then Heads To Xi! North Korea\u2019s Message To Trump? - The Times of India",
    "'I'm not going back - I nearly lost my life': Survivors tell of deadly Canary Islands crossings",
    "Canada, Scotland and Switzerland avoided breakups. Can America? - The Fulcrum",
@@ -29904,43 +29914,31 @@
    "Tide shifts in Sudan\u2019s war as commanders defect from a notorious militia - Toronto Star",
    "OFAC Adds Lebanon Metals Entity to SDGT Sanctions - CASRAI",
    "Gold price approaches $3,700 in commodity markets - Apa.az",
-   "First Imrooz Modaraba shares recording of corporate briefing session - Investify",
    "Japan Eyes Long-Range Missile Launchers for Transport Aircraft as Early as Fiscal 2029 to Bolster Deterrence - The Japan News",
    "Tide shifts in Sudan\u2019s war as commanders defect from a notorious militia - Temple Daily Telegram",
    "Tide shifts in Sudan\u2019s war as commanders defect from a notorious militia - Herald Bulletin",
    "Gold price: Early signs of a reversal after the Black Friday sell-off - Shanghai Metals Market",
    "Under sanctions from Washington, the International Criminal Court holds its annual meeting - Alton Telegraph",
    "Gold set for third straight monthly loss as strong dollar weighs - Qazinform",
-   "Sardar Chemical Industries shares recording link for corporate briefing session - Investify",
+   "Ringgit opens higher vs major currencies, flat against US dollar - The Sun Malaysia",
    "Japan to Deploy Transport Aircraft Missile System - \uc870\uc120\uc77c\ubcf4",
-   "old Prices Rise Again in Bangladesh; 22K Hits Tk 2,03,653 - https://www.businesstimes-bd.com/",
-   "Gold Prices Today, November 30, 2026: 24K Rate Rises \u20b91,580 per 10 gm from Friday; PC Jeweller Gains 1.83% - HDFC Sky",
+   "Gold Rate Today in Bhandara (30 Nov 2026) - Kotak Neo",
    "Gold price heads for third monthly fall as Fed hike bets swamp war fears - Startup Fortune",
-   "War-weary Iranians face cuts in electricity, heating gas and even bread - Manistee News Advocate",
    "Gold price outlook: Gold tests $3,690 resistance after recovery from 15-month low; what should investors watch next? - Livemint",
-   "Dubai gold prices rise to Dh443 per gram, but third monthly drop looms - Khaleej Times",
+   "Dollar Rate today: Sri Lankan Rupee weakens further against US Dollar - Newswire",
    "Gold price rises by Rs 1,000 per tola in Nepali market - myRepublica",
    "The Iran War Has Changed the Math on Gulf Data Centres - WIRED Middle East",
    "Spain\u2019s New Leader To UNLOCK NATO Base For Trump\u2019s Iran Strikes? Meet \u2018War Supporter\u2019 Alberto Feij\u00f3o - The Times of India",
-   "Rupee climbs19 paise to 92.81 against US dollar in early trade - bfsi.economictimes.indiatimes.com",
-   "Gold fails near $3,700 as Fed hike bets and geopolitics lift USD | FXStreet - \u0634\u0628\u0643\u0629 \u062a\u0648\u0627\u0635\u0644 \u0627\u0644\u0625\u062e\u0628\u0627\u0631\u064a\u0629",
    "Iran\u2019s top security official threatens \u2018greatest economic crisis\u2019 if Trump restarts war - Mezha.net",
    "Iran has a powerful card up its sleeve for a new round of war - Responsible Statecraft",
    "War-weary Iranians face cuts in electricity, heating gas and even bread - Toronto Star",
-   "Hyderabad gold rates vary across sources on November 30 - Hyderabad Mail",
-   "\u201cEconomic Hardship Will Persist Even After the War\u201d: Iran Reels Under U.S. Economic Blockade as Damage to Its Industrial and Fiscal Foundations Fuels Fears of Long-Term Decline - economy.ac",
+   "\u201cEconomic Hardship Will Persist Even After the War\u201d: Iran Reels Under U.S. Economic Blockade as Damage to Its Industrial and Fiscal Foundations Fuels Fears of Long-Term Decline - https://economy.ac/",
    "Guyana cracks down on illegal mining, bringing health risks in focus - Mining.com.au",
-   "Antipa delivers \u2018significant\u2019 maiden Minyari Dome gold reserve - Mining.com.au",
-   "Gold and Silver Price Forecast: Metals Rebound as AI Stocks Recover - FXEmpire",
-   "War-weary Iranians face cuts in electricity, heating gas and even bread - Oskaloosa Herald",
-   "War-weary Iranians face cuts in electricity, heating gas and even bread - Temple Daily Telegram",
-   "Tide shifts in Sudan\u2019s war as commanders defect from a notorious militia - AP News",
-   "REALITY CHECK | A7 Network Remains Active Despite U.S. Sanctions Designation, Admits an EU Regulatory Body - BitKE"
+   "Gold prices today, November 30, 2026, have rebounded, but there is still insufficient basis to confirm a trend reversal; encouraging signs have emerged. - Vietnam.vn",
+   "Gold and Silver Price Forecast: Metals Rebound as AI Stocks Recover - FXEmpire"
   ]
  },
  "log": [
-  "29.11 13:22 ERROR B5P: No market data for BZ=F: https://query2.finance.yahoo.com: HTTP 200 {\"chart\":{\"result\":[{\"meta\":{\"currency\":\"USD\",\"symbol\":\"BZ=F\",\"exchangeName\":\"NYM\",\"fullExchangeName\":\"NY Mercantile\",\"i",
-  "29.11 13:25 ERROR B5P: No market data for BZ=F: https://query2.finance.yahoo.com: HTTP 200 {\"chart\":{\"result\":[{\"meta\":{\"currency\":\"USD\",\"symbol\":\"BZ=F\",\"exchangeName\":\"NYM\",\"fullExchangeName\":\"NY Mercantile\",\"i",
   "29.11 13:28 ERROR B5P: No market data for BZ=F: https://query2.finance.yahoo.com: HTTP 200 {\"chart\":{\"result\":[{\"meta\":{\"currency\":\"USD\",\"symbol\":\"BZ=F\",\"exchangeName\":\"NYM\",\"fullExchangeName\":\"NY Mercantile\",\"i",
   "29.11 13:31 ERROR B5P: No market data for BZ=F: https://query2.finance.yahoo.com: HTTP 200 {\"chart\":{\"result\":[{\"meta\":{\"currency\":\"USD\",\"symbol\":\"BZ=F\",\"exchangeName\":\"NYM\",\"fullExchangeName\":\"NY Mercantile\",\"i",
   "29.11 13:34 ERROR B5P: No market data for BZ=F: https://query2.finance.yahoo.com: HTTP 200 {\"chart\":{\"result\":[{\"meta\":{\"currency\":\"USD\",\"symbol\":\"BZ=F\",\"exchangeName\":\"NYM\",\"fullExchangeName\":\"NY Mercantile\",\"i",
@@ -30238,7 +30236,9 @@
   "30.11 08:51 N  GPT news failed: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.",
   "30.11 08:51 N  NEWS (14 new) score -0.20 conf 0.45: Fed faiz art\u0131r\u0131m\u0131 beklentileri ve g\u00fc\u00e7l\u00fc dolar, jeopolitik risk primini (\u0130ran sava\u015f\u0131, Ukrayna) b\u00fcy\u00fck \u00f6l\u00e7\u00fcde dengeliyor; alt\u0131n yakla\u015f\u0131k 3.700 dolar civar\u0131nda diren\u00e7 g\u00f6r\u00fcyor ve ayl\u0131k d\u00fc\u015f\u00fc\u015f e\u011filiminde. Yerel piyasalardaki be\u015f g\u00fcnl\u00fck y\u00fckseli\u015f ve Black Friday sat\u0131\u015f\u0131ndan d\u00f6n\u00fc\u015f sinyalleri ise k\u0131sa vadeli toparlanma ihtimalini g\u00f6steriyor, bu y\u00fczden etki hafif negatif ve belirsiz.",
   "30.11 09:03 N  GPT news failed: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.",
-  "30.11 09:03 N  NEWS (22 new) score -0.20 conf 0.40: Ba\u015fl\u0131klarda Fed faiz art\u0131r\u0131m\u0131 beklentileri ve g\u00fc\u00e7l\u00fc dolar, jeopolitik risklerden (\u0130ran sava\u015f\u0131, Sudan, \u0130spanya) kaynaklanan g\u00fcvenli liman talebini bask\u0131l\u0131yor; alt\u0131n \u00fc\u00e7 ayl\u0131k d\u00fc\u015f\u00fc\u015f yolunda. Bug\u00fcnk\u00fc ABD istihdam raporu \u00f6ncesi fiyat 3.700 dolar civar\u0131nda kritik diren\u00e7/destek b\u00f6lgesinde oldu\u011fu i\u00e7in y\u00f6n belirsiz ve sinyaller \u00e7eli\u015fkili, bu nedenle g\u00fcven d\u00fc\u015f\u00fck."
+  "30.11 09:03 N  NEWS (22 new) score -0.20 conf 0.40: Ba\u015fl\u0131klarda Fed faiz art\u0131r\u0131m\u0131 beklentileri ve g\u00fc\u00e7l\u00fc dolar, jeopolitik risklerden (\u0130ran sava\u015f\u0131, Sudan, \u0130spanya) kaynaklanan g\u00fcvenli liman talebini bask\u0131l\u0131yor; alt\u0131n \u00fc\u00e7 ayl\u0131k d\u00fc\u015f\u00fc\u015f yolunda. Bug\u00fcnk\u00fc ABD istihdam raporu \u00f6ncesi fiyat 3.700 dolar civar\u0131nda kritik diren\u00e7/destek b\u00f6lgesinde oldu\u011fu i\u00e7in y\u00f6n belirsiz ve sinyaller \u00e7eli\u015fkili, bu nedenle g\u00fcven d\u00fc\u015f\u00fck.",
+  "30.11 09:15 N  GPT news failed: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.",
+  "30.11 09:15 N  NEWS (16 new) score -0.40 conf 0.60: Fed faiz art\u0131r\u0131m\u0131 beklentileri ve dolar\u0131n 20 ay\u0131n zirvesine yak\u0131n seyretmesi alt\u0131n i\u00e7in bask\u0131 olu\u015fturuyor; alt\u0131n \u00fcst \u00fcste ayl\u0131k kay\u0131p ya\u015f\u0131yor ve jeopolitik riskler (\u0130ran, Sudan) bu bask\u0131y\u0131 dengeleyemiyor. Yakla\u015fan ABD istihdam raporu b\u00fcy\u00fck bir oynakl\u0131k kayna\u011f\u0131 oldu\u011fu i\u00e7in g\u00fcven orta seviyede tutuldu."
  ],
  "gold_big": {
   "account": {
@@ -30425,10 +30425,6 @@
   },
   "equity_curve": [
    [
-    1795429893,
-    4963.78
-   ],
-   [
     1795430073,
     4963.78
    ],
@@ -42422,6 +42418,10 @@
    ],
    [
     1796019172,
+    4963.78
+   ],
+   [
+    1796019356,
     4963.78
    ]
   ],
@@ -42537,10 +42537,6 @@
   },
   "equity_curve": [
    [
-    1795429893,
-    4975.18
-   ],
-   [
     1795430073,
     4975.18
    ],
@@ -54534,6 +54530,10 @@
    ],
    [
     1796019172,
+    4975.18
+   ],
+   [
+    1796019356,
     4975.18
    ]
   ],
@@ -54619,10 +54619,6 @@
   },
   "equity_curve": [
    [
-    1795429893,
-    4993.28
-   ],
-   [
     1795430073,
     4993.28
    ],
@@ -66616,6 +66612,10 @@
    ],
    [
     1796019172,
+    4993.28
+   ],
+   [
+    1796019356,
     4993.28
    ]
   ]
@@ -66826,10 +66826,6 @@
   },
   "equity_curve": [
    [
-    1795429893,
-    4969.22
-   ],
-   [
     1795430073,
     4969.22
    ],
@@ -78823,6 +78819,10 @@
    ],
    [
     1796019172,
+    4969.22
+   ],
+   [
+    1796019356,
     4969.22
    ]
   ],
@@ -82901,10 +82901,6 @@
   },
   "equity_curve": [
    [
-    1795429893,
-    5297.35
-   ],
-   [
     1795430073,
     5297.35
    ],
@@ -94898,6 +94894,10 @@
    ],
    [
     1796019172,
+    5297.35
+   ],
+   [
+    1796019356,
     5297.35
    ]
   ],
@@ -96544,10 +96544,6 @@
   },
   "equity_curve": [
    [
-    1795429893,
-    128183.18
-   ],
-   [
     1795430073,
     128183.18
    ],
@@ -108541,6 +108537,10 @@
    ],
    [
     1796019172,
+    128183.18
+   ],
+   [
+    1796019356,
     128183.18
    ]
   ],
@@ -108725,10 +108725,6 @@
   },
   "equity_curve": [
    [
-    1795429893,
-    4876.96
-   ],
-   [
     1795430073,
     4876.96
    ],
@@ -120722,6 +120718,10 @@
    ],
    [
     1796019172,
+    4876.96
+   ],
+   [
+    1796019356,
     4876.96
    ]
   ],
@@ -128482,6 +128482,10 @@
    [
     1796019172,
     100
+   ],
+   [
+    1796019356,
+    100
    ]
   ],
   "score": {},
@@ -128538,8 +128542,8 @@
    "NVDA": 1795815900000,
    "AAPL": 1795815900000,
    "TSLA": 1795815900000,
-   "BRENT": 1796017500000,
-   "WTI": 1796017500000
+   "BRENT": 1796018400000,
+   "WTI": 1796018400000
   },
   "cal": {
    "ts": 1796017552902,
