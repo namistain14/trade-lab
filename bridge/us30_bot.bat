@@ -28,7 +28,7 @@ HERE = os.path.dirname(os.path.abspath(sys.argv[0])) if sys.argv and sys.argv[0]
 LOG = os.path.join(HERE, "us30_gunluk.txt")
 STATE = os.path.join(HERE, "us30_durum.json")
 LOCK = os.path.join(HERE, "us30_kilit.txt")
-NTFY = "https://ntfy.sh/erdem-us30-bac00bf67476"      # telefona bildirim: yalnizca kagit islem bilgisi gider, hesap bilgisi gitmez
+NTFY = "https://ntfy.sh/KONU-ADI"      # gercek konu adi yalnizca bilgisayardaki kopyada (depo herkese acik); telefona bildirim: yalnizca kagit islem bilgisi gider, hesap bilgisi gitmez
 
 
 # ---------------- strateji cekirdegi (MT5'siz; gecmis veriyle ayni kod sinanir) ----------------
