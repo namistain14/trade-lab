@@ -96,10 +96,6 @@
   },
   "equity_curve": [
    [
-    1795462830,
-    5119.25
-   ],
-   [
     1795463011,
     5122.72
    ],
@@ -12094,6 +12090,10 @@
    [
     1796051798,
     5145.97
+   ],
+   [
+    1796051988,
+    5145.97
    ]
   ],
   "archive": [
@@ -15168,10 +15168,6 @@
   },
   "equity_curve": [
    [
-    1795462830,
-    4868.5
-   ],
-   [
     1795463011,
     4868.5
    ],
@@ -27165,6 +27161,10 @@
    ],
    [
     1796051798,
+    4868.5
+   ],
+   [
+    1796051988,
     4868.5
    ]
   ],
@@ -29939,8 +29939,6 @@
   ]
  },
  "log": [
-  "29.11 18:11 ERROR B5P: No market data for BZ=F: https://query2.finance.yahoo.com: HTTP 200 {\"chart\":{\"result\":[{\"meta\":{\"currency\":\"USD\",\"symbol\":\"BZ=F\",\"exchangeName\":\"NYM\",\"fullExchangeName\":\"NY Mercantile\",\"i",
-  "29.11 18:14 ERROR B5P: No market data for BZ=F: https://query2.finance.yahoo.com: HTTP 200 {\"chart\":{\"result\":[{\"meta\":{\"currency\":\"USD\",\"symbol\":\"BZ=F\",\"exchangeName\":\"NYM\",\"fullExchangeName\":\"NY Mercantile\",\"i",
   "29.11 18:17 ERROR B5P: No market data for BZ=F: https://query2.finance.yahoo.com: HTTP 200 {\"chart\":{\"result\":[{\"meta\":{\"currency\":\"USD\",\"symbol\":\"BZ=F\",\"exchangeName\":\"NYM\",\"fullExchangeName\":\"NY Mercantile\",\"i",
   "29.11 18:20 ERROR B5P: No market data for BZ=F: https://query2.finance.yahoo.com: HTTP 200 {\"chart\":{\"result\":[{\"meta\":{\"currency\":\"USD\",\"symbol\":\"BZ=F\",\"exchangeName\":\"NYM\",\"fullExchangeName\":\"NY Mercantile\",\"i",
   "29.11 18:23 ERROR B5P: No market data for BZ=F: https://query2.finance.yahoo.com: HTTP 200 {\"chart\":{\"result\":[{\"meta\":{\"currency\":\"USD\",\"symbol\":\"BZ=F\",\"exchangeName\":\"NYM\",\"fullExchangeName\":\"NY Mercantile\",\"i",
@@ -30238,7 +30236,9 @@
   "30.11 18:07 B6  GPT cevap vermedi: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.",
   "30.11 18:07 B6  karar turu: Claude \u00abPiyasa teknoloji \u00f6nderli\u011finde hafif pozitif seyrediyor ancak k\u0131sa vadede dar bir bantta karars\u0131z i\u015flem g\u00f6r\u00fcyor.\u00bb / GPT \u00ab-\u00bb",
   "30.11 18:10 N  GPT news failed: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.",
-  "30.11 18:10 N  NEWS (7 new) score -0.50 conf 0.60: Fed faiz art\u0131r\u0131m\u0131 beklentileri g\u00fc\u00e7leniyor ve dolar y\u00fckseliyor; bu da alt\u0131n i\u00e7in bask\u0131 olu\u015fturuyor, alt\u0131n 3.650 dolar\u0131n alt\u0131na inmi\u015f durumda. \u0130ran ve Ukrayna sava\u015f\u0131na dair jeopolitik ba\u015fl\u0131klar g\u00fcvenli liman talebini destekleyebilir, ancak piyasada bu risk \u015fimdiye kadar alt\u0131na yans\u0131mad\u0131; bu nedenle g\u00fcven orta seviyede tutuldu."
+  "30.11 18:10 N  NEWS (7 new) score -0.50 conf 0.60: Fed faiz art\u0131r\u0131m\u0131 beklentileri g\u00fc\u00e7leniyor ve dolar y\u00fckseliyor; bu da alt\u0131n i\u00e7in bask\u0131 olu\u015fturuyor, alt\u0131n 3.650 dolar\u0131n alt\u0131na inmi\u015f durumda. \u0130ran ve Ukrayna sava\u015f\u0131na dair jeopolitik ba\u015fl\u0131klar g\u00fcvenli liman talebini destekleyebilir, ancak piyasada bu risk \u015fimdiye kadar alt\u0131na yans\u0131mad\u0131; bu nedenle g\u00fcven orta seviyede tutuldu.",
+  "30.11 18:19 B6  GPT cevap vermedi: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.",
+  "30.11 18:19 B6  karar turu: Claude \u00abPiyasa hafif pozitif ve teknoloji \u00f6nc\u00fcl\u00fc\u011f\u00fcnde ama yatay ve dalgal\u0131; hisse bazl\u0131 g\u00f6receli g\u00fc\u00e7 ve zay\u0131fl\u0131k \u00f6ne \u00e7\u0131k\u0131yor.\u00bb / GPT \u00ab-\u00bb"
  ],
  "gold_big": {
   "account": {
@@ -30425,10 +30425,6 @@
   },
   "equity_curve": [
    [
-    1795462830,
-    4963.78
-   ],
-   [
     1795463011,
     4963.78
    ],
@@ -42422,6 +42418,10 @@
    ],
    [
     1796051798,
+    4963.78
+   ],
+   [
+    1796051988,
     4963.78
    ]
   ],
@@ -42537,10 +42537,6 @@
   },
   "equity_curve": [
    [
-    1795462830,
-    4975.18
-   ],
-   [
     1795463011,
     4975.18
    ],
@@ -54534,6 +54530,10 @@
    ],
    [
     1796051798,
+    4975.18
+   ],
+   [
+    1796051988,
     4975.18
    ]
   ],
@@ -54619,10 +54619,6 @@
   },
   "equity_curve": [
    [
-    1795462830,
-    4993.28
-   ],
-   [
     1795463011,
     4993.28
    ],
@@ -66616,6 +66612,10 @@
    ],
    [
     1796051798,
+    4993.28
+   ],
+   [
+    1796051988,
     4993.28
    ]
   ]
@@ -66826,10 +66826,6 @@
   },
   "equity_curve": [
    [
-    1795462830,
-    4969.22
-   ],
-   [
     1795463011,
     4969.22
    ],
@@ -78823,6 +78819,10 @@
    ],
    [
     1796051798,
+    4969.22
+   ],
+   [
+    1796051988,
     4969.22
    ]
   ],
@@ -82901,10 +82901,6 @@
   },
   "equity_curve": [
    [
-    1795462830,
-    5297.35
-   ],
-   [
     1795463011,
     5297.35
    ],
@@ -94898,6 +94894,10 @@
    ],
    [
     1796051798,
+    5297.35
+   ],
+   [
+    1796051988,
     5297.35
    ]
   ],
@@ -96544,10 +96544,6 @@
   },
   "equity_curve": [
    [
-    1795462830,
-    128183.18
-   ],
-   [
     1795463011,
     128183.18
    ],
@@ -108542,15 +108538,19 @@
    [
     1796051798,
     128183.18
+   ],
+   [
+    1796051988,
+    128183.18
    ]
   ],
   "open": {},
   "started": "2026-10-23T14:50:15+00:00",
   "market_open": true,
-  "last_decision_ms": 1796051218238,
+  "last_decision_ms": 1796051975810,
   "view": {
-   "ts": 1796051218238,
-   "claude": "Piyasa teknoloji \u00f6nderli\u011finde hafif pozitif seyrediyor ancak k\u0131sa vadede dar bir bantta karars\u0131z i\u015flem g\u00f6r\u00fcyor.",
+   "ts": 1796051975810,
+   "claude": "Piyasa hafif pozitif ve teknoloji \u00f6nc\u00fcl\u00fc\u011f\u00fcnde ama yatay ve dalgal\u0131; hisse bazl\u0131 g\u00f6receli g\u00fc\u00e7 ve zay\u0131fl\u0131k \u00f6ne \u00e7\u0131k\u0131yor.",
    "gpt": "",
    "gpt_model": null,
    "claude_model": "claude-opus-5-5",
@@ -108588,7 +108588,7 @@
     "AAPL": {
      "claude": [
       "short",
-      0.5
+      0.55
      ],
      "gpt": [
       null,
@@ -108725,10 +108725,6 @@
   },
   "equity_curve": [
    [
-    1795462830,
-    4876.96
-   ],
-   [
     1795463011,
     4876.96
    ],
@@ -120722,6 +120718,10 @@
    ],
    [
     1796051798,
+    4876.96
+   ],
+   [
+    1796051988,
     4876.96
    ]
   ],
@@ -129245,6 +129245,10 @@
    ],
    [
     1796051798,
+    100
+   ],
+   [
+    1796051988,
     100
    ]
   ],
