@@ -1,7 +1,7 @@
 # trade-lab — SANAL işlem denemesi
 
 > ⚠️ Bu tamamen **sanal (paper) trading**. Hiçbir borsaya emir gitmez, gerçek para yoktur.
-> Son güncelleme: 30.11.2026 23:11 (İstanbul)
+> Son güncelleme: 30.11.2026 23:14 (İstanbul)
 
 ## Bot A — Kripto 1 saatlik trend (x1)
 
@@ -34,7 +34,7 @@ Son işlemler:
 
 **Hesap değeri: 5,297.35 $** (başlangıç 5,000 $, +297.35 $ / %+5.95)
 
-Son haber analizi (30.11 23:01): Claude puan **-0.60**, güven 0.60 — Dolar 20 aylık zirvesinde ve Fed'in faiz artırımı beklentileri yüzde 95'e yükseldi; bu, altın için reel faiz ve dolar kanalından net baskı anlamına geliyor. İran savaşı ve jeopolitik gerilim güvenli liman talebini destekliyor olsa da, haberlerde altının bu riske rağmen $3.700 altında geri çekildiği görülüyor, bu yüzden etki sınırlı kalabilir.
+Son haber analizi (30.11 23:14): Claude puan **-0.50**, güven 0.60 — Fed'in 9 Aralık'ta faiz artırımına yüksek olasılıkla gideceği ve tahvil piyasasının daha fazla artırım bahis yaptığı haberleri, doların 20 aylık zirvesine yakın güçlenmesiyle birleşince altın üzerinde baskı oluşturuyor. İran ve Ukrayna savaşlarına ilişkin jeopolitik risk haberleri güvenli liman talebini destekleyebilir, ancak bu gelişmeler büyük ölçüde fiyatlanmış görünüyor.
 
 Son işlemler:
 
@@ -103,8 +103,6 @@ Son işlemler:
 ## Son olaylar
 
 ```
-30.11 22:25 N  NEWS (10 new) score -0.60 conf 0.60: Dolar 20 aylık zirvesine çıkarken altın 3.700 doların altına geriledi ve Fed faiz artırımı olasılığı yaklaşık %95 seviyesinde, bu da kısa vadede altın için baskı yaratıyor. İran savaşı ile ilgili haberlerin çoğu bilinen ve fiyatlanmış gelişmeler olduğundan güvenli liman talebini artıran yeni bir tetikleyici sınırlı.
-30.11 22:34 B6  GPT cevap vermedi: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.
 30.11 22:34 B6  karar turu: Claude «Piyasa gün içi kazançlarını yatay bir konsolidasyonla koruyor; kapanışa yaklaşık 26 dakika kaldığı için %1,5 kâr hedefine ulaşmak zor, bu yüzden yalnızca taze habere sahip NVDA'da küçük bir long mantıklı.» / GPT «-»
 30.11 22:37 N  GPT news failed: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.
 30.11 22:37 N  NEWS (12 new) score -0.50 conf 0.60: Dolar 20 aylık zirvesine çıkarken altın 3.700 dolar altına geriledi ve Fed faiz artırımı olasılığı %95 seviyesinde; bu hem dolar hem de reel faiz kanalıyla altın için baskılayıcı. İran savaşı ve jeopolitik gerilim güvenli liman talebini destekliyor, ancak bu haberler büyük ölçüde fiyatlanmış durumda ve yeni bir tırmanış haberi görünmüyor. Yakında ABD istihdam verisi gelecek; bu veri de Fed beklentilerini değiştirerek kısa vadeli oynaklık yaratabilir.
@@ -118,6 +116,8 @@ Son işlemler:
 30.11 23:01 N  NEWS (8 new) score -0.60 conf 0.60: Dolar 20 aylık zirvesinde ve Fed'in faiz artırımı beklentileri yüzde 95'e yükseldi; bu, altın için reel faiz ve dolar kanalından net baskı anlamına geliyor. İran savaşı ve jeopolitik gerilim güvenli liman talebini destekliyor olsa da, haberlerde altının bu riske rağmen $3.700 altında geri çekildiği görülüyor, bu yüzden etki sınırlı kalabilir.
 30.11 23:11 B6  GPT cevap vermedi: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.
 30.11 23:11 B6  karar turu: Claude «Normal seans kapandığından, ince likiditeli seans sonrası saatlerde braket emirlerle yeni pozisyon açmak için yeterli avantaj yok; piyasa hafif pozitif ama yatay kapandı.» / GPT «-»
+30.11 23:14 N  GPT news failed: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.
+30.11 23:14 N  NEWS (14 new) score -0.50 conf 0.60: Fed'in 9 Aralık'ta faiz artırımına yüksek olasılıkla gideceği ve tahvil piyasasının daha fazla artırım bahis yaptığı haberleri, doların 20 aylık zirvesine yakın güçlenmesiyle birleşince altın üzerinde baskı oluşturuyor. İran ve Ukrayna savaşlarına ilişkin jeopolitik risk haberleri güvenli liman talebini destekleyebilir, ancak bu gelişmeler büyük ölçüde fiyatlanmış görünüyor.
 ```
 
 Günlük analiz raporları: `reports/` klasörü. Ayarlar: `config.yaml`.
