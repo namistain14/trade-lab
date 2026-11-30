@@ -1,7 +1,7 @@
 # trade-lab — SANAL işlem denemesi
 
 > ⚠️ Bu tamamen **sanal (paper) trading**. Hiçbir borsaya emir gitmez, gerçek para yoktur.
-> Son güncelleme: 30.11.2026 08:00 (İstanbul)
+> Son güncelleme: 30.11.2026 08:03 (İstanbul)
 
 ## Bot A — Kripto 1 saatlik trend (x1)
 
@@ -34,7 +34,7 @@ Son işlemler:
 
 **Hesap değeri: 5,297.35 $** (başlangıç 5,000 $, +297.35 $ / %+5.95)
 
-Son haber analizi (30.11 07:51): Claude puan **-0.40**, güven 0.60 — Altın, Fed faiz artırımı beklentileri ve 20 aylık zirveye yakın seyreden doların baskısı altında; üçüncü aylık düşüş yolunda ve ABD istihdam verisi öncesi temkinli. İran savaşı ve jeopolitik riskler güvenli liman talebini bir miktar destekliyor, ancak Trump'ın İran diplomasisine açık olması bu desteği zayıflatıyor, bu nedenle kısa vadede baskı ağırlıklı.
+Son haber analizi (30.11 08:03): Claude puan **-0.35**, güven 0.50 — Fed faiz artırımı beklentileri ve ABD dolarının 20 aylık zirveye yakın seyri altın için baskı yaratıyor; Trump'ın İran diplomasisine açık olması jeopolitik risk primini de azaltıyor. Ancak ABD istihdam verisi öncesi belirsizlik yüksek ve bazı haberler (İran savaşı, Japonya'nın olası faiz artırımı) çelişkili, bu yüzden güven orta düzeyde.
 
 Son işlemler:
 
@@ -103,9 +103,6 @@ Son işlemler:
 ## Son olaylar
 
 ```
-30.11 02:08 ERROR B5P: No market data for BZ=F: https://query2.finance.yahoo.com: HTTP 200 {"chart":{"result":[{"meta":{"currency":"USD","symbol":"BZ=F","exchangeName":"NYM","fullExchangeName":"NY Mercantile","i
-30.11 02:11 ERROR B5P: No market data for BZ=F: https://query2.finance.yahoo.com: HTTP 200 {"chart":{"result":[{"meta":{"currency":"USD","symbol":"BZ=F","exchangeName":"NYM","fullExchangeName":"NY Mercantile","i
-30.11 02:14 ERROR B5P: No market data for BZ=F: https://query2.finance.yahoo.com: HTTP 200 {"chart":{"result":[{"meta":{"currency":"USD","symbol":"BZ=F","exchangeName":"NYM","fullExchangeName":"NY Mercantile","i
 30.11 02:17 ERROR B5P: No market data for BZ=F: https://query2.finance.yahoo.com: HTTP 200 {"chart":{"result":[{"meta":{"currency":"USD","symbol":"BZ=F","exchangeName":"NYM","fullExchangeName":"NY Mercantile","i
 30.11 07:02 N  GPT news failed: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.
 30.11 07:02 N  NEWS (45 new) score -0.40 conf 0.60: Dolar 20 aylık zirvesine yaklaşırken Fed'in faiz artırımı beklentileri güçleniyor; bu, reel faizler ve dolar açısından altın için baskı yaratıyor. Altın ayın üçüncü aylık düşüşüne yönelmiş durumda ve İran diplomasisi haberleri jeopolitik güvenli liman talebini azaltıyor; buna karşılık kısa vadeli sınırlı yükseliş ve ABD istihdam verisi öncesi belirsizlik toparlanmayı sınırlı tutabilir.
@@ -118,6 +115,9 @@ Son işlemler:
 30.11 07:51 N  GPT news failed: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.
 30.11 07:51 N  NEWS (16 new) score -0.40 conf 0.60: Altın, Fed faiz artırımı beklentileri ve 20 aylık zirveye yakın seyreden doların baskısı altında; üçüncü aylık düşüş yolunda ve ABD istihdam verisi öncesi temkinli. İran savaşı ve jeopolitik riskler güvenli liman talebini bir miktar destekliyor, ancak Trump'ın İran diplomasisine açık olması bu desteği zayıflatıyor, bu nedenle kısa vadede baskı ağırlıklı.
 30.11 08:00 ERROR B5P: No market data for BZ=F: https://query2.finance.yahoo.com: HTTP 200 {"chart":{"result":[{"meta":{"currency":"USD","symbol":"BZ=F","exchangeName":"NYM","fullExchangeName":"NY Mercantile","i
+30.11 08:03 N  GPT news failed: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.
+30.11 08:03 N  NEWS (9 new) score -0.35 conf 0.50: Fed faiz artırımı beklentileri ve ABD dolarının 20 aylık zirveye yakın seyri altın için baskı yaratıyor; Trump'ın İran diplomasisine açık olması jeopolitik risk primini de azaltıyor. Ancak ABD istihdam verisi öncesi belirsizlik yüksek ve bazı haberler (İran savaşı, Japonya'nın olası faiz artırımı) çelişkili, bu yüzden güven orta düzeyde.
+30.11 08:03 ERROR B5P: No market data for BZ=F: https://query2.finance.yahoo.com: HTTP 200 {"chart":{"result":[{"meta":{"currency":"USD","symbol":"BZ=F","exchangeName":"NYM","fullExchangeName":"NY Mercantile","i
 ```
 
 Günlük analiz raporları: `reports/` klasörü. Ayarlar: `config.yaml`.
