@@ -1,7 +1,7 @@
 # trade-lab — SANAL işlem denemesi
 
 > ⚠️ Bu tamamen **sanal (paper) trading**. Hiçbir borsaya emir gitmez, gerçek para yoktur.
-> Son güncelleme: 30.11.2026 18:19 (İstanbul)
+> Son güncelleme: 30.11.2026 18:22 (İstanbul)
 
 ## Bot A — Kripto 1 saatlik trend (x1)
 
@@ -34,7 +34,7 @@ Son işlemler:
 
 **Hesap değeri: 5,297.35 $** (başlangıç 5,000 $, +297.35 $ / %+5.95)
 
-Son haber analizi (30.11 18:10): Claude puan **-0.50**, güven 0.60 — Fed faiz artırımı beklentileri güçleniyor ve dolar yükseliyor; bu da altın için baskı oluşturuyor, altın 3.650 doların altına inmiş durumda. İran ve Ukrayna savaşına dair jeopolitik başlıklar güvenli liman talebini destekleyebilir, ancak piyasada bu risk şimdiye kadar altına yansımadı; bu nedenle güven orta seviyede tutuldu.
+Son haber analizi (30.11 18:22): Claude puan **-0.50**, güven 0.60 — Fed faiz artırımı beklentilerinin güçlenmesi ve dolar yükselişi altın üzerinde baskı yaratıyor; "gold dips 1%" ve "gold falls 1.82%" gibi yeni haberler kısa vadeli düşüş momentumunu teyit ediyor. Buna karşılık İran savaşı ve Ukrayna gerilimi güvenli liman talebini destekliyor olsa da, piyasa altının güvenli liman özelliğini kaybettiğini tartışıyor, bu da jeopolitik etkiyi zayıflatıyor.
 
 Son işlemler:
 
@@ -103,8 +103,6 @@ Son işlemler:
 ## Son olaylar
 
 ```
-30.11 17:34 N  NEWS (12 new) score -0.50 conf 0.60: Baskın tema Fed'in faiz artırımı beklentileri, güçlü dolar ve yüksek reel faizdir; altın 3.650 doların altına inmiş durumda. Savaş haberleri (İran, Ukrayna) var ancak çoğu eski ve fiyatlanmış olduğu için güvenli liman talebini belirgin biçimde desteklemiyor; AI kaynaklı risk iştahı da altın lehine değil. Bu nedenle kısa vadeli etki orta düzeyde negatif.
-30.11 17:43 B6  GPT cevap vermedi: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.
 30.11 17:43 B6  karar turu: Claude «Piyasa hafif pozitif ve yatay seyrediyor; teknoloji endeksi güçlü olsa da tek tek hisselerde, özellikle TSLA ve NVDA'da, ayrışma ve zayıflık öne çıkıyor.» / GPT «-»
 30.11 17:46 N  GPT news failed: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.
 30.11 17:46 N  NEWS (11 new) score -0.45 conf 0.60: Yeni başlıklar ağırlıklı olarak altın için baskılayıcı: Fed'in faiz artırımı beklentileri ve güçlenen dolar altını aşağı çekiyor, altın %1 düşüşte ve üçüncü aylık kayıp ihtimali konuşuluyor. Ukrayna savaşının genişleme korkuları gibi güvenli liman destekleyici haberler var ama etkisi zayıf ve büyük ölçüde fiyatlanmış durumda; bu nedenle orta düzeyde güven veriyorum.
@@ -118,6 +116,8 @@ Son işlemler:
 30.11 18:10 N  NEWS (7 new) score -0.50 conf 0.60: Fed faiz artırımı beklentileri güçleniyor ve dolar yükseliyor; bu da altın için baskı oluşturuyor, altın 3.650 doların altına inmiş durumda. İran ve Ukrayna savaşına dair jeopolitik başlıklar güvenli liman talebini destekleyebilir, ancak piyasada bu risk şimdiye kadar altına yansımadı; bu nedenle güven orta seviyede tutuldu.
 30.11 18:19 B6  GPT cevap vermedi: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.
 30.11 18:19 B6  karar turu: Claude «Piyasa hafif pozitif ve teknoloji öncülüğünde ama yatay ve dalgalı; hisse bazlı göreceli güç ve zayıflık öne çıkıyor.» / GPT «-»
+30.11 18:22 N  GPT news failed: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.
+30.11 18:22 N  NEWS (12 new) score -0.50 conf 0.60: Fed faiz artırımı beklentilerinin güçlenmesi ve dolar yükselişi altın üzerinde baskı yaratıyor; "gold dips 1%" ve "gold falls 1.82%" gibi yeni haberler kısa vadeli düşüş momentumunu teyit ediyor. Buna karşılık İran savaşı ve Ukrayna gerilimi güvenli liman talebini destekliyor olsa da, piyasa altının güvenli liman özelliğini kaybettiğini tartışıyor, bu da jeopolitik etkiyi zayıflatıyor.
 ```
 
 Günlük analiz raporları: `reports/` klasörü. Ayarlar: `config.yaml`.
