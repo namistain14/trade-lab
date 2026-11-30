@@ -1,7 +1,7 @@
 # trade-lab — SANAL işlem denemesi
 
 > ⚠️ Bu tamamen **sanal (paper) trading**. Hiçbir borsaya emir gitmez, gerçek para yoktur.
-> Son güncelleme: 30.11.2026 17:31 (İstanbul)
+> Son güncelleme: 30.11.2026 17:34 (İstanbul)
 
 ## Bot A — Kripto 1 saatlik trend (x1)
 
@@ -34,7 +34,7 @@ Son işlemler:
 
 **Hesap değeri: 5,297.35 $** (başlangıç 5,000 $, +297.35 $ / %+5.95)
 
-Son haber analizi (30.11 17:21): Claude puan **-0.50**, güven 0.60 — Baskın etki şahin Fed beklentileri ve güçlenen dolardan geliyor; altın 3.650 doların altına inmiş durumda. Savaş ve jeopolitik haberler güvenli liman talebini destekleyebilir, ancak bu etki Fed faiz artışı beklentileri karşısında sınırlı kalıyor.
+Son haber analizi (30.11 17:34): Claude puan **-0.50**, güven 0.60 — Baskın tema Fed'in faiz artırımı beklentileri, güçlü dolar ve yüksek reel faizdir; altın 3.650 doların altına inmiş durumda. Savaş haberleri (İran, Ukrayna) var ancak çoğu eski ve fiyatlanmış olduğu için güvenli liman talebini belirgin biçimde desteklemiyor; AI kaynaklı risk iştahı da altın lehine değil. Bu nedenle kısa vadeli etki orta düzeyde negatif.
 
 Son işlemler:
 
@@ -103,8 +103,6 @@ Son işlemler:
 ## Son olaylar
 
 ```
-30.11 16:20 N  GPT news failed: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.
-30.11 16:20 N  NEWS (15 new) score -0.40 conf 0.60: Dolar 20 aylık zirveye yakın seyrediyor ve Fed'in faiz artırma beklentileri güçleniyor; bu, reel faizleri ve dolar gücünü artırarak altın için baskılayıcı. Jeopolitik başlıkların çoğu (Ukrayna, Duterte davası vb.) altını doğrudan destekleyecek nitelikte değil ve önceden fiyatlanmış olabilir; ayrıca yaklaşan ABD istihdam verisi sonucu belirsizliği artırıyor.
 30.11 16:32 N  GPT news failed: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.
 30.11 16:32 N  NEWS (14 new) score -0.40 conf 0.60: Dolar 20 aylık zirveye yakın seyrediyor ve Fed faiz artırımı beklentileri güçleniyor; bu, reel faizler ve dolar üzerinden altın için baskı yaratıyor. Risk iştahının toparlanması ve AI rallisi güvenli liman talebini azaltıyor; Ukrayna/İran savaşı başlıklarının ise yeni bir tırmanış sinyali olmaması ve büyük ölçüde fiyatlanmış olması nedeniyle etkisi sınırlı.
 30.11 16:32 B6  seans öncesi görüş: Piyasa güçlü bir boşlukla yükseliş eğiliminde ancak açılış öncesi momentum zayıflıyor; büyük hareketleri kovalamak yerine geride kalan hisseler ve aşırı uzamış fiyatlardaki dönüşler tercih edilmeli.
@@ -118,6 +116,8 @@ Son işlemler:
 30.11 17:21 N  NEWS (11 new) score -0.50 conf 0.60: Baskın etki şahin Fed beklentileri ve güçlenen dolardan geliyor; altın 3.650 doların altına inmiş durumda. Savaş ve jeopolitik haberler güvenli liman talebini destekleyebilir, ancak bu etki Fed faiz artışı beklentileri karşısında sınırlı kalıyor.
 30.11 17:31 B6  GPT cevap vermedi: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.
 30.11 17:31 B6  karar turu: Claude «Piyasa teknoloji öncülüğünde güçlü bir yükseliş gününde ancak son saatte konsolide oluyor; büyük hareketleri kovalamak yerine geride kalan ve istikrarlı trenddeki hisseler tercih ediliyor.» / GPT «-»
+30.11 17:34 N  GPT news failed: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.
+30.11 17:34 N  NEWS (12 new) score -0.50 conf 0.60: Baskın tema Fed'in faiz artırımı beklentileri, güçlü dolar ve yüksek reel faizdir; altın 3.650 doların altına inmiş durumda. Savaş haberleri (İran, Ukrayna) var ancak çoğu eski ve fiyatlanmış olduğu için güvenli liman talebini belirgin biçimde desteklemiyor; AI kaynaklı risk iştahı da altın lehine değil. Bu nedenle kısa vadeli etki orta düzeyde negatif.
 ```
 
 Günlük analiz raporları: `reports/` klasörü. Ayarlar: `config.yaml`.
