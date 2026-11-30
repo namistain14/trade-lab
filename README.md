@@ -1,7 +1,7 @@
 # trade-lab — SANAL işlem denemesi
 
 > ⚠️ Bu tamamen **sanal (paper) trading**. Hiçbir borsaya emir gitmez, gerçek para yoktur.
-> Son güncelleme: 01.12.2026 01:00 (İstanbul)
+> Son güncelleme: 01.12.2026 01:03 (İstanbul)
 
 ## Bot A — Kripto 1 saatlik trend (x1)
 
@@ -34,7 +34,7 @@ Son işlemler:
 
 **Hesap değeri: 5,297.35 $** (başlangıç 5,000 $, +297.35 $ / %+5.95)
 
-Son haber analizi (01.12 00:51): Claude puan **-0.60**, güven 0.70 — Piyasa 9 Aralık'ta Fed faiz artırımı olasılığını %100 fiyatlıyor ve tahvil yatırımcıları Aralık ötesinde de artırım bahsi yapıyor; bu, reel faiz beklentilerini yükselttiği ve doları güçlendirdiği için altın üzerinde baskı yaratıyor. Savaş ve jeopolitik başlıklar çoğunlukla eski veya bilinen haberler olup güvenli liman talebini belirgin biçimde artırmıyor; bu nedenle kısa vadeli etki negatif, ancak Ukrayna ve Orta Doğu'daki gerilimler ani bir güvenli liman alımı tetikleyebileceğinden güven orta düzeyde tutuldu.
+Son haber analizi (01.12 01:03): Claude puan **-0.40**, güven 0.50 — Piyasa, Aralık'ta Fed faiz artırımı olasılığının %100 fiyatlanmasıyla ve doların güçlenmesiyle altın üzerinde baskı yaratıyor; bu, kısa vadede altın için negatif bir sinyal. Jeopolitik başlıklar (İran riyali, Ukrayna, Yemen) ise çoğunlukla eski veya zaten fiyatlanmış haberler, bu nedenle güvenli liman talebini belirgin biçimde artırmıyor.
 
 Son işlemler:
 
@@ -103,8 +103,6 @@ Son işlemler:
 ## Son olaylar
 
 ```
-30.11 23:26 N  NEWS (7 new) score -0.40 conf 0.50: Dolar 20 aylık zirvede ve Fed'in Aralık'ta faiz artırma olasılığı yüksek (%95), bu da altın için baskı yaratıyor. Jeopolitik riskler (İran savaşı, Ukrayna'nın yayılma endişesi, Estonya sınırı) güvenli liman talebini destekleyebilir, ancak bu haberlerin çoğu eski ve fiyatlanmış durumda; yeni gelen haberlerin çoğu da doğrudan altı etkilemiyor.
-30.11 23:38 N  GPT news failed: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.
 30.11 23:38 N  NEWS (5 new) score -0.45 conf 0.60: Fed faiz artırımı beklentileri (%95 olasılık, Aralık sonrası ek artırım bahisleri) ve doların 20 aylık zirvesi altın üzerinde net baskı yaratıyor; altın $3.700 seviyesinden geri çekiliyor. İran ve Ukrayna savaşlarına dair jeopolitik haberler güvenli liman talebini destekleyebilir, ancak bu haberler büyük ölçüde fiyatlanmış ve sinyal gücü zayıf.
 30.11 23:50 N  GPT news failed: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.
 30.11 23:50 N  NEWS (12 new) score -0.35 conf 0.50: Dolar güçleniyor (20 aylık zirve, ayın en güçlü performansı beklentisi) ve piyasa Fed'in Aralık sonrası da faiz artırabileceğini fiyatlıyor; bu, altın için baskı oluşturan bir faktör. Savaş ve jeopolitik haberleri (Ukrayna, Odesa ablukası, İran) güvenli liman talebini destekliyor olsa da çoğu zaten fiyatlanmış ve yeni bir şok yok. Net görünüm hafif negatif, güven orta düzeyde.
@@ -118,6 +116,8 @@ Son işlemler:
 01.12 00:39 N  NEWS (8 new) score -0.50 conf 0.60: Fed'in 9 Aralık'ta faiz artırma olasılığının %100 olarak fiyatlanması ve tahvil piyasasında Aralık sonrası da daha fazla artırma beklentisi, reel faizleri yükseltip doları güçlendirdiği için altın üzerinde baskı yaratıyor. Savaş ve jeopolitik haberlerinin çoğu eski veya zaten fiyatlanmış olduğundan güvenli liman talebini belirgin biçimde artırması beklenmiyor.
 01.12 00:51 N  GPT news failed: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.
 01.12 00:51 N  NEWS (10 new) score -0.60 conf 0.70: Piyasa 9 Aralık'ta Fed faiz artırımı olasılığını %100 fiyatlıyor ve tahvil yatırımcıları Aralık ötesinde de artırım bahsi yapıyor; bu, reel faiz beklentilerini yükselttiği ve doları güçlendirdiği için altın üzerinde baskı yaratıyor. Savaş ve jeopolitik başlıklar çoğunlukla eski veya bilinen haberler olup güvenli liman talebini belirgin biçimde artırmıyor; bu nedenle kısa vadeli etki negatif, ancak Ukrayna ve Orta Doğu'daki gerilimler ani bir güvenli liman alımı tetikleyebileceğinden güven orta düzeyde tutuldu.
+01.12 01:03 N  GPT news failed: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.
+01.12 01:03 N  NEWS (8 new) score -0.40 conf 0.50: Piyasa, Aralık'ta Fed faiz artırımı olasılığının %100 fiyatlanmasıyla ve doların güçlenmesiyle altın üzerinde baskı yaratıyor; bu, kısa vadede altın için negatif bir sinyal. Jeopolitik başlıklar (İran riyali, Ukrayna, Yemen) ise çoğunlukla eski veya zaten fiyatlanmış haberler, bu nedenle güvenli liman talebini belirgin biçimde artırmıyor.
 ```
 
 Günlük analiz raporları: `reports/` klasörü. Ayarlar: `config.yaml`.
