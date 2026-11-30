@@ -1,7 +1,7 @@
 # trade-lab — SANAL işlem denemesi
 
 > ⚠️ Bu tamamen **sanal (paper) trading**. Hiçbir borsaya emir gitmez, gerçek para yoktur.
-> Son güncelleme: 30.11.2026 10:49 (İstanbul)
+> Son güncelleme: 30.11.2026 10:53 (İstanbul)
 
 ## Bot A — Kripto 1 saatlik trend (x1)
 
@@ -34,7 +34,7 @@ Son işlemler:
 
 **Hesap değeri: 5,297.35 $** (başlangıç 5,000 $, +297.35 $ / %+5.95)
 
-Son haber analizi (30.11 10:40): Claude puan **-0.40**, güven 0.50 — Dolar 20 aylık zirvesine yakın ve şahin Fed beklentileri güçleniyor; bu, altın için baskılayıcı bir etken. İran'daki çatışma ve ekonomik ablukanın tırmanması güvenli liman talebini destekleyebilir, ancak bu etki dolar ve faiz baskısının gerisinde kalıyor. Altının zaten ciddi düşüş yaşaması ve sinyallerin karışık olması güveni sınırlıyor.
+Son haber analizi (30.11 10:52): Claude puan **-0.20**, güven 0.40 — Dolar 20 aylık zirveye yakın ve Fed'e yönelik şahin beklentiler altın için baskı yaratıyor; altın üç aylık düşüş eğiliminde. İran savaşındaki tırmanış ve güvenli liman talebi ise destekleyici olabilir, ancak bu haberler kısmen fiyatlanmış durumda ve "risk iştahı toparlanıyor" başlığı karışık bir tablo çiziyor.
 
 Son işlemler:
 
@@ -103,8 +103,6 @@ Son işlemler:
 ## Son olaylar
 
 ```
-30.11 09:15 N  NEWS (16 new) score -0.40 conf 0.60: Fed faiz artırımı beklentileri ve doların 20 ayın zirvesine yakın seyretmesi altın için baskı oluşturuyor; altın üst üste aylık kayıp yaşıyor ve jeopolitik riskler (İran, Sudan) bu baskıyı dengeleyemiyor. Yaklaşan ABD istihdam raporu büyük bir oynaklık kaynağı olduğu için güven orta seviyede tutuldu.
-30.11 09:28 N  GPT news failed: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.
 30.11 09:28 N  NEWS (13 new) score -0.30 conf 0.50: Fed faiz artırımı beklentileri ve 20 aylık zirveye yakın seyreden dolar, altın için baskı oluşturuyor; altın 3.650-3.700 dolar bandında üçüncü aylık düşüşe işaret ediyor. Buna karşın küresel hisse yükselişi ve jeopolitik risklerin sürmesi kısa vadede sınırlı bir destek sağlayabilir, ayrıca bekleyen ABD istihdam raporu volatiliteyi artırabilir; bu nedenle sinyal orta düzeyde ve çelişkili.
 30.11 09:40 N  GPT news failed: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.
 30.11 09:40 N  NEWS (10 new) score -0.40 conf 0.60: Altın, Fed faiz artırımı beklentileri ve yaklaşık 20 aylık zirveye yakın seyreden doların baskısı altında $3,650-3,700 bölgesinde geri çekiliyor; jeopolitik risk haberleri (Ukrayna, Sudan, Kuzey Kore) ise bu baskıyı dengeleyecek kadar güçlü bir güvenli liman talebi yaratmıyor. Yeni gelen haberlerin çoğu düşük etkili olduğu ve ABD işsizlik verisi öncesinde oynaklık yüksek olduğu için güven orta düzeyde tutuldu.
@@ -118,6 +116,8 @@ Son işlemler:
 30.11 10:29 N  NEWS (11 new) score -0.50 conf 0.60: Dolar 20 aylık zirvesine yakın ve Fed'de sıkılaştırma beklentileri güçleniyor; bu, altın için net olumsuz bir baskı. Altın üçüncü aylık kayba doğru giderken İran savaşı ve jeopolitik gerilim, güvenli liman talebini artırmadığı için destek sağlamıyor. Yine de sinyaller birbiriyle çelişiyor ve haberlerin büyük kısmı zaten fiyatlanmış olabileceğinden güven orta düzeyde.
 30.11 10:41 N  GPT news failed: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.
 30.11 10:41 N  NEWS (9 new) score -0.40 conf 0.50: Dolar 20 aylık zirvesine yakın ve şahin Fed beklentileri güçleniyor; bu, altın için baskılayıcı bir etken. İran'daki çatışma ve ekonomik ablukanın tırmanması güvenli liman talebini destekleyebilir, ancak bu etki dolar ve faiz baskısının gerisinde kalıyor. Altının zaten ciddi düşüş yaşaması ve sinyallerin karışık olması güveni sınırlıyor.
+30.11 10:53 N  GPT news failed: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.
+30.11 10:53 N  NEWS (13 new) score -0.20 conf 0.40: Dolar 20 aylık zirveye yakın ve Fed'e yönelik şahin beklentiler altın için baskı yaratıyor; altın üç aylık düşüş eğiliminde. İran savaşındaki tırmanış ve güvenli liman talebi ise destekleyici olabilir, ancak bu haberler kısmen fiyatlanmış durumda ve "risk iştahı toparlanıyor" başlığı karışık bir tablo çiziyor.
 ```
 
 Günlük analiz raporları: `reports/` klasörü. Ayarlar: `config.yaml`.
