@@ -1,7 +1,7 @@
 # trade-lab — SANAL işlem denemesi
 
 > ⚠️ Bu tamamen **sanal (paper) trading**. Hiçbir borsaya emir gitmez, gerçek para yoktur.
-> Son güncelleme: 30.11.2026 18:40 (İstanbul)
+> Son güncelleme: 30.11.2026 18:43 (İstanbul)
 
 ## Bot A — Kripto 1 saatlik trend (x1)
 
@@ -103,8 +103,6 @@ Son işlemler:
 ## Son olaylar
 
 ```
-30.11 17:55 B6  karar turu: Claude «Piyasa teknoloji öncülüğünde ılımlı pozitif seyrediyor, ancak hisse bazında momentum ayrışması belirgin.» / GPT «-»
-30.11 17:58 N  GPT news failed: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.
 30.11 17:58 N  NEWS (8 new) score -0.45 conf 0.60: Fed faiz artırımı beklentileri yükselirken dolar güçleniyor ve altın 1% geriledi; bu tablo kısa vadede altın için baskılayıcı. Savaş ve jeopolitik haberleri (Ukrayna, İran) güvenli liman talebini destekleyebilir ancak bunlar uzun süredir fiyatlanmış ve yeni bir tırmanış sinyali zayıf, bu yüzden etkisi sınırlı kalıyor.
 30.11 18:07 B6  GPT cevap vermedi: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.
 30.11 18:07 B6  karar turu: Claude «Piyasa teknoloji önderliğinde hafif pozitif seyrediyor ancak kısa vadede dar bir bantta kararsız işlem görüyor.» / GPT «-»
@@ -118,6 +116,8 @@ Son işlemler:
 30.11 18:31 B6  karar turu: Claude «Piyasa öğle saatlerinde yatay ve hafif satış baskılı seyrediyor, yalnızca göreli zayıf hisselerde seçici kısa pozisyon mantıklı.» / GPT «-»
 30.11 18:34 N  GPT news failed: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.
 30.11 18:34 N  NEWS (7 new) score -0.60 conf 0.60: Yeni gelen enflasyon verisi Aralık'ta faiz artırımı ihtimalini güçlendiriyor ve dolar güçleniyor; bu, altın için net bir baskı yaratıyor. Jeopolitik riskler (İran savaşı, Ukrayna-Rusya gerilimi) güvenli liman talebi yaratabilir, ancak haberler altının güvenli liman statüsünü kaybettiğini gösteriyor, bu nedenle yukarı yönlü etki sınırlı kalıyor.
+30.11 18:43 B6  GPT cevap vermedi: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.
+30.11 18:43 B6  karar turu: Claude «Piyasa hafif pozitif ama öğle saatlerinde yatay; teknoloji içinde hisse bazlı ayrışma öne çıkıyor.» / GPT «-»
 ```
 
 Günlük analiz raporları: `reports/` klasörü. Ayarlar: `config.yaml`.
