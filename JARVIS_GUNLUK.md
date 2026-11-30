@@ -1,3 +1,10 @@
+## 30.11.2026 15:16 — Trade Agent App
+- Yapılan: Dow Jones (US30Cash) New York açılışı botu yazıldı (bridge/us30_bot.bat), motoru 3 aylık XM verisinde tekrar oynatıldı (lab/replay_us30.py: +722 / +1.982 / +1.207 puan, 331 işlem) ve Erdem'in bilgisayarında başlatıldı. Gerçek hesapta emir göndermiyor; işlemleri gerçek alış/satış fiyatıyla kâğıt üzerinde tutuyor (100 $, 0,1 lot).
+- Durum: yarım
+- Yarım kalan: 2–4 hafta canlı kâğıt sonucu; demo/gerçek emir kararı; bilgisayar yeniden başlarsa bot elle açılmalı
+- Erdem'den beklenen: bilgisayarı ve bot penceresini açık tutmak
+- Yeni ajan/otomasyon: ajan: US30 botu (Erdem'in bilgisayarında, workflow yok)
+
 ## 30.11.2026 15:03 — Trade Agent App
 - Yapılan: Düşük masraflı altın hesapları araştırıldı (en ucuzlar ons başına ~0,10–0,19 $, XM standart 0,55 $) ve XM verisindeki 1.320 ayarlık altın taraması 0,10 / 0,16 / 0,25 $ masrafla tekrarlandı (reports/search_xm_x*.md). Masraf 0,10 $'a inse bile hızlı ayarlar 3. ayda tutmuyor; sorun yalnız masraf değil.
 - Durum: bitti
