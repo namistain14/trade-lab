@@ -96,10 +96,6 @@
   },
   "equity_curve": [
    [
-    1795459898,
-    5110.42
-   ],
-   [
     1795460079,
     5110.51
    ],
@@ -12094,6 +12090,10 @@
    [
     1796048880,
     5145.97
+   ],
+   [
+    1796049070,
+    5145.97
    ]
   ],
   "archive": [
@@ -15168,10 +15168,6 @@
   },
   "equity_curve": [
    [
-    1795459898,
-    4868.5
-   ],
-   [
     1795460079,
     4868.5
    ],
@@ -27165,6 +27161,10 @@
    ],
    [
     1796048880,
+    4868.5
+   ],
+   [
+    1796049070,
     4868.5
    ]
   ],
@@ -29939,8 +29939,6 @@
   ]
  },
  "log": [
-  "29.11 17:25 ERROR B5P: No market data for BZ=F: https://query2.finance.yahoo.com: HTTP 200 {\"chart\":{\"result\":[{\"meta\":{\"currency\":\"USD\",\"symbol\":\"BZ=F\",\"exchangeName\":\"NYM\",\"fullExchangeName\":\"NY Mercantile\",\"i",
-  "29.11 17:28 ERROR B5P: No market data for BZ=F: https://query2.finance.yahoo.com: HTTP 200 {\"chart\":{\"result\":[{\"meta\":{\"currency\":\"USD\",\"symbol\":\"BZ=F\",\"exchangeName\":\"NYM\",\"fullExchangeName\":\"NY Mercantile\",\"i",
   "29.11 17:31 ERROR B5P: No market data for BZ=F: https://query2.finance.yahoo.com: HTTP 200 {\"chart\":{\"result\":[{\"meta\":{\"currency\":\"USD\",\"symbol\":\"BZ=F\",\"exchangeName\":\"NYM\",\"fullExchangeName\":\"NY Mercantile\",\"i",
   "29.11 17:34 ERROR B5P: No market data for BZ=F: https://query2.finance.yahoo.com: HTTP 200 {\"chart\":{\"result\":[{\"meta\":{\"currency\":\"USD\",\"symbol\":\"BZ=F\",\"exchangeName\":\"NYM\",\"fullExchangeName\":\"NY Mercantile\",\"i",
   "29.11 17:37 ERROR B5P: No market data for BZ=F: https://query2.finance.yahoo.com: HTTP 200 {\"chart\":{\"result\":[{\"meta\":{\"currency\":\"USD\",\"symbol\":\"BZ=F\",\"exchangeName\":\"NYM\",\"fullExchangeName\":\"NY Mercantile\",\"i",
@@ -30238,7 +30236,9 @@
   "30.11 17:09 N  GPT news failed: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.",
   "30.11 17:09 N  NEWS (11 new) score -0.50 conf 0.60: Bask\u0131n haber ak\u0131\u015f\u0131 Fed'in faiz art\u0131r\u0131m\u0131 beklentilerini ve dolar\u0131n 20 ayl\u0131k zirvelere yak\u0131n y\u00fckseli\u015fini \u00f6ne \u00e7\u0131kar\u0131yor; bu, reel faiz ve dolar kanal\u0131yla alt\u0131n i\u00e7in net olumsuz. Sava\u015f haberleri ise b\u00fcy\u00fck \u00f6l\u00e7\u00fcde eski ve fiyatlanm\u0131\u015f oldu\u011fundan g\u00fcvenli liman talebini art\u0131rma etkisi zay\u0131f kal\u0131yor.",
   "30.11 17:21 N  GPT news failed: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.",
-  "30.11 17:21 N  NEWS (11 new) score -0.50 conf 0.60: Bask\u0131n etki \u015fahin Fed beklentileri ve g\u00fc\u00e7lenen dolardan geliyor; alt\u0131n 3.650 dolar\u0131n alt\u0131na inmi\u015f durumda. Sava\u015f ve jeopolitik haberler g\u00fcvenli liman talebini destekleyebilir, ancak bu etki Fed faiz art\u0131\u015f\u0131 beklentileri kar\u015f\u0131s\u0131nda s\u0131n\u0131rl\u0131 kal\u0131yor."
+  "30.11 17:21 N  NEWS (11 new) score -0.50 conf 0.60: Bask\u0131n etki \u015fahin Fed beklentileri ve g\u00fc\u00e7lenen dolardan geliyor; alt\u0131n 3.650 dolar\u0131n alt\u0131na inmi\u015f durumda. Sava\u015f ve jeopolitik haberler g\u00fcvenli liman talebini destekleyebilir, ancak bu etki Fed faiz art\u0131\u015f\u0131 beklentileri kar\u015f\u0131s\u0131nda s\u0131n\u0131rl\u0131 kal\u0131yor.",
+  "30.11 17:31 B6  GPT cevap vermedi: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.",
+  "30.11 17:31 B6  karar turu: Claude \u00abPiyasa teknoloji \u00f6nc\u00fcl\u00fc\u011f\u00fcnde g\u00fc\u00e7l\u00fc bir y\u00fckseli\u015f g\u00fcn\u00fcnde ancak son saatte konsolide oluyor; b\u00fcy\u00fck hareketleri kovalamak yerine geride kalan ve istikrarl\u0131 trenddeki hisseler tercih ediliyor.\u00bb / GPT \u00ab-\u00bb"
  ],
  "gold_big": {
   "account": {
@@ -30425,10 +30425,6 @@
   },
   "equity_curve": [
    [
-    1795459898,
-    4963.78
-   ],
-   [
     1795460079,
     4963.78
    ],
@@ -42422,6 +42418,10 @@
    ],
    [
     1796048880,
+    4963.78
+   ],
+   [
+    1796049070,
     4963.78
    ]
   ],
@@ -42537,10 +42537,6 @@
   },
   "equity_curve": [
    [
-    1795459898,
-    4975.18
-   ],
-   [
     1795460079,
     4975.18
    ],
@@ -54534,6 +54530,10 @@
    ],
    [
     1796048880,
+    4975.18
+   ],
+   [
+    1796049070,
     4975.18
    ]
   ],
@@ -54619,10 +54619,6 @@
   },
   "equity_curve": [
    [
-    1795459898,
-    4993.28
-   ],
-   [
     1795460079,
     4993.28
    ],
@@ -66616,6 +66612,10 @@
    ],
    [
     1796048880,
+    4993.28
+   ],
+   [
+    1796049070,
     4993.28
    ]
   ]
@@ -66826,10 +66826,6 @@
   },
   "equity_curve": [
    [
-    1795459898,
-    4969.22
-   ],
-   [
     1795460079,
     4969.22
    ],
@@ -78823,6 +78819,10 @@
    ],
    [
     1796048880,
+    4969.22
+   ],
+   [
+    1796049070,
     4969.22
    ]
   ],
@@ -82901,10 +82901,6 @@
   },
   "equity_curve": [
    [
-    1795459898,
-    5297.35
-   ],
-   [
     1795460079,
     5297.35
    ],
@@ -94898,6 +94894,10 @@
    ],
    [
     1796048880,
+    5297.35
+   ],
+   [
+    1796049070,
     5297.35
    ]
   ],
@@ -96544,10 +96544,6 @@
   },
   "equity_curve": [
    [
-    1795459898,
-    128183.18
-   ],
-   [
     1795460079,
     128183.18
    ],
@@ -108542,21 +108538,77 @@
    [
     1796048880,
     128183.18
+   ],
+   [
+    1796049070,
+    128183.18
    ]
   ],
   "open": {},
   "started": "2026-10-23T14:50:15+00:00",
-  "market_open": false,
-  "last_decision_ms": 1795799309089,
+  "market_open": true,
+  "last_decision_ms": 1796049058183,
   "view": {
-   "ts": 1796045576933,
-   "claude": "Piyasa g\u00fc\u00e7l\u00fc bir bo\u015flukla y\u00fckseli\u015f e\u011filiminde ancak a\u00e7\u0131l\u0131\u015f \u00f6ncesi momentum zay\u0131fl\u0131yor; b\u00fcy\u00fck hareketleri kovalamak yerine geride kalan hisseler ve a\u015f\u0131r\u0131 uzam\u0131\u015f fiyatlardaki d\u00f6n\u00fc\u015fler tercih edilmeli.",
-   "claude_model": "claude-opus-5-5",
+   "ts": 1796049058183,
+   "claude": "Piyasa teknoloji \u00f6nc\u00fcl\u00fc\u011f\u00fcnde g\u00fc\u00e7l\u00fc bir y\u00fckseli\u015f g\u00fcn\u00fcnde ancak son saatte konsolide oluyor; b\u00fcy\u00fck hareketleri kovalamak yerine geride kalan ve istikrarl\u0131 trenddeki hisseler tercih ediliyor.",
    "gpt": "",
-   "premarket": true
+   "gpt_model": null,
+   "claude_model": "claude-opus-5-5",
+   "picks": {
+    "SPY": {
+     "claude": [
+      "none",
+      0.4
+     ],
+     "gpt": [
+      null,
+      null
+     ]
+    },
+    "QQQ": {
+     "claude": [
+      "none",
+      0.4
+     ],
+     "gpt": [
+      null,
+      null
+     ]
+    },
+    "NVDA": {
+     "claude": [
+      "long",
+      0.6
+     ],
+     "gpt": [
+      null,
+      null
+     ]
+    },
+    "AAPL": {
+     "claude": [
+      "long",
+      0.5
+     ],
+     "gpt": [
+      null,
+      null
+     ]
+    },
+    "TSLA": {
+     "claude": [
+      "none",
+      0.5
+     ],
+     "gpt": [
+      null,
+      null
+     ]
+    }
+   }
   },
   "next_open": "2026-11-30T09:30:00-05:00",
-  "state": "haz\u0131rl\u0131k (seans \u00f6ncesi)",
+  "state": "aktif (seans a\u00e7\u0131k)",
   "premarket_day": "2026-11-30",
   "alpaca": {
    "multiplier": "4",
@@ -108673,10 +108725,6 @@
   },
   "equity_curve": [
    [
-    1795459898,
-    4876.96
-   ],
-   [
     1795460079,
     4876.96
    ],
@@ -120670,6 +120718,10 @@
    ],
    [
     1796048880,
+    4876.96
+   ],
+   [
+    1796049070,
     4876.96
    ]
   ],
@@ -129126,6 +129178,10 @@
    [
     1796048880,
     100
+   ],
+   [
+    1796049070,
+    100
    ]
   ],
   "score": {},
@@ -129190,11 +129246,11 @@
    "councils": 2
   },
   "seen": {
-   "NVDA": 1796047200000,
-   "AAPL": 1796047200000,
-   "TSLA": 1796047200000,
-   "BRENT": 1796047200000,
-   "WTI": 1796047200000
+   "NVDA": 1796048100000,
+   "AAPL": 1796048100000,
+   "TSLA": 1796048100000,
+   "BRENT": 1796048100000,
+   "WTI": 1796048100000
   },
   "cal": {
    "ts": 1796017552902,
