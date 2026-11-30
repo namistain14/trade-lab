@@ -96,10 +96,6 @@
   },
   "equity_curve": [
    [
-    1795425488,
-    5104.97
-   ],
-   [
     1795425667,
     5104.97
    ],
@@ -12094,6 +12090,10 @@
    [
     1796014640,
     5145.97
+   ],
+   [
+    1796014823,
+    5145.97
    ]
   ],
   "archive": [
@@ -13946,12 +13946,12 @@
    }
   ],
   "trend_seen": {
-   "BTCUSDT": 1796007600000,
-   "ETHUSDT": 1796007600000,
-   "SOLUSDT": 1796007600000,
-   "BNBUSDT": 1796007600000,
-   "XRPUSDT": 1796007600000,
-   "DOGEUSDT": 1796007600000
+   "BTCUSDT": 1796011200000,
+   "ETHUSDT": 1796011200000,
+   "SOLUSDT": 1796011200000,
+   "BNBUSDT": 1796011200000,
+   "XRPUSDT": 1796011200000,
+   "DOGEUSDT": 1796011200000
   }
  },
  "gold_news": {
@@ -15167,10 +15167,6 @@
    "last_check_ms": 0
   },
   "equity_curve": [
-   [
-    1795425488,
-    4868.5
-   ],
    [
     1795425667,
     4868.5
@@ -27165,6 +27161,10 @@
    ],
    [
     1796014640,
+    4868.5
+   ],
+   [
+    1796014823,
     4868.5
    ]
   ],
@@ -29939,7 +29939,6 @@
   ]
  },
  "log": [
-  "29.11 12:30 ERROR B5P: No market data for BZ=F: https://query2.finance.yahoo.com: HTTP 200 {\"chart\":{\"result\":[{\"meta\":{\"currency\":\"USD\",\"symbol\":\"BZ=F\",\"exchangeName\":\"NYM\",\"fullExchangeName\":\"NY Mercantile\",\"i",
   "29.11 12:33 ERROR B5P: No market data for BZ=F: https://query2.finance.yahoo.com: HTTP 200 {\"chart\":{\"result\":[{\"meta\":{\"currency\":\"USD\",\"symbol\":\"BZ=F\",\"exchangeName\":\"NYM\",\"fullExchangeName\":\"NY Mercantile\",\"i",
   "29.11 12:36 ERROR B5P: No market data for BZ=F: https://query2.finance.yahoo.com: HTTP 200 {\"chart\":{\"result\":[{\"meta\":{\"currency\":\"USD\",\"symbol\":\"BZ=F\",\"exchangeName\":\"NYM\",\"fullExchangeName\":\"NY Mercantile\",\"i",
   "29.11 12:39 ERROR B5P: No market data for BZ=F: https://query2.finance.yahoo.com: HTTP 200 {\"chart\":{\"result\":[{\"meta\":{\"currency\":\"USD\",\"symbol\":\"BZ=F\",\"exchangeName\":\"NYM\",\"fullExchangeName\":\"NY Mercantile\",\"i",
@@ -30238,7 +30237,8 @@
   "30.11 07:38 N  GPT news failed: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.",
   "30.11 07:38 N  NEWS (22 new) score -0.45 conf 0.60: Piyasada Fed faiz art\u0131r\u0131m\u0131 beklentileri ve g\u00fc\u00e7l\u00fc dolar (DXY 104,25 civar\u0131, 20 ayl\u0131k zirveye yak\u0131n) alt\u0131n \u00fczerinde bask\u0131 yarat\u0131yor; alt\u0131n 3.700 dolarda diren\u00e7 g\u00f6r\u00fcyor. Iran sava\u015f\u0131 jeopolitik risk sa\u011flasa da, Trump'\u0131n diplomasiye a\u00e7\u0131k oldu\u011fu haberi g\u00fcvenli liman talebini s\u0131n\u0131rl\u0131yor; bu nedenle 1-4 saatlik g\u00f6r\u00fcn\u00fcm negatif.",
   "30.11 07:51 N  GPT news failed: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.",
-  "30.11 07:51 N  NEWS (16 new) score -0.40 conf 0.60: Alt\u0131n, Fed faiz art\u0131r\u0131m\u0131 beklentileri ve 20 ayl\u0131k zirveye yak\u0131n seyreden dolar\u0131n bask\u0131s\u0131 alt\u0131nda; \u00fc\u00e7\u00fcnc\u00fc ayl\u0131k d\u00fc\u015f\u00fc\u015f yolunda ve ABD istihdam verisi \u00f6ncesi temkinli. \u0130ran sava\u015f\u0131 ve jeopolitik riskler g\u00fcvenli liman talebini bir miktar destekliyor, ancak Trump'\u0131n \u0130ran diplomasisine a\u00e7\u0131k olmas\u0131 bu deste\u011fi zay\u0131flat\u0131yor, bu nedenle k\u0131sa vadede bask\u0131 a\u011f\u0131rl\u0131kl\u0131."
+  "30.11 07:51 N  NEWS (16 new) score -0.40 conf 0.60: Alt\u0131n, Fed faiz art\u0131r\u0131m\u0131 beklentileri ve 20 ayl\u0131k zirveye yak\u0131n seyreden dolar\u0131n bask\u0131s\u0131 alt\u0131nda; \u00fc\u00e7\u00fcnc\u00fc ayl\u0131k d\u00fc\u015f\u00fc\u015f yolunda ve ABD istihdam verisi \u00f6ncesi temkinli. \u0130ran sava\u015f\u0131 ve jeopolitik riskler g\u00fcvenli liman talebini bir miktar destekliyor, ancak Trump'\u0131n \u0130ran diplomasisine a\u00e7\u0131k olmas\u0131 bu deste\u011fi zay\u0131flat\u0131yor, bu nedenle k\u0131sa vadede bask\u0131 a\u011f\u0131rl\u0131kl\u0131.",
+  "30.11 08:00 ERROR B5P: No market data for BZ=F: https://query2.finance.yahoo.com: HTTP 200 {\"chart\":{\"result\":[{\"meta\":{\"currency\":\"USD\",\"symbol\":\"BZ=F\",\"exchangeName\":\"NYM\",\"fullExchangeName\":\"NY Mercantile\",\"i"
  ],
  "gold_big": {
   "account": {
@@ -30425,10 +30425,6 @@
   },
   "equity_curve": [
    [
-    1795425488,
-    4963.78
-   ],
-   [
     1795425667,
     4963.78
    ],
@@ -42422,6 +42418,10 @@
    ],
    [
     1796014640,
+    4963.78
+   ],
+   [
+    1796014823,
     4963.78
    ]
   ],
@@ -42537,10 +42537,6 @@
   },
   "equity_curve": [
    [
-    1795425488,
-    4975.18
-   ],
-   [
     1795425667,
     4975.18
    ],
@@ -54534,6 +54530,10 @@
    ],
    [
     1796014640,
+    4975.18
+   ],
+   [
+    1796014823,
     4975.18
    ]
   ],
@@ -54619,10 +54619,6 @@
   },
   "equity_curve": [
    [
-    1795425488,
-    4993.28
-   ],
-   [
     1795425667,
     4993.28
    ],
@@ -66616,6 +66612,10 @@
    ],
    [
     1796014640,
+    4993.28
+   ],
+   [
+    1796014823,
     4993.28
    ]
   ]
@@ -66826,10 +66826,6 @@
   },
   "equity_curve": [
    [
-    1795425488,
-    4969.22
-   ],
-   [
     1795425667,
     4969.22
    ],
@@ -78823,6 +78819,10 @@
    ],
    [
     1796014640,
+    4969.22
+   ],
+   [
+    1796014823,
     4969.22
    ]
   ],
@@ -82901,10 +82901,6 @@
   },
   "equity_curve": [
    [
-    1795425488,
-    5297.35
-   ],
-   [
     1795425667,
     5297.35
    ],
@@ -94898,6 +94894,10 @@
    ],
    [
     1796014640,
+    5297.35
+   ],
+   [
+    1796014823,
     5297.35
    ]
   ],
@@ -96544,10 +96544,6 @@
   },
   "equity_curve": [
    [
-    1795425488,
-    128183.18
-   ],
-   [
     1795425667,
     128183.18
    ],
@@ -108541,6 +108537,10 @@
    ],
    [
     1796014640,
+    128183.18
+   ],
+   [
+    1796014823,
     128183.18
    ]
   ],
@@ -108725,10 +108725,6 @@
   },
   "equity_curve": [
    [
-    1795425488,
-    4876.96
-   ],
-   [
     1795425667,
     4876.96
    ],
@@ -120722,6 +120718,10 @@
    ],
    [
     1796014640,
+    4876.96
+   ],
+   [
+    1796014823,
     4876.96
    ]
   ],
@@ -128377,6 +128377,10 @@
    ],
    [
     1796014640,
+    100
+   ],
+   [
+    1796014823,
     100
    ]
   ],

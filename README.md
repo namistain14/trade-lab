@@ -1,7 +1,7 @@
 # trade-lab — SANAL işlem denemesi
 
 > ⚠️ Bu tamamen **sanal (paper) trading**. Hiçbir borsaya emir gitmez, gerçek para yoktur.
-> Son güncelleme: 30.11.2026 07:57 (İstanbul)
+> Son güncelleme: 30.11.2026 08:00 (İstanbul)
 
 ## Bot A — Kripto 1 saatlik trend (x1)
 
@@ -103,7 +103,6 @@ Son işlemler:
 ## Son olaylar
 
 ```
-30.11 02:05 ERROR B5P: No market data for BZ=F: https://query2.finance.yahoo.com: HTTP 200 {"chart":{"result":[{"meta":{"currency":"USD","symbol":"BZ=F","exchangeName":"NYM","fullExchangeName":"NY Mercantile","i
 30.11 02:08 ERROR B5P: No market data for BZ=F: https://query2.finance.yahoo.com: HTTP 200 {"chart":{"result":[{"meta":{"currency":"USD","symbol":"BZ=F","exchangeName":"NYM","fullExchangeName":"NY Mercantile","i
 30.11 02:11 ERROR B5P: No market data for BZ=F: https://query2.finance.yahoo.com: HTTP 200 {"chart":{"result":[{"meta":{"currency":"USD","symbol":"BZ=F","exchangeName":"NYM","fullExchangeName":"NY Mercantile","i
 30.11 02:14 ERROR B5P: No market data for BZ=F: https://query2.finance.yahoo.com: HTTP 200 {"chart":{"result":[{"meta":{"currency":"USD","symbol":"BZ=F","exchangeName":"NYM","fullExchangeName":"NY Mercantile","i
@@ -118,6 +117,7 @@ Son işlemler:
 30.11 07:38 N  NEWS (22 new) score -0.45 conf 0.60: Piyasada Fed faiz artırımı beklentileri ve güçlü dolar (DXY 104,25 civarı, 20 aylık zirveye yakın) altın üzerinde baskı yaratıyor; altın 3.700 dolarda direnç görüyor. Iran savaşı jeopolitik risk sağlasa da, Trump'ın diplomasiye açık olduğu haberi güvenli liman talebini sınırlıyor; bu nedenle 1-4 saatlik görünüm negatif.
 30.11 07:51 N  GPT news failed: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.
 30.11 07:51 N  NEWS (16 new) score -0.40 conf 0.60: Altın, Fed faiz artırımı beklentileri ve 20 aylık zirveye yakın seyreden doların baskısı altında; üçüncü aylık düşüş yolunda ve ABD istihdam verisi öncesi temkinli. İran savaşı ve jeopolitik riskler güvenli liman talebini bir miktar destekliyor, ancak Trump'ın İran diplomasisine açık olması bu desteği zayıflatıyor, bu nedenle kısa vadede baskı ağırlıklı.
+30.11 08:00 ERROR B5P: No market data for BZ=F: https://query2.finance.yahoo.com: HTTP 200 {"chart":{"result":[{"meta":{"currency":"USD","symbol":"BZ=F","exchangeName":"NYM","fullExchangeName":"NY Mercantile","i
 ```
 
 Günlük analiz raporları: `reports/` klasörü. Ayarlar: `config.yaml`.
