@@ -1,7 +1,7 @@
 # trade-lab — SANAL işlem denemesi
 
 > ⚠️ Bu tamamen **sanal (paper) trading**. Hiçbir borsaya emir gitmez, gerçek para yoktur.
-> Son güncelleme: 30.11.2026 20:29 (İstanbul)
+> Son güncelleme: 30.11.2026 20:32 (İstanbul)
 
 ## Bot A — Kripto 1 saatlik trend (x1)
 
@@ -103,8 +103,6 @@ Son işlemler:
 ## Son olaylar
 
 ```
-30.11 19:47 N  NEWS (10 new) score -0.30 conf 0.40: Dolar ayın en güçlü performansına doğru gidiyor ve Fed'in sıkı duruşuna yönelik yorumlar altın için baskı yaratıyor; ayrıca petrol savaş primi solmaya başladı, bu da jeopolitik güvenli liman talebini azaltıyor. Buna karşılık İran'ın savaş yeniden başlarsa tehditleri ve Avrupa-NATO'nun Ukrayna'daki hareketleri gibi jeopolitik gerilim başlıkları bir miktar destek sağlayabilir; haberler çelişkili ve çoğu eski veya gürültü niteliğinde olduğu için güven düşük.
-30.11 19:57 B6  GPT cevap vermedi: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.
 30.11 19:57 B6  karar turu: Claude «Teknoloji ağırlıklı ılımlı pozitif bir seans var; QQQ, SPY'den güçlü ve hisse bazında ayrışma belirgin.» / GPT «-»
 30.11 19:59 N  GPT news failed: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.
 30.11 19:59 N  NEWS (10 new) score -0.40 conf 0.50: Yeni başlıklar ağırlıklı olarak dolar güçlenmesine ve Fed faiz artırımı beklentilerine işaret ediyor; bu, altın için kısa vadede baskı yaratıyor. Jolts, ISM ve NFP verileri de şahin tarafı destekliyor. Jeopolitik başlıklar (İran, Ukrayna) güvenli liman talebini artırabilir, ancak bunların çoğu zaten fiyatlanmış veya tekrar eden haberler olduğu için etkisi sınırlı kalabilir.
@@ -118,6 +116,8 @@ Son işlemler:
 30.11 20:21 B6  karar turu: Claude «Piyasa teknoloji liderliğinde ılımlı pozitif seyrediyor; hisse bazında göreceli güç ve zayıflık fırsatları öne çıkıyor.» / GPT «-»
 30.11 20:23 N  GPT news failed: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.
 30.11 20:23 N  NEWS (11 new) score -0.60 conf 0.70: Fed'in faiz artırımı beklentileri güçleniyor, dolar yükseliyor ve PCE enflasyonu 3 yılın zirvesine çıktı; bu tablo altın için net olarak negatif. Savaş ve jeopolitik gerilim başlıkları (İran, Rusya-Ukrayna) güvenli liman talebini destekleyebilir ancak petrol savaş primi azalıyor, bu yüzden etkisi sınırlı kalır. USA Today'e göre altın gün içinde %1,69 düştü.
+30.11 20:32 B6  GPT cevap vermedi: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.
+30.11 20:32 B6  karar turu: Claude «Piyasa teknoloji liderliğinde ılımlı pozitif seyrediyor, ancak endekslerde kısa vadeli yorulma işaretleri var.» / GPT «-»
 ```
 
 Günlük analiz raporları: `reports/` klasörü. Ayarlar: `config.yaml`.
