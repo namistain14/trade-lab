@@ -1,7 +1,7 @@
 # trade-lab — SANAL işlem denemesi
 
 > ⚠️ Bu tamamen **sanal (paper) trading**. Hiçbir borsaya emir gitmez, gerçek para yoktur.
-> Son güncelleme: 30.11.2026 14:16 (İstanbul)
+> Son güncelleme: 30.11.2026 14:19 (İstanbul)
 
 ## Bot A — Kripto 1 saatlik trend (x1)
 
@@ -34,7 +34,7 @@ Son işlemler:
 
 **Hesap değeri: 5,297.35 $** (başlangıç 5,000 $, +297.35 $ / %+5.95)
 
-Son haber analizi (30.11 14:07): Claude puan **-0.45**, güven 0.60 — Dolar endeksi 20 aylık zirveye yakın seviyelerde ve piyasada Fed'in sıkılaştırma (faiz artırımı) bahisleri güçleniyor; çekirdek PCE %3,3 olarak gelirken güçlü ABD istihdam görünümü de doları destekliyor. Bu tablo reel faizleri yukarı ve doları güçlü tutarak altın için kısa vadede baskı yaratıyor; savaş haberleri ise çoğunlukla eski ve fiyatlanmış olduğundan güvenli liman talebini belirgin biçimde artırmıyor.
+Son haber analizi (30.11 14:19): Claude puan **-0.40**, güven 0.60 — Dolar 20 aylık zirveye yakın seyrediyor ve Fed'de faiz artırımı bahisleri sürüyor (Core PCE %3,3), bu da altın için baskılayıcı. Risk iştahının artması (AI rallisi) güvenli liman talebini azaltıyor; İran ve Rusya ile ilgili savaş tehditleri ise sınırlı bir destek sağlıyor ama yeni bir somut çatışma haberi yok.
 
 Son işlemler:
 
@@ -103,8 +103,6 @@ Son işlemler:
 ## Son olaylar
 
 ```
-30.11 12:42 N  NEWS (11 new) score -0.40 conf 0.60: Dolar 20 aylık zirvesine yakın seyrediyor ve Fed'in sıkılaştırma beklentileri altın için baskılayıcı; altın üç aylık düşüş trendinde ve dolar güçlendikçe satış baskısı sürüyor. İran'ın savaşın yeniden başlayabileceği tehdidi ve IRGC'nin daha geniş savaş ihtimali güvenli liman talebini destekleyebilir, ancak bu etki dolar ve reel faiz kaynaklı baskıyı tam olarak dengelemiyor.
-30.11 12:54 N  GPT news failed: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.
 30.11 12:54 N  NEWS (13 new) score -0.30 conf 0.50: Dolar 20 aylık zirvesine yakın seyrediyor ve Fed'in sıkılaşma beklentileri güçleniyor; bu, altın için kısa vadede baskı oluşturuyor. İran'ın savaşın yeniden başlamasına ilişkin tehditleri jeopolitik risk primini destekleyebilir, ancak dolar ve faiz etkisi bu desteği şimdilik geride bırakıyor; ayrıca ABD istihdam verisi öncesi oynaklık yüksek olabilir.
 30.11 13:06 N  GPT news failed: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.
 30.11 13:06 N  NEWS (12 new) score -0.35 conf 0.50: Dolar 20 aylık zirvesine yakın ve piyasada şahin Fed beklentileri fiyatlanıyor; altın üç aylık düşüş serisine girmek üzere olduğu için baskı altında. İran'la ilgili savaş tehditleri güvenli liman talebini destekleyebilir, ancak bu etki zayıf kalıyor ve kısa vadede dolar ile faiz beklentileri daha belirleyici görünüyor.
@@ -118,6 +116,8 @@ Son işlemler:
 30.11 13:55 N  NEWS (11 new) score -0.50 conf 0.60: Dolar endeksi 20 aylık zirveye yakın seviyede ve Fed'de sıkılaştırma (Aralık faiz artırımı) beklentileri güçleniyor; yüksek çekirdek PCE (%3,3) bu beklentiyi destekliyor. Bu durum reel faiz ve dolar kanalıyla altı baskılar. Houthi saldırıları gibi jeopolitik gelişmeler sınırlı bir güvenli liman talebi yaratabilir ancak etkisi daha zayıf kalıyor.
 30.11 14:07 N  GPT news failed: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.
 30.11 14:07 N  NEWS (11 new) score -0.45 conf 0.60: Dolar endeksi 20 aylık zirveye yakın seviyelerde ve piyasada Fed'in sıkılaştırma (faiz artırımı) bahisleri güçleniyor; çekirdek PCE %3,3 olarak gelirken güçlü ABD istihdam görünümü de doları destekliyor. Bu tablo reel faizleri yukarı ve doları güçlü tutarak altın için kısa vadede baskı yaratıyor; savaş haberleri ise çoğunlukla eski ve fiyatlanmış olduğundan güvenli liman talebini belirgin biçimde artırmıyor.
+30.11 14:19 N  GPT news failed: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.
+30.11 14:19 N  NEWS (18 new) score -0.40 conf 0.60: Dolar 20 aylık zirveye yakın seyrediyor ve Fed'de faiz artırımı bahisleri sürüyor (Core PCE %3,3), bu da altın için baskılayıcı. Risk iştahının artması (AI rallisi) güvenli liman talebini azaltıyor; İran ve Rusya ile ilgili savaş tehditleri ise sınırlı bir destek sağlıyor ama yeni bir somut çatışma haberi yok.
 ```
 
 Günlük analiz raporları: `reports/` klasörü. Ayarlar: `config.yaml`.
