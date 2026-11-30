@@ -1,7 +1,7 @@
 # trade-lab — SANAL işlem denemesi
 
 > ⚠️ Bu tamamen **sanal (paper) trading**. Hiçbir borsaya emir gitmez, gerçek para yoktur.
-> Son güncelleme: 30.11.2026 13:52 (İstanbul)
+> Son güncelleme: 30.11.2026 13:55 (İstanbul)
 
 ## Bot A — Kripto 1 saatlik trend (x1)
 
@@ -34,7 +34,7 @@ Son işlemler:
 
 **Hesap değeri: 5,297.35 $** (başlangıç 5,000 $, +297.35 $ / %+5.95)
 
-Son haber analizi (30.11 13:43): Claude puan **-0.45**, güven 0.60 — Faiz artışı beklentileri ve güçlü dolar altın için baskı yaratıyor: çekirdek PCE %3,3 ile Aralık Fed sıkılaştırma bahisleri yükseliyor, "Gold set for 5.3% monthly fall" başlığı ve "Gold prices dip" haberleri zayıf fiyat momentumunu gösteriyor. İran ve Lavrov'un savaş tehditleri jeopolitik risk primini destekliyor ancak bu haberler büyük ölçüde fiyatlanmış ve güvenli liman talebi faiz/dolar etkisini dengelemeye yetmiyor. Net etki 1-4 saat için hafif-orta düzeyde negatif.
+Son haber analizi (30.11 13:55): Claude puan **-0.50**, güven 0.60 — Dolar endeksi 20 aylık zirveye yakın seviyede ve Fed'de sıkılaştırma (Aralık faiz artırımı) beklentileri güçleniyor; yüksek çekirdek PCE (%3,3) bu beklentiyi destekliyor. Bu durum reel faiz ve dolar kanalıyla altı baskılar. Houthi saldırıları gibi jeopolitik gelişmeler sınırlı bir güvenli liman talebi yaratabilir ancak etkisi daha zayıf kalıyor.
 
 Son işlemler:
 
@@ -103,8 +103,6 @@ Son işlemler:
 ## Son olaylar
 
 ```
-30.11 12:18 N  NEWS (38 new) score -0.30 conf 0.50: Dolar 20 aylık zirveye yakın seyrediyor ve piyasada Fed'in sıkı duruşa geçebileceğine dair bahisler artıyor; bu, altın için 1-4 saatlik vadede baskı oluşturur. İran'ın savaş tehditleri ve IRGC'nin daha geniş savaş ihtimali jeopolitik güvenli liman talebini destekleyebilir, ancak bu etki dolar ve faiz beklentilerinin gerisinde kalıyor; ayrıca altın piyasasında yakın dönemde toparlanma yaşanmış olması ve ABD işsizlik verisi beklentisi belirsizliği artırıyor.
-30.11 12:30 N  GPT news failed: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.
 30.11 12:30 N  NEWS (13 new) score -0.15 conf 0.40: Jeopolitik risk artıyor (İran'ın yayılan çatışma tehdidi, ABD-İran savaşının sürmesi) ve bu altın lehine güvenli liman talebi yaratabilir. Ancak piyasada dolar gücü, şahin Fed beklentileri ve ABD işsizlik verisi öncesi temkin baskın görünüyor; altın üst üste üçüncü aylık düşüşe işaret ediyor, bu da jeopolitik desteği sınırlıyor. Net etki hafif negatif, sinyal karışık olduğu için güven düşük.
 30.11 12:42 N  GPT news failed: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.
 30.11 12:42 N  NEWS (11 new) score -0.40 conf 0.60: Dolar 20 aylık zirvesine yakın seyrediyor ve Fed'in sıkılaştırma beklentileri altın için baskılayıcı; altın üç aylık düşüş trendinde ve dolar güçlendikçe satış baskısı sürüyor. İran'ın savaşın yeniden başlayabileceği tehdidi ve IRGC'nin daha geniş savaş ihtimali güvenli liman talebini destekleyebilir, ancak bu etki dolar ve reel faiz kaynaklı baskıyı tam olarak dengelemiyor.
@@ -118,6 +116,8 @@ Son işlemler:
 30.11 13:31 N  NEWS (14 new) score -0.15 conf 0.30: 
 30.11 13:43 N  GPT news failed: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.
 30.11 13:43 N  NEWS (8 new) score -0.45 conf 0.60: Faiz artışı beklentileri ve güçlü dolar altın için baskı yaratıyor: çekirdek PCE %3,3 ile Aralık Fed sıkılaştırma bahisleri yükseliyor, "Gold set for 5.3% monthly fall" başlığı ve "Gold prices dip" haberleri zayıf fiyat momentumunu gösteriyor. İran ve Lavrov'un savaş tehditleri jeopolitik risk primini destekliyor ancak bu haberler büyük ölçüde fiyatlanmış ve güvenli liman talebi faiz/dolar etkisini dengelemeye yetmiyor. Net etki 1-4 saat için hafif-orta düzeyde negatif.
+30.11 13:55 N  GPT news failed: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.
+30.11 13:55 N  NEWS (11 new) score -0.50 conf 0.60: Dolar endeksi 20 aylık zirveye yakın seviyede ve Fed'de sıkılaştırma (Aralık faiz artırımı) beklentileri güçleniyor; yüksek çekirdek PCE (%3,3) bu beklentiyi destekliyor. Bu durum reel faiz ve dolar kanalıyla altı baskılar. Houthi saldırıları gibi jeopolitik gelişmeler sınırlı bir güvenli liman talebi yaratabilir ancak etkisi daha zayıf kalıyor.
 ```
 
 Günlük analiz raporları: `reports/` klasörü. Ayarlar: `config.yaml`.
