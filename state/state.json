@@ -96,10 +96,6 @@
   },
   "equity_curve": [
    [
-    1795473086,
-    5119.74
-   ],
-   [
     1795473273,
     5121.64
    ],
@@ -12094,6 +12090,10 @@
    [
     1796062183,
     5145.97
+   ],
+   [
+    1796062359,
+    5145.97
    ]
   ],
   "archive": [
@@ -15168,10 +15168,6 @@
   },
   "equity_curve": [
    [
-    1795473086,
-    4868.5
-   ],
-   [
     1795473273,
     4868.5
    ],
@@ -27166,34 +27162,29 @@
    [
     1796062183,
     4868.5
+   ],
+   [
+    1796062359,
+    4868.5
    ]
   ],
   "news": {
    "score": -0.5,
    "confidence": 0.6,
-   "reason": "Fed faiz art\u0131r\u0131m\u0131 beklentileri, g\u00fc\u00e7lenen dolar ve y\u00fckselen PCE enflasyonu alt\u0131n i\u00e7in bask\u0131lay\u0131c\u0131; alt\u0131n \u00fc\u00e7 ayl\u0131k d\u00fc\u015f\u00fc\u015f e\u011filiminde. \u0130ran sava\u015f\u0131 ve Ukrayna'daki gerilim g\u00fcvenli liman talebini destekliyor olsa da bu etki, faiz ve dolar kaynakl\u0131 bask\u0131n\u0131n gerisinde kal\u0131yor.",
+   "reason": "Dolar y\u0131ll\u0131k zirvelere yakla\u015f\u0131rken Fed faiz art\u0131r\u0131m\u0131 beklentileri g\u00fc\u00e7leniyor; bu da alt\u0131n i\u00e7in 1-4 saatlik vadede bask\u0131lay\u0131c\u0131. Jeopolitik gerilim (\u0130ran sava\u015f\u0131, Estonya-Rusya s\u0131n\u0131r\u0131) g\u00fcvenli liman talebini destekleyebilir, ancak bu etki haberlerde zaten b\u00fcy\u00fck \u00f6l\u00e7\u00fcde fiyatlanm\u0131\u015f g\u00f6r\u00fcn\u00fcyor; NFP verisi belirsizli\u011fi ise y\u00f6n riskini art\u0131r\u0131yor.",
    "n": 45,
-   "ts": 1796061637894,
-   "new_headlines": 12,
+   "ts": 1796062358061,
+   "new_headlines": 10,
    "key_events": [
-    "Fed faiz art\u0131r\u0131m\u0131 beklentileri ve g\u00fc\u00e7lenen dolar alt\u0131n\u0131 bask\u0131l\u0131yor",
-    "PCE enflasyonu 3 y\u0131l\u0131n en y\u00fcksek seviyesinde",
-    "Alt\u0131n \u00fc\u00e7\u00fcnc\u00fc ayl\u0131k d\u00fc\u015f\u00fc\u015fe gidiyor; \u0130ran ve Ukrayna sava\u015flar\u0131 g\u00fcvenli liman talebini s\u0131n\u0131rl\u0131 destekliyor"
+    "Dolar y\u0131ll\u0131k zirveye yak\u0131n; Fed faiz art\u0131r\u0131m\u0131 beklentileri (NFP \u00f6ncesi)",
+    "Alt\u0131n \u00fc\u00e7\u00fcnc\u00fc ayl\u0131k d\u00fc\u015f\u00fc\u015fe haz\u0131rlan\u0131yor; g\u00fcn i\u00e7inde yakla\u015f\u0131k %1,7 kay\u0131p",
+    "\u0130ran sava\u015f\u0131 ve Estonya-Rusya s\u0131n\u0131r kapatmas\u0131: s\u0131n\u0131rl\u0131 g\u00fcvenli liman deste\u011fi"
    ],
    "gpt": null,
    "score_placeholder": "none",
    "score_note": "none"
   },
   "news_history": [
-   {
-    "ts": 1795471792437,
-    "score": -0.35,
-    "confidence": 0.55,
-    "reason": "Fed Ba\u015fkan\u0131 Williams'\u0131n art arda s\u0131k\u0131la\u015ft\u0131rma gerekti\u011fini ve enflasyonla m\u00fccadele i\u00e7in \"harekete ge\u00e7ilmesi\" gerekti\u011fini s\u00f6ylemesi, faiz beklentilerini sertle\u015ftirip alt\u0131n i\u00e7in bask\u0131lay\u0131c\u0131 bir fakt\u00f6r. \u0130ran'a y\u00f6nelik yeni yapt\u0131r\u0131mlar ve Katar'\u0131n sava\u015f\u0131n s\u00fcrd\u00fc\u011f\u00fcne dair a\u00e7\u0131klamas\u0131 ise s\u0131n\u0131rl\u0131 bir g\u00fcvenli liman talebi destekliyor; ancak bu haberler k\u0131smen fiyatlanm\u0131\u015f durumda.",
-    "new": 9,
-    "gpt_score": null,
-    "gpt_confidence": null
-   },
    {
     "ts": 1795472512167,
     "score": -0.25,
@@ -29884,19 +29875,33 @@
     "new": 12,
     "gpt_score": null,
     "gpt_confidence": null
+   },
+   {
+    "ts": 1796062358061,
+    "score": -0.5,
+    "confidence": 0.6,
+    "reason": "Dolar y\u0131ll\u0131k zirvelere yakla\u015f\u0131rken Fed faiz art\u0131r\u0131m\u0131 beklentileri g\u00fc\u00e7leniyor; bu da alt\u0131n i\u00e7in 1-4 saatlik vadede bask\u0131lay\u0131c\u0131. Jeopolitik gerilim (\u0130ran sava\u015f\u0131, Estonya-Rusya s\u0131n\u0131r\u0131) g\u00fcvenli liman talebini destekleyebilir, ancak bu etki haberlerde zaten b\u00fcy\u00fck \u00f6l\u00e7\u00fcde fiyatlanm\u0131\u015f g\u00f6r\u00fcn\u00fcyor; NFP verisi belirsizli\u011fi ise y\u00f6n riskini art\u0131r\u0131yor.",
+    "new": 10,
+    "gpt_score": null,
+    "gpt_confidence": null
    }
   ],
   "news_calls": {
    "date": "2026-11-30",
-   "n": 70
+   "n": 71
   },
   "news_seen": [
-   "Iran calls seized Starlink gear 'lawful spoils' of war - The Washington Post",
+   "US dollar forecast: JOLTS, ISM and NFP set the tone for January hike - FOREX.com",
+   "Gold (XAUUSD), Silver, Platinum Forecasts \u2013 Gold Retreats As Dollar Tests Yearly Highs - FXEmpire",
+   "The limits of friendship: North Korea, Russia and the internationalisation of the war in Ukraine - www.lvivherald.com",
+   "Thousands of workers rally in Istanbul against poverty, corruption and war - World Socialist Web Site",
    "Global Natural Gas Prices Rebound Amid Colder Forecasts, Iran War Uncertainty - Natural Gas Intelligence",
+   "Pound Sterling Price News and Forecast: GBP/USD sinks as USD hits 20-month high ahead of Nonfarm Payrolls - FXStreet",
+   "War-scarred Sudan grapples with silent crisis of suicide and trauma - Al Jazeera",
    "Gold heads for third monthly drop on higher dollar and rate-hike bets - The Korea Times",
-   "Gold prices today, December 1, 2026, failed to reverse their downward trend, falling for the third consecutive month. Domestic gold prices remain 21 million VND higher than world prices. - Vietnam.vn",
-   "Estonia Shuts Russia Border Over Ukraine War, Alleged Sabotage - ASHARQ AL-AWSAT English",
    "Gold price rises by Tk 6,823 a bhari in 4 straight hikes - New Age BD",
+   "Estonia Shuts Russia Border Over Ukraine War, Alleged Sabotage - ASHARQ AL-AWSAT English",
+   "Estonia closes Russia border over Ukraine war, alleged sabotage - South China Morning Post",
    "Russia hits Ukrainian energy sites in 6 regions before EU and NATO officials meet in Kyiv - WTOP News",
    "Community members rally to action to preserve World War II veterans\u2019 memorial - The Manchester Mirror",
    "Australian Dollar flirts with 0.6600 as Fed tightening bets mount - FXStreet",
@@ -29906,12 +29911,14 @@
    "East Midlands Railway to enter public ownership in May",
    "Opinion | Russian missiles hit Poland. NATO should shoot down the next ones. - The Washington Post",
    "Season 2: Legacy Brings 20 Years of Gears to Gears of War: E-Day - XBOX Wire",
+   "Gold Coin Sales: What They Really Tell Us About Demand - GoldSilver",
    "Iranian woman sentenced to death after sharing photo of missile impact site, rights groups say - CBS News",
-   "What a wobbling stock market means for Fed rate hikes - Axios",
+   "Warhammer 40,000: Dawn of War 4's campaign is a search for finesse in a strategy game of enveloping attrition - Rock Paper Shotgun",
    "\u2018Silenced Nights\u2019 Review: Duterte\u2019s War on Drugs Comes Under Fire in a Compelling Filipino Drama - Variety",
    "Flights resume at Edinburgh Airport after EasyJet plane incident",
    "Gold Price Today: Gold Falls 1.69% on November 30, 2026 - USA Today",
    "Silver Price Forecast: Pullback Tests Rally as Dollar Strengthens - FXEmpire",
+   "Airlines strained by Iran-war fuel price shock - Jefferson City News Tribune",
    "Why stock-market jitters may not stop Fed rate hikes - Mezha.net",
    "Steady US Job Growth Keeps Fed's Focus on Inflation - marketscreener.com",
    "How Azerbaijan\u2019s Foreign Policy Has Changed Since the Nagorno-Karabakh War - The National Interest",
@@ -29920,27 +29927,18 @@
    "World War II veteran shares advice on his 100th birthday - WKOW",
    "\u2018Stop the US war machine\u2019: Students protest alleged UCSD investment in military technology - The UCSD Guardian",
    "How much further can the US Dollar rally as Fed rate hike bets persist? - FXStreet",
-   "Dana Awartani\u2019s Mosaics Recreate Middle Eastern Heritage Sites Lost to War - Artsy",
+   "What a wobbling stock market means for Fed rate hikes - Axios",
    "Silver Price Forecast: Lower highs and lower lows keep bearish bias intact - www.tmgm.com",
    "US Dollar opens strongly, diverging from risk sentiment \u2013 Scotiabank - www.tmgm.com",
    "U.S. Dollar Tests Yearly Highs: Analysis For EUR/USD, GBP/USD, USD/CAD, USD/JPY - FXEmpire",
+   "Russia: Bill Would Tighten War Censorship - Human Rights Watch",
    "Ukraine doubles hits on Russian missile launchers, ramping up mid-range strikes - Defense News",
    "Gold vs silver: Which precious metal is a better investment amid market volatility? - Livemint",
-   "Lebanon detains Syrian general wanted over 2013 Ghouta chemical attacks - Al Jazeera",
-   "US dollar forecast: JOLTS, ISM and NFP set the tone for January hike - FOREX.com",
    "International Criminal Court member states seek unity to counter US sanctions - Le Monde.fr",
-   "Airman Accounted For From World War II (Holmes, D.) - Defense POW/MIA Accounting Agency (DPAA) (.mil)",
-   "Fed\u2019s Preferred Inflation Gauge Accelerates to 3-Year High - LBM Journal",
-   "Taiwan Needs to Build Its Drone Arsenal Before a War Starts - The Diplomat \u2013 Asia-Pacific Current Affairs Magazine",
-   "Raytheon Lands Navy OTA to Advance SLCM-N Development - ExecutiveBiz",
-   "Gold Rate Today in Pune (30 Nov 2026) - Kotak Neo",
-   "Ending endless wars ain\u2019t easy - The Hill",
-   "Oil\u2019s $100 War Premium Is Fading. What are Investors Doing With USO and XLE? - Benzinga"
+   "Airman Accounted For From World War II (Holmes, D.) - Defense POW/MIA Accounting Agency (DPAA) (.mil)"
   ]
  },
  "log": [
-  "29.11 21:10 ERROR B5P: No market data for BZ=F: https://query2.finance.yahoo.com: HTTP 200 {\"chart\":{\"result\":[{\"meta\":{\"currency\":\"USD\",\"symbol\":\"BZ=F\",\"exchangeName\":\"NYM\",\"fullExchangeName\":\"NY Mercantile\",\"i",
-  "29.11 21:13 ERROR B5P: No market data for BZ=F: https://query2.finance.yahoo.com: HTTP 200 {\"chart\":{\"result\":[{\"meta\":{\"currency\":\"USD\",\"symbol\":\"BZ=F\",\"exchangeName\":\"NYM\",\"fullExchangeName\":\"NY Mercantile\",\"i",
   "29.11 21:13 ERROR B5P: No market data for BZ=F: https://query2.finance.yahoo.com: HTTP 200 {\"chart\":{\"result\":[{\"meta\":{\"currency\":\"USD\",\"symbol\":\"BZ=F\",\"exchangeName\":\"NYM\",\"fullExchangeName\":\"NY Mercantile\",\"i",
   "29.11 21:16 ERROR B5P: No market data for BZ=F: https://query2.finance.yahoo.com: HTTP 200 {\"chart\":{\"result\":[{\"meta\":{\"currency\":\"USD\",\"symbol\":\"BZ=F\",\"exchangeName\":\"NYM\",\"fullExchangeName\":\"NY Mercantile\",\"i",
   "29.11 21:19 ERROR B5P: No market data for BZ=F: https://query2.finance.yahoo.com: HTTP 200 {\"chart\":{\"result\":[{\"meta\":{\"currency\":\"USD\",\"symbol\":\"BZ=F\",\"exchangeName\":\"NYM\",\"fullExchangeName\":\"NY Mercantile\",\"i",
@@ -30238,7 +30236,9 @@
   "30.11 21:00 N  GPT news failed: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.",
   "30.11 21:00 N  NEWS (12 new) score -0.50 conf 0.60: Fed faiz art\u0131r\u0131m\u0131 beklentileri, g\u00fc\u00e7lenen dolar ve y\u00fckselen PCE enflasyonu alt\u0131n i\u00e7in bask\u0131lay\u0131c\u0131; alt\u0131n \u00fc\u00e7 ayl\u0131k d\u00fc\u015f\u00fc\u015f e\u011filiminde. \u0130ran sava\u015f\u0131 ve Ukrayna'daki gerilim g\u00fcvenli liman talebini destekliyor olsa da bu etki, faiz ve dolar kaynakl\u0131 bask\u0131n\u0131n gerisinde kal\u0131yor.",
   "30.11 21:09 B6  GPT cevap vermedi: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.",
-  "30.11 21:09 B6  karar turu: Claude \u00abTeknoloji \u00f6nc\u00fcl\u00fc\u011f\u00fcnde pozitif ve istikrarl\u0131 bir seans var; \u00f6\u011fleden sonra trend takibi i\u00e7in ortam olumlu.\u00bb / GPT \u00ab-\u00bb"
+  "30.11 21:09 B6  karar turu: Claude \u00abTeknoloji \u00f6nc\u00fcl\u00fc\u011f\u00fcnde pozitif ve istikrarl\u0131 bir seans var; \u00f6\u011fleden sonra trend takibi i\u00e7in ortam olumlu.\u00bb / GPT \u00ab-\u00bb",
+  "30.11 21:12 N  GPT news failed: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.",
+  "30.11 21:12 N  NEWS (10 new) score -0.50 conf 0.60: Dolar y\u0131ll\u0131k zirvelere yakla\u015f\u0131rken Fed faiz art\u0131r\u0131m\u0131 beklentileri g\u00fc\u00e7leniyor; bu da alt\u0131n i\u00e7in 1-4 saatlik vadede bask\u0131lay\u0131c\u0131. Jeopolitik gerilim (\u0130ran sava\u015f\u0131, Estonya-Rusya s\u0131n\u0131r\u0131) g\u00fcvenli liman talebini destekleyebilir, ancak bu etki haberlerde zaten b\u00fcy\u00fck \u00f6l\u00e7\u00fcde fiyatlanm\u0131\u015f g\u00f6r\u00fcn\u00fcyor; NFP verisi belirsizli\u011fi ise y\u00f6n riskini art\u0131r\u0131yor."
  ],
  "gold_big": {
   "account": {
@@ -30425,10 +30425,6 @@
   },
   "equity_curve": [
    [
-    1795473086,
-    4963.78
-   ],
-   [
     1795473273,
     4963.78
    ],
@@ -42422,6 +42418,10 @@
    ],
    [
     1796062183,
+    4963.78
+   ],
+   [
+    1796062359,
     4963.78
    ]
   ],
@@ -42537,10 +42537,6 @@
   },
   "equity_curve": [
    [
-    1795473086,
-    4975.18
-   ],
-   [
     1795473273,
     4975.18
    ],
@@ -54534,6 +54530,10 @@
    ],
    [
     1796062183,
+    4975.18
+   ],
+   [
+    1796062359,
     4975.18
    ]
   ],
@@ -54619,10 +54619,6 @@
   },
   "equity_curve": [
    [
-    1795473086,
-    4993.28
-   ],
-   [
     1795473273,
     4993.28
    ],
@@ -66616,6 +66612,10 @@
    ],
    [
     1796062183,
+    4993.28
+   ],
+   [
+    1796062359,
     4993.28
    ]
   ]
@@ -66826,10 +66826,6 @@
   },
   "equity_curve": [
    [
-    1795473086,
-    4969.22
-   ],
-   [
     1795473273,
     4969.22
    ],
@@ -78823,6 +78819,10 @@
    ],
    [
     1796062183,
+    4969.22
+   ],
+   [
+    1796062359,
     4969.22
    ]
   ],
@@ -82901,10 +82901,6 @@
   },
   "equity_curve": [
    [
-    1795473086,
-    5297.35
-   ],
-   [
     1795473273,
     5297.35
    ],
@@ -94898,6 +94894,10 @@
    ],
    [
     1796062183,
+    5297.35
+   ],
+   [
+    1796062359,
     5297.35
    ]
   ],
@@ -96544,10 +96544,6 @@
   },
   "equity_curve": [
    [
-    1795473086,
-    128183.18
-   ],
-   [
     1795473273,
     128183.18
    ],
@@ -108541,6 +108537,10 @@
    ],
    [
     1796062183,
+    128183.18
+   ],
+   [
+    1796062359,
     128183.18
    ]
   ],
@@ -108725,10 +108725,6 @@
   },
   "equity_curve": [
    [
-    1795473086,
-    4876.96
-   ],
-   [
     1795473273,
     4876.96
    ],
@@ -120722,6 +120718,10 @@
    ],
    [
     1796062183,
+    4876.96
+   ],
+   [
+    1796062359,
     4876.96
    ]
   ],
@@ -129485,6 +129485,10 @@
    ],
    [
     1796062183,
+    100
+   ],
+   [
+    1796062359,
     100
    ]
   ],
