@@ -1,7 +1,7 @@
 # trade-lab — SANAL işlem denemesi
 
 > ⚠️ Bu tamamen **sanal (paper) trading**. Hiçbir borsaya emir gitmez, gerçek para yoktur.
-> Son güncelleme: 30.11.2026 21:58 (İstanbul)
+> Son güncelleme: 30.11.2026 22:01 (İstanbul)
 
 ## Bot A — Kripto 1 saatlik trend (x1)
 
@@ -34,7 +34,7 @@ Son işlemler:
 
 **Hesap değeri: 5,297.35 $** (başlangıç 5,000 $, +297.35 $ / %+5.95)
 
-Son haber analizi (30.11 21:49): Claude puan **-0.50**, güven 0.60 — Dolar 20 aylık zirveye yakın seyrediyor ve Fed faiz artırımı beklentileri güçleniyor; altın 3.700$ seviyesinden geri çekiliyor ve üçüncü aylık düşüşe gidiyor. İran savaşı ve jeopolitik gerilim güvenli liman talebini destekleyebilir, ancak piyasada bu etkinin dolar ve faiz baskısının gerisinde kaldığı görülüyor; ayrıca bazı başlıklar tutarsız olduğu için güven sınırlı.
+Son haber analizi (30.11 22:01): Claude puan **-0.60**, güven 0.70 — Fed faiz artırımı beklentileri (%95 olasılık) ve 20 aylık zirvedeki doların yükselişi altın üzerinde baskı yaratıyor; altın üç aydır üst üste düşüyor ve 3.700 doların altına geriledi. Jeopolitik kaynaklı güvenli liman talebini destekleyen yeni bir gelişme yok; bu nedenle 1-4 saatlik görünüm negatif. Haberlerdeki bazı çelişkiler (3.600 ve 3.700 seviyeleri, ABD işsizlik verisi öncesi toparlanma) güveni biraz sınırlıyor.
 
 Son işlemler:
 
@@ -103,10 +103,6 @@ Son işlemler:
 ## Son olaylar
 
 ```
-30.11 21:16 S3  KURUL NVDA: işlem yok, üç üyeden biri cevap vermedi
-30.11 21:21 B6  GPT cevap vermedi: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.
-30.11 21:21 B6  karar turu: Claude «QQQ öncülüğünde risk iştahı güçlü ve son saatte alıcılar kontrolde, bu yüzden seçici long pozisyonlar tercih ediliyor.» / GPT «-»
-30.11 21:24 N  GPT news failed: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.
 30.11 21:24 N  NEWS (5 new) score -0.60 conf 0.60: Doların 20 aylık zirvelere yakın seyretmesi ve Fed faiz artırımı beklentileri altın için baskılayıcı; altın üst üste üçüncü aylık düşüşe hazırlanıyor. İran savaşı ve Doğu Avrupa'daki gerilim güvenli liman talebini destekleyebilse de, bu etki bugün dolar ve faiz kanalının gerisinde kalıyor.
 30.11 21:34 B6  GPT cevap vermedi: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.
 30.11 21:34 B6  karar turu: Claude «Piyasa teknoloji öncülüğünde ılımlı pozitif seyrediyor ancak son saatte momentum yatay ve hafif zayıf.» / GPT «-»
@@ -118,6 +114,10 @@ Son işlemler:
 30.11 21:49 N  NEWS (9 new) score -0.50 conf 0.60: Dolar 20 aylık zirveye yakın seyrediyor ve Fed faiz artırımı beklentileri güçleniyor; altın 3.700$ seviyesinden geri çekiliyor ve üçüncü aylık düşüşe gidiyor. İran savaşı ve jeopolitik gerilim güvenli liman talebini destekleyebilir, ancak piyasada bu etkinin dolar ve faiz baskısının gerisinde kaldığı görülüyor; ayrıca bazı başlıklar tutarsız olduğu için güven sınırlı.
 30.11 21:58 B6  GPT cevap vermedi: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.
 30.11 21:58 B6  karar turu: Claude «Piyasa gün genelinde pozitif ancak son bir saatte hafif yorgunluk gösteriyor; şirkete özgü göreceli güç ve zayıflık üzerinden seçici işlemler tercih ediliyor.» / GPT «-»
+30.11 22:01 N  GPT news failed: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.
+30.11 22:01 N  NEWS (29 new) score -0.60 conf 0.70: Fed faiz artırımı beklentileri (%95 olasılık) ve 20 aylık zirvedeki doların yükselişi altın üzerinde baskı yaratıyor; altın üç aydır üst üste düşüyor ve 3.700 doların altına geriledi. Jeopolitik kaynaklı güvenli liman talebini destekleyen yeni bir gelişme yok; bu nedenle 1-4 saatlik görünüm negatif. Haberlerdeki bazı çelişkiler (3.600 ve 3.700 seviyeleri, ABD işsizlik verisi öncesi toparlanma) güveni biraz sınırlıyor.
+30.11 22:01 S3  GPT: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.
+30.11 22:01 S3  KURUL WTI: işlem yok, üç üyeden biri cevap vermedi
 ```
 
 Günlük analiz raporları: `reports/` klasörü. Ayarlar: `config.yaml`.
