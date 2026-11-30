@@ -96,10 +96,6 @@
   },
   "equity_curve": [
    [
-    1795466684,
-    5116.38
-   ],
-   [
     1795466859,
     5116.79
    ],
@@ -12094,6 +12090,10 @@
    [
     1796055620,
     5145.97
+   ],
+   [
+    1796055797,
+    5145.97
    ]
   ],
   "archive": [
@@ -15168,10 +15168,6 @@
   },
   "equity_curve": [
    [
-    1795466684,
-    4868.5
-   ],
-   [
     1795466859,
     4868.5
    ],
@@ -27166,15 +27162,19 @@
    [
     1796055620,
     4868.5
+   ],
+   [
+    1796055797,
+    4868.5
    ]
   ],
   "news": {
-   "score": -0.2,
-   "confidence": 0.35,
-   "reason": "Yeni ba\u015fl\u0131klar kar\u0131\u015f\u0131k ama hafif negatif a\u011f\u0131rl\u0131kl\u0131: Fed'in politika hatas\u0131 uyar\u0131s\u0131, enflasyon verisinin Aral\u0131k'ta faiz art\u0131r\u0131m\u0131 ihtimalini g\u00fc\u00e7lendirmesi ve dolar g\u00fcc\u00fc alt\u0131n i\u00e7in bask\u0131 yarat\u0131yor. Buna kar\u015f\u0131l\u0131k Polonya'ya Rus f\u00fczesi isabeti ve \u0130ran sava\u015f\u0131n\u0131n yeniden ba\u015flama riski g\u00fcvenli liman talebini destekliyor; ancak bu riskler b\u00fcy\u00fck \u00f6l\u00e7\u00fcde fiyatlanm\u0131\u015f ve haberler \u00e7eli\u015fkili oldu\u011fu i\u00e7in g\u00fcven d\u00fc\u015f\u00fck.",
+   "score": -0.3,
+   "confidence": 0.5,
+   "reason": "Dolar son bir ay\u0131n en g\u00fc\u00e7l\u00fc haftas\u0131na do\u011fru gidiyor ve enflasyon verileri Aral\u0131k'ta faiz art\u0131r\u0131m\u0131 beklentisini g\u00fc\u00e7lendiriyor; bu, alt\u0131n i\u00e7in \u015fahin Fed ve g\u00fc\u00e7l\u00fc dolar nedeniyle bask\u0131 yarat\u0131yor. \u0130ran sava\u015f\u0131n\u0131n yeniden ba\u015flayabilece\u011fine dair tehditler g\u00fcvenli liman talebini destekleyebilir, ancak bu etki haber ak\u0131\u015f\u0131nda hen\u00fcz net bir t\u0131rman\u0131\u015f olarak g\u00f6r\u00fcnm\u00fcyor, bu y\u00fczden genel e\u011filim hafif negatif.",
    "n": 45,
-   "ts": 1796055074680,
-   "new_headlines": 14,
+   "ts": 1796055795312,
+   "new_headlines": 7,
    "key_events": [
     "Fed faiz art\u0131r\u0131m\u0131 beklentileri y\u00fckseliyor; dolar g\u00fc\u00e7leniyor",
     "Alt\u0131n 3.650 dolar\u0131n alt\u0131na geriledi, \u00fc\u00e7\u00fcnc\u00fc ayl\u0131k d\u00fc\u015f\u00fc\u015f riski",
@@ -27185,15 +27185,6 @@
    "score_note": "none"
   },
   "news_history": [
-   {
-    "ts": 1795465243767,
-    "score": -0.15,
-    "confidence": 0.35,
-    "reason": "Dolar 19 ay\u0131n zirvesine yak\u0131n ve d\u00f6rt haftal\u0131k y\u00fckseli\u015f serisinde, Fed'in faiz art\u0131r\u0131m\u0131na y\u00f6neldi\u011fi ve Bessent'in Fed'i uyard\u0131\u011f\u0131 haberleri alt\u0131n i\u00e7in bask\u0131 yarat\u0131yor. \u0130ran sava\u015f\u0131ndaki \"ne sava\u015f ne bar\u0131\u015f\" \u00e7\u0131kmaz\u0131 ve yapt\u0131r\u0131m haberleri g\u00fcvenli liman talebini destekliyor ancak bu geli\u015fmeler b\u00fcy\u00fck \u00f6l\u00e7\u00fcde fiyatlanm\u0131\u015f durumda; k\u0131sa vadeli etki s\u0131n\u0131rl\u0131 ve kar\u0131\u015f\u0131k.",
-    "new": 9,
-    "gpt_score": null,
-    "gpt_confidence": null
-   },
    {
     "ts": 1795465963533,
     "score": -0.1,
@@ -29884,25 +29875,39 @@
     "new": 14,
     "gpt_score": null,
     "gpt_confidence": null
+   },
+   {
+    "ts": 1796055795312,
+    "score": -0.3,
+    "confidence": 0.5,
+    "reason": "Dolar son bir ay\u0131n en g\u00fc\u00e7l\u00fc haftas\u0131na do\u011fru gidiyor ve enflasyon verileri Aral\u0131k'ta faiz art\u0131r\u0131m\u0131 beklentisini g\u00fc\u00e7lendiriyor; bu, alt\u0131n i\u00e7in \u015fahin Fed ve g\u00fc\u00e7l\u00fc dolar nedeniyle bask\u0131 yarat\u0131yor. \u0130ran sava\u015f\u0131n\u0131n yeniden ba\u015flayabilece\u011fine dair tehditler g\u00fcvenli liman talebini destekleyebilir, ancak bu etki haber ak\u0131\u015f\u0131nda hen\u00fcz net bir t\u0131rman\u0131\u015f olarak g\u00f6r\u00fcnm\u00fcyor, bu y\u00fczden genel e\u011filim hafif negatif.",
+    "new": 7,
+    "gpt_score": null,
+    "gpt_confidence": null
    }
   ],
   "news_calls": {
    "date": "2026-11-30",
-   "n": 61
+   "n": 62
   },
   "news_seen": [
+   "Dollar set for strongest month since July 2025 with US data, AI trade in focus - \u0634\u0628\u0643\u0629 \u062a\u0648\u0627\u0635\u0644 \u0627\u0644\u0625\u062e\u0628\u0627\u0631\u064a\u0629",
+   "Gold Price Rebounds: 3 Key Price Levels to Watch - U.S. Gold Bureau",
+   "Gold Above $3,600: Hatfield Warns Hawkish Fed Is a Policy Error - News and Statistics - IndexBox",
+   "US Dollar: Strong start contrasts risk tone \u2013 Scotiabank - www.tmgm.com",
    "Silver Price Forecast: Lower highs and lower lows keep bearish bias intact - www.tmgm.com",
+   "3 US Dividend Stocks Built For Higher Rates And Sticky Inflation - Simply Wall St",
+   "Russia commissions Zircon missile-fitted Perm nuclear submarine - Naval Technology",
    "Opinion | Russian missiles hit Poland. NATO should shoot down the next ones. - The Washington Post",
    "Duterte\u2019s ICC trial is a moment of reckoning for families of those slain in drug war - The Washington Post",
    "REVIEW \u2013 \u201cWarhammer 40,000: Dawn of War IV\u201d is big on content and presentation making it a worthwhile, needed return of the RTS series - SmashPad",
    "Some Scots in higher council tax bands to get \u00a3100 energy payment",
    "Toy Prices Surge Ahead of Christmas\u2014And Trump\u2019s Illegal Iran War Is the Biggest Culprit - Common Dreams",
-   "Warhammer 40,000: Dawn of War IV Review - TheSixthAxis",
    "World War III Alarm Bells Ring on Trump\u2019s Watch - The Daily Beast",
+   "Warhammer 40,000: Dawn of War 4 Review So Far - IGN",
    "Warhammer 40,000: Dawn of War IV(PC) Review - Comics Gaming Magazine",
    "Warhammer 40,000: Dawn of War IV Review: Strategically Sound - Game Informer",
-   "Warhammer 40,000: Dawn of War 4 Review So Far - IGN",
-   "Warhammer 40,000: Dawn of War IV Review \u2013 An Outstanding Crusade - Roundtable Co-Op",
+   "Warhammer 40,000: Dawn of War 4 review - PC Gamer",
    "ECB President Lagarde Says Cautious Stance Is Appropriate; Euro Falls on Dollar Strength - BigGo Finance",
    "Canadian Dollar: Yield spreads keep losses against US Dollar in check \u2013 Scotiabank - www.tmgm.com",
    "4 Economic Reports That Could Decide Gold's Next Move - U.S. Gold Bureau",
@@ -29930,17 +29935,10 @@
    "Chancellor to advise households to consider fixing energy prices ahead of January increase",
    "Canadian Dollar weakens as quarterly GDP beat offers little lasting support - FXStreet",
    "IAF establishes 2 new air defense wings as array expands after war lessons - The Times of Israel",
-   "Fed Paper Finds Trillion-Dollar AI Bet Yet to Deliver Productivity Payoff - BigGo Finance",
-   "LW Hospitality Advisors (LWHA) Q3 2026 Major U.S. Hotel Sales Survey & Lodging Sector Overview - Hospitality Net",
-   "Merz warns Ukraine not to widen war with strikes on Russian ships - POLITICO.eu",
-   "Iran says Turkey bars some airlines as US sanctions bite: What to know - Al-Monitor",
-   "Canadian Dollar: Yield spreads limit losses against US Dollar \u2013 Scotiabank - FXStreet",
-   "Bidding war for World Cup TV rights has been soft \u2014 why the NFL is to blame - Page Six"
+   "Fed Paper Finds Trillion-Dollar AI Bet Yet to Deliver Productivity Payoff - BigGo Finance"
   ]
  },
  "log": [
-  "29.11 19:14 ERROR B5P: No market data for BZ=F: https://query2.finance.yahoo.com: HTTP 200 {\"chart\":{\"result\":[{\"meta\":{\"currency\":\"USD\",\"symbol\":\"BZ=F\",\"exchangeName\":\"NYM\",\"fullExchangeName\":\"NY Mercantile\",\"i",
-  "29.11 19:17 ERROR B5P: No market data for BZ=F: https://query2.finance.yahoo.com: HTTP 200 {\"chart\":{\"result\":[{\"meta\":{\"currency\":\"USD\",\"symbol\":\"BZ=F\",\"exchangeName\":\"NYM\",\"fullExchangeName\":\"NY Mercantile\",\"i",
   "29.11 19:20 ERROR B5P: No market data for BZ=F: https://query2.finance.yahoo.com: HTTP 200 {\"chart\":{\"result\":[{\"meta\":{\"currency\":\"USD\",\"symbol\":\"BZ=F\",\"exchangeName\":\"NYM\",\"fullExchangeName\":\"NY Mercantile\",\"i",
   "29.11 19:23 ERROR B5P: No market data for BZ=F: https://query2.finance.yahoo.com: HTTP 200 {\"chart\":{\"result\":[{\"meta\":{\"currency\":\"USD\",\"symbol\":\"BZ=F\",\"exchangeName\":\"NYM\",\"fullExchangeName\":\"NY Mercantile\",\"i",
   "29.11 19:26 ERROR B5P: No market data for BZ=F: https://query2.finance.yahoo.com: HTTP 200 {\"chart\":{\"result\":[{\"meta\":{\"currency\":\"USD\",\"symbol\":\"BZ=F\",\"exchangeName\":\"NYM\",\"fullExchangeName\":\"NY Mercantile\",\"i",
@@ -30238,7 +30236,9 @@
   "30.11 19:11 N  GPT news failed: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.",
   "30.11 19:11 N  NEWS (14 new) score -0.20 conf 0.35: Yeni ba\u015fl\u0131klar kar\u0131\u015f\u0131k ama hafif negatif a\u011f\u0131rl\u0131kl\u0131: Fed'in politika hatas\u0131 uyar\u0131s\u0131, enflasyon verisinin Aral\u0131k'ta faiz art\u0131r\u0131m\u0131 ihtimalini g\u00fc\u00e7lendirmesi ve dolar g\u00fcc\u00fc alt\u0131n i\u00e7in bask\u0131 yarat\u0131yor. Buna kar\u015f\u0131l\u0131k Polonya'ya Rus f\u00fczesi isabeti ve \u0130ran sava\u015f\u0131n\u0131n yeniden ba\u015flama riski g\u00fcvenli liman talebini destekliyor; ancak bu riskler b\u00fcy\u00fck \u00f6l\u00e7\u00fcde fiyatlanm\u0131\u015f ve haberler \u00e7eli\u015fkili oldu\u011fu i\u00e7in g\u00fcven d\u00fc\u015f\u00fck.",
   "30.11 19:20 B6  GPT cevap vermedi: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.",
-  "30.11 19:20 B6  karar turu: Claude \u00abTeknoloji a\u011f\u0131rl\u0131kl\u0131 QQQ \u00f6nc\u00fcl\u00fc\u011f\u00fcnde piyasa \u00f6\u011fle saatlerinde \u0131l\u0131ml\u0131 y\u00fckseli\u015f e\u011filiminde.\u00bb / GPT \u00ab-\u00bb"
+  "30.11 19:20 B6  karar turu: Claude \u00abTeknoloji a\u011f\u0131rl\u0131kl\u0131 QQQ \u00f6nc\u00fcl\u00fc\u011f\u00fcnde piyasa \u00f6\u011fle saatlerinde \u0131l\u0131ml\u0131 y\u00fckseli\u015f e\u011filiminde.\u00bb / GPT \u00ab-\u00bb",
+  "30.11 19:23 N  GPT news failed: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.",
+  "30.11 19:23 N  NEWS (7 new) score -0.30 conf 0.50: Dolar son bir ay\u0131n en g\u00fc\u00e7l\u00fc haftas\u0131na do\u011fru gidiyor ve enflasyon verileri Aral\u0131k'ta faiz art\u0131r\u0131m\u0131 beklentisini g\u00fc\u00e7lendiriyor; bu, alt\u0131n i\u00e7in \u015fahin Fed ve g\u00fc\u00e7l\u00fc dolar nedeniyle bask\u0131 yarat\u0131yor. \u0130ran sava\u015f\u0131n\u0131n yeniden ba\u015flayabilece\u011fine dair tehditler g\u00fcvenli liman talebini destekleyebilir, ancak bu etki haber ak\u0131\u015f\u0131nda hen\u00fcz net bir t\u0131rman\u0131\u015f olarak g\u00f6r\u00fcnm\u00fcyor, bu y\u00fczden genel e\u011filim hafif negatif."
  ],
  "gold_big": {
   "account": {
@@ -30425,10 +30425,6 @@
   },
   "equity_curve": [
    [
-    1795466684,
-    4963.78
-   ],
-   [
     1795466859,
     4963.78
    ],
@@ -42422,6 +42418,10 @@
    ],
    [
     1796055620,
+    4963.78
+   ],
+   [
+    1796055797,
     4963.78
    ]
   ],
@@ -42537,10 +42537,6 @@
   },
   "equity_curve": [
    [
-    1795466684,
-    4975.18
-   ],
-   [
     1795466859,
     4975.18
    ],
@@ -54534,6 +54530,10 @@
    ],
    [
     1796055620,
+    4975.18
+   ],
+   [
+    1796055797,
     4975.18
    ]
   ],
@@ -54619,10 +54619,6 @@
   },
   "equity_curve": [
    [
-    1795466684,
-    4993.28
-   ],
-   [
     1795466859,
     4993.28
    ],
@@ -66616,6 +66612,10 @@
    ],
    [
     1796055620,
+    4993.28
+   ],
+   [
+    1796055797,
     4993.28
    ]
   ]
@@ -66826,10 +66826,6 @@
   },
   "equity_curve": [
    [
-    1795466684,
-    4969.22
-   ],
-   [
     1795466859,
     4969.22
    ],
@@ -78823,6 +78819,10 @@
    ],
    [
     1796055620,
+    4969.22
+   ],
+   [
+    1796055797,
     4969.22
    ]
   ],
@@ -82901,10 +82901,6 @@
   },
   "equity_curve": [
    [
-    1795466684,
-    5297.35
-   ],
-   [
     1795466859,
     5297.35
    ],
@@ -94898,6 +94894,10 @@
    ],
    [
     1796055620,
+    5297.35
+   ],
+   [
+    1796055797,
     5297.35
    ]
   ],
@@ -96544,10 +96544,6 @@
   },
   "equity_curve": [
    [
-    1795466684,
-    128183.18
-   ],
-   [
     1795466859,
     128183.18
    ],
@@ -108541,6 +108537,10 @@
    ],
    [
     1796055620,
+    128183.18
+   ],
+   [
+    1796055797,
     128183.18
    ]
   ],
@@ -108725,10 +108725,6 @@
   },
   "equity_curve": [
    [
-    1795466684,
-    4876.96
-   ],
-   [
     1795466859,
     4876.96
    ],
@@ -120722,6 +120718,10 @@
    ],
    [
     1796055620,
+    4876.96
+   ],
+   [
+    1796055797,
     4876.96
    ]
   ],
@@ -129333,6 +129333,10 @@
    ],
    [
     1796055620,
+    100
+   ],
+   [
+    1796055797,
     100
    ]
   ],
