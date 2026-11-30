@@ -1,7 +1,7 @@
 # trade-lab — SANAL işlem denemesi
 
 > ⚠️ Bu tamamen **sanal (paper) trading**. Hiçbir borsaya emir gitmez, gerçek para yoktur.
-> Son güncelleme: 30.11.2026 07:23 (İstanbul)
+> Son güncelleme: 30.11.2026 07:26 (İstanbul)
 
 ## Bot A — Kripto 1 saatlik trend (x1)
 
@@ -34,7 +34,7 @@ Son işlemler:
 
 **Hesap değeri: 5,297.35 $** (başlangıç 5,000 $, +297.35 $ / %+5.95)
 
-Son haber analizi (30.11 07:14): Claude puan **-0.30**, güven 0.50 — Dolar endeksi 20 aylık zirveye yakın seyrediyor ve Fed'de faiz artırımı beklentileri güçleniyor; bu altın için baskılayıcı. Buna karşılık altın toparlanma gösteriyor, İran'la diplomasi umutları jeopolitik güvenli liman talebini sınırlıyor ve ABD iş verileri öncesi piyasa kararsız, bu nedenle sinyal orta düzeyde negatif ve güven sınırlı.
+Son haber analizi (30.11 07:26): Claude puan **-0.35**, güven 0.50 — Dolar 20 aylık zirveye yakın seyrediyor ve Fed'de faiz artırımı beklentileri güçleniyor; bu altın için baskı oluşturuyor. Trump'ın İran diplomasisine açık olması jeopolitik risk primini de azaltıyor, ancak kısa vadeli toparlanma ve ABD istihdam verisi öncesi belirsizlik sınırlı bir dengeleyici etki yaratabilir.
 
 Son işlemler:
 
@@ -103,8 +103,6 @@ Son işlemler:
 ## Son olaylar
 
 ```
-30.11 01:49 ERROR B5P: No market data for BZ=F: https://query2.finance.yahoo.com: HTTP 200 {"chart":{"result":[{"meta":{"currency":"USD","symbol":"BZ=F","exchangeName":"NYM","fullExchangeName":"NY Mercantile","i
-30.11 01:52 ERROR B5P: No market data for BZ=F: https://query2.finance.yahoo.com: HTTP 200 {"chart":{"result":[{"meta":{"currency":"USD","symbol":"BZ=F","exchangeName":"NYM","fullExchangeName":"NY Mercantile","i
 30.11 01:55 ERROR B5P: No market data for BZ=F: https://query2.finance.yahoo.com: HTTP 200 {"chart":{"result":[{"meta":{"currency":"USD","symbol":"BZ=F","exchangeName":"NYM","fullExchangeName":"NY Mercantile","i
 30.11 01:58 ERROR B5P: No market data for BZ=F: https://query2.finance.yahoo.com: HTTP 200 {"chart":{"result":[{"meta":{"currency":"USD","symbol":"BZ=F","exchangeName":"NYM","fullExchangeName":"NY Mercantile","i
 30.11 02:01 ERROR B5P: No market data for BZ=F: https://query2.finance.yahoo.com: HTTP 200 {"chart":{"result":[{"meta":{"currency":"USD","symbol":"BZ=F","exchangeName":"NYM","fullExchangeName":"NY Mercantile","i
@@ -118,6 +116,8 @@ Son işlemler:
 30.11 07:02 N  NEWS (45 new) score -0.40 conf 0.60: Dolar 20 aylık zirvesine yaklaşırken Fed'in faiz artırımı beklentileri güçleniyor; bu, reel faizler ve dolar açısından altın için baskı yaratıyor. Altın ayın üçüncü aylık düşüşüne yönelmiş durumda ve İran diplomasisi haberleri jeopolitik güvenli liman talebini azaltıyor; buna karşılık kısa vadeli sınırlı yükseliş ve ABD istihdam verisi öncesi belirsizlik toparlanmayı sınırlı tutabilir.
 30.11 07:14 N  GPT news failed: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.
 30.11 07:14 N  NEWS (12 new) score -0.30 conf 0.50: Dolar endeksi 20 aylık zirveye yakın seyrediyor ve Fed'de faiz artırımı beklentileri güçleniyor; bu altın için baskılayıcı. Buna karşılık altın toparlanma gösteriyor, İran'la diplomasi umutları jeopolitik güvenli liman talebini sınırlıyor ve ABD iş verileri öncesi piyasa kararsız, bu nedenle sinyal orta düzeyde negatif ve güven sınırlı.
+30.11 07:26 N  GPT news failed: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.
+30.11 07:26 N  NEWS (12 new) score -0.35 conf 0.50: Dolar 20 aylık zirveye yakın seyrediyor ve Fed'de faiz artırımı beklentileri güçleniyor; bu altın için baskı oluşturuyor. Trump'ın İran diplomasisine açık olması jeopolitik risk primini de azaltıyor, ancak kısa vadeli toparlanma ve ABD istihdam verisi öncesi belirsizlik sınırlı bir dengeleyici etki yaratabilir.
 ```
 
 Günlük analiz raporları: `reports/` klasörü. Ayarlar: `config.yaml`.
