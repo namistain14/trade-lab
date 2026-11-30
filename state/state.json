@@ -96,10 +96,6 @@
   },
   "equity_curve": [
    [
-    1795469596,
-    5114.54
-   ],
-   [
     1795469769,
     5112.41
    ],
@@ -12094,6 +12090,10 @@
    [
     1796058541,
     5145.97
+   ],
+   [
+    1796058718,
+    5145.97
    ]
   ],
   "archive": [
@@ -15168,10 +15168,6 @@
   },
   "equity_curve": [
    [
-    1795469596,
-    4868.5
-   ],
-   [
     1795469769,
     4868.5
    ],
@@ -27166,34 +27162,29 @@
    [
     1796058541,
     4868.5
+   ],
+   [
+    1796058718,
+    4868.5
    ]
   ],
   "news": {
    "score": -0.4,
    "confidence": 0.5,
-   "reason": "Yeni ba\u015fl\u0131klar a\u011f\u0131rl\u0131kl\u0131 olarak dolar g\u00fc\u00e7lenmesine ve Fed faiz art\u0131r\u0131m\u0131 beklentilerine i\u015faret ediyor; bu, alt\u0131n i\u00e7in k\u0131sa vadede bask\u0131 yarat\u0131yor. Jolts, ISM ve NFP verileri de \u015fahin taraf\u0131 destekliyor. Jeopolitik ba\u015fl\u0131klar (\u0130ran, Ukrayna) g\u00fcvenli liman talebini art\u0131rabilir, ancak bunlar\u0131n \u00e7o\u011fu zaten fiyatlanm\u0131\u015f veya tekrar eden haberler oldu\u011fu i\u00e7in etkisi s\u0131n\u0131rl\u0131 kalabilir.",
+   "reason": "G\u00fc\u00e7l\u00fc ABD istihdam verisi ve Fed faiz art\u0131r\u0131m\u0131 beklentileri dolar\u0131n g\u00fc\u00e7lenmesine yol a\u00e7\u0131yor, bu da alt\u0131n i\u00e7in bask\u0131 yarat\u0131yor. Ukrayna, Rusya ve Do\u011fu Avrupa'daki yeni jeopolitik geli\u015fmeler bir miktar g\u00fcvenli liman talebi destekleyebilir, ancak bunlar\u0131n \u00e7o\u011fu zaten fiyatlanm\u0131\u015f durumda.",
    "n": 45,
-   "ts": 1796057996979,
-   "new_headlines": 10,
+   "ts": 1796058716893,
+   "new_headlines": 13,
    "key_events": [
-    "Fed faiz art\u0131r\u0131m\u0131 beklentileri y\u00fckseliyor; dolar g\u00fc\u00e7leniyor",
-    "Alt\u0131n 3.650 dolar\u0131n alt\u0131na geriledi, \u00fc\u00e7\u00fcnc\u00fc ayl\u0131k d\u00fc\u015f\u00fc\u015f riski",
-    "\u0130ran ve Ukrayna sava\u015f\u0131 ba\u015fl\u0131klar\u0131 g\u00fcvenli liman talebini destekleyebilir ancak etkisi s\u0131n\u0131rl\u0131"
+    "ABD istihdam verisi g\u00fc\u00e7l\u00fc, Fed'in enflasyon oda\u011f\u0131 s\u00fcr\u00fcyor ve faiz art\u0131r\u0131m\u0131 beklentileri art\u0131yor",
+    "Dolar y\u0131l\u0131n en g\u00fc\u00e7l\u00fc ay\u0131na yakla\u015f\u0131yor, alt\u0131n i\u00e7in olumsuz",
+    "Rusya f\u00fczelerinin Polonya'y\u0131 vurmas\u0131 ve Ukrayna'daki sald\u0131r\u0131lar gibi jeopolitik gerilim, s\u0131n\u0131rl\u0131 g\u00fcvenli liman deste\u011fi"
    ],
    "gpt": null,
    "score_placeholder": "none",
    "score_note": "none"
   },
   "news_history": [
-   {
-    "ts": 1795468155847,
-    "score": -0.15,
-    "confidence": 0.4,
-    "reason": "Haberler kar\u0131\u015f\u0131k ama net etki hafif negatif: Fed yetkililerinin (Williams) enflasyon i\u00e7in \"daha \u00e7ok i\u015f var\" mesaj\u0131, \u00e7ekirdek PCE \u00fczerinden faiz art\u0131r\u0131m\u0131 tart\u0131\u015fmas\u0131 ve Goldman'\u0131n dolar\u0131n y\u00fckseli\u015finin s\u00fcrebilece\u011fi yorumu alt\u0131n i\u00e7in bask\u0131 yarat\u0131yor. \u0130ran'\u0131n ABD \u00fcslerine f\u00fcze/\u0130HA sald\u0131r\u0131s\u0131 iddias\u0131 g\u00fcvenli liman talebini art\u0131rabilir, ancak bu haber b\u00fcy\u00fck \u00f6l\u00e7\u00fcde fiyatlanm\u0131\u015f ve sava\u015f/Fed etkisi daha a\u011f\u0131r bas\u0131yor; borsa d\u00fc\u015f\u00fc\u015f\u00fcn\u00fcn \"Warsh put\" beklentisi ise s\u0131n\u0131rl\u0131 bir destek sa\u011fl\u0131yor.",
-    "new": 10,
-    "gpt_score": null,
-    "gpt_confidence": null
-   },
    {
     "ts": 1795468874509,
     "score": -0.35,
@@ -29884,21 +29875,41 @@
     "new": 10,
     "gpt_score": null,
     "gpt_confidence": null
+   },
+   {
+    "ts": 1796058716893,
+    "score": -0.4,
+    "confidence": 0.5,
+    "reason": "G\u00fc\u00e7l\u00fc ABD istihdam verisi ve Fed faiz art\u0131r\u0131m\u0131 beklentileri dolar\u0131n g\u00fc\u00e7lenmesine yol a\u00e7\u0131yor, bu da alt\u0131n i\u00e7in bask\u0131 yarat\u0131yor. Ukrayna, Rusya ve Do\u011fu Avrupa'daki yeni jeopolitik geli\u015fmeler bir miktar g\u00fcvenli liman talebi destekleyebilir, ancak bunlar\u0131n \u00e7o\u011fu zaten fiyatlanm\u0131\u015f durumda.",
+    "new": 13,
+    "gpt_score": null,
+    "gpt_confidence": null
    }
   ],
   "news_calls": {
    "date": "2026-11-30",
-   "n": 65
+   "n": 66
   },
   "news_seen": [
-   "How much further can the US Dollar rally as Fed rate hike bets persist? - FXStreet",
-   "What a wobbling stock market means for Fed rate hikes - Axios",
+   "Silver Price Forecast: Pullback Tests Rally as Dollar Strengthens - FXEmpire",
+   "Ukraine\u2019s Deep Strikes Grow in Scale and Scope Across Russia and Beyond - The New York Times",
+   "Why stock-market jitters may not stop Fed rate hikes - Mezha.net",
+   "Under sanctions from Washington, the International Criminal Court holds its annual meeting - Boston Herald",
+   "Steady US Job Growth Keeps Fed's Focus on Inflation - marketscreener.com",
    "How Azerbaijan\u2019s Foreign Policy Has Changed Since the Nagorno-Karabakh War - The National Interest",
+   "Estonia prepares to shut Russia border amid Ukraine war tensions - Arab News",
+   "\u2018Stop the US war machine\u2019: Students protest alleged UCSD investment in military technology - The UCSD Guardian",
+   "How much further can the US Dollar rally as Fed rate hike bets persist? - FXStreet",
+   "Dana Awartani\u2019s Mosaics Recreate Middle Eastern Heritage Sites Lost to War - Artsy",
+   "What a wobbling stock market means for Fed rate hikes - Axios",
    "Silver Price Forecast: Lower highs and lower lows keep bearish bias intact - www.tmgm.com",
    "US Dollar opens strongly, diverging from risk sentiment \u2013 Scotiabank - www.tmgm.com",
    "U.S. Dollar Tests Yearly Highs: Analysis For EUR/USD, GBP/USD, USD/CAD, USD/JPY - FXEmpire",
+   "Pre-war Packards take center stage in Paris, France on December 14th - Old Cars Weekly",
+   "Russia: Bill Would Tighten War Censorship - Human Rights Watch",
    "Ukraine doubles hits on Russian missile launchers, ramping up mid-range strikes - Defense News",
    "Gold vs silver: Which precious metal is a better investment amid market volatility? - Livemint",
+   "Lebanon detains Syrian general wanted over 2013 Ghouta chemical attacks - Al Jazeera",
    "US dollar forecast: JOLTS, ISM and NFP set the tone for January hike - FOREX.com",
    "International Criminal Court member states seek unity to counter US sanctions - Le Monde.fr",
    "Airman Accounted For From World War II (Holmes, D.) - Defense POW/MIA Accounting Agency (DPAA) (.mil)",
@@ -29910,6 +29921,7 @@
    "US Dollar: Is Early Strength at Odds With Risk Sentiment? \u2013 Scotiabank - www.tmgm.com",
    "US Dollar: Strong start contrasts risk tone \u2013 Scotiabank | FXStreet - \u0634\u0628\u0643\u0629 \u062a\u0648\u0627\u0635\u0644 \u0627\u0644\u0625\u062e\u0628\u0627\u0631\u064a\u0629",
    "Cheniere Sanctions Sabine Pass Train 7, Adding Up to 7 Mt/y of Capacity - Natural Gas Intelligence",
+   "Trump says \"it's possible\" that Iran used Starlink during the war - CBS News",
    "Gold Price Rebounds: 3 Key Price Levels to Watch - U.S. Gold Bureau",
    "Gold Above $3,600: Hatfield Warns Hawkish Fed Is a Policy Error - News and Statistics - IndexBox",
    "High-level EU and NATO delegations arrive in Kyiv to discuss prosperity, post-war plans - The Kyiv Independent",
@@ -29917,30 +29929,16 @@
    "Russia commissions Zircon missile-fitted Perm nuclear submarine - Naval Technology",
    "Dollar set for strongest month since July 2025 with US data, AI trade in focus - marketscreener.com",
    "Opinion | Russian missiles hit Poland. NATO should shoot down the next ones. - The Washington Post",
-   "Duterte\u2019s ICC trial is a moment of reckoning for families of those slain in drug war - The Washington Post",
    "REVIEW \u2013 \u201cWarhammer 40,000: Dawn of War IV\u201d is big on content and presentation making it a worthwhile, needed return of the RTS series - SmashPad",
    "Some Scots in higher council tax bands to get \u00a3100 energy payment",
    "Toy Prices Surge Ahead of Christmas\u2014And Trump\u2019s Illegal Iran War Is the Biggest Culprit - Common Dreams",
+   "Daily Memo: Kim to Travel to China, Niger Imposes Sanctions on Chinese Firm - Geopolitical Futures",
    "Warhammer 40,000: Dawn of War IV - Steam Deck HQ",
    "Warhammer 40,000: Dawn of War IV Review - TheSixthAxis",
-   "World War III Alarm Bells Ring on Trump\u2019s Watch - The Daily Beast",
-   "Warhammer 40,000: Dawn of War 4 Review So Far - IGN",
-   "Warhammer 40,000: Dawn of War 4 review - PC Gamer",
-   "Warhammer 40,000: Dawn of War IV Review: Strategically Sound - Game Informer",
-   "Warhammer 40,000: Dawn of War IV(PC) Review - Comics Gaming Magazine",
-   "ECB President Lagarde Says Cautious Stance Is Appropriate; Euro Falls on Dollar Strength - BigGo Finance",
-   "Canadian Dollar: Yield spreads keep losses against US Dollar in check \u2013 Scotiabank - www.tmgm.com",
-   "4 Economic Reports That Could Decide Gold's Next Move - U.S. Gold Bureau",
-   "Gold Rate Today in Ranchi, 30 Nov 2026 - Live 18K, 22K & 24K Gold Prices - Kotak Neo",
-   "Gold faces further downside as the Fed makes a major policy mistake \u2013 Jay Hatfield - Kitco",
-   "Ukraine\u2019s Deep Strikes Grow in Scale and Scope Across Russia and Beyond - The New York Times",
-   "Spain's right-wing parties look to form coalition as S\u00e1nchez quits Socialist Party over election loss",
-   "Iran Threatens US-Owned Data Centers in the Middle East if War Resumes - CircleID"
+   "Analysts Raise World War III Alarm Bells on Trump\u2019s Watch - Yahoo"
   ]
  },
  "log": [
-  "29.11 20:12 ERROR B5P: No market data for BZ=F: https://query2.finance.yahoo.com: HTTP 200 {\"chart\":{\"result\":[{\"meta\":{\"currency\":\"USD\",\"symbol\":\"BZ=F\",\"exchangeName\":\"NYM\",\"fullExchangeName\":\"NY Mercantile\",\"i",
-  "29.11 20:15 ERROR B5P: No market data for BZ=F: https://query2.finance.yahoo.com: HTTP 200 {\"chart\":{\"result\":[{\"meta\":{\"currency\":\"USD\",\"symbol\":\"BZ=F\",\"exchangeName\":\"NYM\",\"fullExchangeName\":\"NY Mercantile\",\"i",
   "29.11 20:18 ERROR B5P: No market data for BZ=F: https://query2.finance.yahoo.com: HTTP 200 {\"chart\":{\"result\":[{\"meta\":{\"currency\":\"USD\",\"symbol\":\"BZ=F\",\"exchangeName\":\"NYM\",\"fullExchangeName\":\"NY Mercantile\",\"i",
   "29.11 20:21 ERROR B5P: No market data for BZ=F: https://query2.finance.yahoo.com: HTTP 200 {\"chart\":{\"result\":[{\"meta\":{\"currency\":\"USD\",\"symbol\":\"BZ=F\",\"exchangeName\":\"NYM\",\"fullExchangeName\":\"NY Mercantile\",\"i",
   "29.11 20:24 ERROR B5P: No market data for BZ=F: https://query2.finance.yahoo.com: HTTP 200 {\"chart\":{\"result\":[{\"meta\":{\"currency\":\"USD\",\"symbol\":\"BZ=F\",\"exchangeName\":\"NYM\",\"fullExchangeName\":\"NY Mercantile\",\"i",
@@ -30238,7 +30236,9 @@
   "30.11 20:03 S3  GPT: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.",
   "30.11 20:03 S3  KURUL AAPL: i\u015flem yok, \u00fc\u00e7 \u00fcyeden biri cevap vermedi",
   "30.11 20:09 B6  GPT cevap vermedi: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.",
-  "30.11 20:09 B6  karar turu: Claude \u00abTeknoloji a\u011f\u0131rl\u0131kl\u0131 al\u0131mlarla piyasa pozitif; \u00f6\u011fle saatlerindeki geri \u00e7ekilme sonras\u0131 endeksler yeniden y\u00fckseli\u015f e\u011filiminde.\u00bb / GPT \u00ab-\u00bb"
+  "30.11 20:09 B6  karar turu: Claude \u00abTeknoloji a\u011f\u0131rl\u0131kl\u0131 al\u0131mlarla piyasa pozitif; \u00f6\u011fle saatlerindeki geri \u00e7ekilme sonras\u0131 endeksler yeniden y\u00fckseli\u015f e\u011filiminde.\u00bb / GPT \u00ab-\u00bb",
+  "30.11 20:11 N  GPT news failed: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.",
+  "30.11 20:11 N  NEWS (13 new) score -0.40 conf 0.50: G\u00fc\u00e7l\u00fc ABD istihdam verisi ve Fed faiz art\u0131r\u0131m\u0131 beklentileri dolar\u0131n g\u00fc\u00e7lenmesine yol a\u00e7\u0131yor, bu da alt\u0131n i\u00e7in bask\u0131 yarat\u0131yor. Ukrayna, Rusya ve Do\u011fu Avrupa'daki yeni jeopolitik geli\u015fmeler bir miktar g\u00fcvenli liman talebi destekleyebilir, ancak bunlar\u0131n \u00e7o\u011fu zaten fiyatlanm\u0131\u015f durumda."
  ],
  "gold_big": {
   "account": {
@@ -30425,10 +30425,6 @@
   },
   "equity_curve": [
    [
-    1795469596,
-    4963.78
-   ],
-   [
     1795469769,
     4963.78
    ],
@@ -42422,6 +42418,10 @@
    ],
    [
     1796058541,
+    4963.78
+   ],
+   [
+    1796058718,
     4963.78
    ]
   ],
@@ -42537,10 +42537,6 @@
   },
   "equity_curve": [
    [
-    1795469596,
-    4975.18
-   ],
-   [
     1795469769,
     4975.18
    ],
@@ -54534,6 +54530,10 @@
    ],
    [
     1796058541,
+    4975.18
+   ],
+   [
+    1796058718,
     4975.18
    ]
   ],
@@ -54619,10 +54619,6 @@
   },
   "equity_curve": [
    [
-    1795469596,
-    4993.28
-   ],
-   [
     1795469769,
     4993.28
    ],
@@ -66616,6 +66612,10 @@
    ],
    [
     1796058541,
+    4993.28
+   ],
+   [
+    1796058718,
     4993.28
    ]
   ]
@@ -66826,10 +66826,6 @@
   },
   "equity_curve": [
    [
-    1795469596,
-    4969.22
-   ],
-   [
     1795469769,
     4969.22
    ],
@@ -78823,6 +78819,10 @@
    ],
    [
     1796058541,
+    4969.22
+   ],
+   [
+    1796058718,
     4969.22
    ]
   ],
@@ -82901,10 +82901,6 @@
   },
   "equity_curve": [
    [
-    1795469596,
-    5297.35
-   ],
-   [
     1795469769,
     5297.35
    ],
@@ -94898,6 +94894,10 @@
    ],
    [
     1796058541,
+    5297.35
+   ],
+   [
+    1796058718,
     5297.35
    ]
   ],
@@ -96544,10 +96544,6 @@
   },
   "equity_curve": [
    [
-    1795469596,
-    128183.18
-   ],
-   [
     1795469769,
     128183.18
    ],
@@ -108541,6 +108537,10 @@
    ],
    [
     1796058541,
+    128183.18
+   ],
+   [
+    1796058718,
     128183.18
    ]
   ],
@@ -108725,10 +108725,6 @@
   },
   "equity_curve": [
    [
-    1795469596,
-    4876.96
-   ],
-   [
     1795469769,
     4876.96
    ],
@@ -120722,6 +120718,10 @@
    ],
    [
     1796058541,
+    4876.96
+   ],
+   [
+    1796058718,
     4876.96
    ]
   ],
@@ -129401,6 +129401,10 @@
    ],
    [
     1796058541,
+    100
+   ],
+   [
+    1796058718,
     100
    ]
   ],
