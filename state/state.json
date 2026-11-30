@@ -96,10 +96,6 @@
   },
   "equity_curve": [
    [
-    1795475820,
-    5119.45
-   ],
-   [
     1795476000,
     5116.88
    ],
@@ -12094,6 +12090,10 @@
    [
     1796064913,
     5145.97
+   ],
+   [
+    1796065104,
+    5145.97
    ]
   ],
   "archive": [
@@ -15168,10 +15168,6 @@
   },
   "equity_curve": [
    [
-    1795475820,
-    4868.5
-   ],
-   [
     1795476000,
     4868.5
    ],
@@ -27165,6 +27161,10 @@
    ],
    [
     1796064913,
+    4868.5
+   ],
+   [
+    1796065104,
     4868.5
    ]
   ],
@@ -29939,8 +29939,6 @@
   ]
  },
  "log": [
-  "29.11 21:55 ERROR B5P: No market data for BZ=F: https://query2.finance.yahoo.com: HTTP 200 {\"chart\":{\"result\":[{\"meta\":{\"currency\":\"USD\",\"symbol\":\"BZ=F\",\"exchangeName\":\"NYM\",\"fullExchangeName\":\"NY Mercantile\",\"i",
-  "29.11 21:58 ERROR B5P: No market data for BZ=F: https://query2.finance.yahoo.com: HTTP 200 {\"chart\":{\"result\":[{\"meta\":{\"currency\":\"USD\",\"symbol\":\"BZ=F\",\"exchangeName\":\"NYM\",\"fullExchangeName\":\"NY Mercantile\",\"i",
   "29.11 22:01 ERROR B5P: No market data for BZ=F: https://query2.finance.yahoo.com: HTTP 200 {\"chart\":{\"result\":[{\"meta\":{\"currency\":\"USD\",\"symbol\":\"BZ=F\",\"exchangeName\":\"NYM\",\"fullExchangeName\":\"NY Mercantile\",\"i",
   "29.11 22:02 ERROR B5P: No market data for BZ=F: https://query2.finance.yahoo.com: HTTP 200 {\"chart\":{\"result\":[{\"meta\":{\"currency\":\"USD\",\"symbol\":\"BZ=F\",\"exchangeName\":\"NYM\",\"fullExchangeName\":\"NY Mercantile\",\"i",
   "29.11 22:05 ERROR B5P: No market data for BZ=F: https://query2.finance.yahoo.com: HTTP 200 {\"chart\":{\"result\":[{\"meta\":{\"currency\":\"USD\",\"symbol\":\"BZ=F\",\"exchangeName\":\"NYM\",\"fullExchangeName\":\"NY Mercantile\",\"i",
@@ -30238,7 +30236,9 @@
   "30.11 21:46 B6  GPT cevap vermedi: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.",
   "30.11 21:46 B6  karar turu: Claude \u00abPiyasa g\u00fcn\u00fc teknoloji \u00f6nc\u00fcl\u00fc\u011f\u00fcnde pozitif ge\u00e7iriyor ancak son saatte hafif bir yorgunluk var; en g\u00fc\u00e7l\u00fc \u015firkete \u00f6zel momentum TSLA'da.\u00bb / GPT \u00ab-\u00bb",
   "30.11 21:49 N  GPT news failed: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.",
-  "30.11 21:49 N  NEWS (9 new) score -0.50 conf 0.60: Dolar 20 ayl\u0131k zirveye yak\u0131n seyrediyor ve Fed faiz art\u0131r\u0131m\u0131 beklentileri g\u00fc\u00e7leniyor; alt\u0131n 3.700$ seviyesinden geri \u00e7ekiliyor ve \u00fc\u00e7\u00fcnc\u00fc ayl\u0131k d\u00fc\u015f\u00fc\u015fe gidiyor. \u0130ran sava\u015f\u0131 ve jeopolitik gerilim g\u00fcvenli liman talebini destekleyebilir, ancak piyasada bu etkinin dolar ve faiz bask\u0131s\u0131n\u0131n gerisinde kald\u0131\u011f\u0131 g\u00f6r\u00fcl\u00fcyor; ayr\u0131ca baz\u0131 ba\u015fl\u0131klar tutars\u0131z oldu\u011fu i\u00e7in g\u00fcven s\u0131n\u0131rl\u0131."
+  "30.11 21:49 N  NEWS (9 new) score -0.50 conf 0.60: Dolar 20 ayl\u0131k zirveye yak\u0131n seyrediyor ve Fed faiz art\u0131r\u0131m\u0131 beklentileri g\u00fc\u00e7leniyor; alt\u0131n 3.700$ seviyesinden geri \u00e7ekiliyor ve \u00fc\u00e7\u00fcnc\u00fc ayl\u0131k d\u00fc\u015f\u00fc\u015fe gidiyor. \u0130ran sava\u015f\u0131 ve jeopolitik gerilim g\u00fcvenli liman talebini destekleyebilir, ancak piyasada bu etkinin dolar ve faiz bask\u0131s\u0131n\u0131n gerisinde kald\u0131\u011f\u0131 g\u00f6r\u00fcl\u00fcyor; ayr\u0131ca baz\u0131 ba\u015fl\u0131klar tutars\u0131z oldu\u011fu i\u00e7in g\u00fcven s\u0131n\u0131rl\u0131.",
+  "30.11 21:58 B6  GPT cevap vermedi: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.",
+  "30.11 21:58 B6  karar turu: Claude \u00abPiyasa g\u00fcn genelinde pozitif ancak son bir saatte hafif yorgunluk g\u00f6steriyor; \u015firkete \u00f6zg\u00fc g\u00f6receli g\u00fc\u00e7 ve zay\u0131fl\u0131k \u00fczerinden se\u00e7ici i\u015flemler tercih ediliyor.\u00bb / GPT \u00ab-\u00bb"
  ],
  "gold_big": {
   "account": {
@@ -30425,10 +30425,6 @@
   },
   "equity_curve": [
    [
-    1795475820,
-    4963.78
-   ],
-   [
     1795476000,
     4963.78
    ],
@@ -42422,6 +42418,10 @@
    ],
    [
     1796064913,
+    4963.78
+   ],
+   [
+    1796065104,
     4963.78
    ]
   ],
@@ -42537,10 +42537,6 @@
   },
   "equity_curve": [
    [
-    1795475820,
-    4975.18
-   ],
-   [
     1795476000,
     4975.18
    ],
@@ -54534,6 +54530,10 @@
    ],
    [
     1796064913,
+    4975.18
+   ],
+   [
+    1796065104,
     4975.18
    ]
   ],
@@ -54619,10 +54619,6 @@
   },
   "equity_curve": [
    [
-    1795475820,
-    4993.28
-   ],
-   [
     1795476000,
     4993.28
    ],
@@ -66616,6 +66612,10 @@
    ],
    [
     1796064913,
+    4993.28
+   ],
+   [
+    1796065104,
     4993.28
    ]
   ]
@@ -66826,10 +66826,6 @@
   },
   "equity_curve": [
    [
-    1795475820,
-    4969.22
-   ],
-   [
     1795476000,
     4969.22
    ],
@@ -78823,6 +78819,10 @@
    ],
    [
     1796064913,
+    4969.22
+   ],
+   [
+    1796065104,
     4969.22
    ]
   ],
@@ -82901,10 +82901,6 @@
   },
   "equity_curve": [
    [
-    1795475820,
-    5297.35
-   ],
-   [
     1795476000,
     5297.35
    ],
@@ -94898,6 +94894,10 @@
    ],
    [
     1796064913,
+    5297.35
+   ],
+   [
+    1796065104,
     5297.35
    ]
   ],
@@ -96544,10 +96544,6 @@
   },
   "equity_curve": [
    [
-    1795475820,
-    128183.18
-   ],
-   [
     1795476000,
     128183.18
    ],
@@ -108542,15 +108538,19 @@
    [
     1796064913,
     128183.18
+   ],
+   [
+    1796065104,
+    128183.18
    ]
   ],
   "open": {},
   "started": "2026-10-23T14:50:15+00:00",
   "market_open": true,
-  "last_decision_ms": 1796064372062,
+  "last_decision_ms": 1796065092684,
   "view": {
-   "ts": 1796064372062,
-   "claude": "Piyasa g\u00fcn\u00fc teknoloji \u00f6nc\u00fcl\u00fc\u011f\u00fcnde pozitif ge\u00e7iriyor ancak son saatte hafif bir yorgunluk var; en g\u00fc\u00e7l\u00fc \u015firkete \u00f6zel momentum TSLA'da.",
+   "ts": 1796065092684,
+   "claude": "Piyasa g\u00fcn genelinde pozitif ancak son bir saatte hafif yorgunluk g\u00f6steriyor; \u015firkete \u00f6zg\u00fc g\u00f6receli g\u00fc\u00e7 ve zay\u0131fl\u0131k \u00fczerinden se\u00e7ici i\u015flemler tercih ediliyor.",
    "gpt": "",
    "gpt_model": null,
    "claude_model": "claude-opus-5-5",
@@ -108558,7 +108558,7 @@
     "SPY": {
      "claude": [
       "none",
-      0.25
+      0.3
      ],
      "gpt": [
       null,
@@ -108568,7 +108568,7 @@
     "QQQ": {
      "claude": [
       "none",
-      0.25
+      0.3
      ],
      "gpt": [
       null,
@@ -108577,8 +108577,8 @@
     },
     "NVDA": {
      "claude": [
-      "none",
-      0.3
+      "short",
+      0.55
      ],
      "gpt": [
       null,
@@ -108587,8 +108587,8 @@
     },
     "AAPL": {
      "claude": [
-      "none",
-      0.3
+      "long",
+      0.5
      ],
      "gpt": [
       null,
@@ -108597,8 +108597,8 @@
     },
     "TSLA": {
      "claude": [
-      "long",
-      0.55
+      "none",
+      0.4
      ],
      "gpt": [
       null,
@@ -108725,10 +108725,6 @@
   },
   "equity_curve": [
    [
-    1795475820,
-    4876.96
-   ],
-   [
     1795476000,
     4876.96
    ],
@@ -120722,6 +120718,10 @@
    ],
    [
     1796064913,
+    4876.96
+   ],
+   [
+    1796065104,
     4876.96
    ]
   ],
@@ -129549,6 +129549,10 @@
    ],
    [
     1796064913,
+    100
+   ],
+   [
+    1796065104,
     100
    ]
   ],
