@@ -28,6 +28,7 @@ HERE = os.path.dirname(os.path.abspath(sys.argv[0])) if sys.argv and sys.argv[0]
 LOG = os.path.join(HERE, "us30_gunluk.txt")
 STATE = os.path.join(HERE, "us30_durum.json")
 LOCK = os.path.join(HERE, "us30_kilit.txt")
+NTFY = "https://ntfy.sh/erdem-us30-bac00bf67476"      # telefona bildirim: yalnizca kagit islem bilgisi gider, hesap bilgisi gitmez
 
 
 # ---------------- strateji cekirdegi (MT5'siz; gecmis veriyle ayni kod sinanir) ----------------
@@ -117,6 +118,20 @@ def log(*a):
             f.write(line + "\n")
     except OSError:
         pass
+
+
+def notify(title, text, tags="chart_with_upwards_trend"):
+    """Telefona bildirim (ntfy). Islem dongusunu bekletmemek icin ayri bir is parcaciginda; hata olursa sessizce gecer."""
+    import threading
+    import urllib.request
+
+    def go():
+        try:
+            req = urllib.request.Request(NTFY, data=text.encode("utf-8"), headers={"Title": title, "Tags": tags})
+            urllib.request.urlopen(req, timeout=15).read()
+        except Exception:  # noqa: BLE001
+            pass
+    threading.Thread(target=go, daemon=True).start()
 
 
 def load_state():
@@ -218,6 +233,9 @@ def main():
         price = ask if d > 0 else bid
         st["open"] = {"t": datetime.datetime.now().isoformat(timespec="seconds"), "d": d, "price": price, "spread": round(ask - bid, 2)}
         log("GIRIS %s @ %.2f (fark %.1f)" % ("ALIS" if d > 0 else "SATIS", price, ask - bid))
+        notify("US30 GIRIS: %s" % ("ALIS" if d > 0 else "SATIS"), "Fiyat %.2f\nStop %.2f (%.0f puan, yaklaşık %.2f $)\n%s" % (
+            price, price - d * STOP, STOP, STOP * LOT, "Demo emri" if send_orders else "Kâğıt işlem, gerçek emir yok"),
+            "green_circle" if d > 0 else "red_circle")
         if send_orders:
             sl = round(price - d * STOP * 1.25, digits)     # koruyucu stop: bot/PC dursa bile araci kurumda durur
             req = {"action": mt5.TRADE_ACTION_DEAL, "symbol": SYMBOL, "volume": LOT, "price": price, "sl": sl,
@@ -262,8 +280,16 @@ def main():
         save_state(st)
         log("CIKIS (%s) @ %.2f | %+.1f puan = %+.2f $ | bakiye %.2f | toplam islem %d" % (
             why, price, pts, usd, st["paper_balance"], len(st["trades"])))
+        today = datetime.date.today().isoformat()
+        day = [x for x in st["trades"] if x["out"][:10] == today]
+        notify("US30 CIKIS: %+.2f $" % usd, "%s @ %.2f (%s)\n%+.1f puan\nBugün: %d işlem, %+.2f $\nBakiye: %.2f $" % (
+            "Alış kapandı" if d > 0 else "Satış kapandı", price, why, pts, len(day), sum(x["usd"] for x in day), st["paper_balance"]),
+            "white_check_mark" if usd > 0 else "x")
 
     log("calisiyor. Giris saatleri sunucu 16:30-19:00 (TR 17:30-20:00). Bu pencere acik kalmali.")
+    notify("US30 botu basladi", "%s\nİşlem saatleri TR 17:30–20:00\nKâğıt bakiye: %.2f $" % (
+        "Demo hesap: demo emri gönderir" if send_orders else "Gerçek hesap: emir göndermez, kâğıt üzerinde tutar", st["paper_balance"]), "rocket")
+    last_note = time.time()
     while True:
         try:
             if not connect():
@@ -316,10 +342,19 @@ def main():
                 log("calisiyor | sunucu %02d:%02d | fiyat %s | acik islem: %s | bugunku mum %d | kagit bakiye %.2f | islem %d" % (
                     sod // 3600, sod % 3600 // 60, tk.bid if tk else "?", "var" if eng.pos else "yok", len(eng.bars),
                     st["paper_balance"], len(st["trades"])))
+                o = st.get("open")
+                if o and tk and eng.pos is not None:      # acik islem varken 15 dakikada bir ara durum
+                    live = o["d"] * ((tk.bid if o["d"] > 0 else tk.ask) - o["price"])
+                    notify("US30 acik islem: %+.2f $" % (live * LOT), "%s @ %.2f, şu an %.2f\n%+.1f puan\nStop şu an %.2f" % (
+                        "Alış" if o["d"] > 0 else "Satış", o["price"], tk.bid if o["d"] > 0 else tk.ask, live, eng.stop_level()), "hourglass")
+                elif 16 * 3600 + 1800 <= sod < 19 * 3600 and time.time() - last_note > 3500:
+                    last_note = time.time()
+                    notify("US30 botu calisiyor", "Açık işlem yok, sinyal bekliyor.\nBakiye: %.2f $" % st["paper_balance"], "eyes")
         except KeyboardInterrupt:
             break
         except Exception:  # noqa: BLE001
             log("hata (devam ediliyor):", traceback.format_exc()[-400:])
+            notify("US30 botu: hata", traceback.format_exc()[-300:], "warning")
             time.sleep(5)
         time.sleep(0.5)
 
