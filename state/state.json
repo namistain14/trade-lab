@@ -96,10 +96,6 @@
   },
   "equity_curve": [
    [
-    1795472906,
-    5119.22
-   ],
-   [
     1795473086,
     5119.74
    ],
@@ -12094,6 +12090,10 @@
    [
     1796061994,
     5145.97
+   ],
+   [
+    1796062183,
+    5145.97
    ]
   ],
   "archive": [
@@ -15168,10 +15168,6 @@
   },
   "equity_curve": [
    [
-    1795472906,
-    4868.5
-   ],
-   [
     1795473086,
     4868.5
    ],
@@ -27165,6 +27161,10 @@
    ],
    [
     1796061994,
+    4868.5
+   ],
+   [
+    1796062183,
     4868.5
    ]
   ],
@@ -29939,8 +29939,6 @@
   ]
  },
  "log": [
-  "29.11 21:04 ERROR B5P: No market data for BZ=F: https://query2.finance.yahoo.com: HTTP 200 {\"chart\":{\"result\":[{\"meta\":{\"currency\":\"USD\",\"symbol\":\"BZ=F\",\"exchangeName\":\"NYM\",\"fullExchangeName\":\"NY Mercantile\",\"i",
-  "29.11 21:07 ERROR B5P: No market data for BZ=F: https://query2.finance.yahoo.com: HTTP 200 {\"chart\":{\"result\":[{\"meta\":{\"currency\":\"USD\",\"symbol\":\"BZ=F\",\"exchangeName\":\"NYM\",\"fullExchangeName\":\"NY Mercantile\",\"i",
   "29.11 21:10 ERROR B5P: No market data for BZ=F: https://query2.finance.yahoo.com: HTTP 200 {\"chart\":{\"result\":[{\"meta\":{\"currency\":\"USD\",\"symbol\":\"BZ=F\",\"exchangeName\":\"NYM\",\"fullExchangeName\":\"NY Mercantile\",\"i",
   "29.11 21:13 ERROR B5P: No market data for BZ=F: https://query2.finance.yahoo.com: HTTP 200 {\"chart\":{\"result\":[{\"meta\":{\"currency\":\"USD\",\"symbol\":\"BZ=F\",\"exchangeName\":\"NYM\",\"fullExchangeName\":\"NY Mercantile\",\"i",
   "29.11 21:13 ERROR B5P: No market data for BZ=F: https://query2.finance.yahoo.com: HTTP 200 {\"chart\":{\"result\":[{\"meta\":{\"currency\":\"USD\",\"symbol\":\"BZ=F\",\"exchangeName\":\"NYM\",\"fullExchangeName\":\"NY Mercantile\",\"i",
@@ -30238,7 +30236,9 @@
   "30.11 20:57 B6  GPT cevap vermedi: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.",
   "30.11 20:57 B6  karar turu: Claude \u00abPiyasa teknoloji \u00f6nc\u00fcl\u00fc\u011f\u00fcnde pozitif seyrediyor ve \u00f6\u011fleden sonra yukar\u0131 y\u00f6nl\u00fc momentum korunuyor.\u00bb / GPT \u00ab-\u00bb",
   "30.11 21:00 N  GPT news failed: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.",
-  "30.11 21:00 N  NEWS (12 new) score -0.50 conf 0.60: Fed faiz art\u0131r\u0131m\u0131 beklentileri, g\u00fc\u00e7lenen dolar ve y\u00fckselen PCE enflasyonu alt\u0131n i\u00e7in bask\u0131lay\u0131c\u0131; alt\u0131n \u00fc\u00e7 ayl\u0131k d\u00fc\u015f\u00fc\u015f e\u011filiminde. \u0130ran sava\u015f\u0131 ve Ukrayna'daki gerilim g\u00fcvenli liman talebini destekliyor olsa da bu etki, faiz ve dolar kaynakl\u0131 bask\u0131n\u0131n gerisinde kal\u0131yor."
+  "30.11 21:00 N  NEWS (12 new) score -0.50 conf 0.60: Fed faiz art\u0131r\u0131m\u0131 beklentileri, g\u00fc\u00e7lenen dolar ve y\u00fckselen PCE enflasyonu alt\u0131n i\u00e7in bask\u0131lay\u0131c\u0131; alt\u0131n \u00fc\u00e7 ayl\u0131k d\u00fc\u015f\u00fc\u015f e\u011filiminde. \u0130ran sava\u015f\u0131 ve Ukrayna'daki gerilim g\u00fcvenli liman talebini destekliyor olsa da bu etki, faiz ve dolar kaynakl\u0131 bask\u0131n\u0131n gerisinde kal\u0131yor.",
+  "30.11 21:09 B6  GPT cevap vermedi: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.",
+  "30.11 21:09 B6  karar turu: Claude \u00abTeknoloji \u00f6nc\u00fcl\u00fc\u011f\u00fcnde pozitif ve istikrarl\u0131 bir seans var; \u00f6\u011fleden sonra trend takibi i\u00e7in ortam olumlu.\u00bb / GPT \u00ab-\u00bb"
  ],
  "gold_big": {
   "account": {
@@ -30425,10 +30425,6 @@
   },
   "equity_curve": [
    [
-    1795472906,
-    4963.78
-   ],
-   [
     1795473086,
     4963.78
    ],
@@ -42422,6 +42418,10 @@
    ],
    [
     1796061994,
+    4963.78
+   ],
+   [
+    1796062183,
     4963.78
    ]
   ],
@@ -42537,10 +42537,6 @@
   },
   "equity_curve": [
    [
-    1795472906,
-    4975.18
-   ],
-   [
     1795473086,
     4975.18
    ],
@@ -54534,6 +54530,10 @@
    ],
    [
     1796061994,
+    4975.18
+   ],
+   [
+    1796062183,
     4975.18
    ]
   ],
@@ -54619,10 +54619,6 @@
   },
   "equity_curve": [
    [
-    1795472906,
-    4993.28
-   ],
-   [
     1795473086,
     4993.28
    ],
@@ -66616,6 +66612,10 @@
    ],
    [
     1796061994,
+    4993.28
+   ],
+   [
+    1796062183,
     4993.28
    ]
   ]
@@ -66826,10 +66826,6 @@
   },
   "equity_curve": [
    [
-    1795472906,
-    4969.22
-   ],
-   [
     1795473086,
     4969.22
    ],
@@ -78823,6 +78819,10 @@
    ],
    [
     1796061994,
+    4969.22
+   ],
+   [
+    1796062183,
     4969.22
    ]
   ],
@@ -82901,10 +82901,6 @@
   },
   "equity_curve": [
    [
-    1795472906,
-    5297.35
-   ],
-   [
     1795473086,
     5297.35
    ],
@@ -94898,6 +94894,10 @@
    ],
    [
     1796061994,
+    5297.35
+   ],
+   [
+    1796062183,
     5297.35
    ]
   ],
@@ -96544,10 +96544,6 @@
   },
   "equity_curve": [
    [
-    1795472906,
-    128183.18
-   ],
-   [
     1795473086,
     128183.18
    ],
@@ -108542,23 +108538,27 @@
    [
     1796061994,
     128183.18
+   ],
+   [
+    1796062183,
+    128183.18
    ]
   ],
   "open": {},
   "started": "2026-10-23T14:50:15+00:00",
   "market_open": true,
-  "last_decision_ms": 1796061453371,
+  "last_decision_ms": 1796062173622,
   "view": {
-   "ts": 1796061453371,
-   "claude": "Piyasa teknoloji \u00f6nc\u00fcl\u00fc\u011f\u00fcnde pozitif seyrediyor ve \u00f6\u011fleden sonra yukar\u0131 y\u00f6nl\u00fc momentum korunuyor.",
+   "ts": 1796062173622,
+   "claude": "Teknoloji \u00f6nc\u00fcl\u00fc\u011f\u00fcnde pozitif ve istikrarl\u0131 bir seans var; \u00f6\u011fleden sonra trend takibi i\u00e7in ortam olumlu.",
    "gpt": "",
    "gpt_model": null,
    "claude_model": "claude-opus-5-5",
    "picks": {
     "SPY": {
      "claude": [
-      "long",
-      0.45
+      "none",
+      0.35
      ],
      "gpt": [
       null,
@@ -108568,7 +108568,7 @@
     "QQQ": {
      "claude": [
       "long",
-      0.5
+      0.45
      ],
      "gpt": [
       null,
@@ -108578,7 +108578,7 @@
     "NVDA": {
      "claude": [
       "none",
-      0.35
+      0.3
      ],
      "gpt": [
       null,
@@ -108725,10 +108725,6 @@
   },
   "equity_curve": [
    [
-    1795472906,
-    4876.96
-   ],
-   [
     1795473086,
     4876.96
    ],
@@ -120722,6 +120718,10 @@
    ],
    [
     1796061994,
+    4876.96
+   ],
+   [
+    1796062183,
     4876.96
    ]
   ],
@@ -129481,6 +129481,10 @@
    ],
    [
     1796061994,
+    100
+   ],
+   [
+    1796062183,
     100
    ]
   ],
