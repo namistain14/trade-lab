@@ -1,3 +1,10 @@
+## 30.11.2026 13:28 — Trade Agent App
+- Yapılan: XM verisiyle 8 üründe 1.320'şer ayarlık strateji taraması yapıldı (lab/search_xm.py, reports/search_xm.md). En tutarlı aday: Dow Jones'ta New York açılışında hareket yönünde giriş + geniş takip eden stop; spread düşülmüş 3 ayın üçü de artıda, günde ~5 işlem. Saniyelik/dar stoplu hiçbir ayar kârlı değil.
+- Durum: yarım
+- Yarım kalan: adayın XM demo hesabında canlı sınanması (bot yazılmadı)
+- Erdem'den beklenen: demo hesapta deneme için onay
+- Yeni ajan/otomasyon: yok
+
 ## 30.11.2026 13:20 — Trade Agent App
 - Yapılan: XM'in kendi 3 aylık tick verisi bilgisayardan alındı (bridge/xm_veri.bat, yalnızca okur) ve kırılım + takip eden stop testi XM fiyatı ve spread'iyle 8 üründe tekrarlandı (lab/backtest_xm.py, reports/backtest_xm.md). Hiçbir üründe kâr yok: altın spread'i 0,55 $ çıktı, XM fiyatında kırılım yazı-turadan farksız; önceki altın kârı Binance token verisinin yanılgısıydı.
 - Durum: bitti
