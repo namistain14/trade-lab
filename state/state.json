@@ -96,10 +96,6 @@
   },
   "equity_curve": [
    [
-    1795485473,
-    5116.94
-   ],
-   [
     1795485660,
     5118.46
    ],
@@ -12094,6 +12090,10 @@
    [
     1796074565,
     5145.97
+   ],
+   [
+    1796074750,
+    5145.97
    ]
   ],
   "archive": [
@@ -15168,10 +15168,6 @@
   },
   "equity_curve": [
    [
-    1795485473,
-    4868.5
-   ],
-   [
     1795485660,
     4868.5
    ],
@@ -27166,34 +27162,29 @@
    [
     1796074565,
     4868.5
+   ],
+   [
+    1796074750,
+    4868.5
    ]
   ],
   "news": {
-   "score": -0.6,
-   "confidence": 0.7,
-   "reason": "Piyasalar 9 Aral\u0131k'ta faiz art\u0131r\u0131m\u0131n\u0131 %100 fiyatl\u0131yor ve tahvil yat\u0131r\u0131mc\u0131lar\u0131 Aral\u0131k sonras\u0131 da ek art\u0131r\u0131m bahsediyor; bu s\u0131k\u0131la\u015fma beklentisi reel faizleri ve dolar\u0131 yukar\u0131 iterek alt\u0131n i\u00e7in net olumsuz. Dolar ay\u0131n en g\u00fc\u00e7l\u00fc ay\u0131na gidiyor, sava\u015f ve jeopolitik haberler ise \u00e7o\u011funlukla eski ve fiyatlanm\u0131\u015f oldu\u011fundan g\u00fcvenli liman talebini belirgin bi\u00e7imde art\u0131rm\u0131yor.",
+   "score": -0.5,
+   "confidence": 0.6,
+   "reason": "Fed'in 9 Aral\u0131k'ta faiz art\u0131rma olas\u0131l\u0131\u011f\u0131n\u0131n %100 olarak fiyatlanmas\u0131 ve tahvil piyasas\u0131nda Aral\u0131k sonras\u0131 da daha fazla art\u0131rma beklentisi, reel faizleri y\u00fckseltip dolar\u0131 g\u00fc\u00e7lendirdi\u011fi i\u00e7in alt\u0131n \u00fczerinde bask\u0131 yarat\u0131yor. Sava\u015f ve jeopolitik haberlerinin \u00e7o\u011fu eski veya zaten fiyatlanm\u0131\u015f oldu\u011fundan g\u00fcvenli liman talebini belirgin bi\u00e7imde art\u0131rmas\u0131 beklenmiyor.",
    "n": 45,
-   "ts": 1796074030159,
+   "ts": 1796074748772,
    "new_headlines": 8,
    "key_events": [
-    "Fed'in 9 Aral\u0131k'ta faiz art\u0131rmas\u0131 %100 fiyatlan\u0131yor (vadeli i\u015flem piyasas\u0131)",
-    "Tahvil yat\u0131r\u0131mc\u0131lar\u0131 Aral\u0131k sonras\u0131 da ek faiz art\u0131r\u0131m\u0131 bahsediyor; dolar ay\u0131n en g\u00fc\u00e7l\u00fc ay\u0131na y\u00f6neliyor",
-    "Ukrayna/Rusya ve \u0130ran \u00e7at\u0131\u015fmalar\u0131 devam ediyor ama yeni ve ani bir \u015fok yok"
+    "Fed 9 Aral\u0131k'ta faiz art\u0131r\u0131m\u0131 olas\u0131l\u0131\u011f\u0131 %100 (vadeli i\u015flem piyasas\u0131)",
+    "Tahvil piyasas\u0131 Aral\u0131k sonras\u0131 da daha fazla Fed art\u0131r\u0131m\u0131 bekliyor",
+    "G\u00fc\u00e7lenen dolar alt\u0131n \u00fczerinde bask\u0131 olu\u015fturuyor"
    ],
    "gpt": null,
    "score_placeholder": "none",
    "score_note": "none"
   },
   "news_history": [
-   {
-    "ts": 1795484181435,
-    "score": -0.3,
-    "confidence": 0.5,
-    "reason": "Dolar 19-20 ayl\u0131k zirveye yak\u0131n seyrediyor ve Fed'in Aral\u0131k'ta faiz art\u0131rabilece\u011fine dair beklentiler g\u00fc\u00e7leniyor; bu, alt\u0131n i\u00e7in faiz ve dolar kanal\u0131ndan bask\u0131 olu\u015fturuyor. Rusya-NATO gerilimi ve sava\u015f haberleri jeopolitik talebi destekliyor, ancak bu haberler b\u00fcy\u00fck \u00f6l\u00e7\u00fcde fiyatlanm\u0131\u015f durumda; alt\u0131ndaki k\u0131sa vadeli toparlanma ise ucuzluktan al\u0131mla s\u0131n\u0131rl\u0131.",
-    "new": 10,
-    "gpt_score": null,
-    "gpt_confidence": null
-   },
    {
     "ts": 1795484940081,
     "score": -0.45,
@@ -29884,14 +29875,26 @@
     "new": 8,
     "gpt_score": null,
     "gpt_confidence": null
+   },
+   {
+    "ts": 1796074748772,
+    "score": -0.5,
+    "confidence": 0.6,
+    "reason": "Fed'in 9 Aral\u0131k'ta faiz art\u0131rma olas\u0131l\u0131\u011f\u0131n\u0131n %100 olarak fiyatlanmas\u0131 ve tahvil piyasas\u0131nda Aral\u0131k sonras\u0131 da daha fazla art\u0131rma beklentisi, reel faizleri y\u00fckseltip dolar\u0131 g\u00fc\u00e7lendirdi\u011fi i\u00e7in alt\u0131n \u00fczerinde bask\u0131 yarat\u0131yor. Sava\u015f ve jeopolitik haberlerinin \u00e7o\u011fu eski veya zaten fiyatlanm\u0131\u015f oldu\u011fundan g\u00fcvenli liman talebini belirgin bi\u00e7imde art\u0131rmas\u0131 beklenmiyor.",
+    "new": 8,
+    "gpt_score": null,
+    "gpt_confidence": null
    }
   ],
   "news_calls": {
    "date": "2026-12-01",
-   "n": 3
+   "n": 4
   },
   "news_seen": [
+   "Frogs O\u2019 War Reacts Survey: Should Adam Schobel be TCU\u2019s starting quarterback in 2027? - Frogs O' War",
+   "U.N. warns hunger will deepen in Middle East as war, fuel costs and aid cuts collide - Japan Today",
    "GOP Faces \u2018Civil War\u2019 Over MAGA Movement\u2019s Future After Midterm Wipeout - GV Wire",
+   "Before 2028, this is the next battle in the Republican Party \u2018civil war\u2019 - AL.com",
    "Russian national pleads guilty for evading US sanctions, faces up to 20 years in prison - WRGB",
    "Odds Fed will hike benchmark rate on Dec. 9 are 100%: Futures traders - CFO Dive",
    "Russian \u2018new security framework\u2019 won\u2019t end Ukraine War as claimed - Asia Times",
@@ -29900,47 +29903,42 @@
    "Strong Dollar, Fed Decision Cloud Grain Markets as Analysts Eye a December Grind Higher - American Ag Network",
    "Trump Renews War on Federal Data With Rant on \u2018Fake Economic Numbers\u2019 - Talking Points Memo",
    "Iran calls seized Starlink gear \u2018lawful spoils\u2019 of war - The Washington Post",
+   "Snowbird Outlaw Nationals Start Bradenton Cold War Pro Mod Series - FloRacing",
    "War on Women Report: Huge Election Wins, Some Abortion-Rights Losses; Federal Court Ends Pregnant Worker Protections; Another Member of Congress Accused of Sexual Harassment - Ms. Magazine",
    "Haygood\u2019s latest novel named notable book of 2026 by the New York Times - Miami University",
    "Turkish defense chief meets Hegseth to push for sanctions relief before new US Congress - Al-Monitor",
    "Forex Today: EMU inflation leads the schedule ahead of US ISM and JOLTs releases - www.tmgm.com",
    "Federal Reserve outlook maintains pressure on gold as dollar strengthens - Traders Union",
-   "Gold is among the worst-performing assets in 20... - Pluang",
    "Dollar Gains on the Outlook for Tighter Fed Policy - Barchart.com",
    "Latvian financial intelligence official explains why Russia cannot be hit with all sanctions at once - Ukrinform",
    "Inside Ukraine\u2019s Underground War - Foreign Policy",
+   "Gold Rate Today in Jalaun, 01 Dec 2026 - Live 18K, 22K & 24K Gold Prices - Kotak Neo",
    "Sanctions Watch (November 2026) - Center for Economic and Policy Research",
    "USAF F-35As in the Middle East Are Now Flying with the New AIM-9X-3 Missile - The Aviationist",
    "Roskilde Adds Ad\u00e9la, Thundercat, The War on Drugs & More - Pollstar News",
    "Rihanna speaks about 'terrifying' drive-by shooting at her home for first time",
-   "$50,000-to-Win Snowbird Outlaw Nationals to Kick Off Bradenton's Cold War Pro Mod Series - Yahoo Sports",
-   "EXCLUSIVE: Russian cargo ship possibly sank off Egypt's coast, three sources say - Reuters",
    "North Korean Copies of Storm Shadow and Brimstone Missiles Resurface in New Photo - The Aviationist",
    "After the Bell | Firming U.S. dollar weighs on grains complex - Pro Farmer",
    "Van Epps: Fort Hood shooter brought war home, ending 13 lives | COMMENTARY - Clarksville Now",
    "Global conflicts could spill over into one big World War 3 under Trump\u2019s watch, experts warn - The Independent",
    "Gold Holds Its Rebound, but Barrick Mining (NYSE:B) and Newmont (NYSE:NEM) Still Face Margin Questions - kalkine.com",
    "Bond traders are betting on more Fed rate hikes beyond December - MarketWatch",
-   "Bond Buyers Are Pulling the 10-Year Treasury Yield Lower Even as the Fed Gets Ready to Hike - 24/7 Wall St.",
    "Washington Policy Weekly: United States Continues Pressure on Iran Through Sanctions and Blockade - Arab Center Washington DC",
+   "The Circularity of Circulation - Mises Institute",
+   "Gold Rate Today in Rayagada (01 Dec 2026) - Kotak Neo",
    "New Dutch memorial honors Black American soldiers from World War II - Task & Purpose",
    "Odesa\u2019s residents bear brunt of Black Sea blockade as Putin seeks to make city unlivable - The Guardian",
    "Germany, Italy caution Ukraine on widening war after Libya, Baltic strikes - Al Jazeera",
    "Guest Tyler Lyle (of The Midnight) + archives from The War & Treaty, Richard Thompson and more | Acoustic Caf\u00e9 - WDET 101.9 FM",
-   "Dollar set for strongest month since July 2025 with focus on AI trade - \u0634\u0628\u0643\u0629 \u062a\u0648\u0627\u0635\u0644 \u0627\u0644\u0625\u062e\u0628\u0627\u0631\u064a\u0629",
    "Under sanctions, Iranian bank fails in the U.K. - Investment Executive",
    "Gold Rate Today in Pune (01 Dec 2026) - Kotak Neo",
    "On Russia's Doorstep: How War And Migration Are Reshaping Kazakhstan's Pavlodar - Radio Free Europe/Radio Liberty",
    "Lebanon arrests Syrian ex-general wanted in connection with chemical weapons attacks",
    "SpaceX, Other Firms Cut From Golden Dome Space Missile Defense - Bloomberg.com",
-   "Opinion | Putin\u2019s missiles hit Poland. Go shoot them down. - The Washington Post",
-   "Donor Intent Watch: A War Between the States and DEI-Restricted Scholarship Disputes in Kentucky - Philanthropy Roundtable",
-   "Australia Sanctions Two Men Over IRGC-Linked Arson Attacks on Melbourne Synagogue and Sydney Kosher Deli - Combat Antisemitism Movement"
+   "Gold Rate Today in Hyderabad (01 Dec 2026) - Kotak Neo"
   ]
  },
  "log": [
-  "29.11 23:54 ERROR B5P: No market data for BZ=F: https://query2.finance.yahoo.com: HTTP 200 {\"chart\":{\"result\":[{\"meta\":{\"currency\":\"USD\",\"symbol\":\"BZ=F\",\"exchangeName\":\"NYM\",\"fullExchangeName\":\"NY Mercantile\",\"i",
-  "29.11 23:57 ERROR B5P: No market data for BZ=F: https://query2.finance.yahoo.com: HTTP 200 {\"chart\":{\"result\":[{\"meta\":{\"currency\":\"USD\",\"symbol\":\"BZ=F\",\"exchangeName\":\"NYM\",\"fullExchangeName\":\"NY Mercantile\",\"i",
   "30.11 00:00 ERROR B5P: No market data for BZ=F: https://query2.finance.yahoo.com: HTTP 200 {\"chart\":{\"result\":[{\"meta\":{\"currency\":\"USD\",\"symbol\":\"BZ=F\",\"exchangeName\":\"NYM\",\"fullExchangeName\":\"NY Mercantile\",\"i",
   "30.11 00:03 ERROR B5P: No market data for BZ=F: https://query2.finance.yahoo.com: HTTP 200 {\"chart\":{\"result\":[{\"meta\":{\"currency\":\"USD\",\"symbol\":\"BZ=F\",\"exchangeName\":\"NYM\",\"fullExchangeName\":\"NY Mercantile\",\"i",
   "30.11 00:06 ERROR B5P: No market data for BZ=F: https://query2.finance.yahoo.com: HTTP 200 {\"chart\":{\"result\":[{\"meta\":{\"currency\":\"USD\",\"symbol\":\"BZ=F\",\"exchangeName\":\"NYM\",\"fullExchangeName\":\"NY Mercantile\",\"i",
@@ -30238,7 +30236,9 @@
   "01.12 00:15 N  GPT news failed: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.",
   "01.12 00:15 N  NEWS (13 new) score -0.30 conf 0.45: Piyasa haberleri a\u011f\u0131rl\u0131kl\u0131 olarak alt\u0131n i\u00e7in bask\u0131 y\u00f6n\u00fcnde: g\u00fc\u00e7l\u00fc dolar ve Fed'in daha fazla faiz art\u0131r\u0131m\u0131 beklentisi (Aral\u0131k sonras\u0131) reel faizleri y\u00fckselterek alt\u0131n \u00fczerinde negatif etki yarat\u0131yor. Jeopolitik haberler (\u0130ran, Ukrayna, Balt\u0131k/Karadeniz gerilimi) \u00e7ok say\u0131da olsa da genel nitelikte ve zaten fiyatlanm\u0131\u015f g\u00f6r\u00fcn\u00fcyor, bu nedenle g\u00fcvenli liman talebini belirgin bi\u00e7imde desteklemiyor.",
   "01.12 00:27 N  GPT news failed: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.",
-  "01.12 00:27 N  NEWS (8 new) score -0.60 conf 0.70: Piyasalar 9 Aral\u0131k'ta faiz art\u0131r\u0131m\u0131n\u0131 %100 fiyatl\u0131yor ve tahvil yat\u0131r\u0131mc\u0131lar\u0131 Aral\u0131k sonras\u0131 da ek art\u0131r\u0131m bahsediyor; bu s\u0131k\u0131la\u015fma beklentisi reel faizleri ve dolar\u0131 yukar\u0131 iterek alt\u0131n i\u00e7in net olumsuz. Dolar ay\u0131n en g\u00fc\u00e7l\u00fc ay\u0131na gidiyor, sava\u015f ve jeopolitik haberler ise \u00e7o\u011funlukla eski ve fiyatlanm\u0131\u015f oldu\u011fundan g\u00fcvenli liman talebini belirgin bi\u00e7imde art\u0131rm\u0131yor."
+  "01.12 00:27 N  NEWS (8 new) score -0.60 conf 0.70: Piyasalar 9 Aral\u0131k'ta faiz art\u0131r\u0131m\u0131n\u0131 %100 fiyatl\u0131yor ve tahvil yat\u0131r\u0131mc\u0131lar\u0131 Aral\u0131k sonras\u0131 da ek art\u0131r\u0131m bahsediyor; bu s\u0131k\u0131la\u015fma beklentisi reel faizleri ve dolar\u0131 yukar\u0131 iterek alt\u0131n i\u00e7in net olumsuz. Dolar ay\u0131n en g\u00fc\u00e7l\u00fc ay\u0131na gidiyor, sava\u015f ve jeopolitik haberler ise \u00e7o\u011funlukla eski ve fiyatlanm\u0131\u015f oldu\u011fundan g\u00fcvenli liman talebini belirgin bi\u00e7imde art\u0131rm\u0131yor.",
+  "01.12 00:39 N  GPT news failed: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.",
+  "01.12 00:39 N  NEWS (8 new) score -0.50 conf 0.60: Fed'in 9 Aral\u0131k'ta faiz art\u0131rma olas\u0131l\u0131\u011f\u0131n\u0131n %100 olarak fiyatlanmas\u0131 ve tahvil piyasas\u0131nda Aral\u0131k sonras\u0131 da daha fazla art\u0131rma beklentisi, reel faizleri y\u00fckseltip dolar\u0131 g\u00fc\u00e7lendirdi\u011fi i\u00e7in alt\u0131n \u00fczerinde bask\u0131 yarat\u0131yor. Sava\u015f ve jeopolitik haberlerinin \u00e7o\u011fu eski veya zaten fiyatlanm\u0131\u015f oldu\u011fundan g\u00fcvenli liman talebini belirgin bi\u00e7imde art\u0131rmas\u0131 beklenmiyor."
  ],
  "gold_big": {
   "account": {
@@ -30425,10 +30425,6 @@
   },
   "equity_curve": [
    [
-    1795485473,
-    4963.78
-   ],
-   [
     1795485660,
     4963.78
    ],
@@ -42422,6 +42418,10 @@
    ],
    [
     1796074565,
+    4963.78
+   ],
+   [
+    1796074750,
     4963.78
    ]
   ],
@@ -42537,10 +42537,6 @@
   },
   "equity_curve": [
    [
-    1795485473,
-    4975.18
-   ],
-   [
     1795485660,
     4975.18
    ],
@@ -54534,6 +54530,10 @@
    ],
    [
     1796074565,
+    4975.18
+   ],
+   [
+    1796074750,
     4975.18
    ]
   ],
@@ -54619,10 +54619,6 @@
   },
   "equity_curve": [
    [
-    1795485473,
-    4993.28
-   ],
-   [
     1795485660,
     4993.28
    ],
@@ -66616,6 +66612,10 @@
    ],
    [
     1796074565,
+    4993.28
+   ],
+   [
+    1796074750,
     4993.28
    ]
   ]
@@ -66826,10 +66826,6 @@
   },
   "equity_curve": [
    [
-    1795485473,
-    4969.22
-   ],
-   [
     1795485660,
     4969.22
    ],
@@ -78823,6 +78819,10 @@
    ],
    [
     1796074565,
+    4969.22
+   ],
+   [
+    1796074750,
     4969.22
    ]
   ],
@@ -82901,10 +82901,6 @@
   },
   "equity_curve": [
    [
-    1795485473,
-    5297.35
-   ],
-   [
     1795485660,
     5297.35
    ],
@@ -94898,6 +94894,10 @@
    ],
    [
     1796074565,
+    5297.35
+   ],
+   [
+    1796074750,
     5297.35
    ]
   ],
@@ -96544,10 +96544,6 @@
   },
   "equity_curve": [
    [
-    1795485473,
-    128183.18
-   ],
-   [
     1795485660,
     128183.18
    ],
@@ -108541,6 +108537,10 @@
    ],
    [
     1796074565,
+    128183.18
+   ],
+   [
+    1796074750,
     128183.18
    ]
   ],
@@ -108725,10 +108725,6 @@
   },
   "equity_curve": [
    [
-    1795485473,
-    4876.96
-   ],
-   [
     1795485660,
     4876.96
    ],
@@ -120722,6 +120718,10 @@
    ],
    [
     1796074565,
+    4876.96
+   ],
+   [
+    1796074750,
     4876.96
    ]
   ],
@@ -129773,6 +129773,10 @@
    ],
    [
     1796074565,
+    100
+   ],
+   [
+    1796074750,
     100
    ]
   ],
