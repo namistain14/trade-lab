@@ -1,3 +1,10 @@
+## 30.11.2026 15:03 — Trade Agent App
+- Yapılan: Düşük masraflı altın hesapları araştırıldı (en ucuzlar ons başına ~0,10–0,19 $, XM standart 0,55 $) ve XM verisindeki 1.320 ayarlık altın taraması 0,10 / 0,16 / 0,25 $ masrafla tekrarlandı (reports/search_xm_x*.md). Masraf 0,10 $'a inse bile hızlı ayarlar 3. ayda tutmuyor; sorun yalnız masraf değil.
+- Durum: bitti
+- Yarım kalan: yavaş iki adayın (S3 kuralları altın/Nasdaq, Dow NY açılışı) demo hesapta canlı sınanması
+- Erdem'den beklenen: demo deneme için onay
+- Yeni ajan/otomasyon: yok
+
 ## 30.11.2026 14:53 — Trade Agent App
 - Yapılan: Kâr al ve stop'u spread'in katı (2–20×) olarak koyan seri işlem, XM altın verisinde 100 $'lık hesapla test edildi (lab/backtest_spread_stops.py, reports/backtest_spread_stops.md). 25 kombinasyonun hepsi zararda; hesap 1–8 iş gününde bitiyor.
 - Durum: bitti

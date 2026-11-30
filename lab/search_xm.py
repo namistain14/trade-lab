@@ -26,6 +26,8 @@ from backtest_xm import NAMES, DST_END  # noqa: E402
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 XM_DIR = os.environ.get("XM_DIR", "xm_veri")
+SCALE = float(os.environ.get("XM_SCALE", "1"))   # what-if: multiply XM's spread (e.g. 0.29 = a raw-spread account)
+ONLY = [x for x in os.environ.get("XM_ONLY", "").split(",") if x]
 H0, H1 = 8, 21
 NB = (H1 - H0) * 60
 SESS = {"tüm gün": (0, NB), "Londra 10-12": (120, 240), "öğlen 12-16:30": (240, 510), "New York 16:30-19": (510, 660), "akşam 19-21": (660, NB)}
@@ -76,7 +78,7 @@ def load(key):
         first = int(np.flatnonzero(~np.isnan(C))[0])
         for a in (O, H, L, C, S):
             a[:first] = a[first]
-        out.append((date, O, H, L, C, S))
+        out.append((date, O, H, L, C, S * SCALE))
     return out
 
 
@@ -158,7 +160,7 @@ def main():
     report, found = [], []
     for key, name in NAMES:
         fp = os.path.join(XM_DIR, key + ".npz")
-        if not os.path.exists(fp):
+        if not os.path.exists(fp) or (ONLY and key not in ONLY):
             continue
         days = load(key)
         n = len(days)
@@ -206,9 +208,9 @@ def main():
                   f"**{seg[2][0]:+.4g}** ({seg[2][1]}) | {seg[2][2]}/{seg[2][3]} |")
         js.append({"key": key, "R": R, "spread": sp, "sig": sk, "sess": sn, "stop": st, "target": tg, "seg": seg})
     os.makedirs(os.path.join(ROOT, "reports"), exist_ok=True)
-    with open(os.path.join(ROOT, "reports", "search_xm.md"), "w") as f:
+    with open(os.path.join(ROOT, "reports", "search_xm%s.md" % ("" if SCALE == 1 else "_x%s" % SCALE)), "w") as f:
         f.write("\n".join(md) + "\n")
-    with open(os.path.join(ROOT, "reports", "search_xm.json"), "w") as f:
+    with open(os.path.join(ROOT, "reports", "search_xm%s.json" % ("" if SCALE == 1 else "_x%s" % SCALE)), "w") as f:
         json.dump({"summary": [list(map(str, r)) for r in report], "found": js}, f, separators=(",", ":"), default=float)
     print("\n".join(md))
 
