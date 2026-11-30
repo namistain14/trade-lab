@@ -1,7 +1,7 @@
 # trade-lab — SANAL işlem denemesi
 
 > ⚠️ Bu tamamen **sanal (paper) trading**. Hiçbir borsaya emir gitmez, gerçek para yoktur.
-> Son güncelleme: 30.11.2026 21:18 (İstanbul)
+> Son güncelleme: 30.11.2026 21:21 (İstanbul)
 
 ## Bot A — Kripto 1 saatlik trend (x1)
 
@@ -103,8 +103,6 @@ Son işlemler:
 ## Son olaylar
 
 ```
-30.11 20:35 N  NEWS (9 new) score -0.50 conf 0.60: Fed faiz artırımı beklentileri sürüyor, PCE enflasyonu 3 yılın zirvesinde ve dolar yıllık zirvelere yaklaşıyor; bu tablo altın için baskılayıcı. Jeopolitik haberlerin çoğu (İran savaşı, Ukrayna) eski veya fiyatlanmış olduğundan güvenli liman talebini destekleyici bir etki zayıf kalıyor.
-30.11 20:45 B6  GPT cevap vermedi: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.
 30.11 20:45 B6  karar turu: Claude «Teknoloji ağırlıklı pozitif bir seans var; QQQ öncülüğünde ılımlı yükseliş eğilimi sürüyor.» / GPT «-»
 30.11 20:48 N  GPT news failed: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.
 30.11 20:48 N  NEWS (10 new) score -0.50 conf 0.60: Fed faiz artırımı beklentileri yükselirken dolar güçleniyor ve PCE enflasyonu 3 yılın zirvesinde; bu, altın için 1-4 saatlik dönemde baskılayıcı bir etkidir. Jeopolitik haberler (İran, Ukrayna) büyük ölçüde eski ve fiyatlanmış olduğundan güvenli liman talebini belirgin biçimde artırmıyor; ayrıca altın bu sırada %1,69 düşmüş durumda.
@@ -118,6 +116,8 @@ Son işlemler:
 30.11 21:12 N  NEWS (10 new) score -0.50 conf 0.60: Dolar yıllık zirvelere yaklaşırken Fed faiz artırımı beklentileri güçleniyor; bu da altın için 1-4 saatlik vadede baskılayıcı. Jeopolitik gerilim (İran savaşı, Estonya-Rusya sınırı) güvenli liman talebini destekleyebilir, ancak bu etki haberlerde zaten büyük ölçüde fiyatlanmış görünüyor; NFP verisi belirsizliği ise yön riskini artırıyor.
 30.11 21:16 S3  GPT: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.
 30.11 21:16 S3  KURUL NVDA: işlem yok, üç üyeden biri cevap vermedi
+30.11 21:21 B6  GPT cevap vermedi: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.
+30.11 21:21 B6  karar turu: Claude «QQQ öncülüğünde risk iştahı güçlü ve son saatte alıcılar kontrolde, bu yüzden seçici long pozisyonlar tercih ediliyor.» / GPT «-»
 ```
 
 Günlük analiz raporları: `reports/` klasörü. Ayarlar: `config.yaml`.

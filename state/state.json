@@ -96,10 +96,6 @@
   },
   "equity_curve": [
    [
-    1795473626,
-    5121.09
-   ],
-   [
     1795473806,
     5122.78
    ],
@@ -12094,6 +12090,10 @@
    [
     1796062714,
     5145.97
+   ],
+   [
+    1796062901,
+    5145.97
    ]
   ],
   "archive": [
@@ -15168,10 +15168,6 @@
   },
   "equity_curve": [
    [
-    1795473626,
-    4868.5
-   ],
-   [
     1795473806,
     4868.5
    ],
@@ -27165,6 +27161,10 @@
    ],
    [
     1796062714,
+    4868.5
+   ],
+   [
+    1796062901,
     4868.5
    ]
   ],
@@ -29939,8 +29939,6 @@
   ]
  },
  "log": [
-  "29.11 21:19 ERROR B5P: No market data for BZ=F: https://query2.finance.yahoo.com: HTTP 200 {\"chart\":{\"result\":[{\"meta\":{\"currency\":\"USD\",\"symbol\":\"BZ=F\",\"exchangeName\":\"NYM\",\"fullExchangeName\":\"NY Mercantile\",\"i",
-  "29.11 21:22 ERROR B5P: No market data for BZ=F: https://query2.finance.yahoo.com: HTTP 200 {\"chart\":{\"result\":[{\"meta\":{\"currency\":\"USD\",\"symbol\":\"BZ=F\",\"exchangeName\":\"NYM\",\"fullExchangeName\":\"NY Mercantile\",\"i",
   "29.11 21:25 ERROR B5P: No market data for BZ=F: https://query2.finance.yahoo.com: HTTP 200 {\"chart\":{\"result\":[{\"meta\":{\"currency\":\"USD\",\"symbol\":\"BZ=F\",\"exchangeName\":\"NYM\",\"fullExchangeName\":\"NY Mercantile\",\"i",
   "29.11 21:28 ERROR B5P: No market data for BZ=F: https://query2.finance.yahoo.com: HTTP 200 {\"chart\":{\"result\":[{\"meta\":{\"currency\":\"USD\",\"symbol\":\"BZ=F\",\"exchangeName\":\"NYM\",\"fullExchangeName\":\"NY Mercantile\",\"i",
   "29.11 21:31 ERROR B5P: No market data for BZ=F: https://query2.finance.yahoo.com: HTTP 200 {\"chart\":{\"result\":[{\"meta\":{\"currency\":\"USD\",\"symbol\":\"BZ=F\",\"exchangeName\":\"NYM\",\"fullExchangeName\":\"NY Mercantile\",\"i",
@@ -30238,7 +30236,9 @@
   "30.11 21:12 N  GPT news failed: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.",
   "30.11 21:12 N  NEWS (10 new) score -0.50 conf 0.60: Dolar y\u0131ll\u0131k zirvelere yakla\u015f\u0131rken Fed faiz art\u0131r\u0131m\u0131 beklentileri g\u00fc\u00e7leniyor; bu da alt\u0131n i\u00e7in 1-4 saatlik vadede bask\u0131lay\u0131c\u0131. Jeopolitik gerilim (\u0130ran sava\u015f\u0131, Estonya-Rusya s\u0131n\u0131r\u0131) g\u00fcvenli liman talebini destekleyebilir, ancak bu etki haberlerde zaten b\u00fcy\u00fck \u00f6l\u00e7\u00fcde fiyatlanm\u0131\u015f g\u00f6r\u00fcn\u00fcyor; NFP verisi belirsizli\u011fi ise y\u00f6n riskini art\u0131r\u0131yor.",
   "30.11 21:16 S3  GPT: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.",
-  "30.11 21:16 S3  KURUL NVDA: i\u015flem yok, \u00fc\u00e7 \u00fcyeden biri cevap vermedi"
+  "30.11 21:16 S3  KURUL NVDA: i\u015flem yok, \u00fc\u00e7 \u00fcyeden biri cevap vermedi",
+  "30.11 21:21 B6  GPT cevap vermedi: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.",
+  "30.11 21:21 B6  karar turu: Claude \u00abQQQ \u00f6nc\u00fcl\u00fc\u011f\u00fcnde risk i\u015ftah\u0131 g\u00fc\u00e7l\u00fc ve son saatte al\u0131c\u0131lar kontrolde, bu y\u00fczden se\u00e7ici long pozisyonlar tercih ediliyor.\u00bb / GPT \u00ab-\u00bb"
  ],
  "gold_big": {
   "account": {
@@ -30425,10 +30425,6 @@
   },
   "equity_curve": [
    [
-    1795473626,
-    4963.78
-   ],
-   [
     1795473806,
     4963.78
    ],
@@ -42422,6 +42418,10 @@
    ],
    [
     1796062714,
+    4963.78
+   ],
+   [
+    1796062901,
     4963.78
    ]
   ],
@@ -42537,10 +42537,6 @@
   },
   "equity_curve": [
    [
-    1795473626,
-    4975.18
-   ],
-   [
     1795473806,
     4975.18
    ],
@@ -54534,6 +54530,10 @@
    ],
    [
     1796062714,
+    4975.18
+   ],
+   [
+    1796062901,
     4975.18
    ]
   ],
@@ -54619,10 +54619,6 @@
   },
   "equity_curve": [
    [
-    1795473626,
-    4993.28
-   ],
-   [
     1795473806,
     4993.28
    ],
@@ -66616,6 +66612,10 @@
    ],
    [
     1796062714,
+    4993.28
+   ],
+   [
+    1796062901,
     4993.28
    ]
   ]
@@ -66826,10 +66826,6 @@
   },
   "equity_curve": [
    [
-    1795473626,
-    4969.22
-   ],
-   [
     1795473806,
     4969.22
    ],
@@ -78823,6 +78819,10 @@
    ],
    [
     1796062714,
+    4969.22
+   ],
+   [
+    1796062901,
     4969.22
    ]
   ],
@@ -82901,10 +82901,6 @@
   },
   "equity_curve": [
    [
-    1795473626,
-    5297.35
-   ],
-   [
     1795473806,
     5297.35
    ],
@@ -94898,6 +94894,10 @@
    ],
    [
     1796062714,
+    5297.35
+   ],
+   [
+    1796062901,
     5297.35
    ]
   ],
@@ -96544,10 +96544,6 @@
   },
   "equity_curve": [
    [
-    1795473626,
-    128183.18
-   ],
-   [
     1795473806,
     128183.18
    ],
@@ -108542,23 +108538,27 @@
    [
     1796062714,
     128183.18
+   ],
+   [
+    1796062901,
+    128183.18
    ]
   ],
   "open": {},
   "started": "2026-10-23T14:50:15+00:00",
   "market_open": true,
-  "last_decision_ms": 1796062173622,
+  "last_decision_ms": 1796062893143,
   "view": {
-   "ts": 1796062173622,
-   "claude": "Teknoloji \u00f6nc\u00fcl\u00fc\u011f\u00fcnde pozitif ve istikrarl\u0131 bir seans var; \u00f6\u011fleden sonra trend takibi i\u00e7in ortam olumlu.",
+   "ts": 1796062893143,
+   "claude": "QQQ \u00f6nc\u00fcl\u00fc\u011f\u00fcnde risk i\u015ftah\u0131 g\u00fc\u00e7l\u00fc ve son saatte al\u0131c\u0131lar kontrolde, bu y\u00fczden se\u00e7ici long pozisyonlar tercih ediliyor.",
    "gpt": "",
    "gpt_model": null,
    "claude_model": "claude-opus-5-5",
    "picks": {
     "SPY": {
      "claude": [
-      "none",
-      0.35
+      null,
+      null
      ],
      "gpt": [
       null,
@@ -108567,8 +108567,8 @@
     },
     "QQQ": {
      "claude": [
-      "long",
-      0.45
+      null,
+      null
      ],
      "gpt": [
       null,
@@ -108588,7 +108588,7 @@
     "AAPL": {
      "claude": [
       "long",
-      0.5
+      0.6
      ],
      "gpt": [
       null,
@@ -108598,7 +108598,7 @@
     "TSLA": {
      "claude": [
       "long",
-      0.55
+      0.5
      ],
      "gpt": [
       null,
@@ -108725,10 +108725,6 @@
   },
   "equity_curve": [
    [
-    1795473626,
-    4876.96
-   ],
-   [
     1795473806,
     4876.96
    ],
@@ -120722,6 +120718,10 @@
    ],
    [
     1796062714,
+    4876.96
+   ],
+   [
+    1796062901,
     4876.96
    ]
   ],
@@ -129497,6 +129497,10 @@
    ],
    [
     1796062714,
+    100
+   ],
+   [
+    1796062901,
     100
    ]
   ],
