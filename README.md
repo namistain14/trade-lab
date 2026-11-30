@@ -1,7 +1,7 @@
 # trade-lab — SANAL işlem denemesi
 
 > ⚠️ Bu tamamen **sanal (paper) trading**. Hiçbir borsaya emir gitmez, gerçek para yoktur.
-> Son güncelleme: 30.11.2026 19:59 (İstanbul)
+> Son güncelleme: 30.11.2026 20:03 (İstanbul)
 
 ## Bot A — Kripto 1 saatlik trend (x1)
 
@@ -103,8 +103,6 @@ Son işlemler:
 ## Son olaylar
 
 ```
-30.11 19:23 N  NEWS (7 new) score -0.30 conf 0.50: Dolar son bir ayın en güçlü haftasına doğru gidiyor ve enflasyon verileri Aralık'ta faiz artırımı beklentisini güçlendiriyor; bu, altın için şahin Fed ve güçlü dolar nedeniyle baskı yaratıyor. İran savaşının yeniden başlayabileceğine dair tehditler güvenli liman talebini destekleyebilir, ancak bu etki haber akışında henüz net bir tırmanış olarak görünmüyor, bu yüzden genel eğilim hafif negatif.
-30.11 19:33 B6  GPT cevap vermedi: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.
 30.11 19:33 B6  karar turu: Claude «Piyasa teknoloji öncülüğünde hafif pozitif ama öğle saatlerinde yatay seyrediyor; göreceli güç ve zayıflık farklarından yararlanmak daha mantıklı.» / GPT «-»
 30.11 19:33 S3  GPT: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.
 30.11 19:33 S3  KURUL NVDA: işlem yok, üç üyeden biri cevap vermedi
@@ -118,6 +116,8 @@ Son işlemler:
 30.11 19:57 B6  karar turu: Claude «Teknoloji ağırlıklı ılımlı pozitif bir seans var; QQQ, SPY'den güçlü ve hisse bazında ayrışma belirgin.» / GPT «-»
 30.11 19:59 N  GPT news failed: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.
 30.11 19:59 N  NEWS (10 new) score -0.40 conf 0.50: Yeni başlıklar ağırlıklı olarak dolar güçlenmesine ve Fed faiz artırımı beklentilerine işaret ediyor; bu, altın için kısa vadede baskı yaratıyor. Jolts, ISM ve NFP verileri de şahin tarafı destekliyor. Jeopolitik başlıklar (İran, Ukrayna) güvenli liman talebini artırabilir, ancak bunların çoğu zaten fiyatlanmış veya tekrar eden haberler olduğu için etkisi sınırlı kalabilir.
+30.11 20:03 S3  GPT: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.
+30.11 20:03 S3  KURUL AAPL: işlem yok, üç üyeden biri cevap vermedi
 ```
 
 Günlük analiz raporları: `reports/` klasörü. Ayarlar: `config.yaml`.

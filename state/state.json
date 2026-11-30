@@ -96,10 +96,6 @@
   },
   "equity_curve": [
    [
-    1795469048,
-    5117.76
-   ],
-   [
     1795469229,
     5114.57
    ],
@@ -12094,6 +12090,10 @@
    [
     1796057998,
     5145.97
+   ],
+   [
+    1796058190,
+    5145.97
    ]
   ],
   "archive": [
@@ -13946,12 +13946,12 @@
    }
   ],
   "trend_seen": {
-   "BTCUSDT": 1796050800000,
-   "ETHUSDT": 1796050800000,
-   "SOLUSDT": 1796050800000,
-   "BNBUSDT": 1796050800000,
-   "XRPUSDT": 1796050800000,
-   "DOGEUSDT": 1796050800000
+   "BTCUSDT": 1796054400000,
+   "ETHUSDT": 1796054400000,
+   "SOLUSDT": 1796054400000,
+   "BNBUSDT": 1796054400000,
+   "XRPUSDT": 1796054400000,
+   "DOGEUSDT": 1796054400000
   }
  },
  "gold_news": {
@@ -15167,10 +15167,6 @@
    "last_check_ms": 0
   },
   "equity_curve": [
-   [
-    1795469048,
-    4868.5
-   ],
    [
     1795469229,
     4868.5
@@ -27165,6 +27161,10 @@
    ],
    [
     1796057998,
+    4868.5
+   ],
+   [
+    1796058190,
     4868.5
    ]
   ],
@@ -29939,8 +29939,6 @@
   ]
  },
  "log": [
-  "29.11 20:00 ERROR B5P: No market data for BZ=F: https://query2.finance.yahoo.com: HTTP 200 {\"chart\":{\"result\":[{\"meta\":{\"currency\":\"USD\",\"symbol\":\"BZ=F\",\"exchangeName\":\"NYM\",\"fullExchangeName\":\"NY Mercantile\",\"i",
-  "29.11 20:03 ERROR B5P: No market data for BZ=F: https://query2.finance.yahoo.com: HTTP 200 {\"chart\":{\"result\":[{\"meta\":{\"currency\":\"USD\",\"symbol\":\"BZ=F\",\"exchangeName\":\"NYM\",\"fullExchangeName\":\"NY Mercantile\",\"i",
   "29.11 20:06 ERROR B5P: No market data for BZ=F: https://query2.finance.yahoo.com: HTTP 200 {\"chart\":{\"result\":[{\"meta\":{\"currency\":\"USD\",\"symbol\":\"BZ=F\",\"exchangeName\":\"NYM\",\"fullExchangeName\":\"NY Mercantile\",\"i",
   "29.11 20:09 ERROR B5P: No market data for BZ=F: https://query2.finance.yahoo.com: HTTP 200 {\"chart\":{\"result\":[{\"meta\":{\"currency\":\"USD\",\"symbol\":\"BZ=F\",\"exchangeName\":\"NYM\",\"fullExchangeName\":\"NY Mercantile\",\"i",
   "29.11 20:12 ERROR B5P: No market data for BZ=F: https://query2.finance.yahoo.com: HTTP 200 {\"chart\":{\"result\":[{\"meta\":{\"currency\":\"USD\",\"symbol\":\"BZ=F\",\"exchangeName\":\"NYM\",\"fullExchangeName\":\"NY Mercantile\",\"i",
@@ -30238,7 +30236,9 @@
   "30.11 19:57 B6  GPT cevap vermedi: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.",
   "30.11 19:57 B6  karar turu: Claude \u00abTeknoloji a\u011f\u0131rl\u0131kl\u0131 \u0131l\u0131ml\u0131 pozitif bir seans var; QQQ, SPY'den g\u00fc\u00e7l\u00fc ve hisse baz\u0131nda ayr\u0131\u015fma belirgin.\u00bb / GPT \u00ab-\u00bb",
   "30.11 19:59 N  GPT news failed: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.",
-  "30.11 19:59 N  NEWS (10 new) score -0.40 conf 0.50: Yeni ba\u015fl\u0131klar a\u011f\u0131rl\u0131kl\u0131 olarak dolar g\u00fc\u00e7lenmesine ve Fed faiz art\u0131r\u0131m\u0131 beklentilerine i\u015faret ediyor; bu, alt\u0131n i\u00e7in k\u0131sa vadede bask\u0131 yarat\u0131yor. Jolts, ISM ve NFP verileri de \u015fahin taraf\u0131 destekliyor. Jeopolitik ba\u015fl\u0131klar (\u0130ran, Ukrayna) g\u00fcvenli liman talebini art\u0131rabilir, ancak bunlar\u0131n \u00e7o\u011fu zaten fiyatlanm\u0131\u015f veya tekrar eden haberler oldu\u011fu i\u00e7in etkisi s\u0131n\u0131rl\u0131 kalabilir."
+  "30.11 19:59 N  NEWS (10 new) score -0.40 conf 0.50: Yeni ba\u015fl\u0131klar a\u011f\u0131rl\u0131kl\u0131 olarak dolar g\u00fc\u00e7lenmesine ve Fed faiz art\u0131r\u0131m\u0131 beklentilerine i\u015faret ediyor; bu, alt\u0131n i\u00e7in k\u0131sa vadede bask\u0131 yarat\u0131yor. Jolts, ISM ve NFP verileri de \u015fahin taraf\u0131 destekliyor. Jeopolitik ba\u015fl\u0131klar (\u0130ran, Ukrayna) g\u00fcvenli liman talebini art\u0131rabilir, ancak bunlar\u0131n \u00e7o\u011fu zaten fiyatlanm\u0131\u015f veya tekrar eden haberler oldu\u011fu i\u00e7in etkisi s\u0131n\u0131rl\u0131 kalabilir.",
+  "30.11 20:03 S3  GPT: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.",
+  "30.11 20:03 S3  KURUL AAPL: i\u015flem yok, \u00fc\u00e7 \u00fcyeden biri cevap vermedi"
  ],
  "gold_big": {
   "account": {
@@ -30425,10 +30425,6 @@
   },
   "equity_curve": [
    [
-    1795469048,
-    4963.78
-   ],
-   [
     1795469229,
     4963.78
    ],
@@ -42422,6 +42418,10 @@
    ],
    [
     1796057998,
+    4963.78
+   ],
+   [
+    1796058190,
     4963.78
    ]
   ],
@@ -42537,10 +42537,6 @@
   },
   "equity_curve": [
    [
-    1795469048,
-    4975.18
-   ],
-   [
     1795469229,
     4975.18
    ],
@@ -54534,6 +54530,10 @@
    ],
    [
     1796057998,
+    4975.18
+   ],
+   [
+    1796058190,
     4975.18
    ]
   ],
@@ -54619,10 +54619,6 @@
   },
   "equity_curve": [
    [
-    1795469048,
-    4993.28
-   ],
-   [
     1795469229,
     4993.28
    ],
@@ -66616,6 +66612,10 @@
    ],
    [
     1796057998,
+    4993.28
+   ],
+   [
+    1796058190,
     4993.28
    ]
   ]
@@ -66826,10 +66826,6 @@
   },
   "equity_curve": [
    [
-    1795469048,
-    4969.22
-   ],
-   [
     1795469229,
     4969.22
    ],
@@ -78823,6 +78819,10 @@
    ],
    [
     1796057998,
+    4969.22
+   ],
+   [
+    1796058190,
     4969.22
    ]
   ],
@@ -82901,10 +82901,6 @@
   },
   "equity_curve": [
    [
-    1795469048,
-    5297.35
-   ],
-   [
     1795469229,
     5297.35
    ],
@@ -94898,6 +94894,10 @@
    ],
    [
     1796057998,
+    5297.35
+   ],
+   [
+    1796058190,
     5297.35
    ]
   ],
@@ -96544,10 +96544,6 @@
   },
   "equity_curve": [
    [
-    1795469048,
-    128183.18
-   ],
-   [
     1795469229,
     128183.18
    ],
@@ -108541,6 +108537,10 @@
    ],
    [
     1796057998,
+    128183.18
+   ],
+   [
+    1796058190,
     128183.18
    ]
   ],
@@ -108725,10 +108725,6 @@
   },
   "equity_curve": [
    [
-    1795469048,
-    4876.96
-   ],
-   [
     1795469229,
     4876.96
    ],
@@ -120722,6 +120718,10 @@
    ],
    [
     1796057998,
+    4876.96
+   ],
+   [
+    1796058190,
     4876.96
    ]
   ],
@@ -129390,6 +129390,10 @@
    [
     1796057998,
     100
+   ],
+   [
+    1796058190,
+    100
    ]
   ],
   "score": {},
@@ -129457,19 +129461,28 @@
      "fable": "wait",
      "deepseek": "wait"
     }
+   },
+   {
+    "t": 1796058190713,
+    "sym": "AAPL",
+    "ref": 352.53424072265625,
+    "votes": {
+     "fable": "wait",
+     "deepseek": "wait"
+    }
    }
   ],
   "block_note": null,
   "day": {
    "date": "2026-11-30",
-   "councils": 3
+   "councils": 4
   },
   "seen": {
-   "NVDA": 1796056200000,
-   "AAPL": 1796056200000,
-   "TSLA": 1796056200000,
-   "BRENT": 1796056200000,
-   "WTI": 1796056200000
+   "NVDA": 1796057100000,
+   "AAPL": 1796057100000,
+   "TSLA": 1796057100000,
+   "BRENT": 1796057100000,
+   "WTI": 1796057100000
   },
   "cal": {
    "ts": 1796056340095,
@@ -129489,18 +129502,18 @@
    ],
    "ok": true
   },
-  "last_council": 1796056340953,
+  "last_council": 1796058173434,
   "last_sym": {
-   "AAPL": 1795792567363,
+   "AAPL": 1796058173434,
    "TSLA": 1795794367066,
    "WTI": 1796017553935,
    "BRENT": 1796038309257,
    "NVDA": 1796056340953
   },
   "view": {
-   "ts": 1796056401049,
-   "claude": "Nvidia shares \u2014 wait (0.72): Fiyat 1 saatlik EMA50'nin tam \u00fczerinde s\u0131k\u0131\u015fm\u0131\u015f, son 4 saatte %2 y\u00fckselmi\u015f ve 15 dakikal\u0131k yap\u0131 y\u00fckselen dipler yap\u0131yor; d\u00fc\u015f\u00fc\u015f d\u00f6n\u00fc\u015f\u00fc hen\u00fcz teyit edilmedi. Haberler kar\u0131\u015f\u0131k ve Nasdaq genelinde ralli var, trend-yap\u0131-haber uyumu yok, beklemek",
-   "gpt": "DeepSeek: wait (0.85) 4 saatlik trend belirsiz, 1 saatlik d\u00fc\u015f\u00fc\u015f e\u011filimi ise fiyat EMA50'ye yak\u0131n ve 15 dakikal\u0131k s\u0131\u00e7rama net bir tepe yapmad\u0131; haberler de kar\u0131\u015f\u0131k oldu\u011fu i\u00e7in \u015fu an i\u015flem ko\u015fullar\u0131 olu\u015fmad\u0131, beklemek en do\u011frusu."
+   "ts": 1796058190713,
+   "claude": "Apple shares \u2014 wait (0.72): Fiyat 1 saatlik EMA50'nin alt\u0131na sert bir sat\u0131\u015fla indi ve 15 dakikal\u0131kta hen\u00fcz d\u00f6n\u00fc\u015f yap\u0131s\u0131 yok; RSI 21 tek ba\u015f\u0131na dip sinyali de\u011fil. Haber ak\u0131\u015f\u0131 da Apple i\u00e7in hafif olumsuz, bu y\u00fczden d\u00fc\u015fen b\u0131\u00e7a\u011f\u0131 tutmak yerine beklemek do\u011fru.",
+   "gpt": "DeepSeek: wait (0.80) Y\u00fcksek zaman dilimi trendi net de\u011fil, fiyat yap\u0131s\u0131 d\u00fc\u015f\u00fc\u015f g\u00f6steriyor ve haberler kar\u0131\u015f\u0131k; stopun kan\u0131tlanaca\u011f\u0131 bir yap\u0131 yok, beklemek en do\u011frusu."
   }
  }
 }
