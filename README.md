@@ -1,7 +1,7 @@
 # trade-lab — SANAL işlem denemesi
 
 > ⚠️ Bu tamamen **sanal (paper) trading**. Hiçbir borsaya emir gitmez, gerçek para yoktur.
-> Son güncelleme: 30.11.2026 08:42 (İstanbul)
+> Son güncelleme: 30.11.2026 08:46 (İstanbul)
 
 ## Bot A — Kripto 1 saatlik trend (x1)
 
@@ -103,8 +103,6 @@ Son işlemler:
 ## Son olaylar
 
 ```
-30.11 07:38 N  NEWS (22 new) score -0.45 conf 0.60: Piyasada Fed faiz artırımı beklentileri ve güçlü dolar (DXY 104,25 civarı, 20 aylık zirveye yakın) altın üzerinde baskı yaratıyor; altın 3.700 dolarda direnç görüyor. Iran savaşı jeopolitik risk sağlasa da, Trump'ın diplomasiye açık olduğu haberi güvenli liman talebini sınırlıyor; bu nedenle 1-4 saatlik görünüm negatif.
-30.11 07:51 N  GPT news failed: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.
 30.11 07:51 N  NEWS (16 new) score -0.40 conf 0.60: Altın, Fed faiz artırımı beklentileri ve 20 aylık zirveye yakın seyreden doların baskısı altında; üçüncü aylık düşüş yolunda ve ABD istihdam verisi öncesi temkinli. İran savaşı ve jeopolitik riskler güvenli liman talebini bir miktar destekliyor, ancak Trump'ın İran diplomasisine açık olması bu desteği zayıflatıyor, bu nedenle kısa vadede baskı ağırlıklı.
 30.11 08:00 ERROR B5P: No market data for BZ=F: https://query2.finance.yahoo.com: HTTP 200 {"chart":{"result":[{"meta":{"currency":"USD","symbol":"BZ=F","exchangeName":"NYM","fullExchangeName":"NY Mercantile","i
 30.11 08:03 N  GPT news failed: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.
@@ -118,6 +116,8 @@ Son işlemler:
 30.11 08:27 N  NEWS (19 new) score -0.45 conf 0.60: Fed faiz artırımı beklentileri ve güçlenen doların altın üzerindeki baskısı, İran savaşı kaynaklı jeopolitik risk talebinin önüne geçiyor; altın üçüncü aylık düşüşe gidiyor. ABD işsizlik verisi öncesi belirsizlik olduğu için güven orta düzeyde tutuldu, çünkü birçok başlık tekrar ve zaten fiyatlanmış haberlerden oluşuyor.
 30.11 08:39 N  GPT news failed: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.
 30.11 08:39 N  NEWS (11 new) score -0.30 conf 0.50: Fed faiz artırımı beklentileri ve güçlenen dolar, jeopolitik risk primini (İran savaşı) baskılayarak altın üzerinde kısa vadede baskı yaratıyor. Altın 3.700 dolar civarında direnç görürken üçüncü aylık düşüşe işaret ediyor; ancak ABD istihdam verisi öncesi belirsizlik ve jeopolitik gerilim, düşüşün sınırlı kalabileceği anlamına geliyor.
+30.11 08:46 S3  GPT: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.
+30.11 08:46 S3  KURUL WTI: işlem yok, üç üyeden biri cevap vermedi
 ```
 
 Günlük analiz raporları: `reports/` klasörü. Ayarlar: `config.yaml`.

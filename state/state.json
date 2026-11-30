@@ -96,10 +96,6 @@
   },
   "equity_curve": [
    [
-    1795428231,
-    5104.97
-   ],
-   [
     1795428410,
     5104.97
    ],
@@ -12094,6 +12090,10 @@
    [
     1796017370,
     5145.97
+   ],
+   [
+    1796017604,
+    5145.97
    ]
   ],
   "archive": [
@@ -15168,10 +15168,6 @@
   },
   "equity_curve": [
    [
-    1795428231,
-    4868.5
-   ],
-   [
     1795428410,
     4868.5
    ],
@@ -27165,6 +27161,10 @@
    ],
    [
     1796017370,
+    4868.5
+   ],
+   [
+    1796017604,
     4868.5
    ]
   ],
@@ -29939,8 +29939,6 @@
   ]
  },
  "log": [
-  "29.11 13:06 ERROR B5P: No market data for BZ=F: https://query2.finance.yahoo.com: HTTP 200 {\"chart\":{\"result\":[{\"meta\":{\"currency\":\"USD\",\"symbol\":\"BZ=F\",\"exchangeName\":\"NYM\",\"fullExchangeName\":\"NY Mercantile\",\"i",
-  "29.11 13:07 ERROR B5P: No market data for BZ=F: https://query2.finance.yahoo.com: HTTP 200 {\"chart\":{\"result\":[{\"meta\":{\"currency\":\"USD\",\"symbol\":\"BZ=F\",\"exchangeName\":\"NYM\",\"fullExchangeName\":\"NY Mercantile\",\"i",
   "29.11 13:10 ERROR B5P: No market data for BZ=F: https://query2.finance.yahoo.com: HTTP 200 {\"chart\":{\"result\":[{\"meta\":{\"currency\":\"USD\",\"symbol\":\"BZ=F\",\"exchangeName\":\"NYM\",\"fullExchangeName\":\"NY Mercantile\",\"i",
   "29.11 13:13 ERROR B5P: No market data for BZ=F: https://query2.finance.yahoo.com: HTTP 200 {\"chart\":{\"result\":[{\"meta\":{\"currency\":\"USD\",\"symbol\":\"BZ=F\",\"exchangeName\":\"NYM\",\"fullExchangeName\":\"NY Mercantile\",\"i",
   "29.11 13:16 ERROR B5P: No market data for BZ=F: https://query2.finance.yahoo.com: HTTP 200 {\"chart\":{\"result\":[{\"meta\":{\"currency\":\"USD\",\"symbol\":\"BZ=F\",\"exchangeName\":\"NYM\",\"fullExchangeName\":\"NY Mercantile\",\"i",
@@ -30238,7 +30236,9 @@
   "30.11 08:27 N  GPT news failed: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.",
   "30.11 08:27 N  NEWS (19 new) score -0.45 conf 0.60: Fed faiz art\u0131r\u0131m\u0131 beklentileri ve g\u00fc\u00e7lenen dolar\u0131n alt\u0131n \u00fczerindeki bask\u0131s\u0131, \u0130ran sava\u015f\u0131 kaynakl\u0131 jeopolitik risk talebinin \u00f6n\u00fcne ge\u00e7iyor; alt\u0131n \u00fc\u00e7\u00fcnc\u00fc ayl\u0131k d\u00fc\u015f\u00fc\u015fe gidiyor. ABD i\u015fsizlik verisi \u00f6ncesi belirsizlik oldu\u011fu i\u00e7in g\u00fcven orta d\u00fczeyde tutuldu, \u00e7\u00fcnk\u00fc bir\u00e7ok ba\u015fl\u0131k tekrar ve zaten fiyatlanm\u0131\u015f haberlerden olu\u015fuyor.",
   "30.11 08:39 N  GPT news failed: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.",
-  "30.11 08:39 N  NEWS (11 new) score -0.30 conf 0.50: Fed faiz art\u0131r\u0131m\u0131 beklentileri ve g\u00fc\u00e7lenen dolar, jeopolitik risk primini (\u0130ran sava\u015f\u0131) bask\u0131layarak alt\u0131n \u00fczerinde k\u0131sa vadede bask\u0131 yarat\u0131yor. Alt\u0131n 3.700 dolar civar\u0131nda diren\u00e7 g\u00f6r\u00fcrken \u00fc\u00e7\u00fcnc\u00fc ayl\u0131k d\u00fc\u015f\u00fc\u015fe i\u015faret ediyor; ancak ABD istihdam verisi \u00f6ncesi belirsizlik ve jeopolitik gerilim, d\u00fc\u015f\u00fc\u015f\u00fcn s\u0131n\u0131rl\u0131 kalabilece\u011fi anlam\u0131na geliyor."
+  "30.11 08:39 N  NEWS (11 new) score -0.30 conf 0.50: Fed faiz art\u0131r\u0131m\u0131 beklentileri ve g\u00fc\u00e7lenen dolar, jeopolitik risk primini (\u0130ran sava\u015f\u0131) bask\u0131layarak alt\u0131n \u00fczerinde k\u0131sa vadede bask\u0131 yarat\u0131yor. Alt\u0131n 3.700 dolar civar\u0131nda diren\u00e7 g\u00f6r\u00fcrken \u00fc\u00e7\u00fcnc\u00fc ayl\u0131k d\u00fc\u015f\u00fc\u015fe i\u015faret ediyor; ancak ABD istihdam verisi \u00f6ncesi belirsizlik ve jeopolitik gerilim, d\u00fc\u015f\u00fc\u015f\u00fcn s\u0131n\u0131rl\u0131 kalabilece\u011fi anlam\u0131na geliyor.",
+  "30.11 08:46 S3  GPT: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.",
+  "30.11 08:46 S3  KURUL WTI: i\u015flem yok, \u00fc\u00e7 \u00fcyeden biri cevap vermedi"
  ],
  "gold_big": {
   "account": {
@@ -30425,10 +30425,6 @@
   },
   "equity_curve": [
    [
-    1795428231,
-    4963.78
-   ],
-   [
     1795428410,
     4963.78
    ],
@@ -42422,6 +42418,10 @@
    ],
    [
     1796017370,
+    4963.78
+   ],
+   [
+    1796017604,
     4963.78
    ]
   ],
@@ -42537,10 +42537,6 @@
   },
   "equity_curve": [
    [
-    1795428231,
-    4975.18
-   ],
-   [
     1795428410,
     4975.18
    ],
@@ -54534,6 +54530,10 @@
    ],
    [
     1796017370,
+    4975.18
+   ],
+   [
+    1796017604,
     4975.18
    ]
   ],
@@ -54619,10 +54619,6 @@
   },
   "equity_curve": [
    [
-    1795428231,
-    4993.28
-   ],
-   [
     1795428410,
     4993.28
    ],
@@ -66616,6 +66612,10 @@
    ],
    [
     1796017370,
+    4993.28
+   ],
+   [
+    1796017604,
     4993.28
    ]
   ]
@@ -66826,10 +66826,6 @@
   },
   "equity_curve": [
    [
-    1795428231,
-    4969.22
-   ],
-   [
     1795428410,
     4969.22
    ],
@@ -78823,6 +78819,10 @@
    ],
    [
     1796017370,
+    4969.22
+   ],
+   [
+    1796017604,
     4969.22
    ]
   ],
@@ -82901,10 +82901,6 @@
   },
   "equity_curve": [
    [
-    1795428231,
-    5297.35
-   ],
-   [
     1795428410,
     5297.35
    ],
@@ -94898,6 +94894,10 @@
    ],
    [
     1796017370,
+    5297.35
+   ],
+   [
+    1796017604,
     5297.35
    ]
   ],
@@ -96544,10 +96544,6 @@
   },
   "equity_curve": [
    [
-    1795428231,
-    128183.18
-   ],
-   [
     1795428410,
     128183.18
    ],
@@ -108541,6 +108537,10 @@
    ],
    [
     1796017370,
+    128183.18
+   ],
+   [
+    1796017604,
     128183.18
    ]
   ],
@@ -108725,10 +108725,6 @@
   },
   "equity_curve": [
    [
-    1795428231,
-    4876.96
-   ],
-   [
     1795428410,
     4876.96
    ],
@@ -120722,6 +120718,10 @@
    ],
    [
     1796017370,
+    4876.96
+   ],
+   [
+    1796017604,
     4876.96
    ]
   ],
@@ -128442,6 +128442,10 @@
    [
     1796017370,
     100
+   ],
+   [
+    1796017604,
+    100
    ]
   ],
   "score": {},
@@ -128478,44 +128482,57 @@
     },
     "scored": true,
     "move_pct": 0.17
+   },
+   {
+    "t": 1796017604134,
+    "sym": "WTI",
+    "ref": 84.12999725341797,
+    "votes": {
+     "fable": "wait",
+     "deepseek": "wait"
+    }
    }
   ],
   "block_note": null,
   "day": {
    "date": "2026-11-30",
-   "councils": 0
+   "councils": 1
   },
   "seen": {
    "NVDA": 1795815900000,
    "AAPL": 1795815900000,
    "TSLA": 1795815900000,
-   "BRENT": 1796015700000,
-   "WTI": 1796015700000
+   "BRENT": 1796016600000,
+   "WTI": 1796016600000
   },
   "cal": {
-   "ts": 1795792566531,
+   "ts": 1796017552902,
    "events": [
     {
-     "t": 1795613400000,
-     "title": "Core PCE Price Index m/m"
+     "t": 1796391000000,
+     "title": "Average Hourly Earnings m/m"
     },
     {
-     "t": 1795613400000,
-     "title": "Prelim GDP q/q"
+     "t": 1796391000000,
+     "title": "Non-Farm Employment Change"
+    },
+    {
+     "t": 1796391000000,
+     "title": "Unemployment Rate"
     }
    ],
    "ok": true
   },
-  "last_council": 1795798013413,
+  "last_council": 1796017553935,
   "last_sym": {
    "AAPL": 1795792567363,
    "TSLA": 1795794367066,
-   "WTI": 1795798013413
+   "WTI": 1796017553935
   },
   "view": {
-   "ts": 1795798041744,
-   "claude": "WTI crude oil \u2014 wait (0.72): Sinyaller \u00e7eli\u015fiyor: 24 saatte +%3 y\u00fckseli\u015f ve Orta Do\u011fu sald\u0131r\u0131lar\u0131 yukar\u0131 y\u00f6nl\u00fc risk primi yarat\u0131rken Irak kota haberi d\u00fc\u015f\u00fcr\u00fcyor; 4s trend belirsiz, fiyat 82.92 deste\u011finin hemen \u00fcst\u00fcnde ve 15dk RSI a\u015f\u0131r\u0131 sat\u0131mda. Cuma kapan\u0131\u015f\u0131 \u00f6ncesi habe",
-   "gpt": "DeepSeek: wait (0.80) 4 saatlik trend belirsiz, haber ak\u0131\u015f\u0131 kar\u0131\u015f\u0131k (jeopolitik risk ve Irak'\u0131n kota art\u0131r\u0131m\u0131 \u00e7eli\u015fkili) ve 15 dakikal\u0131k RSI a\u015f\u0131r\u0131 sat\u0131mda; k\u0131r\u0131l\u0131m hen\u00fcz teyit etmedi\u011fi i\u00e7in beklemek do\u011fru."
+   "ts": 1796017604134,
+   "claude": "WTI crude oil \u2014 wait (0.80): 1 saatlik d\u00fc\u015f\u00fc\u015f trendi zay\u0131f ve fiyat 15 dakikal\u0131kta sert bir s\u0131\u00e7ramayla EMA'lar\u0131n \u00fcst\u00fcne, 84.45-84.65 direncinin hemen alt\u0131na \u00e7\u0131kt\u0131; haberler de (H\u00fcrm\u00fcz may\u0131n sald\u0131r\u0131lar\u0131 vs. \u0130ran anla\u015fma ihtimali, OPEC+ belirsizli\u011fi) \u00e7eli\u015fkili. Trend, yap",
+   "gpt": "DeepSeek: wait (0.78) 1 saatlik d\u00fc\u015f\u00fc\u015f ve 15 dakikal\u0131k tepe d\u00f6n\u00fc\u015f\u00fc k\u0131sa y\u00f6nl\u00fc bir f\u0131rsat g\u00f6sterse de OPEC+ belirsizli\u011fi ve jeopolitik haberler kar\u0131\u015f\u0131k; 4 saatlik trend de net olmad\u0131\u011f\u0131ndan t\u00fcm ko\u015fullar ayn\u0131 hizada de\u011fil, beklemek en do\u011frusu."
   }
  }
 }
