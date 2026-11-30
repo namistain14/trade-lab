@@ -1,7 +1,7 @@
 # trade-lab — SANAL işlem denemesi
 
 > ⚠️ Bu tamamen **sanal (paper) trading**. Hiçbir borsaya emir gitmez, gerçek para yoktur.
-> Son güncelleme: 01.12.2026 01:49 (İstanbul)
+> Son güncelleme: 01.12.2026 01:52 (İstanbul)
 
 ## Bot A — Kripto 1 saatlik trend (x1)
 
@@ -34,7 +34,7 @@ Son işlemler:
 
 **Hesap değeri: 5,297.35 $** (başlangıç 5,000 $, +297.35 $ / %+5.95)
 
-Son haber analizi (01.12 01:40): Claude puan **-0.40**, güven 0.60 — Vadeli faiz artırımı beklentisi (9 Aralık için %100 olasılık) ve doların yıllık zirvelere yaklaşması altın için baskı yaratıyor; altın zaten günü %1,78 düşüşle kapattı. Savaş haberleri çok sayıda olsa da yeni ve doğrudan bir güvenli liman tetikleyicisi görünmüyor, bu nedenle etki sınırlı kalabilir.
+Son haber analizi (01.12 01:52): Claude puan **-0.45**, güven 0.60 — Dolar yıllık zirvelere yaklaşırken, Aralık'ta Fed faiz artırımı olasılığının %100 fiyatlanması ve güçlü ABD büyümesi (%4,3) altın için baskı oluşturuyor. Jeopolitik risk haberleri (İran, Ukrayna) güvenli liman talebini sınırlı destekliyor, ancak ABD işsizlik verisi öncesi risk iştahının toparlanması altını kısmen destekleyebilir; bu nedenle güven orta düzeyde tutuldu.
 
 Son işlemler:
 
@@ -103,8 +103,6 @@ Son işlemler:
 ## Son olaylar
 
 ```
-01.12 00:15 N  NEWS (13 new) score -0.30 conf 0.45: Piyasa haberleri ağırlıklı olarak altın için baskı yönünde: güçlü dolar ve Fed'in daha fazla faiz artırımı beklentisi (Aralık sonrası) reel faizleri yükselterek altın üzerinde negatif etki yaratıyor. Jeopolitik haberler (İran, Ukrayna, Baltık/Karadeniz gerilimi) çok sayıda olsa da genel nitelikte ve zaten fiyatlanmış görünüyor, bu nedenle güvenli liman talebini belirgin biçimde desteklemiyor.
-01.12 00:27 N  GPT news failed: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.
 01.12 00:27 N  NEWS (8 new) score -0.60 conf 0.70: Piyasalar 9 Aralık'ta faiz artırımını %100 fiyatlıyor ve tahvil yatırımcıları Aralık sonrası da ek artırım bahsediyor; bu sıkılaşma beklentisi reel faizleri ve doları yukarı iterek altın için net olumsuz. Dolar ayın en güçlü ayına gidiyor, savaş ve jeopolitik haberler ise çoğunlukla eski ve fiyatlanmış olduğundan güvenli liman talebini belirgin biçimde artırmıyor.
 01.12 00:39 N  GPT news failed: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.
 01.12 00:39 N  NEWS (8 new) score -0.50 conf 0.60: Fed'in 9 Aralık'ta faiz artırma olasılığının %100 olarak fiyatlanması ve tahvil piyasasında Aralık sonrası da daha fazla artırma beklentisi, reel faizleri yükseltip doları güçlendirdiği için altın üzerinde baskı yaratıyor. Savaş ve jeopolitik haberlerinin çoğu eski veya zaten fiyatlanmış olduğundan güvenli liman talebini belirgin biçimde artırması beklenmiyor.
@@ -118,6 +116,8 @@ Son işlemler:
 01.12 01:27 N  NEWS (8 new) score -0.50 conf 0.60: Başlıkların ağırlığı Fed'in 9 Aralık'ta faiz artırma olasılığının %100 fiyatlandığı ve doların güçlendiği yönünde; bu, reel faizleri yükselterek altını baskılıyor. Jeopolitik haberler (Ukrayna, İran riyali, Kübа) güvenli liman talebini sınırlı destekliyor, ancak etkisi zayıf ve çoğu fiyatlanmış durumda.
 01.12 01:40 N  GPT news failed: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.
 01.12 01:40 N  NEWS (11 new) score -0.40 conf 0.60: Vadeli faiz artırımı beklentisi (9 Aralık için %100 olasılık) ve doların yıllık zirvelere yaklaşması altın için baskı yaratıyor; altın zaten günü %1,78 düşüşle kapattı. Savaş haberleri çok sayıda olsa da yeni ve doğrudan bir güvenli liman tetikleyicisi görünmüyor, bu nedenle etki sınırlı kalabilir.
+01.12 01:52 N  GPT news failed: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.
+01.12 01:52 N  NEWS (9 new) score -0.45 conf 0.60: Dolar yıllık zirvelere yaklaşırken, Aralık'ta Fed faiz artırımı olasılığının %100 fiyatlanması ve güçlü ABD büyümesi (%4,3) altın için baskı oluşturuyor. Jeopolitik risk haberleri (İran, Ukrayna) güvenli liman talebini sınırlı destekliyor, ancak ABD işsizlik verisi öncesi risk iştahının toparlanması altını kısmen destekleyebilir; bu nedenle güven orta düzeyde tutuldu.
 ```
 
 Günlük analiz raporları: `reports/` klasörü. Ayarlar: `config.yaml`.
