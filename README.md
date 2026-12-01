@@ -1,7 +1,7 @@
 # trade-lab — SANAL işlem denemesi
 
 > ⚠️ Bu tamamen **sanal (paper) trading**. Hiçbir borsaya emir gitmez, gerçek para yoktur.
-> Son güncelleme: 01.12.2026 18:35 (İstanbul)
+> Son güncelleme: 01.12.2026 18:38 (İstanbul)
 
 ## Bot A — Kripto 1 saatlik trend (x1)
 
@@ -34,7 +34,7 @@ Son işlemler:
 
 **Hesap değeri: 5,297.35 $** (başlangıç 5,000 $, +297.35 $ / %+5.95)
 
-Son haber analizi (01.12 18:26): Claude puan **+0.10**, güven 0.30 — Başlıkların çoğu (BM savaş suçu raporları, Ukrayna saldırıları, sigorta/ürün haberleri) altın fiyatı için doğrudan etkisi küçük gürültü. Hafif olumlu yönde: HSBC'nin Fed sıkılaştırmasının fazla fiyatlandığı görüşü ve BBH'nin büyüme riskleri notu, faiz beklentilerini yumuşatarak altı destekleyebilir; ancak ABD dolarının toparlanması ve Fed'in faiz artırımı ihtimaline dair açıklamalar bunu dengeliyor, güvenli liman talebi ise sınırlı kalıyor.
+Son haber analizi (01.12 18:38): Claude puan **-0.25**, güven 0.50 — Kısa vadede altın için karışık ama hafif negatif bir tablo var: güçlü ISM imalat PMI (55.4) ve iş açılışlarındaki artışın faiz artırımı beklentilerini desteklediği haberleri altın fiyatını baskılamış, dolar ise yeniden toparlanma eğiliminde. Buna karşılık Polonya'daki Rus füzesi olayı ve Ukrayna'daki saldırılar jeopolitik risk primini artırabilir, ayrıca tarım ve ABD istihdam verisi ile Fed kararı öncesinde oynaklık yüksek; bu nedenle güven sınırlı.
 
 Son işlemler:
 
@@ -103,8 +103,6 @@ Son işlemler:
 ## Son olaylar
 
 ```
-01.12 17:53 B6  karar turu: Claude «Piyasa teknoloji öncülüğünde ılımlı pozitif seyrediyor; göreceli güç ve zayıflığa göre seçici pozisyon alınmalı.» / GPT «-»
-01.12 18:02 N  GPT news failed: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.
 01.12 18:02 N  NEWS (10 new) score +0.05 conf 0.35: Yeni haberler karışık: Dolar toparlanması ve istihdam verisi öncesi altın kazançlarını kaybetti (kısa vadede baskı), UBS gümüş/altın fiyat tahminlerini düşürdü ve HSBC Fed sıkılaştırmasını fazla fiyatladığını söyledi (destekleyici). Merkez bankası alımlarının güçlü olması ve İsrail/Lübnan ile Ukrayna'daki çatışma haberleri hafif güvenli liman talebi yaratabilir, ancak bunların etkisi büyük ölçüde fiyatlanmış durumda; net etki sınırlı.
 01.12 18:05 B6  GPT cevap vermedi: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.
 01.12 18:05 B6  karar turu: Claude «Piyasa teknoloji öncülüğünde hafif pozitif seyrediyor ancak son mumda kâr satışı görülüyor; en net avantaj NVDA'daki haber akışında.» / GPT «-»
@@ -118,6 +116,8 @@ Son işlemler:
 01.12 18:26 N  NEWS (10 new) score +0.10 conf 0.30: Başlıkların çoğu (BM savaş suçu raporları, Ukrayna saldırıları, sigorta/ürün haberleri) altın fiyatı için doğrudan etkisi küçük gürültü. Hafif olumlu yönde: HSBC'nin Fed sıkılaştırmasının fazla fiyatlandığı görüşü ve BBH'nin büyüme riskleri notu, faiz beklentilerini yumuşatarak altı destekleyebilir; ancak ABD dolarının toparlanması ve Fed'in faiz artırımı ihtimaline dair açıklamalar bunu dengeliyor, güvenli liman talebi ise sınırlı kalıyor.
 01.12 18:29 B6  GPT cevap vermedi: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.
 01.12 18:29 B6  karar turu: Claude «Piyasa öğleye doğru hafif pozitif ama yatay seyrediyor; en belirgin avantaj taze haberlerle desteklenen NVDA'da.» / GPT «-»
+01.12 18:38 N  GPT news failed: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.
+01.12 18:38 N  NEWS (20 new) score -0.25 conf 0.50: Kısa vadede altın için karışık ama hafif negatif bir tablo var: güçlü ISM imalat PMI (55.4) ve iş açılışlarındaki artışın faiz artırımı beklentilerini desteklediği haberleri altın fiyatını baskılamış, dolar ise yeniden toparlanma eğiliminde. Buna karşılık Polonya'daki Rus füzesi olayı ve Ukrayna'daki saldırılar jeopolitik risk primini artırabilir, ayrıca tarım ve ABD istihdam verisi ile Fed kararı öncesinde oynaklık yüksek; bu nedenle güven sınırlı.
 ```
 
 Günlük analiz raporları: `reports/` klasörü. Ayarlar: `config.yaml`.
