@@ -96,10 +96,6 @@
   },
   "equity_curve": [
    [
-    1795514975,
-    5145.97
-   ],
-   [
     1795515149,
     5145.97
    ],
@@ -12093,6 +12089,10 @@
    ],
    [
     1796101190,
+    5145.97
+   ],
+   [
+    1796101369,
     5145.97
    ]
   ],
@@ -13946,12 +13946,12 @@
    }
   ],
   "trend_seen": {
-   "BTCUSDT": 1796094000000,
-   "ETHUSDT": 1796094000000,
-   "SOLUSDT": 1796094000000,
-   "BNBUSDT": 1796094000000,
-   "XRPUSDT": 1796094000000,
-   "DOGEUSDT": 1796094000000
+   "BTCUSDT": 1796097600000,
+   "ETHUSDT": 1796097600000,
+   "SOLUSDT": 1796097600000,
+   "BNBUSDT": 1796097600000,
+   "XRPUSDT": 1796097600000,
+   "DOGEUSDT": 1796097600000
   }
  },
  "gold_news": {
@@ -15167,10 +15167,6 @@
    "last_check_ms": 0
   },
   "equity_curve": [
-   [
-    1795514975,
-    4868.5
-   ],
    [
     1795515149,
     4868.5
@@ -27165,6 +27161,10 @@
    ],
    [
     1796101190,
+    4868.5
+   ],
+   [
+    1796101369,
     4868.5
    ]
   ],
@@ -29939,7 +29939,6 @@
   ]
  },
  "log": [
-  "30.11 09:03 N  NEWS (22 new) score -0.20 conf 0.40: Ba\u015fl\u0131klarda Fed faiz art\u0131r\u0131m\u0131 beklentileri ve g\u00fc\u00e7l\u00fc dolar, jeopolitik risklerden (\u0130ran sava\u015f\u0131, Sudan, \u0130spanya) kaynaklanan g\u00fcvenli liman talebini bask\u0131l\u0131yor; alt\u0131n \u00fc\u00e7 ayl\u0131k d\u00fc\u015f\u00fc\u015f yolunda. Bug\u00fcnk\u00fc ABD istihdam raporu \u00f6ncesi fiyat 3.700 dolar civar\u0131nda kritik diren\u00e7/destek b\u00f6lgesinde oldu\u011fu i\u00e7in y\u00f6n belirsiz ve sinyaller \u00e7eli\u015fkili, bu nedenle g\u00fcven d\u00fc\u015f\u00fck.",
   "30.11 09:15 N  GPT news failed: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.",
   "30.11 09:15 N  NEWS (16 new) score -0.40 conf 0.60: Fed faiz art\u0131r\u0131m\u0131 beklentileri ve dolar\u0131n 20 ay\u0131n zirvesine yak\u0131n seyretmesi alt\u0131n i\u00e7in bask\u0131 olu\u015fturuyor; alt\u0131n \u00fcst \u00fcste ayl\u0131k kay\u0131p ya\u015f\u0131yor ve jeopolitik riskler (\u0130ran, Sudan) bu bask\u0131y\u0131 dengeleyemiyor. Yakla\u015fan ABD istihdam raporu b\u00fcy\u00fck bir oynakl\u0131k kayna\u011f\u0131 oldu\u011fu i\u00e7in g\u00fcven orta seviyede tutuldu.",
   "30.11 09:28 N  GPT news failed: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.",
@@ -30238,7 +30237,8 @@
   "01.12 07:56 N  GPT news failed: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.",
   "01.12 07:56 N  NEWS (9 new) score -0.35 conf 0.50: Dolar endeksi 104,40 civar\u0131nda 20 ayl\u0131k zirveye yak\u0131n seyrediyor ve faiz art\u0131r\u0131m\u0131 beklentileri alt\u0131na bask\u0131 yap\u0131yor; alt\u0131n \u00fc\u00e7 ayl\u0131k d\u00fc\u015f\u00fc\u015f yolunda. Yeni haberlerde USD'de hafif geri \u00e7ekilme ve Iran sava\u015f\u0131 kaynakl\u0131 g\u00fcvenli liman talebi g\u00f6r\u00fclm\u00fcyor, bu nedenle bask\u0131 s\u00fcr\u00fcyor. Haberlerin \u00e7o\u011fu tekrar ve yerel fiyat raporu niteli\u011finde oldu\u011fundan g\u00fcven orta d\u00fczeyde tutuldu.",
   "01.12 07:59 N  GPT news failed: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.",
-  "01.12 07:59 B5P  NEWS (45 new) score +0.40 conf 0.50: "
+  "01.12 07:59 B5P  NEWS (45 new) score +0.40 conf 0.50: ",
+  "01.12 08:02 ERROR B5P: No market data for BZ=F: https://query2.finance.yahoo.com: HTTP 200 {\"chart\":{\"result\":[{\"meta\":{\"currency\":\"USD\",\"symbol\":\"BZ=F\",\"exchangeName\":\"NYM\",\"fullExchangeName\":\"NY Mercantile\",\"i"
  ],
  "gold_big": {
   "account": {
@@ -30425,10 +30425,6 @@
   },
   "equity_curve": [
    [
-    1795514975,
-    4963.78
-   ],
-   [
     1795515149,
     4963.78
    ],
@@ -42422,6 +42418,10 @@
    ],
    [
     1796101190,
+    4963.78
+   ],
+   [
+    1796101369,
     4963.78
    ]
   ],
@@ -42537,10 +42537,6 @@
   },
   "equity_curve": [
    [
-    1795514975,
-    4975.18
-   ],
-   [
     1795515149,
     4975.18
    ],
@@ -54534,6 +54530,10 @@
    ],
    [
     1796101190,
+    4975.18
+   ],
+   [
+    1796101369,
     4975.18
    ]
   ],
@@ -54619,10 +54619,6 @@
   },
   "equity_curve": [
    [
-    1795514975,
-    4993.28
-   ],
-   [
     1795515149,
     4993.28
    ],
@@ -66616,6 +66612,10 @@
    ],
    [
     1796101190,
+    4993.28
+   ],
+   [
+    1796101369,
     4993.28
    ]
   ]
@@ -66826,10 +66826,6 @@
   },
   "equity_curve": [
    [
-    1795514975,
-    4969.22
-   ],
-   [
     1795515149,
     4969.22
    ],
@@ -78823,6 +78819,10 @@
    ],
    [
     1796101190,
+    4969.22
+   ],
+   [
+    1796101369,
     4969.22
    ]
   ],
@@ -82901,10 +82901,6 @@
   },
   "equity_curve": [
    [
-    1795514975,
-    5297.35
-   ],
-   [
     1795515149,
     5297.35
    ],
@@ -94898,6 +94894,10 @@
    ],
    [
     1796101190,
+    5297.35
+   ],
+   [
+    1796101369,
     5297.35
    ]
   ],
@@ -96544,10 +96544,6 @@
   },
   "equity_curve": [
    [
-    1795514975,
-    128183.18
-   ],
-   [
     1795515149,
     128183.18
    ],
@@ -108541,6 +108537,10 @@
    ],
    [
     1796101190,
+    128183.18
+   ],
+   [
+    1796101369,
     128183.18
    ]
   ],
@@ -108725,10 +108725,6 @@
   },
   "equity_curve": [
    [
-    1795514975,
-    4876.96
-   ],
-   [
     1795515149,
     4876.96
    ],
@@ -120722,6 +120718,10 @@
    ],
    [
     1796101190,
+    4876.96
+   ],
+   [
+    1796101369,
     4876.96
    ]
   ],
@@ -130402,6 +130402,10 @@
    ],
    [
     1796101190,
+    100
+   ],
+   [
+    1796101369,
     100
    ]
   ],
