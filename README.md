@@ -1,7 +1,7 @@
 # trade-lab — SANAL işlem denemesi
 
 > ⚠️ Bu tamamen **sanal (paper) trading**. Hiçbir borsaya emir gitmez, gerçek para yoktur.
-> Son güncelleme: 01.12.2026 13:21 (İstanbul)
+> Son güncelleme: 01.12.2026 13:25 (İstanbul)
 
 ## Bot A — Kripto 1 saatlik trend (x1)
 
@@ -34,7 +34,7 @@ Son işlemler:
 
 **Hesap değeri: 5,297.35 $** (başlangıç 5,000 $, +297.35 $ / %+5.95)
 
-Son haber analizi (01.12 13:12): Claude puan **-0.20**, güven 0.40 — Faiz artırımı beklentileri ve doları 20 aylık zirvesine taşıyan güç, altın için baskı yaratıyor; altın ayrıca üç aylık düşüş eğiliminde. Yeni gelen dolar gevşemesi ve ABD işgücü verisi öncesi temkin kısmen bu baskıyı hafifletiyor, Ukrayna'daki füze saldırıları ise sınırlı bir güvenli liman talebi yaratabilir; bu nedenle etki hafif negatif kabul edildi.
+Son haber analizi (01.12 13:25): Claude puan **-0.20**, güven 0.40 — Fed faiz artırımı beklentileri ve doları 20 aylık zirvelere taşıyan haberler altın için baskılayıcı; ancak dolar haberlerde geri çekilme sinyali veriyor ve Ukrayna'ya füze saldırısı gibi jeopolitik gerilim güvenli liman talebini bir miktar destekleyebilir. Haberlerin karışık olması ve bir kısmının eski/fiyatlanmış olması güveni sınırlıyor.
 
 Son işlemler:
 
@@ -103,8 +103,6 @@ Son işlemler:
 ## Son olaylar
 
 ```
-01.12 11:47 N  NEWS (10 new) score -0.30 conf 0.50: Yeni gelen haberlerin çoğu jeopolitik olarak tekrar eden veya altın üzerinde doğrudan etkisi zayıf gelişmeler (Ukrayna saldırıları, Kanada yaptırımları, BrahMos anlaşması). Asıl belirleyici unsur, doların desteklendiği ve Fed faiz artırımı beklentilerinin fiyatlandığı piyasa havası; bu da altın için kısa vadede baskı yaratıyor. Savaş kaynaklı güvenli liman talebi sınırlı kalıyor, bu yüzden tahmin ılımlı negatif ve orta güvenilirlikte.
-01.12 11:59 N  GPT news failed: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.
 01.12 11:59 N  NEWS (10 new) score -0.25 conf 0.50: Faiz artırımı beklentileri ve güçlü dolar altın üzerinde baskı oluşturuyor; altın üç aylık düşüş eğiliminde ve ETF'ler art arda kayıp veriyor. Jeopolitik gerilim (Ukrayna, İran savaşı) güvenli liman talebini destekleyebilir, ancak bu etki yeni ve somut bir eskalasyon olmadığı için sınırlı kalıyor.
 01.12 12:12 N  GPT news failed: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.
 01.12 12:12 N  NEWS (13 new) score -0.40 conf 0.60: Altın için baskın etki Fed faiz artırımı beklentileri ve güçlü dolar nedeniyle negatif; altın üçüncü aylık düşüşe gidiyor ve haberler bu baskıyı teyit ediyor. Lübnan'daki İsrail'e yönelik BM suçlamaları ve Ukrayna savaşı haberleri güvenli liman talebini artırabilir, ancak bunlar büyük ölçüde fiyatlanmış ve etkisi sınırlı kalabilir; ayrıca fiyat konsolidasyon ve kısa süreli toparlanma sinyalleri veriyor.
@@ -118,6 +116,8 @@ Son işlemler:
 01.12 13:01 N  NEWS (16 new) score -0.15 conf 0.35: Fed faiz artırımı beklentileri ve dolardaki yıllık zirveler altın için baskı yaratıyor, ancak dolar 20 aylık zirvesinden geri çekiliyor ve altın yeniden toparlanıyor; Ukrayna'daki saldırılar ve Ortadoğu gerilimi sınırlı bir güvenli liman talebi sağlıyor. Yaklaşan ABD işgücü verisi yönü belirleyeceği için net sinyal zayıf ve belirsiz.
 01.12 13:13 N  GPT news failed: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.
 01.12 13:13 N  NEWS (13 new) score -0.20 conf 0.40: Faiz artırımı beklentileri ve doları 20 aylık zirvesine taşıyan güç, altın için baskı yaratıyor; altın ayrıca üç aylık düşüş eğiliminde. Yeni gelen dolar gevşemesi ve ABD işgücü verisi öncesi temkin kısmen bu baskıyı hafifletiyor, Ukrayna'daki füze saldırıları ise sınırlı bir güvenli liman talebi yaratabilir; bu nedenle etki hafif negatif kabul edildi.
+01.12 13:25 N  GPT news failed: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.
+01.12 13:25 N  NEWS (16 new) score -0.20 conf 0.40: Fed faiz artırımı beklentileri ve doları 20 aylık zirvelere taşıyan haberler altın için baskılayıcı; ancak dolar haberlerde geri çekilme sinyali veriyor ve Ukrayna'ya füze saldırısı gibi jeopolitik gerilim güvenli liman talebini bir miktar destekleyebilir. Haberlerin karışık olması ve bir kısmının eski/fiyatlanmış olması güveni sınırlıyor.
 ```
 
 Günlük analiz raporları: `reports/` klasörü. Ayarlar: `config.yaml`.
