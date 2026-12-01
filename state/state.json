@@ -96,10 +96,6 @@
   },
   "equity_curve": [
    [
-    1795543110,
-    5145.97
-   ],
-   [
     1795543289,
     5145.97
    ],
@@ -12093,6 +12089,10 @@
    ],
    [
     1796129274,
+    5145.97
+   ],
+   [
+    1796129459,
     5145.97
    ]
   ],
@@ -15168,10 +15168,6 @@
   },
   "equity_curve": [
    [
-    1795543110,
-    4868.5
-   ],
-   [
     1795543289,
     4868.5
    ],
@@ -27166,15 +27162,19 @@
    [
     1796129274,
     4868.5
+   ],
+   [
+    1796129459,
+    4868.5
    ]
   ],
   "news": {
-   "score": 0.1,
-   "confidence": 0.35,
-   "reason": "Dolar 20 ayl\u0131k zirveden geri \u00e7ekiliyor ve jeopolitik gerilim (Yemen/Suudi s\u0131n\u0131r\u0131, Ukrayna, L\u00fcbnan) g\u00fcvenli liman talebini hafif destekliyor; ancak Wall Street'in 2027'de Fed faiz art\u0131r\u0131m\u0131 beklentisi ve UBS'in alt\u0131n hedeflerini d\u00fc\u015f\u00fcrmesi bask\u0131 yarat\u0131yor. Kar\u0131\u015f\u0131k sinyaller nedeniyle etki s\u0131n\u0131rl\u0131 ve g\u00fcven d\u00fc\u015f\u00fck.",
+   "score": 0.08,
+   "confidence": 0.3,
+   "reason": "Dolar endeksi 20 ayl\u0131k zirvesinden geri \u00e7ekiliyor ve zay\u0131flamaya ba\u015flam\u0131\u015f, bu alt\u0131n i\u00e7in hafif olumlu. Buna kar\u015f\u0131l\u0131k Wall Street'in 2027'de Fed faiz art\u0131r\u0131m\u0131 beklentisi ve Netanyahu'nun \u0130ran'a sald\u0131r\u0131dan vazge\u00e7mesi gibi haberler alt\u0131n i\u00e7in kar\u0131\u015f\u0131k sinyal veriyor. Rusya-Ukrayna ve \u0130srail-L\u00fcbnan geli\u015fmeleri b\u00fcy\u00fck \u00f6l\u00e7\u00fcde fiyatlanm\u0131\u015f durumda, bu y\u00fczden k\u0131sa vadede belirgin bir y\u00f6n \u00e7\u0131karm\u0131yor.",
    "n": 45,
-   "ts": 1796128738040,
-   "new_headlines": 14,
+   "ts": 1796129458265,
+   "new_headlines": 13,
    "key_events": [
     "ABD dolar\u0131 20 ayl\u0131k zirveden geri \u00e7ekildi, ancak Fed faiz art\u0131r\u0131m\u0131 beklentileri h\u00e2l\u00e2 alt\u0131n i\u00e7in bask\u0131 yarat\u0131yor",
     "Gold price heads for third monthly drop on higher dollar and rate-hike bets",
@@ -27185,15 +27185,6 @@
    "score_note": "none"
   },
   "news_history": [
-   {
-    "ts": 1795699677542,
-    "score": -0.5,
-    "confidence": 0.6,
-    "reason": "Haberlerin a\u011f\u0131rl\u0131\u011f\u0131 alt\u0131n i\u00e7in negatif: Fed'in s\u0131k\u0131la\u015ft\u0131rma y\u00f6nl\u00fc beklentileri (faiz art\u0131r\u0131m\u0131 olas\u0131l\u0131\u011f\u0131 \u00e7ok y\u00fcksek), ABD enflasyonunun yukar\u0131 y\u00f6nl\u00fc s\u00fcrpriz yapmas\u0131, g\u00fc\u00e7l\u00fc dolar ve y\u00fcksek ABD tahvil getirileri alt\u0131n \u00fczerinde bask\u0131 yarat\u0131yor. Jeopolitik gerilimler (\u0130ran sava\u015f\u0131, Ukrayna) g\u00fcvenli liman talebini bir miktar destekleyebilir, ancak bu etki faiz ve dolar bask\u0131s\u0131n\u0131n gerisinde kal\u0131yor; baz\u0131 ba\u015fl\u0131klar da eski veya zaten fiyatlanm\u0131\u015f.",
-    "new": 32,
-    "gpt_score": null,
-    "gpt_confidence": null
-   },
    {
     "ts": 1795700397529,
     "score": -0.5,
@@ -29884,31 +29875,47 @@
     "new": 14,
     "gpt_score": null,
     "gpt_confidence": null
+   },
+   {
+    "ts": 1796129458265,
+    "score": 0.08,
+    "confidence": 0.3,
+    "reason": "Dolar endeksi 20 ayl\u0131k zirvesinden geri \u00e7ekiliyor ve zay\u0131flamaya ba\u015flam\u0131\u015f, bu alt\u0131n i\u00e7in hafif olumlu. Buna kar\u015f\u0131l\u0131k Wall Street'in 2027'de Fed faiz art\u0131r\u0131m\u0131 beklentisi ve Netanyahu'nun \u0130ran'a sald\u0131r\u0131dan vazge\u00e7mesi gibi haberler alt\u0131n i\u00e7in kar\u0131\u015f\u0131k sinyal veriyor. Rusya-Ukrayna ve \u0130srail-L\u00fcbnan geli\u015fmeleri b\u00fcy\u00fck \u00f6l\u00e7\u00fcde fiyatlanm\u0131\u015f durumda, bu y\u00fczden k\u0131sa vadede belirgin bir y\u00f6n \u00e7\u0131karm\u0131yor.",
+    "new": 13,
+    "gpt_score": null,
+    "gpt_confidence": null
    }
   ],
   "news_calls": {
    "date": "2026-12-01",
-   "n": 78
+   "n": 79
   },
   "news_seen": [
+   "Kyiv Reopens All Bridges After 3-Hour Shutdown as Russian Missile Threat Triggers Citywide Alarm - Kyiv Post",
+   "A forgotten World War II invention inspires \u201csuper ice\u201d that rivals concrete in strength - Science Daily",
+   "US Dollar Falls Early Tuesday Ahead of Busy Data Release Day - marketscreener.com",
+   "Ukraine Names 7 Russian Airmen Over School Bombing That Killed 72, Opens War Crimes Investigation - Kyiv Post",
+   "UN investigation says Israel committed war crimes in Lebanon - Al Jazeera",
+   "World stocks kick off December with gains, dollar eases - \u0634\u0628\u0643\u0629 \u062a\u0648\u0627\u0635\u0644 \u0627\u0644\u0625\u062e\u0628\u0627\u0631\u064a\u0629",
    "TSX futures gain as oil, gold prices advance By Investing.com - Investing.com UK",
+   "NeuBird puts an AI \u2018incident commander\u2019 in the production war room - Techzine Global",
+   "Haiti's security forces raid notorious gang stronghold",
    "Ukraine Takes Out Russian MiG-31, Hits Key Iskander Missile Factory - UNITED24 Media",
    "World stocks kick off December with gains, dollar eases - Reuters",
    "US Dollar consolidates, mostly in yesterday's ranges - FXStreet",
    "Duterte defence dismiss death squad accusations as 'folklore'",
+   "Sudan\u2019s War is no longer the war it was - The New Arab",
    "Israeli settlers attack West Bank churches, monastery in \u2018religious war\u2019 - The Arab Weekly",
    "Wall St brokerages expect Fed to raise rates in 2027 as inflation persists - Reuters",
+   "Netanyahu backed off from striking Iran after failing to get US support, officials say - AP News",
    "Houthi missile kills 60 Yemeni troops on Saudi soil as attacks on kingdom grow - The Jerusalem Post",
    "Euro: Downside risks persist against US Dollar - Societe Generale - FXStreet",
    "Gold price forecast: Break above $3,700 could open path to $3,780 - Traders Union",
    "UN inquiry finds Israel committed war crimes in Lebanon - Middle East Eye",
    "US dollar retreats from 20-month high before labour data - The Business Times",
+   "Five killed as Russia launches daytime ballistic missile attack on Kyiv - ABC News & Headlines \u2013 Australian Broadcasting Corporation",
    "UN accuses Israel of war crimes, crimes against humanity in Lebanon - Muslim Network TV",
    "Nvidia's Huang faces national security questions from Congress over alleged China spy",
-   "Banyan Gold Corp. (TSXV:BYN) Stock Declines 2.01%: Development Financing and Construction Risks Prompt Cautious Outlook - kalkine.ca",
-   "Omai Gold Mines Corp. (TSXV:OMG) Stock Declines 0.70%: Development Costs and Valuation Uncertainty Prompt Cautious Outlook - kalkine.ca",
-   "Osisko Gold Group Inc. (TSXV:OGG) Stock Slips 0.33%: Construction Costs and Development Risks Prompt Cautious Outlook - kalkine.ca",
-   "Gold prices this afternoon, December 1st, 2026: SJC gold bars, BTMC 9999 plain rings, and world gold prices. - Vietnam.vn",
    "UBS Trims Gold Targets for 2026 and 2027, Keeps $5,000 End-2027 Call - BigGo Finance",
    "Israel might have committed war crimes in Lebanon \u2014 UN - DW.com",
    "Ferraris and Lamborghinis linked to South African probe into fraud by foreign crime gangs",
@@ -29919,28 +29926,19 @@
    "Early report - Warhammer 40,000: Dawn of War IV on Linux - GamingOnLinux",
    "Geopolitical disruption is now shipping\u2019s base case - Lloyd's List",
    "Australian Dollar recovery strongly against US Dollar ahead of Aussie Q3 GDP data - FXStreet",
+   "Gold Rate Today in Moradabad (01 Dec 2026) - Kotak Neo",
    "Sterling Bounced Back As The US Dollar Took A Breather - Finimize",
    "Post Office Horizon scandal victim calls for action as inquiry focuses on 15 suspects",
    "Russian day-time missile strikes on Kyiv kill at least five - RFI",
+   "Gold Rate Today in Ahmedabad (01 Dec 2026) - Kotak Neo",
    "Sterling rises as dollar retreats from 20-month high - Reuters",
    "Lavrov Offers to Host European Envoys, Says Any War With Europe Would Be Short - The Defense Post",
    "Resuming war with Iran must not be a vehicle to save Netanyahu - Arab News",
    "Exiled Sudanese novelist says his work is driven by war and fear - Africanews",
-   "Gold price forecast: Why this strategist sold gold above $5,000 and expects prices to fall to $3,150 after a rebound - Livemint",
-   "Mako Mining Stock Faces Downside Pressure Amid Gold Market Volatility and Operational Uncertainty - kalkine.ca",
-   "Monument Mining Draws Fresh Attention as Its Cash-Rich Gold Platform Eyes Murchison Growth - kalkine.ca",
-   "Mayfair Gold Retreats After Equity Raise News as Fenn-Gib Funding Path Draws Attention - kalkine.ca",
-   "Banyan Gold Gives Back Ground as Drill Excitement Meets Late-Year Caution - kalkine.ca",
-   "Israeli extremists set fire to churches in West Bank, drawing outrage",
-   "Canada Expands Sanctions on Russia\u2019s Missile Industry - Kyiv Post",
-   "APTOPIX Russia Ukraine War - TelegraphHerald.com",
-   "UN says it believes Israel may have committed crimes against humanity in Lebanon - AP News",
-   "The Inklings Versus the War State - Reason Magazine"
+   "Gold price forecast: Why this strategist sold gold above $5,000 and expects prices to fall to $3,150 after a rebound - Livemint"
   ]
  },
  "log": [
-  "30.11 17:21 N  GPT news failed: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.",
-  "30.11 17:21 N  NEWS (11 new) score -0.50 conf 0.60: Bask\u0131n etki \u015fahin Fed beklentileri ve g\u00fc\u00e7lenen dolardan geliyor; alt\u0131n 3.650 dolar\u0131n alt\u0131na inmi\u015f durumda. Sava\u015f ve jeopolitik haberler g\u00fcvenli liman talebini destekleyebilir, ancak bu etki Fed faiz art\u0131\u015f\u0131 beklentileri kar\u015f\u0131s\u0131nda s\u0131n\u0131rl\u0131 kal\u0131yor.",
   "30.11 17:31 B6  GPT cevap vermedi: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.",
   "30.11 17:31 B6  karar turu: Claude \u00abPiyasa teknoloji \u00f6nc\u00fcl\u00fc\u011f\u00fcnde g\u00fc\u00e7l\u00fc bir y\u00fckseli\u015f g\u00fcn\u00fcnde ancak son saatte konsolide oluyor; b\u00fcy\u00fck hareketleri kovalamak yerine geride kalan ve istikrarl\u0131 trenddeki hisseler tercih ediliyor.\u00bb / GPT \u00ab-\u00bb",
   "30.11 17:34 N  GPT news failed: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.",
@@ -30238,7 +30236,9 @@
   "01.12 15:26 N  GPT news failed: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.",
   "01.12 15:26 N  NEWS (15 new) score -0.20 conf 0.40: Jeopolitik ba\u015fl\u0131klar (Yemen/Suudi Arabistan sald\u0131r\u0131s\u0131, \u0130ran sava\u015f\u0131n\u0131n yeniden ba\u015flamas\u0131 ihtimali, Ukrayna ve L\u00fcbnan) g\u00fcvenli liman talebini destekliyor, ancak bunlar\u0131n \u00e7o\u011fu zaten fiyatlanm\u0131\u015f ve etkisi s\u0131n\u0131rl\u0131. Dolar'\u0131n 20 ayl\u0131k zirveden geri \u00e7ekilmesi olumlu olsa da MUFG'nin Fed faiz art\u0131r\u0131m\u0131 beklentileriyle dolar\u0131n y\u0131ll\u0131k zirveye \u00e7\u0131kt\u0131\u011f\u0131n\u0131 belirtmesi ve UBS'nin alt\u0131n hedeflerini d\u00fc\u015f\u00fcrmesi alt\u0131n i\u00e7in bask\u0131lay\u0131c\u0131; net etki hafif negatif.",
   "01.12 15:38 N  GPT news failed: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.",
-  "01.12 15:38 N  NEWS (14 new) score +0.10 conf 0.35: Dolar 20 ayl\u0131k zirveden geri \u00e7ekiliyor ve jeopolitik gerilim (Yemen/Suudi s\u0131n\u0131r\u0131, Ukrayna, L\u00fcbnan) g\u00fcvenli liman talebini hafif destekliyor; ancak Wall Street'in 2027'de Fed faiz art\u0131r\u0131m\u0131 beklentisi ve UBS'in alt\u0131n hedeflerini d\u00fc\u015f\u00fcrmesi bask\u0131 yarat\u0131yor. Kar\u0131\u015f\u0131k sinyaller nedeniyle etki s\u0131n\u0131rl\u0131 ve g\u00fcven d\u00fc\u015f\u00fck."
+  "01.12 15:38 N  NEWS (14 new) score +0.10 conf 0.35: Dolar 20 ayl\u0131k zirveden geri \u00e7ekiliyor ve jeopolitik gerilim (Yemen/Suudi s\u0131n\u0131r\u0131, Ukrayna, L\u00fcbnan) g\u00fcvenli liman talebini hafif destekliyor; ancak Wall Street'in 2027'de Fed faiz art\u0131r\u0131m\u0131 beklentisi ve UBS'in alt\u0131n hedeflerini d\u00fc\u015f\u00fcrmesi bask\u0131 yarat\u0131yor. Kar\u0131\u015f\u0131k sinyaller nedeniyle etki s\u0131n\u0131rl\u0131 ve g\u00fcven d\u00fc\u015f\u00fck.",
+  "01.12 15:50 N  GPT news failed: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.",
+  "01.12 15:50 N  NEWS (13 new) score +0.08 conf 0.30: Dolar endeksi 20 ayl\u0131k zirvesinden geri \u00e7ekiliyor ve zay\u0131flamaya ba\u015flam\u0131\u015f, bu alt\u0131n i\u00e7in hafif olumlu. Buna kar\u015f\u0131l\u0131k Wall Street'in 2027'de Fed faiz art\u0131r\u0131m\u0131 beklentisi ve Netanyahu'nun \u0130ran'a sald\u0131r\u0131dan vazge\u00e7mesi gibi haberler alt\u0131n i\u00e7in kar\u0131\u015f\u0131k sinyal veriyor. Rusya-Ukrayna ve \u0130srail-L\u00fcbnan geli\u015fmeleri b\u00fcy\u00fck \u00f6l\u00e7\u00fcde fiyatlanm\u0131\u015f durumda, bu y\u00fczden k\u0131sa vadede belirgin bir y\u00f6n \u00e7\u0131karm\u0131yor."
  ],
  "gold_big": {
   "account": {
@@ -30425,10 +30425,6 @@
   },
   "equity_curve": [
    [
-    1795543110,
-    4963.78
-   ],
-   [
     1795543289,
     4963.78
    ],
@@ -42422,6 +42418,10 @@
    ],
    [
     1796129274,
+    4963.78
+   ],
+   [
+    1796129459,
     4963.78
    ]
   ],
@@ -42537,10 +42537,6 @@
   },
   "equity_curve": [
    [
-    1795543110,
-    4975.18
-   ],
-   [
     1795543289,
     4975.18
    ],
@@ -54534,6 +54530,10 @@
    ],
    [
     1796129274,
+    4975.18
+   ],
+   [
+    1796129459,
     4975.18
    ]
   ],
@@ -54619,10 +54619,6 @@
   },
   "equity_curve": [
    [
-    1795543110,
-    4993.28
-   ],
-   [
     1795543289,
     4993.28
    ],
@@ -66616,6 +66612,10 @@
    ],
    [
     1796129274,
+    4993.28
+   ],
+   [
+    1796129459,
     4993.28
    ]
   ]
@@ -66826,10 +66826,6 @@
   },
   "equity_curve": [
    [
-    1795543110,
-    4969.22
-   ],
-   [
     1795543289,
     4969.22
    ],
@@ -78823,6 +78819,10 @@
    ],
    [
     1796129274,
+    4969.22
+   ],
+   [
+    1796129459,
     4969.22
    ]
   ],
@@ -82901,10 +82901,6 @@
   },
   "equity_curve": [
    [
-    1795543110,
-    5297.35
-   ],
-   [
     1795543289,
     5297.35
    ],
@@ -94898,6 +94894,10 @@
    ],
    [
     1796129274,
+    5297.35
+   ],
+   [
+    1796129459,
     5297.35
    ]
   ],
@@ -96544,10 +96544,6 @@
   },
   "equity_curve": [
    [
-    1795543110,
-    128183.18
-   ],
-   [
     1795543289,
     128183.18
    ],
@@ -108541,6 +108537,10 @@
    ],
    [
     1796129274,
+    128183.18
+   ],
+   [
+    1796129459,
     128183.18
    ]
   ],
@@ -108725,10 +108725,6 @@
   },
   "equity_curve": [
    [
-    1795543110,
-    4876.96
-   ],
-   [
     1795543289,
     4876.96
    ],
@@ -120722,6 +120718,10 @@
    ],
    [
     1796129274,
+    4876.96
+   ],
+   [
+    1796129459,
     4876.96
    ]
   ],
@@ -131058,6 +131058,10 @@
    ],
    [
     1796129274,
+    100
+   ],
+   [
+    1796129459,
     100
    ]
   ],
