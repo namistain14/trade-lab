@@ -1,7 +1,7 @@
 # trade-lab — SANAL işlem denemesi
 
 > ⚠️ Bu tamamen **sanal (paper) trading**. Hiçbir borsaya emir gitmez, gerçek para yoktur.
-> Son güncelleme: 01.12.2026 06:29 (İstanbul)
+> Son güncelleme: 01.12.2026 06:32 (İstanbul)
 
 ## Bot A — Kripto 1 saatlik trend (x1)
 
@@ -34,7 +34,7 @@ Son işlemler:
 
 **Hesap değeri: 5,297.35 $** (başlangıç 5,000 $, +297.35 $ / %+5.95)
 
-Son haber analizi (01.12 06:19): Claude puan **-0.50**, güven 0.60 — Dolar 20 aylık zirvesine yakın seyrediyor ve Fed'de faiz artırımı beklentileri altını baskılıyor; altın yaklaşık 3.600 dolara doğru geriliyor. Yaklaşan ABD istihdam verisi güçlü çıkarsa bu baskı sürebilir, zayıf çıkarsa tersine dönebilir, bu yüzden güven orta düzeyde tutuldu.
+Son haber analizi (01.12 06:32): Claude puan **-0.50**, güven 0.60 — Altın, güçlenen dolar ve Fed faiz artırımı beklentileri nedeniyle baskı altında; haberlerde altın 3.600 dolara doğru geriliyor ve ETF çıkışları sürüyor. Jeopolitik risk haberleri (Ukrayna, İran) güvenli liman talebini destekleyebilir, ancak bu etki bugünkü faiz ve dolar baskısının gerisinde kalıyor; ABD istihdam verisi kısa vadeli oynaklık yaratabilir.
 
 Son işlemler:
 
@@ -103,8 +103,6 @@ Son işlemler:
 ## Son olaylar
 
 ```
-01.12 04:54 N  NEWS (8 new) score -0.50 conf 0.60: Dolar 20 aylık zirvesine yakın seyrediyor ve Fed'de sıkılaştırma (faiz artırımı) beklentileri güçleniyor; bu, altın için 1-4 saatlik görünümde baskı yaratıyor. Iran savaşı haberleri jeopolitik risk primi sağlasa da, güvenli liman talebinin dolar ve faiz kaynaklı baskıyı dengelemediği görülüyor; yeni gelen haberlerin çoğu günlük altın fiyatı sayfaları olup bilgi değeri düşük.
-01.12 05:06 N  GPT news failed: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.
 01.12 05:06 N  NEWS (10 new) score -0.40 conf 0.60: Dolar 20 aylık zirvesine yakın seyrediyor ve Fed'in sıkılaştırma beklentileri güçleniyor; bu altın için baskı oluşturuyor. Jeopolitik başlıklar (Ukrayna, İran) ise genel olarak eski ve fiyatlanmış haberler olduğundan güvenli liman talebini belirgin biçimde artırmıyor.
 01.12 05:18 N  GPT news failed: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.
 01.12 05:18 N  NEWS (15 new) score -0.60 conf 0.70: Piyasada Fed'in faiz artırımı beklentileri yükseliyor, dolar 20 aylık zirveye yakın seyrediyor ve altın 3.600 doların altına düştü; bu, altın için 1-4 saatlik vadede baskılayıcı bir tablo. Jeopolitik risk haberleri (savaş, Starlink ganimeti) güvenli liman talebini sınırlı destekliyor, ancak bunların etkisi bu baskıyı dengelemiyor.
@@ -118,6 +116,8 @@ Son işlemler:
 01.12 06:07 N  NEWS (16 new) score -0.50 conf 0.60: Yeni başlıklar ağırlıklı olarak altın için baskılayıcı: güçlü dolar, Fed faiz artırımı beklentileri ve dolar endeksinin 20 aylık zirvelere yakın seyri altını aşağı çekiyor. Jeopolitik tarafta (İran, Ukrayna, Karadeniz) güvenli liman talebini destekleyecek yeni bir tırmanış görünmüyor; ayrıca birçok haber zaten fiyatlanmış veya tekrar niteliğinde olduğu için güveni sınırlıyorum.
 01.12 06:19 N  GPT news failed: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.
 01.12 06:19 N  NEWS (10 new) score -0.50 conf 0.60: Dolar 20 aylık zirvesine yakın seyrediyor ve Fed'de faiz artırımı beklentileri altını baskılıyor; altın yaklaşık 3.600 dolara doğru geriliyor. Yaklaşan ABD istihdam verisi güçlü çıkarsa bu baskı sürebilir, zayıf çıkarsa tersine dönebilir, bu yüzden güven orta düzeyde tutuldu.
+01.12 06:32 N  GPT news failed: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.
+01.12 06:32 N  NEWS (8 new) score -0.50 conf 0.60: Altın, güçlenen dolar ve Fed faiz artırımı beklentileri nedeniyle baskı altında; haberlerde altın 3.600 dolara doğru geriliyor ve ETF çıkışları sürüyor. Jeopolitik risk haberleri (Ukrayna, İran) güvenli liman talebini destekleyebilir, ancak bu etki bugünkü faiz ve dolar baskısının gerisinde kalıyor; ABD istihdam verisi kısa vadeli oynaklık yaratabilir.
 ```
 
 Günlük analiz raporları: `reports/` klasörü. Ayarlar: `config.yaml`.
