@@ -1,7 +1,7 @@
 # trade-lab — SANAL işlem denemesi
 
 > ⚠️ Bu tamamen **sanal (paper) trading**. Hiçbir borsaya emir gitmez, gerçek para yoktur.
-> Son güncelleme: 01.12.2026 18:11 (İstanbul)
+> Son güncelleme: 01.12.2026 18:14 (İstanbul)
 
 ## Bot A — Kripto 1 saatlik trend (x1)
 
@@ -34,7 +34,7 @@ Son işlemler:
 
 **Hesap değeri: 5,297.35 $** (başlangıç 5,000 $, +297.35 $ / %+5.95)
 
-Son haber analizi (01.12 18:02): Claude puan **+0.05**, güven 0.35 — Yeni haberler karışık: Dolar toparlanması ve istihdam verisi öncesi altın kazançlarını kaybetti (kısa vadede baskı), UBS gümüş/altın fiyat tahminlerini düşürdü ve HSBC Fed sıkılaştırmasını fazla fiyatladığını söyledi (destekleyici). Merkez bankası alımlarının güçlü olması ve İsrail/Lübnan ile Ukrayna'daki çatışma haberleri hafif güvenli liman talebi yaratabilir, ancak bunların etkisi büyük ölçüde fiyatlanmış durumda; net etki sınırlı.
+Son haber analizi (01.12 18:14): Claude puan **+0.05**, güven 0.30 — Haberler karışık: İran savaşı, Hormuz trafiği ve BM'nin İsrail hakkındaki suç bulguları güvenli liman talebini hafifçe destekliyor; merkez bankası altın alımlarının Q3'te 321 ton olması da olumlu. Buna karşılık Fed sıkılaştırma beklentileri, güçlenen dolar ve UBS'nin altın tahminlerini düşürmesi baskı yaratıyor. Yeni gelen başlıklar çoğunlukla gürültü niteliğinde olduğundan etki sınırlı ve yön belirsiz.
 
 Son işlemler:
 
@@ -103,8 +103,6 @@ Son işlemler:
 ## Son olaylar
 
 ```
-01.12 17:31 B6  karar turu: Claude «Piyasa teknoloji liderliğinde pozitif ancak ilk saatten sonra yatay konsolidasyona geçti; göreceli güç ve zayıflık ayrışması öne çıkıyor.» / GPT «-»
-01.12 17:40 N  GPT news failed: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.
 01.12 17:40 N  NEWS (6 new) score -0.10 conf 0.30: Haberler karışık: Fed'in faiz artırma ihtimaline dair şahin söylemler ve UBS'in altın fiyat tahminlerini düşürmesi kısa vadede baskı yaratıyor. Buna karşılık merkez bankası alımlarının güçlü olması (321t) ve İran savaşı ile İsrail'e yönelik BM suçlamaları jeopolitik talebi destekliyor; net etki hafif negatif ve düşük güvenilirlikte.
 01.12 17:43 B6  GPT cevap vermedi: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.
 01.12 17:43 B6  karar turu: Claude «Piyasa hafif pozitif ama son bir saatte yatay seyrediyor; hisse bazlı göreceli güç ve zayıflık öne çıkıyor.» / GPT «-»
@@ -118,6 +116,8 @@ Son işlemler:
 01.12 18:02 N  NEWS (10 new) score +0.05 conf 0.35: Yeni haberler karışık: Dolar toparlanması ve istihdam verisi öncesi altın kazançlarını kaybetti (kısa vadede baskı), UBS gümüş/altın fiyat tahminlerini düşürdü ve HSBC Fed sıkılaştırmasını fazla fiyatladığını söyledi (destekleyici). Merkez bankası alımlarının güçlü olması ve İsrail/Lübnan ile Ukrayna'daki çatışma haberleri hafif güvenli liman talebi yaratabilir, ancak bunların etkisi büyük ölçüde fiyatlanmış durumda; net etki sınırlı.
 01.12 18:05 B6  GPT cevap vermedi: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.
 01.12 18:05 B6  karar turu: Claude «Piyasa teknoloji öncülüğünde hafif pozitif seyrediyor ancak son mumda kâr satışı görülüyor; en net avantaj NVDA'daki haber akışında.» / GPT «-»
+01.12 18:14 N  GPT news failed: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.
+01.12 18:14 N  NEWS (5 new) score +0.05 conf 0.30: Haberler karışık: İran savaşı, Hormuz trafiği ve BM'nin İsrail hakkındaki suç bulguları güvenli liman talebini hafifçe destekliyor; merkez bankası altın alımlarının Q3'te 321 ton olması da olumlu. Buna karşılık Fed sıkılaştırma beklentileri, güçlenen dolar ve UBS'nin altın tahminlerini düşürmesi baskı yaratıyor. Yeni gelen başlıklar çoğunlukla gürültü niteliğinde olduğundan etki sınırlı ve yön belirsiz.
 ```
 
 Günlük analiz raporları: `reports/` klasörü. Ayarlar: `config.yaml`.

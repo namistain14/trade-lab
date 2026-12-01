@@ -96,10 +96,6 @@
   },
   "equity_curve": [
    [
-    1795551716,
-    5145.97
-   ],
-   [
     1795551897,
     5145.97
    ],
@@ -12093,6 +12089,10 @@
    ],
    [
     1796137863,
+    5145.97
+   ],
+   [
+    1796138048,
     5145.97
    ]
   ],
@@ -15168,10 +15168,6 @@
   },
   "equity_curve": [
    [
-    1795551716,
-    4868.5
-   ],
-   [
     1795551897,
     4868.5
    ],
@@ -27166,15 +27162,19 @@
    [
     1796137863,
     4868.5
+   ],
+   [
+    1796138048,
+    4868.5
    ]
   ],
   "news": {
    "score": 0.05,
-   "confidence": 0.35,
-   "reason": "Yeni haberler kar\u0131\u015f\u0131k: Dolar toparlanmas\u0131 ve istihdam verisi \u00f6ncesi alt\u0131n kazan\u00e7lar\u0131n\u0131 kaybetti (k\u0131sa vadede bask\u0131), UBS g\u00fcm\u00fc\u015f/alt\u0131n fiyat tahminlerini d\u00fc\u015f\u00fcrd\u00fc ve HSBC Fed s\u0131k\u0131la\u015ft\u0131rmas\u0131n\u0131 fazla fiyatlad\u0131\u011f\u0131n\u0131 s\u00f6yledi (destekleyici). Merkez bankas\u0131 al\u0131mlar\u0131n\u0131n g\u00fc\u00e7l\u00fc olmas\u0131 ve \u0130srail/L\u00fcbnan ile Ukrayna'daki \u00e7at\u0131\u015fma haberleri hafif g\u00fcvenli liman talebi yaratabilir, ancak bunlar\u0131n etkisi b\u00fcy\u00fck \u00f6l\u00e7\u00fcde fiyatlanm\u0131\u015f durumda; net etki s\u0131n\u0131rl\u0131.",
+   "confidence": 0.3,
+   "reason": "Haberler kar\u0131\u015f\u0131k: \u0130ran sava\u015f\u0131, Hormuz trafi\u011fi ve BM'nin \u0130srail hakk\u0131ndaki su\u00e7 bulgular\u0131 g\u00fcvenli liman talebini hafif\u00e7e destekliyor; merkez bankas\u0131 alt\u0131n al\u0131mlar\u0131n\u0131n Q3'te 321 ton olmas\u0131 da olumlu. Buna kar\u015f\u0131l\u0131k Fed s\u0131k\u0131la\u015ft\u0131rma beklentileri, g\u00fc\u00e7lenen dolar ve UBS'nin alt\u0131n tahminlerini d\u00fc\u015f\u00fcrmesi bask\u0131 yarat\u0131yor. Yeni gelen ba\u015fl\u0131klar \u00e7o\u011funlukla g\u00fcr\u00fclt\u00fc niteli\u011finde oldu\u011fundan etki s\u0131n\u0131rl\u0131 ve y\u00f6n belirsiz.",
    "n": 45,
-   "ts": 1796137326380,
-   "new_headlines": 10,
+   "ts": 1796138046664,
+   "new_headlines": 5,
    "key_events": [
     "ABD dolar\u0131 20 ayl\u0131k zirveden geri \u00e7ekildi, ancak Fed faiz art\u0131r\u0131m\u0131 beklentileri h\u00e2l\u00e2 alt\u0131n i\u00e7in bask\u0131 yarat\u0131yor",
     "Gold price heads for third monthly drop on higher dollar and rate-hike bets",
@@ -27185,15 +27185,6 @@
    "score_note": "none"
   },
   "news_history": [
-   {
-    "ts": 1795708448731,
-    "score": -0.1,
-    "confidence": 0.35,
-    "reason": "Yeni haberlerin \u00e7o\u011fu Ukrayna sava\u015f\u0131 ve sekt\u00f6rel konulara ait olup alt\u0131n fiyat\u0131 \u00fczerinde do\u011frudan etkisi zay\u0131f. Fed'in kademeli faiz art\u0131r\u0131m\u0131n\u0131n fiyatland\u0131\u011f\u0131 ve ABD enflasyonunun y\u00fckseldi\u011fine dair haberler s\u0131k\u0131 para politikas\u0131 beklentisini destekleyerek alt\u0131na hafif bask\u0131 yap\u0131yor; ayr\u0131ca alt\u0131n fiyat\u0131ndaki d\u00fc\u015f\u00fc\u015f s\u00fcr\u00fcyor. \u0130ran kaynakl\u0131 \u00e7at\u0131\u015fma haberleri (Kuveyt'te \u0130talyan \u00f6l\u00fcmleri) ise s\u0131n\u0131rl\u0131 bir g\u00fcvenli liman talebi yaratabilir, ancak bu etki zay\u0131f kal\u0131yor.",
-    "new": 8,
-    "gpt_score": null,
-    "gpt_confidence": null
-   },
    {
     "ts": 1795709168940,
     "score": -0.12,
@@ -29884,35 +29875,48 @@
     "new": 10,
     "gpt_score": null,
     "gpt_confidence": null
+   },
+   {
+    "ts": 1796138046664,
+    "score": 0.05,
+    "confidence": 0.3,
+    "reason": "Haberler kar\u0131\u015f\u0131k: \u0130ran sava\u015f\u0131, Hormuz trafi\u011fi ve BM'nin \u0130srail hakk\u0131ndaki su\u00e7 bulgular\u0131 g\u00fcvenli liman talebini hafif\u00e7e destekliyor; merkez bankas\u0131 alt\u0131n al\u0131mlar\u0131n\u0131n Q3'te 321 ton olmas\u0131 da olumlu. Buna kar\u015f\u0131l\u0131k Fed s\u0131k\u0131la\u015ft\u0131rma beklentileri, g\u00fc\u00e7lenen dolar ve UBS'nin alt\u0131n tahminlerini d\u00fc\u015f\u00fcrmesi bask\u0131 yarat\u0131yor. Yeni gelen ba\u015fl\u0131klar \u00e7o\u011funlukla g\u00fcr\u00fclt\u00fc niteli\u011finde oldu\u011fundan etki s\u0131n\u0131rl\u0131 ve y\u00f6n belirsiz.",
+    "new": 5,
+    "gpt_score": null,
+    "gpt_confidence": null
    }
   ],
   "news_calls": {
    "date": "2026-12-01",
-   "n": 90
+   "n": 91
   },
   "news_seen": [
+   "Discount retailer Poundstretcher up for sale, boss tells staff",
+   "Jensen Huang tells lawmakers he doesn't believe he gave sensitive information to alleged China spy",
+   "Silver Price Forecast: Can improving near-term momentum offset persistent downside risks? - www.tmgm.com",
+   "UN Report Accuses Israel and Hezbollah of War Crimes - The Media Line",
    "Cash Management Matters; Make It Rewarding With CSHI - ETF Database",
+   "Gold rate today: Prices recover after morning fall, rise \u20b9140 per 10 grams; silver gains \u20b9981 per kg on December 1 - Livemint",
    "Human Rights: Council renews EU sanctions regime for five years - Council, European Union",
    "UK defense spending surpasses Cold War peak in real terms, analysis finds - Anadolu Ajans\u0131",
    "Mayfair Gold Closes $40.3 Million Public Offering - Investing News Network",
    "Federal Agencies Announce Increased Regulations Z and M Dollar Thresholds for Consumer Credit and Lease Transactions, and Higher Threshold for Exemption from Mortgage Loan Appraisal Requirements - Consumer Financial Services Law Monitor",
    "Market Is Overpricing Fed Tightening, HSBC Says - Moomoo",
-   "Jensen Huang tells lawmakers he doesn't believe he gave sensitive information to alleged China spy",
    "US Dollar: Is the curve signalling growth risks? \u2013 BBH - www.tmgm.com",
    "From Cave to Coast: How Bab al-Mandab Made the Houthis a Geopolitical Power - Geopolitical Monitor",
    "Gears of War: E-Day Season 2 Brings New Characters, Skins, and Maps - VICE",
    "Russian missile and drone strikes kill in Kyiv, set cars on fire - The Detroit News",
    "Markel launches AI agent for marine war underwriting - Coverager",
    "Geopolitical Risk Is Everywhere. Here\u2019s How To Protect Your Business - Forbes",
-   "Pan American Silver targets $300 million from non-core sales - Mining.com",
-   "UN Report Accuses Israel and Hezbollah of War Crimes - The Media Line",
    "Gold gives up early gains as US Dollar recovers, jobs data in focus - FXStreet",
-   "Discount retailer Poundstretcher up for sale, boss tells staff",
+   "Pan American Silver targets $300 million from non-core sales - Mining.com",
    "Israel Likely Committed War Crimes in Lebanon, U.N. Investigation Says - The New York Times",
    "COMMENTARY: US inflation could soon hit 2%, but be careful what you wish for - Reuters",
    "US Dollar: Curve signals growth risks \u2013 BBH - FXStreet",
    "Law as \u201cFriction\u201d: The Strategic, Operational, and Tactical Consequences of International Law Compliance - Just Security",
    "What in the World",
+   "Gold Rate Today in Bhubhaneswar (01 Dec 2026) - Kotak Neo",
+   "Tracking ship traffic through the Strait of Hormuz. Updated regularly. - NBC News",
    "UBS cuts end-2026, average 2027 gold price forecasts - TradingView",
    "World Gold Council: Central Bank Buying Hits 321t in Q3 2026 - The Fintech Times",
    "Small Business Loans 2027: Mulah Introduces 7-Point Financing Checklist Following Federal Reserve Borrowing Cost Findings - InsuranceNewsNet",
@@ -29922,6 +29926,7 @@
    "Swiss War Materiel Act Vote: 2026 Export Rules - CASRAI",
    "Canadian Dollar gains as US Dollar rally loses steam, jobs data in focus - FXStreet",
    "Ex-president Duterte defence dismiss death squad accusations as 'folklore'",
+   "UN says it believes Israel may have committed crimes against humanity in Lebanon - AP News",
    "Markel launches AI-powered marine war underwriting tool - Global Reinsurance",
    "Israel Committed War Crimes in Lebanon, U.N. Finds - The New Republic",
    "Russia launches massive missile attack on Ukraine, killing five and hitting key bridge - DW.com",
@@ -29929,18 +29934,11 @@
    "The Sword of Freedom: Israel, Mossad, and the Secret War. - Middle East Forum",
    "US group urges ICC to seek Trump and Rubio arrest warrants over Israel's crimes and court sanctions - Middle East Eye",
    "UN Finds 'Grounds to Believe' Israel Committed War Crimes - Newser",
-   "US inflation could cool to 2%, but be careful what you wish for: McGeever - TradingView",
-   "Air Force says local infrastructure work for new Sentinel Missile System to begin in 2027 - Cap City News",
    "Victims of Rodrigo Duterte\u2019s drug war watch his ICC trial - Al Jazeera",
-   "UN accuses Israel of war crimes, crimes against humanity in Lebanon - Muslim Network TV",
-   "Ford to end car production in Germany after more than 100 years",
-   "The Gambia v Myanmar : Advancing International Legal Recognition of Mental Harm in War and Genocide - Just Security",
-   "Iran War Day 277: UN Accuses Israel of War Crimes in Lebanon - The American Conservative"
+   "US inflation could cool to 2%, but be careful what you wish for: McGeever - TradingView"
   ]
  },
  "log": [
-  "30.11 19:08 B6  karar turu: Claude \u00abPiyasa teknoloji liderli\u011finde hafif pozitif seyrediyor, bu ortamda g\u00f6receli g\u00fc\u00e7 ve zay\u0131fl\u0131\u011fa g\u00f6re se\u00e7ici pozisyon almak mant\u0131kl\u0131.\u00bb / GPT \u00ab-\u00bb",
-  "30.11 19:11 N  GPT news failed: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.",
   "30.11 19:11 N  NEWS (14 new) score -0.20 conf 0.35: Yeni ba\u015fl\u0131klar kar\u0131\u015f\u0131k ama hafif negatif a\u011f\u0131rl\u0131kl\u0131: Fed'in politika hatas\u0131 uyar\u0131s\u0131, enflasyon verisinin Aral\u0131k'ta faiz art\u0131r\u0131m\u0131 ihtimalini g\u00fc\u00e7lendirmesi ve dolar g\u00fcc\u00fc alt\u0131n i\u00e7in bask\u0131 yarat\u0131yor. Buna kar\u015f\u0131l\u0131k Polonya'ya Rus f\u00fczesi isabeti ve \u0130ran sava\u015f\u0131n\u0131n yeniden ba\u015flama riski g\u00fcvenli liman talebini destekliyor; ancak bu riskler b\u00fcy\u00fck \u00f6l\u00e7\u00fcde fiyatlanm\u0131\u015f ve haberler \u00e7eli\u015fkili oldu\u011fu i\u00e7in g\u00fcven d\u00fc\u015f\u00fck.",
   "30.11 19:20 B6  GPT cevap vermedi: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.",
   "30.11 19:20 B6  karar turu: Claude \u00abTeknoloji a\u011f\u0131rl\u0131kl\u0131 QQQ \u00f6nc\u00fcl\u00fc\u011f\u00fcnde piyasa \u00f6\u011fle saatlerinde \u0131l\u0131ml\u0131 y\u00fckseli\u015f e\u011filiminde.\u00bb / GPT \u00ab-\u00bb",
@@ -30238,7 +30236,9 @@
   "01.12 18:02 N  GPT news failed: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.",
   "01.12 18:02 N  NEWS (10 new) score +0.05 conf 0.35: Yeni haberler kar\u0131\u015f\u0131k: Dolar toparlanmas\u0131 ve istihdam verisi \u00f6ncesi alt\u0131n kazan\u00e7lar\u0131n\u0131 kaybetti (k\u0131sa vadede bask\u0131), UBS g\u00fcm\u00fc\u015f/alt\u0131n fiyat tahminlerini d\u00fc\u015f\u00fcrd\u00fc ve HSBC Fed s\u0131k\u0131la\u015ft\u0131rmas\u0131n\u0131 fazla fiyatlad\u0131\u011f\u0131n\u0131 s\u00f6yledi (destekleyici). Merkez bankas\u0131 al\u0131mlar\u0131n\u0131n g\u00fc\u00e7l\u00fc olmas\u0131 ve \u0130srail/L\u00fcbnan ile Ukrayna'daki \u00e7at\u0131\u015fma haberleri hafif g\u00fcvenli liman talebi yaratabilir, ancak bunlar\u0131n etkisi b\u00fcy\u00fck \u00f6l\u00e7\u00fcde fiyatlanm\u0131\u015f durumda; net etki s\u0131n\u0131rl\u0131.",
   "01.12 18:05 B6  GPT cevap vermedi: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.",
-  "01.12 18:05 B6  karar turu: Claude \u00abPiyasa teknoloji \u00f6nc\u00fcl\u00fc\u011f\u00fcnde hafif pozitif seyrediyor ancak son mumda k\u00e2r sat\u0131\u015f\u0131 g\u00f6r\u00fcl\u00fcyor; en net avantaj NVDA'daki haber ak\u0131\u015f\u0131nda.\u00bb / GPT \u00ab-\u00bb"
+  "01.12 18:05 B6  karar turu: Claude \u00abPiyasa teknoloji \u00f6nc\u00fcl\u00fc\u011f\u00fcnde hafif pozitif seyrediyor ancak son mumda k\u00e2r sat\u0131\u015f\u0131 g\u00f6r\u00fcl\u00fcyor; en net avantaj NVDA'daki haber ak\u0131\u015f\u0131nda.\u00bb / GPT \u00ab-\u00bb",
+  "01.12 18:14 N  GPT news failed: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.",
+  "01.12 18:14 N  NEWS (5 new) score +0.05 conf 0.30: Haberler kar\u0131\u015f\u0131k: \u0130ran sava\u015f\u0131, Hormuz trafi\u011fi ve BM'nin \u0130srail hakk\u0131ndaki su\u00e7 bulgular\u0131 g\u00fcvenli liman talebini hafif\u00e7e destekliyor; merkez bankas\u0131 alt\u0131n al\u0131mlar\u0131n\u0131n Q3'te 321 ton olmas\u0131 da olumlu. Buna kar\u015f\u0131l\u0131k Fed s\u0131k\u0131la\u015ft\u0131rma beklentileri, g\u00fc\u00e7lenen dolar ve UBS'nin alt\u0131n tahminlerini d\u00fc\u015f\u00fcrmesi bask\u0131 yarat\u0131yor. Yeni gelen ba\u015fl\u0131klar \u00e7o\u011funlukla g\u00fcr\u00fclt\u00fc niteli\u011finde oldu\u011fundan etki s\u0131n\u0131rl\u0131 ve y\u00f6n belirsiz."
  ],
  "gold_big": {
   "account": {
@@ -30425,10 +30425,6 @@
   },
   "equity_curve": [
    [
-    1795551716,
-    4963.78
-   ],
-   [
     1795551897,
     4963.78
    ],
@@ -42422,6 +42418,10 @@
    ],
    [
     1796137863,
+    4963.78
+   ],
+   [
+    1796138048,
     4963.78
    ]
   ],
@@ -42537,10 +42537,6 @@
   },
   "equity_curve": [
    [
-    1795551716,
-    4975.18
-   ],
-   [
     1795551897,
     4975.18
    ],
@@ -54534,6 +54530,10 @@
    ],
    [
     1796137863,
+    4975.18
+   ],
+   [
+    1796138048,
     4975.18
    ]
   ],
@@ -54619,10 +54619,6 @@
   },
   "equity_curve": [
    [
-    1795551716,
-    4993.28
-   ],
-   [
     1795551897,
     4993.28
    ],
@@ -66616,6 +66612,10 @@
    ],
    [
     1796137863,
+    4993.28
+   ],
+   [
+    1796138048,
     4993.28
    ]
   ]
@@ -66826,10 +66826,6 @@
   },
   "equity_curve": [
    [
-    1795551716,
-    4969.22
-   ],
-   [
     1795551897,
     4969.22
    ],
@@ -78823,6 +78819,10 @@
    ],
    [
     1796137863,
+    4969.22
+   ],
+   [
+    1796138048,
     4969.22
    ]
   ],
@@ -82901,10 +82901,6 @@
   },
   "equity_curve": [
    [
-    1795551716,
-    5297.35
-   ],
-   [
     1795551897,
     5297.35
    ],
@@ -94898,6 +94894,10 @@
    ],
    [
     1796137863,
+    5297.35
+   ],
+   [
+    1796138048,
     5297.35
    ]
   ],
@@ -96544,10 +96544,6 @@
   },
   "equity_curve": [
    [
-    1795551716,
-    128183.18
-   ],
-   [
     1795551897,
     128183.18
    ],
@@ -108541,6 +108537,10 @@
    ],
    [
     1796137863,
+    128183.18
+   ],
+   [
+    1796138048,
     128183.18
    ]
   ],
@@ -108725,10 +108725,6 @@
   },
   "equity_curve": [
    [
-    1795551716,
-    4876.96
-   ],
-   [
     1795551897,
     4876.96
    ],
@@ -120722,6 +120718,10 @@
    ],
    [
     1796137863,
+    4876.96
+   ],
+   [
+    1796138048,
     4876.96
    ]
   ],
@@ -131258,6 +131258,10 @@
    ],
    [
     1796137863,
+    100
+   ],
+   [
+    1796138048,
     100
    ]
   ],
