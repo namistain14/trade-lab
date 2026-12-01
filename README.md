@@ -1,7 +1,7 @@
 # trade-lab — SANAL işlem denemesi
 
 > ⚠️ Bu tamamen **sanal (paper) trading**. Hiçbir borsaya emir gitmez, gerçek para yoktur.
-> Son güncelleme: 01.12.2026 11:56 (İstanbul)
+> Son güncelleme: 01.12.2026 11:59 (İstanbul)
 
 ## Bot A — Kripto 1 saatlik trend (x1)
 
@@ -34,7 +34,7 @@ Son işlemler:
 
 **Hesap değeri: 5,297.35 $** (başlangıç 5,000 $, +297.35 $ / %+5.95)
 
-Son haber analizi (01.12 11:47): Claude puan **-0.30**, güven 0.50 — Yeni gelen haberlerin çoğu jeopolitik olarak tekrar eden veya altın üzerinde doğrudan etkisi zayıf gelişmeler (Ukrayna saldırıları, Kanada yaptırımları, BrahMos anlaşması). Asıl belirleyici unsur, doların desteklendiği ve Fed faiz artırımı beklentilerinin fiyatlandığı piyasa havası; bu da altın için kısa vadede baskı yaratıyor. Savaş kaynaklı güvenli liman talebi sınırlı kalıyor, bu yüzden tahmin ılımlı negatif ve orta güvenilirlikte.
+Son haber analizi (01.12 11:59): Claude puan **-0.25**, güven 0.50 — Faiz artırımı beklentileri ve güçlü dolar altın üzerinde baskı oluşturuyor; altın üç aylık düşüş eğiliminde ve ETF'ler art arda kayıp veriyor. Jeopolitik gerilim (Ukrayna, İran savaşı) güvenli liman talebini destekleyebilir, ancak bu etki yeni ve somut bir eskalasyon olmadığı için sınırlı kalıyor.
 
 Son işlemler:
 
@@ -103,8 +103,6 @@ Son işlemler:
 ## Son olaylar
 
 ```
-01.12 10:22 N  NEWS (13 new) score -0.50 conf 0.60: Yeni başlıklar ağırlıklı olarak altın için baskılayıcı: Aralık ayında Fed faiz artırımı beklentileri, Treasury getirilerinin yükselmesi ve doların son bir ayın en güçlü performansına yaklaşması altını aşağı çekiyor. Jeopolitik haberler (İran savaşı, Ukrayna, Yemen) güvenli liman talebini destekleyebilir, ancak bu gelişmeler büyük ölçüde fiyatlanmış ve yeni bir tırmanma sinyali zayıf, bu yüzden etkisi sınırlı kalıyor.
-01.12 10:35 N  GPT news failed: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.
 01.12 10:35 N  NEWS (13 new) score -0.45 conf 0.60: Yeni başlıklar Fed'de faiz artırımı beklentilerinin yükseldiğini ve doların 20 aylık zirvelere yakın güçlendiğini gösteriyor; bu, altın için net olarak düşüş yönlü bir baskı. Savaş ve Rusya/İran kaynaklı jeopolitik haberler ise eski ve büyük ölçüde fiyatlanmış olduğu için güvenli liman talebini belirgin biçimde artırmıyor.
 01.12 10:47 N  GPT news failed: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.
 01.12 10:47 N  NEWS (18 new) score -0.50 conf 0.60: Fed faiz artırımı beklentileri ve güçlü dolar (DXY 20 aylık zirveye yakın) altın üzerinde baskı yaratıyor; altın ayın üçüncü düşüşüne yönelmiş durumda. Ukrayna, İran ve Rusya'ya ilişkin jeopolitik haberler güvenli liman talebini destekleyebilir, ancak bunlar büyük ölçüde fiyatlanmış ve etkisi sınırlı görünüyor.
@@ -118,6 +116,8 @@ Son işlemler:
 01.12 11:35 N  NEWS (8 new) score -0.40 conf 0.60: Faiz artırımı beklentileri ve güçlü dolar altın üzerinde baskı yaratıyor; Mining.com ve Livemint haberleri de altının üçüncü aylık düşüşe işaret ettiğini ve Aralık Fed artırım endişesini gösteriyor. Ukrayna ve İran savaşına ilişkin haberlerin çoğu eski veya zaten fiyatlanmış olduğundan jeopolitik güvenli liman talebi sınırlı kalıyor.
 01.12 11:47 N  GPT news failed: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.
 01.12 11:47 N  NEWS (10 new) score -0.30 conf 0.50: Yeni gelen haberlerin çoğu jeopolitik olarak tekrar eden veya altın üzerinde doğrudan etkisi zayıf gelişmeler (Ukrayna saldırıları, Kanada yaptırımları, BrahMos anlaşması). Asıl belirleyici unsur, doların desteklendiği ve Fed faiz artırımı beklentilerinin fiyatlandığı piyasa havası; bu da altın için kısa vadede baskı yaratıyor. Savaş kaynaklı güvenli liman talebi sınırlı kalıyor, bu yüzden tahmin ılımlı negatif ve orta güvenilirlikte.
+01.12 11:59 N  GPT news failed: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.
+01.12 11:59 N  NEWS (10 new) score -0.25 conf 0.50: Faiz artırımı beklentileri ve güçlü dolar altın üzerinde baskı oluşturuyor; altın üç aylık düşüş eğiliminde ve ETF'ler art arda kayıp veriyor. Jeopolitik gerilim (Ukrayna, İran savaşı) güvenli liman talebini destekleyebilir, ancak bu etki yeni ve somut bir eskalasyon olmadığı için sınırlı kalıyor.
 ```
 
 Günlük analiz raporları: `reports/` klasörü. Ayarlar: `config.yaml`.
