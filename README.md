@@ -1,7 +1,7 @@
 # trade-lab — SANAL işlem denemesi
 
 > ⚠️ Bu tamamen **sanal (paper) trading**. Hiçbir borsaya emir gitmez, gerçek para yoktur.
-> Son güncelleme: 01.12.2026 07:53 (İstanbul)
+> Son güncelleme: 01.12.2026 07:56 (İstanbul)
 
 ## Bot A — Kripto 1 saatlik trend (x1)
 
@@ -34,7 +34,7 @@ Son işlemler:
 
 **Hesap değeri: 5,297.35 $** (başlangıç 5,000 $, +297.35 $ / %+5.95)
 
-Son haber analizi (01.12 07:44): Claude puan **-0.60**, güven 0.60 — Altın üzerindeki baskı belirgin: güçlü dolar (DXY ~104.40), Fed faiz artırımı beklentileri ve üst üste üçüncü aylık düşüş öne çıkıyor; yeni başlıklar da düşüşü teyit ediyor. İran savaşı ve Karadeniz gerilimi gibi jeopolitik haberler ise eski ve büyük ölçüde fiyatlanmış olduğundan güvenli liman talebini yukarı çekecek yeni bir etken sunmuyor.
+Son haber analizi (01.12 07:56): Claude puan **-0.35**, güven 0.50 — Dolar endeksi 104,40 civarında 20 aylık zirveye yakın seyrediyor ve faiz artırımı beklentileri altına baskı yapıyor; altın üç aylık düşüş yolunda. Yeni haberlerde USD'de hafif geri çekilme ve Iran savaşı kaynaklı güvenli liman talebi görülmüyor, bu nedenle baskı sürüyor. Haberlerin çoğu tekrar ve yerel fiyat raporu niteliğinde olduğundan güven orta düzeyde tutuldu.
 
 Son işlemler:
 
@@ -103,8 +103,6 @@ Son işlemler:
 ## Son olaylar
 
 ```
-01.12 06:32 N  NEWS (8 new) score -0.50 conf 0.60: Altın, güçlenen dolar ve Fed faiz artırımı beklentileri nedeniyle baskı altında; haberlerde altın 3.600 dolara doğru geriliyor ve ETF çıkışları sürüyor. Jeopolitik risk haberleri (Ukrayna, İran) güvenli liman talebini destekleyebilir, ancak bu etki bugünkü faiz ve dolar baskısının gerisinde kalıyor; ABD istihdam verisi kısa vadeli oynaklık yaratabilir.
-01.12 06:44 N  GPT news failed: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.
 01.12 06:44 N  NEWS (16 new) score -0.50 conf 0.60: Faiz artırımı beklentileri ve güçlenen dolar altını baskılıyor; altın Kasım'da %6,3 düştü, ETF çıkışları sürüyor ve fiyat 3.600 dolar civarına doğru geriliyor. Güvenli liman talebini destekleyecek bir yeni jeopolitik şok görünmüyor, bu nedenle kısa vadeli görünüm negatif; ancak ABD istihdam verisi öncesi belirsizlik ve kısa vadeli teknik toparlanma riski güveni sınırlıyor.
 01.12 06:56 N  GPT news failed: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.
 01.12 06:56 N  NEWS (8 new) score -0.50 conf 0.60: Güçlü dolar, Fed faiz artırımı beklentileri ve ETF çıkışları altını baskılıyor; altın Kasım'da %6,3 düştü ve uzun süreli düşüş trendinde. İran, Yemen ve Karadeniz kaynaklı jeopolitik gerilimler güvenli liman talebi yaratmıyor gibi görünüyor, bu nedenle bu haberler kısa vadede altını desteklemiyor.
@@ -118,6 +116,8 @@ Son işlemler:
 01.12 07:32 N  NEWS (9 new) score -0.60 conf 0.70: Dolar 20 aylık zirvede ve piyasada faiz artırımı beklentileri güçleniyor; bu, altın için 1-4 saatlik vadede baskılayıcı bir etkidir. Jeopolitik (İran savaşı) kaynaklı güvenli liman talebi var ama bu haberler büyük ölçüde fiyatlanmış durumda ve altına destek sağlamıyor.
 01.12 07:44 N  GPT news failed: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.
 01.12 07:44 N  NEWS (5 new) score -0.60 conf 0.60: Altın üzerindeki baskı belirgin: güçlü dolar (DXY ~104.40), Fed faiz artırımı beklentileri ve üst üste üçüncü aylık düşüş öne çıkıyor; yeni başlıklar da düşüşü teyit ediyor. İran savaşı ve Karadeniz gerilimi gibi jeopolitik haberler ise eski ve büyük ölçüde fiyatlanmış olduğundan güvenli liman talebini yukarı çekecek yeni bir etken sunmuyor.
+01.12 07:56 N  GPT news failed: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.
+01.12 07:56 N  NEWS (9 new) score -0.35 conf 0.50: Dolar endeksi 104,40 civarında 20 aylık zirveye yakın seyrediyor ve faiz artırımı beklentileri altına baskı yapıyor; altın üç aylık düşüş yolunda. Yeni haberlerde USD'de hafif geri çekilme ve Iran savaşı kaynaklı güvenli liman talebi görülmüyor, bu nedenle baskı sürüyor. Haberlerin çoğu tekrar ve yerel fiyat raporu niteliğinde olduğundan güven orta düzeyde tutuldu.
 ```
 
 Günlük analiz raporları: `reports/` klasörü. Ayarlar: `config.yaml`.
