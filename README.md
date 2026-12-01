@@ -1,7 +1,7 @@
 # trade-lab — SANAL işlem denemesi
 
 > ⚠️ Bu tamamen **sanal (paper) trading**. Hiçbir borsaya emir gitmez, gerçek para yoktur.
-> Son güncelleme: 01.12.2026 18:23 (İstanbul)
+> Son güncelleme: 01.12.2026 18:26 (İstanbul)
 
 ## Bot A — Kripto 1 saatlik trend (x1)
 
@@ -34,7 +34,7 @@ Son işlemler:
 
 **Hesap değeri: 5,297.35 $** (başlangıç 5,000 $, +297.35 $ / %+5.95)
 
-Son haber analizi (01.12 18:14): Claude puan **+0.05**, güven 0.30 — Haberler karışık: İran savaşı, Hormuz trafiği ve BM'nin İsrail hakkındaki suç bulguları güvenli liman talebini hafifçe destekliyor; merkez bankası altın alımlarının Q3'te 321 ton olması da olumlu. Buna karşılık Fed sıkılaştırma beklentileri, güçlenen dolar ve UBS'nin altın tahminlerini düşürmesi baskı yaratıyor. Yeni gelen başlıklar çoğunlukla gürültü niteliğinde olduğundan etki sınırlı ve yön belirsiz.
+Son haber analizi (01.12 18:26): Claude puan **+0.10**, güven 0.30 — Başlıkların çoğu (BM savaş suçu raporları, Ukrayna saldırıları, sigorta/ürün haberleri) altın fiyatı için doğrudan etkisi küçük gürültü. Hafif olumlu yönde: HSBC'nin Fed sıkılaştırmasının fazla fiyatlandığı görüşü ve BBH'nin büyüme riskleri notu, faiz beklentilerini yumuşatarak altı destekleyebilir; ancak ABD dolarının toparlanması ve Fed'in faiz artırımı ihtimaline dair açıklamalar bunu dengeliyor, güvenli liman talebi ise sınırlı kalıyor.
 
 Son işlemler:
 
@@ -103,8 +103,6 @@ Son işlemler:
 ## Son olaylar
 
 ```
-01.12 17:46 S3  KURUL AAPL: işlem yok, üç üyeden biri cevap vermedi
-01.12 17:50 N  GPT news failed: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.
 01.12 17:50 N  NEWS (12 new) score +0.10 conf 0.30: 
 01.12 17:53 B6  GPT cevap vermedi: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.
 01.12 17:53 B6  karar turu: Claude «Piyasa teknoloji öncülüğünde ılımlı pozitif seyrediyor; göreceli güç ve zayıflığa göre seçici pozisyon alınmalı.» / GPT «-»
@@ -118,6 +116,8 @@ Son işlemler:
 01.12 18:18 B6  karar turu: Claude «Piyasa hafif pozitif açıldı ancak son bir saatte zirvelerden geri çekiliyor; göreceli güç ve zayıflık ayrışmaları öne çıkıyor.» / GPT «-»
 01.12 18:18 S3  GPT: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.
 01.12 18:18 S3  KURUL NVDA: işlem yok, üç üyeden biri cevap vermedi
+01.12 18:26 N  GPT news failed: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.
+01.12 18:26 N  NEWS (10 new) score +0.10 conf 0.30: Başlıkların çoğu (BM savaş suçu raporları, Ukrayna saldırıları, sigorta/ürün haberleri) altın fiyatı için doğrudan etkisi küçük gürültü. Hafif olumlu yönde: HSBC'nin Fed sıkılaştırmasının fazla fiyatlandığı görüşü ve BBH'nin büyüme riskleri notu, faiz beklentilerini yumuşatarak altı destekleyebilir; ancak ABD dolarının toparlanması ve Fed'in faiz artırımı ihtimaline dair açıklamalar bunu dengeliyor, güvenli liman talebi ise sınırlı kalıyor.
 ```
 
 Günlük analiz raporları: `reports/` klasörü. Ayarlar: `config.yaml`.
