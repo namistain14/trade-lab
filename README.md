@@ -1,7 +1,7 @@
 # trade-lab — SANAL işlem denemesi
 
 > ⚠️ Bu tamamen **sanal (paper) trading**. Hiçbir borsaya emir gitmez, gerçek para yoktur.
-> Son güncelleme: 02.12.2026 00:22 (İstanbul)
+> Son güncelleme: 02.12.2026 00:25 (İstanbul)
 
 ## Bot A — Kripto 1 saatlik trend (x1)
 
@@ -34,7 +34,7 @@ Son işlemler:
 
 **Hesap değeri: 5,297.35 $** (başlangıç 5,000 $, +297.35 $ / %+5.95)
 
-Son haber analizi (02.12 00:12): Claude puan **-0.35**, güven 0.50 — Güçlü ABD istihdam verisi, doların 21 aylık zirveye yükselmesi ve tahvil getirilerinin artması (Fed sıkılaştırma beklentisi) altın için baskılayıcı. Petrol fiyatlarının yükselişi enflasyon ve faiz beklentilerini yukarı çekerek altına negatif etki yapıyor. İran savaşının uzaması ve Ukrayna'daki gerilim güvenli liman talebini destekleyebilir, ancak bu etki faiz/dolar kanalının gerisinde kalıyor. Haberlerin büyük kısmı zaten fiyatlanmış olduğu için güven orta düzeyde.
+Son haber analizi (02.12 00:25): Claude puan **-0.20**, güven 0.45 — Yeni başlıklar karışık: Trump'ın İran savaşını uzatmaya hazır olduğunu söylemesi jeopolitik risk primini destekleyerek altı desteklese de, petrol fiyatlarının yükselmesi enflasyon ve Fed'in sıkı duruş beklentisini canlandırıyor. Güçlü ABD istihdam verisi, doların 21 aylık zirveye yakın seviyesi ve yükselen tahvil getirileri altı baskılıyor; bu nedenle 1-4 saatlik görünümde hafif negatif eğilim var, ancak güven orta düzeyde.
 
 Son işlemler:
 
@@ -103,8 +103,6 @@ Son işlemler:
 ## Son olaylar
 
 ```
-01.12 22:08 B6  karar turu: Claude «Piyasa teknoloji öncülüğünde pozitif seyrediyor, ancak kapanışa az süre kaldığı için +%1.5 hedefe ulaşma ihtimali sınırlı; seçici ve düşük riskli pozisyonlar tercih ediliyor.» / GPT «-»
-01.12 22:20 B6  GPT cevap vermedi: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.
 01.12 22:20 B6  karar turu: Claude «Piyasa güçlü ve teknoloji öncülüğünde yükselişte, ancak kapanışa yaklaşık 40 dakika kaldığı için %1.5 hedefe ulaşma ihtimali sınırlı.» / GPT «-»
 01.12 22:32 B6  GPT cevap vermedi: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.
 01.12 22:32 B6  karar turu: Claude «Teknoloji öncülüğünde güçlü bir gün yaşanıyor ancak kapanışa az zaman kaldığından yalnızca en net momentumu (NVDA) düşük güvenle değerlendiriyorum; pozisyon kapanış öncesi kapatılmalı.» / GPT «-»
@@ -118,6 +116,8 @@ Son işlemler:
 02.12 00:00 N  NEWS (43 new) score -0.60 conf 0.70: Güçlü ABD istihdam verisi, 21 aylık zirveye yükselen doları ve tırmanan tahvil getirilerini beraberinde getirdi; Fed'in faiz artırma ihtimali altın için baskı oluşturuyor. Petrol fiyatlarındaki yükseliş jeopolitik talebi bir miktar destekleyebilir, ancak genel tablo kısa vadede altın için olumsuz.
 02.12 00:12 N  GPT news failed: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.
 02.12 00:12 N  NEWS (7 new) score -0.35 conf 0.50: Güçlü ABD istihdam verisi, doların 21 aylık zirveye yükselmesi ve tahvil getirilerinin artması (Fed sıkılaştırma beklentisi) altın için baskılayıcı. Petrol fiyatlarının yükselişi enflasyon ve faiz beklentilerini yukarı çekerek altına negatif etki yapıyor. İran savaşının uzaması ve Ukrayna'daki gerilim güvenli liman talebini destekleyebilir, ancak bu etki faiz/dolar kanalının gerisinde kalıyor. Haberlerin büyük kısmı zaten fiyatlanmış olduğu için güven orta düzeyde.
+02.12 00:25 N  GPT news failed: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.
+02.12 00:25 N  NEWS (19 new) score -0.20 conf 0.45: Yeni başlıklar karışık: Trump'ın İran savaşını uzatmaya hazır olduğunu söylemesi jeopolitik risk primini destekleyerek altı desteklese de, petrol fiyatlarının yükselmesi enflasyon ve Fed'in sıkı duruş beklentisini canlandırıyor. Güçlü ABD istihdam verisi, doların 21 aylık zirveye yakın seviyesi ve yükselen tahvil getirileri altı baskılıyor; bu nedenle 1-4 saatlik görünümde hafif negatif eğilim var, ancak güven orta düzeyde.
 ```
 
 Günlük analiz raporları: `reports/` klasörü. Ayarlar: `config.yaml`.
