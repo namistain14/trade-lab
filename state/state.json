@@ -96,10 +96,6 @@
   },
   "equity_curve": [
    [
-    1795550063,
-    5145.97
-   ],
-   [
     1795550243,
     5145.97
    ],
@@ -12093,6 +12089,10 @@
    ],
    [
     1796136186,
+    5145.97
+   ],
+   [
+    1796136389,
     5145.97
    ]
   ],
@@ -15168,10 +15168,6 @@
   },
   "equity_curve": [
    [
-    1795550063,
-    4868.5
-   ],
-   [
     1795550243,
     4868.5
    ],
@@ -27165,6 +27161,10 @@
    ],
    [
     1796136186,
+    4868.5
+   ],
+   [
+    1796136389,
     4868.5
    ]
   ],
@@ -29939,8 +29939,6 @@
   ]
  },
  "log": [
-  "30.11 18:34 N  NEWS (7 new) score -0.60 conf 0.60: Yeni gelen enflasyon verisi Aral\u0131k'ta faiz art\u0131r\u0131m\u0131 ihtimalini g\u00fc\u00e7lendiriyor ve dolar g\u00fc\u00e7leniyor; bu, alt\u0131n i\u00e7in net bir bask\u0131 yarat\u0131yor. Jeopolitik riskler (\u0130ran sava\u015f\u0131, Ukrayna-Rusya gerilimi) g\u00fcvenli liman talebi yaratabilir, ancak haberler alt\u0131n\u0131n g\u00fcvenli liman stat\u00fcs\u00fcn\u00fc kaybetti\u011fini g\u00f6steriyor, bu nedenle yukar\u0131 y\u00f6nl\u00fc etki s\u0131n\u0131rl\u0131 kal\u0131yor.",
-  "30.11 18:43 B6  GPT cevap vermedi: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.",
   "30.11 18:43 B6  karar turu: Claude \u00abPiyasa hafif pozitif ama \u00f6\u011fle saatlerinde yatay; teknoloji i\u00e7inde hisse bazl\u0131 ayr\u0131\u015fma \u00f6ne \u00e7\u0131k\u0131yor.\u00bb / GPT \u00ab-\u00bb",
   "30.11 18:46 N  GPT news failed: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.",
   "30.11 18:46 N  NEWS (11 new) score -0.25 conf 0.40: Bask\u0131n sinyal faiz art\u0131r\u0131m\u0131 beklentilerinin y\u00fckselmesi ve dolar g\u00fc\u00e7lenmesi y\u00f6n\u00fcnde, bu da alt\u0131n i\u00e7in bask\u0131lay\u0131c\u0131. Jeopolitik gerilim (\u0130ran, Rusya-Ukrayna) g\u00fcvenli liman talebini destekliyor ancak haberler b\u00fcy\u00fck \u00f6l\u00e7\u00fcde eski ve fiyatlanm\u0131\u015f; \"alt\u0131n g\u00fcvenli liman stat\u00fcs\u00fcn\u00fc kaybetti mi\" gibi ba\u015fl\u0131klar da kar\u0131\u015f\u0131k bir tablo \u00e7iziyor. Bu nedenle hafif negatif, d\u00fc\u015f\u00fck g\u00fcvenli bir g\u00f6r\u00fc\u015f.",
@@ -30238,7 +30236,9 @@
   "01.12 17:40 N  GPT news failed: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.",
   "01.12 17:40 N  NEWS (6 new) score -0.10 conf 0.30: Haberler kar\u0131\u015f\u0131k: Fed'in faiz art\u0131rma ihtimaline dair \u015fahin s\u00f6ylemler ve UBS'in alt\u0131n fiyat tahminlerini d\u00fc\u015f\u00fcrmesi k\u0131sa vadede bask\u0131 yarat\u0131yor. Buna kar\u015f\u0131l\u0131k merkez bankas\u0131 al\u0131mlar\u0131n\u0131n g\u00fc\u00e7l\u00fc olmas\u0131 (321t) ve \u0130ran sava\u015f\u0131 ile \u0130srail'e y\u00f6nelik BM su\u00e7lamalar\u0131 jeopolitik talebi destekliyor; net etki hafif negatif ve d\u00fc\u015f\u00fck g\u00fcvenilirlikte.",
   "01.12 17:43 B6  GPT cevap vermedi: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.",
-  "01.12 17:43 B6  karar turu: Claude \u00abPiyasa hafif pozitif ama son bir saatte yatay seyrediyor; hisse bazl\u0131 g\u00f6receli g\u00fc\u00e7 ve zay\u0131fl\u0131k \u00f6ne \u00e7\u0131k\u0131yor.\u00bb / GPT \u00ab-\u00bb"
+  "01.12 17:43 B6  karar turu: Claude \u00abPiyasa hafif pozitif ama son bir saatte yatay seyrediyor; hisse bazl\u0131 g\u00f6receli g\u00fc\u00e7 ve zay\u0131fl\u0131k \u00f6ne \u00e7\u0131k\u0131yor.\u00bb / GPT \u00ab-\u00bb",
+  "01.12 17:46 S3  GPT: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.",
+  "01.12 17:46 S3  KURUL AAPL: i\u015flem yok, \u00fc\u00e7 \u00fcyeden biri cevap vermedi"
  ],
  "gold_big": {
   "account": {
@@ -30425,10 +30425,6 @@
   },
   "equity_curve": [
    [
-    1795550063,
-    4963.78
-   ],
-   [
     1795550243,
     4963.78
    ],
@@ -42422,6 +42418,10 @@
    ],
    [
     1796136186,
+    4963.78
+   ],
+   [
+    1796136389,
     4963.78
    ]
   ],
@@ -42537,10 +42537,6 @@
   },
   "equity_curve": [
    [
-    1795550063,
-    4975.18
-   ],
-   [
     1795550243,
     4975.18
    ],
@@ -54534,6 +54530,10 @@
    ],
    [
     1796136186,
+    4975.18
+   ],
+   [
+    1796136389,
     4975.18
    ]
   ],
@@ -54619,10 +54619,6 @@
   },
   "equity_curve": [
    [
-    1795550063,
-    4993.28
-   ],
-   [
     1795550243,
     4993.28
    ],
@@ -66616,6 +66612,10 @@
    ],
    [
     1796136186,
+    4993.28
+   ],
+   [
+    1796136389,
     4993.28
    ]
   ]
@@ -66826,10 +66826,6 @@
   },
   "equity_curve": [
    [
-    1795550063,
-    4969.22
-   ],
-   [
     1795550243,
     4969.22
    ],
@@ -78823,6 +78819,10 @@
    ],
    [
     1796136186,
+    4969.22
+   ],
+   [
+    1796136389,
     4969.22
    ]
   ],
@@ -82901,10 +82901,6 @@
   },
   "equity_curve": [
    [
-    1795550063,
-    5297.35
-   ],
-   [
     1795550243,
     5297.35
    ],
@@ -94898,6 +94894,10 @@
    ],
    [
     1796136186,
+    5297.35
+   ],
+   [
+    1796136389,
     5297.35
    ]
   ],
@@ -96544,10 +96544,6 @@
   },
   "equity_curve": [
    [
-    1795550063,
-    128183.18
-   ],
-   [
     1795550243,
     128183.18
    ],
@@ -108541,6 +108537,10 @@
    ],
    [
     1796136186,
+    128183.18
+   ],
+   [
+    1796136389,
     128183.18
    ]
   ],
@@ -108725,10 +108725,6 @@
   },
   "equity_curve": [
    [
-    1795550063,
-    4876.96
-   ],
-   [
     1795550243,
     4876.96
    ],
@@ -120722,6 +120718,10 @@
    ],
    [
     1796136186,
+    4876.96
+   ],
+   [
+    1796136389,
     4876.96
    ]
   ],
@@ -131219,6 +131219,10 @@
    [
     1796136186,
     100
+   ],
+   [
+    1796136389,
+    100
    ]
   ],
   "score": {},
@@ -131352,19 +131356,28 @@
      "fable": "wait",
      "deepseek": "wait"
     }
+   },
+   {
+    "t": 1796136389155,
+    "sym": "AAPL",
+    "ref": 350.7250061035156,
+    "votes": {
+     "fable": "wait",
+     "deepseek": "wait"
+    }
    }
   ],
   "block_note": null,
   "day": {
    "date": "2026-12-01",
-   "councils": 3
+   "councils": 4
   },
   "seen": {
-   "NVDA": 1796134500000,
-   "AAPL": 1796134500000,
-   "TSLA": 1796134500000,
-   "BRENT": 1796134500000,
-   "WTI": 1796134500000
+   "NVDA": 1796135400000,
+   "AAPL": 1796135400000,
+   "TSLA": 1796135400000,
+   "BRENT": 1796135400000,
+   "WTI": 1796135400000
   },
   "cal": {
    "ts": 1796121995766,
@@ -131384,18 +131397,18 @@
    ],
    "ok": true
   },
-  "last_council": 1796121996703,
+  "last_council": 1796136359253,
   "last_sym": {
-   "AAPL": 1796058173434,
+   "AAPL": 1796136359253,
    "TSLA": 1795794367066,
    "WTI": 1796065279817,
    "BRENT": 1796121996703,
    "NVDA": 1796062535531
   },
   "view": {
-   "ts": 1796122036069,
-   "claude": "Brent crude oil \u2014 wait (0.72): 1 saatlik d\u00fc\u015f\u00fc\u015f trendi zay\u0131f; fiyat EMA50'nin \u00fcst\u00fcnde, EMA200'\u00fcn hemen alt\u0131nda ve 12 saatlik aral\u0131\u011f\u0131n tepesine yak\u0131n. H\u00fcrm\u00fcz gerilimi ile arz art\u0131\u015f\u0131 haberleri \u00e7eli\u015fiyor, trend-yap\u0131-haber uyumu yok; beklemek en do\u011frusu.",
-   "gpt": "DeepSeek: wait (0.15) Haberler jeopolitik risk nedeniyle y\u00fckseli\u015f y\u00f6nl\u00fc, ancak 1 saatlik trend d\u00fc\u015f\u00fc\u015f ve 4 saatlik trend belirsiz; fiyat yap\u0131s\u0131 kar\u0131\u015f\u0131k. Beklemek en do\u011frusu."
+   "ts": 1796136389155,
+   "claude": "Apple shares \u2014 wait (0.72): 1 saatlik 'y\u00fckseli\u015f' etiketi zay\u0131f: fiyat t\u00fcm EMA'lar\u0131n alt\u0131nda, saatlik kapan\u0131\u015flar d\u00fc\u015fen tepeler yap\u0131yor ve a\u00e7\u0131l\u0131\u015fta piyasa y\u00fckselirken AAPL sert sat\u0131l\u0131yor. D\u00f6n\u00fc\u015f teyidi yok, ISM/JOLTS verisi de yak\u0131n; d\u00fc\u015fen b\u0131\u00e7a\u011f\u0131 tutmak yerine beklemek d",
+   "gpt": "DeepSeek: wait (0.90) 15 dakikal\u0131k trend d\u00fc\u015f\u00fc\u015fte, fiyat EMA'lar\u0131n alt\u0131nda ve 1 saatlik y\u00fckseli\u015f trendi net de\u011fil; haberler piyasa geneli olumlu olsa da AAPL \u00f6zelinde belirsizlik var. Daha fazla onay beklemek do\u011fru olur."
   }
  }
 }
