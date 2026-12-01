@@ -1,7 +1,7 @@
 # trade-lab — SANAL işlem denemesi
 
 > ⚠️ Bu tamamen **sanal (paper) trading**. Hiçbir borsaya emir gitmez, gerçek para yoktur.
-> Son güncelleme: 01.12.2026 18:47 (İstanbul)
+> Son güncelleme: 01.12.2026 18:50 (İstanbul)
 
 ## Bot A — Kripto 1 saatlik trend (x1)
 
@@ -34,7 +34,7 @@ Son işlemler:
 
 **Hesap değeri: 5,297.35 $** (başlangıç 5,000 $, +297.35 $ / %+5.95)
 
-Son haber analizi (01.12 18:38): Claude puan **-0.25**, güven 0.50 — Kısa vadede altın için karışık ama hafif negatif bir tablo var: güçlü ISM imalat PMI (55.4) ve iş açılışlarındaki artışın faiz artırımı beklentilerini desteklediği haberleri altın fiyatını baskılamış, dolar ise yeniden toparlanma eğiliminde. Buna karşılık Polonya'daki Rus füzesi olayı ve Ukrayna'daki saldırılar jeopolitik risk primini artırabilir, ayrıca tarım ve ABD istihdam verisi ile Fed kararı öncesinde oynaklık yüksek; bu nedenle güven sınırlı.
+Son haber analizi (01.12 18:50): Claude puan **-0.20**, güven 0.40 — Haberler karışık: JOLTS iş açılışlarının artışı ve güçlü ISM imalat PMI'ı Fed'in sıkılaşma beklentisini destekleyip altın üzerinde baskı yaratıyor, dolar ise güçlü kalmaya devam ediyor. Öte yandan dolar momentumunun zayıflaması ve altının toparlanma haberleri kısa vadeli destek sağlıyor. Ayrıca Kiev'e yönelik saldırılar ve İran savaşı gibi jeopolitik gelişmeler güvenli liman talebini artırabilir, fakat etkisi sınırlı kalıyor. Yaklaşan tarım dışı istihdam verisi ve Fed kararı yüksek volatilite yaratacağı için güven düzeyi orta-düşük tutuldu.
 
 Son işlemler:
 
@@ -103,8 +103,6 @@ Son işlemler:
 ## Son olaylar
 
 ```
-01.12 18:05 B6  karar turu: Claude «Piyasa teknoloji öncülüğünde hafif pozitif seyrediyor ancak son mumda kâr satışı görülüyor; en net avantaj NVDA'daki haber akışında.» / GPT «-»
-01.12 18:14 N  GPT news failed: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.
 01.12 18:14 N  NEWS (5 new) score +0.05 conf 0.30: Haberler karışık: İran savaşı, Hormuz trafiği ve BM'nin İsrail hakkındaki suç bulguları güvenli liman talebini hafifçe destekliyor; merkez bankası altın alımlarının Q3'te 321 ton olması da olumlu. Buna karşılık Fed sıkılaştırma beklentileri, güçlenen dolar ve UBS'nin altın tahminlerini düşürmesi baskı yaratıyor. Yeni gelen başlıklar çoğunlukla gürültü niteliğinde olduğundan etki sınırlı ve yön belirsiz.
 01.12 18:18 B6  GPT cevap vermedi: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.
 01.12 18:18 B6  karar turu: Claude «Piyasa hafif pozitif açıldı ancak son bir saatte zirvelerden geri çekiliyor; göreceli güç ve zayıflık ayrışmaları öne çıkıyor.» / GPT «-»
@@ -118,6 +116,8 @@ Son işlemler:
 01.12 18:38 N  NEWS (20 new) score -0.25 conf 0.50: Kısa vadede altın için karışık ama hafif negatif bir tablo var: güçlü ISM imalat PMI (55.4) ve iş açılışlarındaki artışın faiz artırımı beklentilerini desteklediği haberleri altın fiyatını baskılamış, dolar ise yeniden toparlanma eğiliminde. Buna karşılık Polonya'daki Rus füzesi olayı ve Ukrayna'daki saldırılar jeopolitik risk primini artırabilir, ayrıca tarım ve ABD istihdam verisi ile Fed kararı öncesinde oynaklık yüksek; bu nedenle güven sınırlı.
 01.12 18:41 B6  GPT cevap vermedi: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.
 01.12 18:41 B6  karar turu: Claude «Piyasa sabahki düşüşü telafi ederek hafif pozitif seyrediyor; teknoloji tarafında öncülük NVDA haberlerinde.» / GPT «-»
+01.12 18:50 N  GPT news failed: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.
+01.12 18:50 N  NEWS (9 new) score -0.20 conf 0.40: Haberler karışık: JOLTS iş açılışlarının artışı ve güçlü ISM imalat PMI'ı Fed'in sıkılaşma beklentisini destekleyip altın üzerinde baskı yaratıyor, dolar ise güçlü kalmaya devam ediyor. Öte yandan dolar momentumunun zayıflaması ve altının toparlanma haberleri kısa vadeli destek sağlıyor. Ayrıca Kiev'e yönelik saldırılar ve İran savaşı gibi jeopolitik gelişmeler güvenli liman talebini artırabilir, fakat etkisi sınırlı kalıyor. Yaklaşan tarım dışı istihdam verisi ve Fed kararı yüksek volatilite yaratacağı için güven düzeyi orta-düşük tutuldu.
 ```
 
 Günlük analiz raporları: `reports/` klasörü. Ayarlar: `config.yaml`.
