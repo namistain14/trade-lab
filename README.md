@@ -1,7 +1,7 @@
 # trade-lab — SANAL işlem denemesi
 
 > ⚠️ Bu tamamen **sanal (paper) trading**. Hiçbir borsaya emir gitmez, gerçek para yoktur.
-> Son güncelleme: 01.12.2026 08:55 (İstanbul)
+> Son güncelleme: 01.12.2026 08:58 (İstanbul)
 
 ## Bot A — Kripto 1 saatlik trend (x1)
 
@@ -34,7 +34,7 @@ Son işlemler:
 
 **Hesap değeri: 5,297.35 $** (başlangıç 5,000 $, +297.35 $ / %+5.95)
 
-Son haber analizi (01.12 08:45): Claude puan **-0.60**, güven 0.70 — Dolar endeksi yaklaşık 104,40 seviyesinde güçlü, piyasa Fed faiz artırımı bahislerini fiyatlıyor ve altın üst üste üçüncü aylık düşüşe gidiyor; bu faktörler kısa vadede altın için baskılayıcı. Jeopolitik gerilim (Ukrayna, Yemen, İran) güvenli liman talebini sınırlı destekliyor ancak mevcut haber akışında etkisi zayıf kalıyor; ABD işsizlik/JOLTS ve PMI verileri kısa vadede volatilite yaratabilir.
+Son haber analizi (01.12 08:58): Claude puan **-0.50**, güven 0.60 — Dolar endeksi 20 aylık zirvesine yakın (~104,40) ve Fed faiz artırımı beklentileri güçlü; bu ortam altın için negatif. Yeni haberler altının sert düştüğünü ve yüksek fiyatların Körfez'de talebi zayıflattığını gösteriyor. Savaş kaynaklı güvenli liman talebi ise sınırlı kalıyor, ancak iş verisi öncesi volatilite nedeniyle güven orta düzeyde tutuldu.
 
 Son işlemler:
 
@@ -103,8 +103,6 @@ Son işlemler:
 ## Son olaylar
 
 ```
-01.12 07:59 B5P  NEWS (45 new) score +0.40 conf 0.50: 
-01.12 08:02 ERROR B5P: No market data for BZ=F: https://query2.finance.yahoo.com: HTTP 200 {"chart":{"result":[{"meta":{"currency":"USD","symbol":"BZ=F","exchangeName":"NYM","fullExchangeName":"NY Mercantile","i
 01.12 08:03 ERROR B5P: No market data for BZ=F: https://query2.finance.yahoo.com: HTTP 200 {"chart":{"result":[{"meta":{"currency":"USD","symbol":"BZ=F","exchangeName":"NYM","fullExchangeName":"NY Mercantile","i
 01.12 08:06 ERROR B5P: No market data for BZ=F: https://query2.finance.yahoo.com: HTTP 200 {"chart":{"result":[{"meta":{"currency":"USD","symbol":"BZ=F","exchangeName":"NYM","fullExchangeName":"NY Mercantile","i
 01.12 08:09 N  GPT news failed: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.
@@ -118,6 +116,8 @@ Son işlemler:
 01.12 08:46 N  NEWS (15 new) score -0.60 conf 0.70: Dolar endeksi yaklaşık 104,40 seviyesinde güçlü, piyasa Fed faiz artırımı bahislerini fiyatlıyor ve altın üst üste üçüncü aylık düşüşe gidiyor; bu faktörler kısa vadede altın için baskılayıcı. Jeopolitik gerilim (Ukrayna, Yemen, İran) güvenli liman talebini sınırlı destekliyor ancak mevcut haber akışında etkisi zayıf kalıyor; ABD işsizlik/JOLTS ve PMI verileri kısa vadede volatilite yaratabilir.
 01.12 08:46 S3  GPT: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.
 01.12 08:46 S3  KURUL BRENT: işlem yok, üç üyeden biri cevap vermedi
+01.12 08:58 N  GPT news failed: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.
+01.12 08:58 N  NEWS (8 new) score -0.50 conf 0.60: Dolar endeksi 20 aylık zirvesine yakın (~104,40) ve Fed faiz artırımı beklentileri güçlü; bu ortam altın için negatif. Yeni haberler altının sert düştüğünü ve yüksek fiyatların Körfez'de talebi zayıflattığını gösteriyor. Savaş kaynaklı güvenli liman talebi ise sınırlı kalıyor, ancak iş verisi öncesi volatilite nedeniyle güven orta düzeyde tutuldu.
 ```
 
 Günlük analiz raporları: `reports/` klasörü. Ayarlar: `config.yaml`.
