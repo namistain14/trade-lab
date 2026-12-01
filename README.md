@@ -1,7 +1,7 @@
 # trade-lab — SANAL işlem denemesi
 
 > ⚠️ Bu tamamen **sanal (paper) trading**. Hiçbir borsaya emir gitmez, gerçek para yoktur.
-> Son güncelleme: 01.12.2026 08:02 (İstanbul)
+> Son güncelleme: 01.12.2026 08:03 (İstanbul)
 
 ## Bot A — Kripto 1 saatlik trend (x1)
 
@@ -103,7 +103,6 @@ Son işlemler:
 ## Son olaylar
 
 ```
-01.12 07:02 S3  GPT: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.
 01.12 07:02 S3  KURUL BRENT: işlem yok, üç üyeden biri cevap vermedi
 01.12 07:08 N  GPT news failed: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.
 01.12 07:08 N  NEWS (8 new) score -0.50 conf 0.60: Dolar endeksi 104,40 civarında güçlü seyrediyor ve Fed faiz artırımı beklentileri (rate-hike bets) yükseliyor; bu, reel faiz ve dolar kanalıyla altın için baskılayıcı. Altın üst üste üçüncü aylık düşüş yolunda ve ETF çıkışları sürüyor; jeopolitik (İran savaşı, Yemen) haberleri ise güvenli liman talebini belirgin biçimde desteklemiyor.
@@ -118,6 +117,7 @@ Son işlemler:
 01.12 07:59 N  GPT news failed: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.
 01.12 07:59 B5P  NEWS (45 new) score +0.40 conf 0.50: 
 01.12 08:02 ERROR B5P: No market data for BZ=F: https://query2.finance.yahoo.com: HTTP 200 {"chart":{"result":[{"meta":{"currency":"USD","symbol":"BZ=F","exchangeName":"NYM","fullExchangeName":"NY Mercantile","i
+01.12 08:03 ERROR B5P: No market data for BZ=F: https://query2.finance.yahoo.com: HTTP 200 {"chart":{"result":[{"meta":{"currency":"USD","symbol":"BZ=F","exchangeName":"NYM","fullExchangeName":"NY Mercantile","i
 ```
 
 Günlük analiz raporları: `reports/` klasörü. Ayarlar: `config.yaml`.
