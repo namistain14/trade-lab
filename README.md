@@ -1,7 +1,7 @@
 # trade-lab — SANAL işlem denemesi
 
 > ⚠️ Bu tamamen **sanal (paper) trading**. Hiçbir borsaya emir gitmez, gerçek para yoktur.
-> Son güncelleme: 01.12.2026 17:40 (İstanbul)
+> Son güncelleme: 01.12.2026 17:43 (İstanbul)
 
 ## Bot A — Kripto 1 saatlik trend (x1)
 
@@ -103,8 +103,6 @@ Son işlemler:
 ## Son olaylar
 
 ```
-01.12 16:30 B6  seans öncesi görüş: Endeksler açılış öncesi pozitif ve NVDA haberleri teknoloji iştahını destekliyor, ancak son saatte momentum yatay seyrediyor.
-01.12 16:39 N  GPT news failed: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.
 01.12 16:39 N  NEWS (12 new) score -0.12 conf 0.30: Yeni başlıkların çoğu Ukrayna, Yemen ve Orta Doğu'daki savaşlara ilişkin olup büyük ölçüde fiyatlanmış durumda; bu nedenle güvenli liman talebini artıracak yeni bir şok görünmüyor. ING'nin Fed beklentilerinin doları desteklediği yorumu ve ABD tahvil getirilerindeki yükseliş altın için hafif baskılayıcı, ancak doların aynı başlıkta zayıfladığı bilgisi ve sinyallerin çelişkili olması güveni düşürüyor.
 01.12 16:51 N  GPT news failed: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.
 01.12 16:51 N  NEWS (15 new) score -0.15 conf 0.40: Yeni başlıklar karışık: Fed faiz artırım beklentileri ve doların yıllık zirveleri altın üzerinde baskı yaratıyor, ancak Kitco haberi dolardaki gevşemeyle altının yükseldiğini gösteriyor ve Ukrayna/İran/Gazze çatışmaları jeopolitik talebi destekliyor. Yaklaşan ABD istihdam verisi kısa vadede yüksek oynaklık yaratabilir, bu nedenle güven düşük tutuldu.
@@ -118,6 +116,8 @@ Son işlemler:
 01.12 17:31 B6  karar turu: Claude «Piyasa teknoloji liderliğinde pozitif ancak ilk saatten sonra yatay konsolidasyona geçti; göreceli güç ve zayıflık ayrışması öne çıkıyor.» / GPT «-»
 01.12 17:40 N  GPT news failed: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.
 01.12 17:40 N  NEWS (6 new) score -0.10 conf 0.30: Haberler karışık: Fed'in faiz artırma ihtimaline dair şahin söylemler ve UBS'in altın fiyat tahminlerini düşürmesi kısa vadede baskı yaratıyor. Buna karşılık merkez bankası alımlarının güçlü olması (321t) ve İran savaşı ile İsrail'e yönelik BM suçlamaları jeopolitik talebi destekliyor; net etki hafif negatif ve düşük güvenilirlikte.
+01.12 17:43 B6  GPT cevap vermedi: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.
+01.12 17:43 B6  karar turu: Claude «Piyasa hafif pozitif ama son bir saatte yatay seyrediyor; hisse bazlı göreceli güç ve zayıflık öne çıkıyor.» / GPT «-»
 ```
 
 Günlük analiz raporları: `reports/` klasörü. Ayarlar: `config.yaml`.
