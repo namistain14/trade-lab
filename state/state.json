@@ -96,10 +96,6 @@
   },
   "equity_curve": [
    [
-    1795549161,
-    5145.97
-   ],
-   [
     1795549339,
     5145.97
    ],
@@ -12093,6 +12089,10 @@
    ],
    [
     1796135283,
+    5145.97
+   ],
+   [
+    1796135467,
     5145.97
    ]
   ],
@@ -15168,10 +15168,6 @@
   },
   "equity_curve": [
    [
-    1795549161,
-    4868.5
-   ],
-   [
     1795549339,
     4868.5
    ],
@@ -27165,6 +27161,10 @@
    ],
    [
     1796135283,
+    4868.5
+   ],
+   [
+    1796135467,
     4868.5
    ]
   ],
@@ -29939,8 +29939,6 @@
   ]
  },
  "log": [
-  "30.11 18:19 B6  karar turu: Claude \u00abPiyasa hafif pozitif ve teknoloji \u00f6nc\u00fcl\u00fc\u011f\u00fcnde ama yatay ve dalgal\u0131; hisse bazl\u0131 g\u00f6receli g\u00fc\u00e7 ve zay\u0131fl\u0131k \u00f6ne \u00e7\u0131k\u0131yor.\u00bb / GPT \u00ab-\u00bb",
-  "30.11 18:22 N  GPT news failed: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.",
   "30.11 18:22 N  NEWS (12 new) score -0.50 conf 0.60: Fed faiz art\u0131r\u0131m\u0131 beklentilerinin g\u00fc\u00e7lenmesi ve dolar y\u00fckseli\u015fi alt\u0131n \u00fczerinde bask\u0131 yarat\u0131yor; \"gold dips 1%\" ve \"gold falls 1.82%\" gibi yeni haberler k\u0131sa vadeli d\u00fc\u015f\u00fc\u015f momentumunu teyit ediyor. Buna kar\u015f\u0131l\u0131k \u0130ran sava\u015f\u0131 ve Ukrayna gerilimi g\u00fcvenli liman talebini destekliyor olsa da, piyasa alt\u0131n\u0131n g\u00fcvenli liman \u00f6zelli\u011fini kaybetti\u011fini tart\u0131\u015f\u0131yor, bu da jeopolitik etkiyi zay\u0131flat\u0131yor.",
   "30.11 18:31 B6  GPT cevap vermedi: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.",
   "30.11 18:31 B6  karar turu: Claude \u00abPiyasa \u00f6\u011fle saatlerinde yatay ve hafif sat\u0131\u015f bask\u0131l\u0131 seyrediyor, yaln\u0131zca g\u00f6reli zay\u0131f hisselerde se\u00e7ici k\u0131sa pozisyon mant\u0131kl\u0131.\u00bb / GPT \u00ab-\u00bb",
@@ -30238,7 +30236,9 @@
   "01.12 17:16 N  GPT news failed: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.",
   "01.12 17:16 N  NEWS (20 new) score +0.10 conf 0.35: Dolar zay\u0131flamas\u0131 ve ABD istihdam verisi \u00f6ncesi alt\u0131ndaki toparlanma k\u0131sa vadede alt\u0131 destekliyor, ancak Fed faiz art\u0131r\u0131m\u0131 beklentileri ve y\u00fckselen ABD tahvil getirileri bask\u0131 yarat\u0131yor. Sava\u015f haberleri \u00e7ok yo\u011fun olsa da \u00e7o\u011fu zaten fiyatlanm\u0131\u015f oldu\u011fu i\u00e7in g\u00fcvenli liman etkisi s\u0131n\u0131rl\u0131; sinyaller kar\u0131\u015f\u0131k oldu\u011fundan g\u00fcven d\u00fc\u015f\u00fck.",
   "01.12 17:28 N  GPT news failed: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.",
-  "01.12 17:28 N  NEWS (12 new) score +0.05 conf 0.35: Haberlerde kar\u0131\u015f\u0131k sinyaller var: dolar 20 ayl\u0131k zirveden geri \u00e7ekildi ve bu alt\u0131n i\u00e7in hafif destekleyici, merkez bankas\u0131 alt\u0131n al\u0131mlar\u0131n\u0131n 321 ton olmas\u0131 da olumlu. Buna kar\u015f\u0131l\u0131k Fed'in faiz art\u0131rma riski tart\u0131\u015f\u0131l\u0131yor ve bu bask\u0131 alt\u0131n i\u00e7in olumsuz. Beklenen ABD i\u015fsizlik/istihdam verisi y\u00f6n\u00fc belirsiz bir kataliz\u00f6r oldu\u011fundan g\u00fcven d\u00fc\u015f\u00fck tutuldu."
+  "01.12 17:28 N  NEWS (12 new) score +0.05 conf 0.35: Haberlerde kar\u0131\u015f\u0131k sinyaller var: dolar 20 ayl\u0131k zirveden geri \u00e7ekildi ve bu alt\u0131n i\u00e7in hafif destekleyici, merkez bankas\u0131 alt\u0131n al\u0131mlar\u0131n\u0131n 321 ton olmas\u0131 da olumlu. Buna kar\u015f\u0131l\u0131k Fed'in faiz art\u0131rma riski tart\u0131\u015f\u0131l\u0131yor ve bu bask\u0131 alt\u0131n i\u00e7in olumsuz. Beklenen ABD i\u015fsizlik/istihdam verisi y\u00f6n\u00fc belirsiz bir kataliz\u00f6r oldu\u011fundan g\u00fcven d\u00fc\u015f\u00fck tutuldu.",
+  "01.12 17:31 B6  GPT cevap vermedi: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.",
+  "01.12 17:31 B6  karar turu: Claude \u00abPiyasa teknoloji liderli\u011finde pozitif ancak ilk saatten sonra yatay konsolidasyona ge\u00e7ti; g\u00f6receli g\u00fc\u00e7 ve zay\u0131fl\u0131k ayr\u0131\u015fmas\u0131 \u00f6ne \u00e7\u0131k\u0131yor.\u00bb / GPT \u00ab-\u00bb"
  ],
  "gold_big": {
   "account": {
@@ -30425,10 +30425,6 @@
   },
   "equity_curve": [
    [
-    1795549161,
-    4963.78
-   ],
-   [
     1795549339,
     4963.78
    ],
@@ -42422,6 +42418,10 @@
    ],
    [
     1796135283,
+    4963.78
+   ],
+   [
+    1796135467,
     4963.78
    ]
   ],
@@ -42537,10 +42537,6 @@
   },
   "equity_curve": [
    [
-    1795549161,
-    4975.18
-   ],
-   [
     1795549339,
     4975.18
    ],
@@ -54534,6 +54530,10 @@
    ],
    [
     1796135283,
+    4975.18
+   ],
+   [
+    1796135467,
     4975.18
    ]
   ],
@@ -54619,10 +54619,6 @@
   },
   "equity_curve": [
    [
-    1795549161,
-    4993.28
-   ],
-   [
     1795549339,
     4993.28
    ],
@@ -66616,6 +66612,10 @@
    ],
    [
     1796135283,
+    4993.28
+   ],
+   [
+    1796135467,
     4993.28
    ]
   ]
@@ -66826,10 +66826,6 @@
   },
   "equity_curve": [
    [
-    1795549161,
-    4969.22
-   ],
-   [
     1795549339,
     4969.22
    ],
@@ -78823,6 +78819,10 @@
    ],
    [
     1796135283,
+    4969.22
+   ],
+   [
+    1796135467,
     4969.22
    ]
   ],
@@ -82901,10 +82901,6 @@
   },
   "equity_curve": [
    [
-    1795549161,
-    5297.35
-   ],
-   [
     1795549339,
     5297.35
    ],
@@ -94898,6 +94894,10 @@
    ],
    [
     1796135283,
+    5297.35
+   ],
+   [
+    1796135467,
     5297.35
    ]
   ],
@@ -96544,10 +96544,6 @@
   },
   "equity_curve": [
    [
-    1795549161,
-    128183.18
-   ],
-   [
     1795549339,
     128183.18
    ],
@@ -108542,21 +108538,77 @@
    [
     1796135283,
     128183.18
+   ],
+   [
+    1796135467,
+    128183.18
    ]
   ],
   "open": {},
   "started": "2026-10-23T14:50:15+00:00",
-  "market_open": false,
-  "last_decision_ms": 1796069483436,
+  "market_open": true,
+  "last_decision_ms": 1796135455784,
   "view": {
-   "ts": 1796131831837,
-   "claude": "Endeksler a\u00e7\u0131l\u0131\u015f \u00f6ncesi pozitif ve NVDA haberleri teknoloji i\u015ftah\u0131n\u0131 destekliyor, ancak son saatte momentum yatay seyrediyor.",
-   "claude_model": "claude-opus-5-5",
+   "ts": 1796135455784,
+   "claude": "Piyasa teknoloji liderli\u011finde pozitif ancak ilk saatten sonra yatay konsolidasyona ge\u00e7ti; g\u00f6receli g\u00fc\u00e7 ve zay\u0131fl\u0131k ayr\u0131\u015fmas\u0131 \u00f6ne \u00e7\u0131k\u0131yor.",
    "gpt": "",
-   "premarket": true
+   "gpt_model": null,
+   "claude_model": "claude-opus-5-5",
+   "picks": {
+    "SPY": {
+     "claude": [
+      "none",
+      0.3
+     ],
+     "gpt": [
+      null,
+      null
+     ]
+    },
+    "QQQ": {
+     "claude": [
+      "none",
+      0.3
+     ],
+     "gpt": [
+      null,
+      null
+     ]
+    },
+    "NVDA": {
+     "claude": [
+      "none",
+      0.4
+     ],
+     "gpt": [
+      null,
+      null
+     ]
+    },
+    "AAPL": {
+     "claude": [
+      "short",
+      0.55
+     ],
+     "gpt": [
+      null,
+      null
+     ]
+    },
+    "TSLA": {
+     "claude": [
+      "long",
+      0.45
+     ],
+     "gpt": [
+      null,
+      null
+     ]
+    }
+   }
   },
   "next_open": "2026-12-01T09:30:00-05:00",
-  "state": "haz\u0131rl\u0131k (seans \u00f6ncesi)",
+  "state": "aktif (seans a\u00e7\u0131k)",
   "premarket_day": "2026-12-01",
   "alpaca": {
    "multiplier": "4",
@@ -108673,10 +108725,6 @@
   },
   "equity_curve": [
    [
-    1795549161,
-    4876.96
-   ],
-   [
     1795549339,
     4876.96
    ],
@@ -120670,6 +120718,10 @@
    ],
    [
     1796135283,
+    4876.96
+   ],
+   [
+    1796135467,
     4876.96
    ]
   ],
@@ -131147,6 +131199,10 @@
    [
     1796135283,
     100
+   ],
+   [
+    1796135467,
+    100
    ]
   ],
   "score": {},
@@ -131288,11 +131344,11 @@
    "councils": 3
   },
   "seen": {
-   "NVDA": 1796133600000,
-   "AAPL": 1796133600000,
-   "TSLA": 1796133600000,
-   "BRENT": 1796133600000,
-   "WTI": 1796133600000
+   "NVDA": 1796134500000,
+   "AAPL": 1796134500000,
+   "TSLA": 1796134500000,
+   "BRENT": 1796134500000,
+   "WTI": 1796134500000
   },
   "cal": {
    "ts": 1796121995766,
