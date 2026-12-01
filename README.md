@@ -1,7 +1,7 @@
 # trade-lab — SANAL işlem denemesi
 
 > ⚠️ Bu tamamen **sanal (paper) trading**. Hiçbir borsaya emir gitmez, gerçek para yoktur.
-> Son güncelleme: 01.12.2026 18:59 (İstanbul)
+> Son güncelleme: 01.12.2026 19:02 (İstanbul)
 
 ## Bot A — Kripto 1 saatlik trend (x1)
 
@@ -34,7 +34,7 @@ Son işlemler:
 
 **Hesap değeri: 5,297.35 $** (başlangıç 5,000 $, +297.35 $ / %+5.95)
 
-Son haber analizi (01.12 18:50): Claude puan **-0.20**, güven 0.40 — Haberler karışık: JOLTS iş açılışlarının artışı ve güçlü ISM imalat PMI'ı Fed'in sıkılaşma beklentisini destekleyip altın üzerinde baskı yaratıyor, dolar ise güçlü kalmaya devam ediyor. Öte yandan dolar momentumunun zayıflaması ve altının toparlanma haberleri kısa vadeli destek sağlıyor. Ayrıca Kiev'e yönelik saldırılar ve İran savaşı gibi jeopolitik gelişmeler güvenli liman talebini artırabilir, fakat etkisi sınırlı kalıyor. Yaklaşan tarım dışı istihdam verisi ve Fed kararı yüksek volatilite yaratacağı için güven düzeyi orta-düşük tutuldu.
+Son haber analizi (01.12 19:02): Claude puan **-0.30**, güven 0.50 — Haberlerin ağırlığı altın için baskılayıcı: ISM imalat PMI'ının 55.4'e yükselmesi ve iş açılışlarındaki artışın faiz artırım beklentilerini desteklemesi altında satış baskısı yaratıyor, dolar yeniden güçleniyor. Ukrayna, Sudan ve İran savaşı haberleri ise büyük ölçüde fiyatlanmış ve yeni bir güvenli liman talebi sinyali vermiyor. Yaklaşan tarım dışı istihdam verisi ve Fed kararı önemli bir oynaklık riski taşıdığı için güven orta düzeyde.
 
 Son işlemler:
 
@@ -103,8 +103,6 @@ Son işlemler:
 ## Son olaylar
 
 ```
-01.12 18:18 B6  karar turu: Claude «Piyasa hafif pozitif açıldı ancak son bir saatte zirvelerden geri çekiliyor; göreceli güç ve zayıflık ayrışmaları öne çıkıyor.» / GPT «-»
-01.12 18:18 S3  GPT: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.
 01.12 18:18 S3  KURUL NVDA: işlem yok, üç üyeden biri cevap vermedi
 01.12 18:26 N  GPT news failed: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.
 01.12 18:26 N  NEWS (10 new) score +0.10 conf 0.30: Başlıkların çoğu (BM savaş suçu raporları, Ukrayna saldırıları, sigorta/ürün haberleri) altın fiyatı için doğrudan etkisi küçük gürültü. Hafif olumlu yönde: HSBC'nin Fed sıkılaştırmasının fazla fiyatlandığı görüşü ve BBH'nin büyüme riskleri notu, faiz beklentilerini yumuşatarak altı destekleyebilir; ancak ABD dolarının toparlanması ve Fed'in faiz artırımı ihtimaline dair açıklamalar bunu dengeliyor, güvenli liman talebi ise sınırlı kalıyor.
@@ -118,6 +116,8 @@ Son işlemler:
 01.12 18:50 N  NEWS (9 new) score -0.20 conf 0.40: Haberler karışık: JOLTS iş açılışlarının artışı ve güçlü ISM imalat PMI'ı Fed'in sıkılaşma beklentisini destekleyip altın üzerinde baskı yaratıyor, dolar ise güçlü kalmaya devam ediyor. Öte yandan dolar momentumunun zayıflaması ve altının toparlanma haberleri kısa vadeli destek sağlıyor. Ayrıca Kiev'e yönelik saldırılar ve İran savaşı gibi jeopolitik gelişmeler güvenli liman talebini artırabilir, fakat etkisi sınırlı kalıyor. Yaklaşan tarım dışı istihdam verisi ve Fed kararı yüksek volatilite yaratacağı için güven düzeyi orta-düşük tutuldu.
 01.12 18:53 B6  GPT cevap vermedi: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.
 01.12 18:53 B6  karar turu: Claude «Piyasa gün içi düşüşü alımla karşıladı; NVDA haberleri teknoloji tarafında hafif bir yükseliş eğilimi yaratıyor.» / GPT «-»
+01.12 19:02 N  GPT news failed: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.
+01.12 19:02 N  NEWS (10 new) score -0.30 conf 0.50: Haberlerin ağırlığı altın için baskılayıcı: ISM imalat PMI'ının 55.4'e yükselmesi ve iş açılışlarındaki artışın faiz artırım beklentilerini desteklemesi altında satış baskısı yaratıyor, dolar yeniden güçleniyor. Ukrayna, Sudan ve İran savaşı haberleri ise büyük ölçüde fiyatlanmış ve yeni bir güvenli liman talebi sinyali vermiyor. Yaklaşan tarım dışı istihdam verisi ve Fed kararı önemli bir oynaklık riski taşıdığı için güven orta düzeyde.
 ```
 
 Günlük analiz raporları: `reports/` klasörü. Ayarlar: `config.yaml`.
