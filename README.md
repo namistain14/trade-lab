@@ -1,7 +1,7 @@
 # trade-lab — SANAL işlem denemesi
 
 > ⚠️ Bu tamamen **sanal (paper) trading**. Hiçbir borsaya emir gitmez, gerçek para yoktur.
-> Son güncelleme: 01.12.2026 07:17 (İstanbul)
+> Son güncelleme: 01.12.2026 07:20 (İstanbul)
 
 ## Bot A — Kripto 1 saatlik trend (x1)
 
@@ -34,7 +34,7 @@ Son işlemler:
 
 **Hesap değeri: 5,297.35 $** (başlangıç 5,000 $, +297.35 $ / %+5.95)
 
-Son haber analizi (01.12 07:08): Claude puan **-0.50**, güven 0.60 — Dolar endeksi 104,40 civarında güçlü seyrediyor ve Fed faiz artırımı beklentileri (rate-hike bets) yükseliyor; bu, reel faiz ve dolar kanalıyla altın için baskılayıcı. Altın üst üste üçüncü aylık düşüş yolunda ve ETF çıkışları sürüyor; jeopolitik (İran savaşı, Yemen) haberleri ise güvenli liman talebini belirgin biçimde desteklemiyor.
+Son haber analizi (01.12 07:20): Claude puan **-0.50**, güven 0.60 — Dolar endeksi yaklaşık 104,40 civarında ve 20 aylık zirveye yakın seyrediyor; Fed faiz artırımı beklentileri gündemde olduğu için altın üzerindeki baskı sürüyor. Altın üst üste üçüncü aylık düşüşe işaret ediyor ve ETF çıkışları fiyatları aşağı çekiyor. Savaşla ilgili jeopolitik haberler güvenli liman talebini destekleyebilir, ancak bu etki mevcut baskıyı dengelemekte zayıf kalıyor.
 
 Son işlemler:
 
@@ -103,8 +103,6 @@ Son işlemler:
 ## Son olaylar
 
 ```
-01.12 05:55 N  NEWS (12 new) score -0.40 conf 0.60: Dolar 20 aylık zirvesine yakın seyrediyor ve Fed'e yönelik şahin beklentiler doları destekliyor; bu, altın için 1-4 saatlik perspektifte baskı yaratıyor. Karadeniz ablukası ve Estonya'nın Rusya sınırını kapatması gibi jeopolitik gelişmeler sınırlı bir güvenli liman talebi sağlasa da, ana etki dolar ve faiz beklentilerinden geliyor; ABD işgücü verisi öncesi belirsizlik nedeniyle güven orta düzeyde.
-01.12 06:07 N  GPT news failed: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.
 01.12 06:07 N  NEWS (16 new) score -0.50 conf 0.60: Yeni başlıklar ağırlıklı olarak altın için baskılayıcı: güçlü dolar, Fed faiz artırımı beklentileri ve dolar endeksinin 20 aylık zirvelere yakın seyri altını aşağı çekiyor. Jeopolitik tarafta (İran, Ukrayna, Karadeniz) güvenli liman talebini destekleyecek yeni bir tırmanış görünmüyor; ayrıca birçok haber zaten fiyatlanmış veya tekrar niteliğinde olduğu için güveni sınırlıyorum.
 01.12 06:19 N  GPT news failed: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.
 01.12 06:19 N  NEWS (10 new) score -0.50 conf 0.60: Dolar 20 aylık zirvesine yakın seyrediyor ve Fed'de faiz artırımı beklentileri altını baskılıyor; altın yaklaşık 3.600 dolara doğru geriliyor. Yaklaşan ABD istihdam verisi güçlü çıkarsa bu baskı sürebilir, zayıf çıkarsa tersine dönebilir, bu yüzden güven orta düzeyde tutuldu.
@@ -118,6 +116,8 @@ Son işlemler:
 01.12 07:02 S3  KURUL BRENT: işlem yok, üç üyeden biri cevap vermedi
 01.12 07:08 N  GPT news failed: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.
 01.12 07:08 N  NEWS (8 new) score -0.50 conf 0.60: Dolar endeksi 104,40 civarında güçlü seyrediyor ve Fed faiz artırımı beklentileri (rate-hike bets) yükseliyor; bu, reel faiz ve dolar kanalıyla altın için baskılayıcı. Altın üst üste üçüncü aylık düşüş yolunda ve ETF çıkışları sürüyor; jeopolitik (İran savaşı, Yemen) haberleri ise güvenli liman talebini belirgin biçimde desteklemiyor.
+01.12 07:20 N  GPT news failed: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.
+01.12 07:20 N  NEWS (8 new) score -0.50 conf 0.60: Dolar endeksi yaklaşık 104,40 civarında ve 20 aylık zirveye yakın seyrediyor; Fed faiz artırımı beklentileri gündemde olduğu için altın üzerindeki baskı sürüyor. Altın üst üste üçüncü aylık düşüşe işaret ediyor ve ETF çıkışları fiyatları aşağı çekiyor. Savaşla ilgili jeopolitik haberler güvenli liman talebini destekleyebilir, ancak bu etki mevcut baskıyı dengelemekte zayıf kalıyor.
 ```
 
 Günlük analiz raporları: `reports/` klasörü. Ayarlar: `config.yaml`.
