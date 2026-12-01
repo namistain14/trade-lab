@@ -1,7 +1,7 @@
 # trade-lab — SANAL işlem denemesi
 
 > ⚠️ Bu tamamen **sanal (paper) trading**. Hiçbir borsaya emir gitmez, gerçek para yoktur.
-> Son güncelleme: 01.12.2026 19:11 (İstanbul)
+> Son güncelleme: 01.12.2026 19:14 (İstanbul)
 
 ## Bot A — Kripto 1 saatlik trend (x1)
 
@@ -34,7 +34,7 @@ Son işlemler:
 
 **Hesap değeri: 5,297.35 $** (başlangıç 5,000 $, +297.35 $ / %+5.95)
 
-Son haber analizi (01.12 19:02): Claude puan **-0.30**, güven 0.50 — Haberlerin ağırlığı altın için baskılayıcı: ISM imalat PMI'ının 55.4'e yükselmesi ve iş açılışlarındaki artışın faiz artırım beklentilerini desteklemesi altında satış baskısı yaratıyor, dolar yeniden güçleniyor. Ukrayna, Sudan ve İran savaşı haberleri ise büyük ölçüde fiyatlanmış ve yeni bir güvenli liman talebi sinyali vermiyor. Yaklaşan tarım dışı istihdam verisi ve Fed kararı önemli bir oynaklık riski taşıdığı için güven orta düzeyde.
+Son haber analizi (01.12 19:14): Claude puan **-0.25**, güven 0.40 — Haberler karışık ama net etki hafif negatif: Orta Doğu savaşının enflasyon endişesi yaratması ve Fed sıkılaşma beklentilerini destekleyen güçlü ISM/JOLTS verileri altına baskı yapıyor. Buna karşılık HSBC'nin Fed sıkılaşmasının fazla fiyatlandığı yorumu, savaş/jeopolitik risklerin (Ukrayna, Husi saldırıları) sığınak talebini artırması ve doların rallisinin sönmesi altı kısmen destekleyebilir; bu nedenle güven orta-düşük.
 
 Son işlemler:
 
@@ -103,8 +103,6 @@ Son işlemler:
 ## Son olaylar
 
 ```
-01.12 18:26 N  NEWS (10 new) score +0.10 conf 0.30: Başlıkların çoğu (BM savaş suçu raporları, Ukrayna saldırıları, sigorta/ürün haberleri) altın fiyatı için doğrudan etkisi küçük gürültü. Hafif olumlu yönde: HSBC'nin Fed sıkılaştırmasının fazla fiyatlandığı görüşü ve BBH'nin büyüme riskleri notu, faiz beklentilerini yumuşatarak altı destekleyebilir; ancak ABD dolarının toparlanması ve Fed'in faiz artırımı ihtimaline dair açıklamalar bunu dengeliyor, güvenli liman talebi ise sınırlı kalıyor.
-01.12 18:29 B6  GPT cevap vermedi: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.
 01.12 18:29 B6  karar turu: Claude «Piyasa öğleye doğru hafif pozitif ama yatay seyrediyor; en belirgin avantaj taze haberlerle desteklenen NVDA'da.» / GPT «-»
 01.12 18:38 N  GPT news failed: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.
 01.12 18:38 N  NEWS (20 new) score -0.25 conf 0.50: Kısa vadede altın için karışık ama hafif negatif bir tablo var: güçlü ISM imalat PMI (55.4) ve iş açılışlarındaki artışın faiz artırımı beklentilerini desteklediği haberleri altın fiyatını baskılamış, dolar ise yeniden toparlanma eğiliminde. Buna karşılık Polonya'daki Rus füzesi olayı ve Ukrayna'daki saldırılar jeopolitik risk primini artırabilir, ayrıca tarım ve ABD istihdam verisi ile Fed kararı öncesinde oynaklık yüksek; bu nedenle güven sınırlı.
@@ -118,6 +116,8 @@ Son işlemler:
 01.12 19:02 N  NEWS (10 new) score -0.30 conf 0.50: Haberlerin ağırlığı altın için baskılayıcı: ISM imalat PMI'ının 55.4'e yükselmesi ve iş açılışlarındaki artışın faiz artırım beklentilerini desteklemesi altında satış baskısı yaratıyor, dolar yeniden güçleniyor. Ukrayna, Sudan ve İran savaşı haberleri ise büyük ölçüde fiyatlanmış ve yeni bir güvenli liman talebi sinyali vermiyor. Yaklaşan tarım dışı istihdam verisi ve Fed kararı önemli bir oynaklık riski taşıdığı için güven orta düzeyde.
 01.12 19:05 B6  GPT cevap vermedi: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.
 01.12 19:05 B6  karar turu: Claude «Piyasa teknoloji öncülüğünde risk iştahlı bir görünümde ve öğleden sonra trendin sürmesi olası.» / GPT «-»
+01.12 19:14 N  GPT news failed: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.
+01.12 19:14 N  NEWS (8 new) score -0.25 conf 0.40: Haberler karışık ama net etki hafif negatif: Orta Doğu savaşının enflasyon endişesi yaratması ve Fed sıkılaşma beklentilerini destekleyen güçlü ISM/JOLTS verileri altına baskı yapıyor. Buna karşılık HSBC'nin Fed sıkılaşmasının fazla fiyatlandığı yorumu, savaş/jeopolitik risklerin (Ukrayna, Husi saldırıları) sığınak talebini artırması ve doların rallisinin sönmesi altı kısmen destekleyebilir; bu nedenle güven orta-düşük.
 ```
 
 Günlük analiz raporları: `reports/` klasörü. Ayarlar: `config.yaml`.
