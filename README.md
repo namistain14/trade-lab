@@ -1,7 +1,7 @@
 # trade-lab — SANAL işlem denemesi
 
 > ⚠️ Bu tamamen **sanal (paper) trading**. Hiçbir borsaya emir gitmez, gerçek para yoktur.
-> Son güncelleme: 01.12.2026 22:17 (İstanbul)
+> Son güncelleme: 01.12.2026 22:20 (İstanbul)
 
 ## Bot A — Kripto 1 saatlik trend (x1)
 
@@ -103,8 +103,6 @@ Son işlemler:
 ## Son olaylar
 
 ```
-01.12 20:43 B6  karar turu: Claude «Piyasa teknoloji liderliğinde pozitif ama öğleden sonra konsolidasyon modunda, bu yüzden yalnızca seçici long pozisyonlar mantıklı.» / GPT «-»
-01.12 20:55 B6  GPT cevap vermedi: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.
 01.12 20:55 B6  karar turu: Claude «Piyasa teknoloji öncülüğünde pozitif ve öğleden sonra yukarı yönlü momentum korunuyor.» / GPT «-»
 01.12 21:07 B6  GPT cevap vermedi: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.
 01.12 21:07 B6  karar turu: Claude «Piyasa teknoloji öncülüğünde pozitif seyrediyor ancak son saatte momentum yavaşladı, endeks bazlı ılımlı long tercih ediliyor.» / GPT «-»
@@ -118,6 +116,8 @@ Son işlemler:
 01.12 21:56 B6  karar turu: Claude «Piyasa teknoloji liderliğinde pozitif ama son saatte sakin; kapanışa doğru sınırlı yukarı eğilim bekleniyor.» / GPT «-»
 01.12 22:08 B6  GPT cevap vermedi: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.
 01.12 22:08 B6  karar turu: Claude «Piyasa teknoloji öncülüğünde pozitif seyrediyor, ancak kapanışa az süre kaldığı için +%1.5 hedefe ulaşma ihtimali sınırlı; seçici ve düşük riskli pozisyonlar tercih ediliyor.» / GPT «-»
+01.12 22:20 B6  GPT cevap vermedi: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.
+01.12 22:20 B6  karar turu: Claude «Piyasa güçlü ve teknoloji öncülüğünde yükselişte, ancak kapanışa yaklaşık 40 dakika kaldığı için %1.5 hedefe ulaşma ihtimali sınırlı.» / GPT «-»
 ```
 
 Günlük analiz raporları: `reports/` klasörü. Ayarlar: `config.yaml`.
