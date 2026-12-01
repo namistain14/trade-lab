@@ -1,7 +1,7 @@
 # trade-lab — SANAL işlem denemesi
 
 > ⚠️ Bu tamamen **sanal (paper) trading**. Hiçbir borsaya emir gitmez, gerçek para yoktur.
-> Son güncelleme: 01.12.2026 19:24 (İstanbul)
+> Son güncelleme: 01.12.2026 19:27 (İstanbul)
 
 ## Bot A — Kripto 1 saatlik trend (x1)
 
@@ -34,7 +34,7 @@ Son işlemler:
 
 **Hesap değeri: 5,297.35 $** (başlangıç 5,000 $, +297.35 $ / %+5.95)
 
-Son haber analizi (01.12 19:14): Claude puan **-0.25**, güven 0.40 — Haberler karışık ama net etki hafif negatif: Orta Doğu savaşının enflasyon endişesi yaratması ve Fed sıkılaşma beklentilerini destekleyen güçlü ISM/JOLTS verileri altına baskı yapıyor. Buna karşılık HSBC'nin Fed sıkılaşmasının fazla fiyatlandığı yorumu, savaş/jeopolitik risklerin (Ukrayna, Husi saldırıları) sığınak talebini artırması ve doların rallisinin sönmesi altı kısmen destekleyebilir; bu nedenle güven orta-düşük.
+Son haber analizi (01.12 19:27): Claude puan **-0.40**, güven 0.55 — Piyasalarda Fed'in Aralık ve Ocak'ta faiz artırabileceği beklentisi güçleniyor ve güçlü ABD verileri doları destekliyor; bu, altın için baskı yaratıyor. Rusya'nın Polonya'daki füze olayı ve Baltık'a yayılma riski jeopolitik talebi artırsa da bu etki, zaten fiyatlanmış olan faiz baskısının gerisinde kalıyor.
 
 Son işlemler:
 
@@ -103,8 +103,6 @@ Son işlemler:
 ## Son olaylar
 
 ```
-01.12 18:41 B6  karar turu: Claude «Piyasa sabahki düşüşü telafi ederek hafif pozitif seyrediyor; teknoloji tarafında öncülük NVDA haberlerinde.» / GPT «-»
-01.12 18:50 N  GPT news failed: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.
 01.12 18:50 N  NEWS (9 new) score -0.20 conf 0.40: Haberler karışık: JOLTS iş açılışlarının artışı ve güçlü ISM imalat PMI'ı Fed'in sıkılaşma beklentisini destekleyip altın üzerinde baskı yaratıyor, dolar ise güçlü kalmaya devam ediyor. Öte yandan dolar momentumunun zayıflaması ve altının toparlanma haberleri kısa vadeli destek sağlıyor. Ayrıca Kiev'e yönelik saldırılar ve İran savaşı gibi jeopolitik gelişmeler güvenli liman talebini artırabilir, fakat etkisi sınırlı kalıyor. Yaklaşan tarım dışı istihdam verisi ve Fed kararı yüksek volatilite yaratacağı için güven düzeyi orta-düşük tutuldu.
 01.12 18:53 B6  GPT cevap vermedi: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.
 01.12 18:53 B6  karar turu: Claude «Piyasa gün içi düşüşü alımla karşıladı; NVDA haberleri teknoloji tarafında hafif bir yükseliş eğilimi yaratıyor.» / GPT «-»
@@ -118,6 +116,8 @@ Son işlemler:
 01.12 19:18 B6  karar turu: Claude «Piyasa teknoloji öncülüğünde pozitif seyrediyor, endeks bazlı long pozisyonlar tekil hisse kovalamaktan daha dengeli görünüyor.» / GPT «-»
 01.12 19:18 S3  GPT: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.
 01.12 19:18 S3  KURUL TSLA: işlem yok, üç üyeden biri cevap vermedi
+01.12 19:27 N  GPT news failed: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.
+01.12 19:27 N  NEWS (11 new) score -0.40 conf 0.55: Piyasalarda Fed'in Aralık ve Ocak'ta faiz artırabileceği beklentisi güçleniyor ve güçlü ABD verileri doları destekliyor; bu, altın için baskı yaratıyor. Rusya'nın Polonya'daki füze olayı ve Baltık'a yayılma riski jeopolitik talebi artırsa da bu etki, zaten fiyatlanmış olan faiz baskısının gerisinde kalıyor.
 ```
 
 Günlük analiz raporları: `reports/` klasörü. Ayarlar: `config.yaml`.
