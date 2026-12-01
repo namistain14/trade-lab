@@ -96,10 +96,6 @@
   },
   "equity_curve": [
    [
-    1795579959,
-    5145.97
-   ],
-   [
     1795580139,
     5145.97
    ],
@@ -12093,6 +12089,10 @@
    ],
    [
     1796165978,
+    5145.97
+   ],
+   [
+    1796166163,
     5145.97
    ]
   ],
@@ -13946,12 +13946,12 @@
    }
   ],
   "trend_seen": {
-   "BTCUSDT": 1796158800000,
-   "ETHUSDT": 1796158800000,
-   "SOLUSDT": 1796158800000,
-   "BNBUSDT": 1796158800000,
-   "XRPUSDT": 1796158800000,
-   "DOGEUSDT": 1796158800000
+   "BTCUSDT": 1796162400000,
+   "ETHUSDT": 1796162400000,
+   "SOLUSDT": 1796162400000,
+   "BNBUSDT": 1796162400000,
+   "XRPUSDT": 1796162400000,
+   "DOGEUSDT": 1796162400000
   }
  },
  "gold_news": {
@@ -15167,10 +15167,6 @@
    "last_check_ms": 0
   },
   "equity_curve": [
-   [
-    1795579959,
-    4868.5
-   ],
    [
     1795580139,
     4868.5
@@ -27166,14 +27162,18 @@
    [
     1796165978,
     4868.5
+   ],
+   [
+    1796166163,
+    4868.5
    ]
   ],
   "news": {
-   "score": 0.2,
-   "confidence": 0.35,
-   "reason": "\u0130ran sava\u015f\u0131n\u0131n s\u00fcrmesi ve Trump'\u0131n \"sava\u015f\u0131 bekleyip g\u00f6rece\u011fi\" y\u00f6n\u00fcndeki yeni haberler jeopolitik risk primini hafif\u00e7e destekliyor, ancak bu geli\u015fmeler b\u00fcy\u00fck \u00f6l\u00e7\u00fcde fiyatlanm\u0131\u015f durumda. Dolar\u0131n zay\u0131f kalmas\u0131 ve \"alt\u0131n toparlanma/dip olu\u015fumu\" teknik yorumlar\u0131 da hafif pozitif; buna kar\u015f\u0131l\u0131k Fed'in faiz art\u0131r\u0131m\u0131na d\u00f6n\u00fc\u015f\u00fc gibi bbir ba\u015fl\u0131k ve kaynak kalitesi d\u00fc\u015f\u00fck haberler s\u0131n\u0131rl\u0131 bir bask\u0131 olu\u015fturuyor, bu nedenle etki zay\u0131f ve belirsiz.",
+   "score": -0.2,
+   "confidence": 0.4,
+   "reason": "Yeni haberlerde en net sinyal, getirilerin y\u00fckselmesi ve alt\u0131n\u0131n yakla\u015f\u0131k 3.600 dolara do\u011fru geri \u00e7ekilmesi, k\u0131sa vadede alt\u0131n i\u00e7in bask\u0131lay\u0131c\u0131. Trump'\u0131n \u0130ran sava\u015f\u0131n\u0131 \"bekleyip g\u00f6rme\" a\u00e7\u0131klamas\u0131 jeopolitik riski s\u00fcrd\u00fcr\u00fcyor ve g\u00fcvenli liman talebini destekleyebilir, ancak bu etki s\u0131n\u0131rl\u0131 kal\u0131yor. Eski \"Fed faiz art\u0131r\u0131m\u0131na d\u00f6n\u00fcyor\" ba\u015fl\u0131\u011f\u0131 ve dolar endeksindeki k\u0131r\u0131lma da bearish taraf\u0131 g\u00fc\u00e7lendiriyor; sinyaller kar\u0131\u015f\u0131k oldu\u011fu i\u00e7in g\u00fcven d\u00fc\u015f\u00fck tutuldu.",
    "n": 45,
-   "ts": 1796165400481,
+   "ts": 1796166162206,
    "new_headlines": 11,
    "key_events": [
     "G\u00fc\u00e7l\u00fc ABD istihdam verisi, alt\u0131n fiyat\u0131n\u0131 d\u00fc\u015f\u00fcrd\u00fc",
@@ -27185,15 +27185,6 @@
    "score_note": "none"
   },
   "news_history": [
-   {
-    "ts": 1795723046472,
-    "score": -0.05,
-    "confidence": 0.4,
-    "reason": "",
-    "new": 8,
-    "gpt_score": null,
-    "gpt_confidence": null
-   },
    {
     "ts": 1795723766934,
     "score": -0.3,
@@ -29884,41 +29875,52 @@
     "new": 11,
     "gpt_score": null,
     "gpt_confidence": null
+   },
+   {
+    "ts": 1796166162206,
+    "score": -0.2,
+    "confidence": 0.4,
+    "reason": "Yeni haberlerde en net sinyal, getirilerin y\u00fckselmesi ve alt\u0131n\u0131n yakla\u015f\u0131k 3.600 dolara do\u011fru geri \u00e7ekilmesi, k\u0131sa vadede alt\u0131n i\u00e7in bask\u0131lay\u0131c\u0131. Trump'\u0131n \u0130ran sava\u015f\u0131n\u0131 \"bekleyip g\u00f6rme\" a\u00e7\u0131klamas\u0131 jeopolitik riski s\u00fcrd\u00fcr\u00fcyor ve g\u00fcvenli liman talebini destekleyebilir, ancak bu etki s\u0131n\u0131rl\u0131 kal\u0131yor. Eski \"Fed faiz art\u0131r\u0131m\u0131na d\u00f6n\u00fcyor\" ba\u015fl\u0131\u011f\u0131 ve dolar endeksindeki k\u0131r\u0131lma da bearish taraf\u0131 g\u00fc\u00e7lendiriyor; sinyaller kar\u0131\u015f\u0131k oldu\u011fu i\u00e7in g\u00fcven d\u00fc\u015f\u00fck tutuldu.",
+    "new": 11,
+    "gpt_score": null,
+    "gpt_confidence": null
    }
   ],
   "news_calls": {
    "date": "2026-12-02",
-   "n": 10
+   "n": 11
   },
   "news_seen": [
+   "Senators intro bolder deal to stop US blockade, most war funds - Responsible Statecraft",
+   "Gold retreats toward $3,600 as yields rise, silver holds gains amid Wall Street rally - Kitco PM Report - Kitco",
    "What the USD Index\u2019s Invalidated Breakout Means for Gold - FXEmpire",
-   "No Gulf Airspace Closure Announced, but Iran-War Strikes and Record El Ni\u00f1o Complicate December Charter Planning - Avi-Go",
    "CBA Albany chases redemption in Holy War state title rematch vs. CBA Syracuse - WRGB",
    "Chinese YJ-21E/S Air-Launched Ballistic Missile That Can Be Carried By A Fighter Emerges - TWZ",
    "Duckworth, Kaine, Merkley Announce New Amendment to Cut Off Funding from Trump\u2019s Illegal Iran War - Merkley (.gov)",
    "Mass trial of more than 560 alleged gang members begins in El Salvador",
+   "Dec 9 Could Be A Huge Day For The Stock Market - The Motley Fool",
    "Discount retailer Poundstretcher up for sale, boss tells staff",
    "U.N. cites \u2018reasonable grounds to believe\u2019 Israel committed war crimes in Lebanon - The Washington Post",
    "Fed finalizes rule to open FedNow to intermediary banks - American Banker",
+   "Interest to take 29 cents of every federal dollar by 2037, model says - \u0634\u0628\u0643\u0629 \u062a\u0648\u0627\u0635\u0644 \u0627\u0644\u0625\u062e\u0628\u0627\u0631\u064a\u0629",
    "Silver Price Prediction December 2026: What the Experts Expect - MoneyMagpie",
-   "AML and Sanctions Compliance Jordan: A Budget and Operating Plan for Founders - Global Advisory Experts",
    "Saudi-led coalition says it destroyed 2 ballistic missile launchers in Yemen - Anadolu Ajans\u0131",
    "Congress faces funding deadline as Iran war dispute raises shutdown risk - KUTV",
    "Contracts for Dec. 1, 2026 - U.S. Department of War (.gov)",
+   "\u2018Broadview Six\u2019 Judge Calls DOJ Bid to Block Testimony in High-Stakes Hearing \u2018Overbroad,\u2019 Warns of Sanctions - WTTW News",
    "Gold (XAU/USD) Price Forecast: Pullback Tests Breakout as Bottoming Pattern Develops - FXEmpire",
    "Dawn Of War IV Has Finally Given Me The Figure Painter Mode I've Craved In A Warhammer Game - Kotaku",
    "Call for Submissions: Deterrence in the Pacific - Modern War Institute -",
    "UK ambassador residence in Kyiv damaged as Russia pounds Ukraine with drones and missiles - AP News",
+   "Tracking ship traffic through the Strait of Hormuz. Updated regularly. - NBC News",
    "Watch Auburn\u2019s Byrum Brown try to get former Alabama star to say \u2018War Eagle\u2019 - AL.com",
    "Trump says Turkey agreed to get rid of Russian S-400 defenses - Reuters",
    "Gold: First Bullish Signals - Investing.com",
-   "Revolutionary War letter is given to library by History Cambridge and will be displayed until Dec. 31 - Cambridge | Somerville Independent -",
    "A guide to major U.S. sanctions imposed during Trump\u2019s second term - NBC News",
    "What is the Federal Reserve? A former Fed official explains - University of Rochester",
    "TRX Gold (TRX) Q4 2026 Earnings Call Transcript - The Globe and Mail",
    "US Senate Dems in discussions over how to curb spending for Trump\u2019s war in Iran - News From The States",
-   "US dollar rally loses yield support as Nvidia looms - StoneX",
-   "Trump gives Turkey F-35s in exchange for dropping Russian missile contract - Washington Examiner",
+   "U.S. Federal Reserve to stop processing Canadian, foreign cheques - CBC",
    "Banyan puts $2.3 billion value on Yukon gold project - Mining.com",
    "Michael Caine, Korean War Veteran and Two-Time Oscar Winner, Dies at 93 After Decades of War Films - Military.com",
    "US advocacy group refers Trump and Rubio to ICC over Gaza, sanctions - Al Jazeera",
@@ -29926,21 +29928,17 @@
    "Jared Kushner, Steve Witkoff and Sen. Jim Risch on Russia-Ukraine War Briefing - C-SPAN",
    "Trump says he is willing to wait out Iran war, not seeking agreement - Gray TV",
    "Trump says he is willing to wait out Iran war, not seeking agreement - KCTV",
+   "Trump says he is willing to wait out Iran war, not seeking agreement - WRDW",
+   "Trump says he is willing to wait out Iran war, not seeking agreement - WOWT",
    "Trump says he is willing to wait out Iran war, not seeking agreement - WBNG",
-   "Trump says he is willing to wait out Iran war, not seeking agreement - KOTA Territory News",
    "Trump says he is willing to wait out Iran war, not seeking agreement - WECT",
+   "Trump says he is willing to wait out Iran war, not seeking agreement - Dakota News Now",
    "Trump says he is willing to wait out Iran war, not seeking agreement - KY3",
-   "US Dollar Price Action Setups: USD/JPY, GBP/USD, USD/CAD - FOREX.com",
-   "Federal Reserve's Return To Rate Hikes Pushes High-Yield Savings Yields Back Toward 4.4% APY - Foreign Policy Journal",
-   "Federal Reserve Economist to Speak at CVBA Breakfast Dec. 16 - Franklin County Free Press",
-   "Jensen Huang tells US Congress he doesn't believe he gave sensitive information to alleged China spy",
-   "Yen at Weakest Since July Puts Traders on Intervention Watch - Bloomberg.com",
-   "Gold Price Today on December 01, 2026 - USA Today"
+   "Trump says he is willing to wait out Iran war, not seeking agreement - WVLT",
+   "Federal Reserve's Return To Rate Hikes Pushes High-Yield Savings Yields Back Toward 4.4% APY - Foreign Policy Journal"
   ]
  },
  "log": [
-  "30.11 23:38 N  NEWS (5 new) score -0.45 conf 0.60: Fed faiz art\u0131r\u0131m\u0131 beklentileri (%95 olas\u0131l\u0131k, Aral\u0131k sonras\u0131 ek art\u0131r\u0131m bahisleri) ve dolar\u0131n 20 ayl\u0131k zirvesi alt\u0131n \u00fczerinde net bask\u0131 yarat\u0131yor; alt\u0131n $3.700 seviyesinden geri \u00e7ekiliyor. \u0130ran ve Ukrayna sava\u015flar\u0131na dair jeopolitik haberler g\u00fcvenli liman talebini destekleyebilir, ancak bu haberler b\u00fcy\u00fck \u00f6l\u00e7\u00fcde fiyatlanm\u0131\u015f ve sinyal g\u00fcc\u00fc zay\u0131f.",
-  "30.11 23:50 N  GPT news failed: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.",
   "30.11 23:50 N  NEWS (12 new) score -0.35 conf 0.50: Dolar g\u00fc\u00e7leniyor (20 ayl\u0131k zirve, ay\u0131n en g\u00fc\u00e7l\u00fc performans\u0131 beklentisi) ve piyasa Fed'in Aral\u0131k sonras\u0131 da faiz art\u0131rabilece\u011fini fiyatl\u0131yor; bu, alt\u0131n i\u00e7in bask\u0131 olu\u015fturan bir fakt\u00f6r. Sava\u015f ve jeopolitik haberleri (Ukrayna, Odesa ablukas\u0131, \u0130ran) g\u00fcvenli liman talebini destekliyor olsa da \u00e7o\u011fu zaten fiyatlanm\u0131\u015f ve yeni bir \u015fok yok. Net g\u00f6r\u00fcn\u00fcm hafif negatif, g\u00fcven orta d\u00fczeyde.",
   "01.12 00:03 N  GPT news failed: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.",
   "01.12 00:03 N  NEWS (10 new) score -0.40 conf 0.50: Yeni gelen ba\u015fl\u0131klar alt\u0131n i\u00e7in bask\u0131lay\u0131c\u0131: Fed beklentilerinin sertle\u015fti\u011fi ve dolar\u0131n g\u00fc\u00e7lendi\u011fi bildiriliyor, piyasa Aral\u0131k sonras\u0131 ek faiz art\u0131\u015f\u0131 fiyatl\u0131yor. Sava\u015f ve jeopolitik haberler (\u0130ran, Ukrayna) b\u00fcy\u00fck \u00f6l\u00e7\u00fcde eski ve fiyatlanm\u0131\u015f oldu\u011fundan g\u00fcvenli liman talebini art\u0131racak yeni bir \u015fok g\u00f6r\u00fcnm\u00fcyor; bu nedenle skor orta d\u00fczeyde negatif, g\u00fcven ise s\u0131n\u0131rl\u0131.",
@@ -30238,7 +30236,9 @@
   "02.12 01:38 N  GPT news failed: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.",
   "02.12 01:38 N  NEWS (7 new) score +0.15 conf 0.30: \u0130ran sava\u015f\u0131n\u0131n s\u00fcrmesi ve Trump'\u0131n \"sava\u015f\u0131 bekleyip g\u00f6rece\u011fi\" y\u00f6n\u00fcndeki yeni haberler jeopolitik risk primini hafif\u00e7e destekliyor, ancak bu geli\u015fmeler b\u00fcy\u00fck \u00f6l\u00e7\u00fcde fiyatlanm\u0131\u015f durumda. Dolar\u0131n zay\u0131f kalmas\u0131 ve \"alt\u0131n toparlanma/dip olu\u015fumu\" teknik yorumlar\u0131 da hafif pozitif; buna kar\u015f\u0131l\u0131k Fed'in faiz art\u0131r\u0131m\u0131na d\u00f6n\u00fc\u015f\u00fc gibi bbir ba\u015fl\u0131k ve kaynak kalitesi d\u00fc\u015f\u00fck haberler s\u0131n\u0131rl\u0131 bir bask\u0131 olu\u015fturuyor, bu nedenle etki zay\u0131f ve belirsiz.",
   "02.12 01:50 N  GPT news failed: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.",
-  "02.12 01:50 N  NEWS (11 new) score +0.20 conf 0.35: "
+  "02.12 01:50 N  NEWS (11 new) score +0.20 conf 0.35: ",
+  "02.12 02:02 N  GPT news failed: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.",
+  "02.12 02:02 N  NEWS (11 new) score -0.20 conf 0.40: Yeni haberlerde en net sinyal, getirilerin y\u00fckselmesi ve alt\u0131n\u0131n yakla\u015f\u0131k 3.600 dolara do\u011fru geri \u00e7ekilmesi, k\u0131sa vadede alt\u0131n i\u00e7in bask\u0131lay\u0131c\u0131. Trump'\u0131n \u0130ran sava\u015f\u0131n\u0131 \"bekleyip g\u00f6rme\" a\u00e7\u0131klamas\u0131 jeopolitik riski s\u00fcrd\u00fcr\u00fcyor ve g\u00fcvenli liman talebini destekleyebilir, ancak bu etki s\u0131n\u0131rl\u0131 kal\u0131yor. Eski \"Fed faiz art\u0131r\u0131m\u0131na d\u00f6n\u00fcyor\" ba\u015fl\u0131\u011f\u0131 ve dolar endeksindeki k\u0131r\u0131lma da bearish taraf\u0131 g\u00fc\u00e7lendiriyor; sinyaller kar\u0131\u015f\u0131k oldu\u011fu i\u00e7in g\u00fcven d\u00fc\u015f\u00fck tutuldu."
  ],
  "gold_big": {
   "account": {
@@ -30425,10 +30425,6 @@
   },
   "equity_curve": [
    [
-    1795579959,
-    4963.78
-   ],
-   [
     1795580139,
     4963.78
    ],
@@ -42422,6 +42418,10 @@
    ],
    [
     1796165978,
+    4963.78
+   ],
+   [
+    1796166163,
     4963.78
    ]
   ],
@@ -42537,10 +42537,6 @@
   },
   "equity_curve": [
    [
-    1795579959,
-    4975.18
-   ],
-   [
     1795580139,
     4975.18
    ],
@@ -54534,6 +54530,10 @@
    ],
    [
     1796165978,
+    4975.18
+   ],
+   [
+    1796166163,
     4975.18
    ]
   ],
@@ -54619,10 +54619,6 @@
   },
   "equity_curve": [
    [
-    1795579959,
-    4993.28
-   ],
-   [
     1795580139,
     4993.28
    ],
@@ -66616,6 +66612,10 @@
    ],
    [
     1796165978,
+    4993.28
+   ],
+   [
+    1796166163,
     4993.28
    ]
   ]
@@ -66826,10 +66826,6 @@
   },
   "equity_curve": [
    [
-    1795579959,
-    4969.22
-   ],
-   [
     1795580139,
     4969.22
    ],
@@ -78823,6 +78819,10 @@
    ],
    [
     1796165978,
+    4969.22
+   ],
+   [
+    1796166163,
     4969.22
    ]
   ],
@@ -82901,10 +82901,6 @@
   },
   "equity_curve": [
    [
-    1795579959,
-    5297.35
-   ],
-   [
     1795580139,
     5297.35
    ],
@@ -94898,6 +94894,10 @@
    ],
    [
     1796165978,
+    5297.35
+   ],
+   [
+    1796166163,
     5297.35
    ]
   ],
@@ -96544,10 +96544,6 @@
   },
   "equity_curve": [
    [
-    1795579959,
-    128183.18
-   ],
-   [
     1795580139,
     128183.18
    ],
@@ -108541,6 +108537,10 @@
    ],
    [
     1796165978,
+    128183.18
+   ],
+   [
+    1796166163,
     128183.18
    ]
   ],
@@ -108725,10 +108725,6 @@
   },
   "equity_curve": [
    [
-    1795579959,
-    4876.96
-   ],
-   [
     1795580139,
     4876.96
    ],
@@ -120722,6 +120718,10 @@
    ],
    [
     1796165978,
+    4876.96
+   ],
+   [
+    1796166163,
     4876.96
    ]
   ],
@@ -131915,6 +131915,10 @@
    [
     1796165978,
     100
+   ],
+   [
+    1796166163,
+    100
    ]
   ],
   "score": {},
@@ -132091,9 +132095,9 @@
    "councils": 0
   },
   "seen": {
-   "NVDA": 1796164200000,
-   "AAPL": 1796164200000,
-   "TSLA": 1796164200000,
+   "NVDA": 1796165100000,
+   "AAPL": 1796165100000,
+   "TSLA": 1796165100000,
    "BRENT": 1796162370000,
    "WTI": 1796162399000
   },

@@ -1,7 +1,7 @@
 # trade-lab — SANAL işlem denemesi
 
 > ⚠️ Bu tamamen **sanal (paper) trading**. Hiçbir borsaya emir gitmez, gerçek para yoktur.
-> Son güncelleme: 02.12.2026 01:59 (İstanbul)
+> Son güncelleme: 02.12.2026 02:02 (İstanbul)
 
 ## Bot A — Kripto 1 saatlik trend (x1)
 
@@ -34,7 +34,7 @@ Son işlemler:
 
 **Hesap değeri: 5,297.35 $** (başlangıç 5,000 $, +297.35 $ / %+5.95)
 
-Son haber analizi (02.12 01:50): Claude puan **+0.20**, güven 0.35 — İran savaşının sürmesi ve Trump'ın "savaşı bekleyip göreceği" yönündeki yeni haberler jeopolitik risk primini hafifçe destekliyor, ancak bu gelişmeler büyük ölçüde fiyatlanmış durumda. Doların zayıf kalması ve "altın toparlanma/dip oluşumu" teknik yorumları da hafif pozitif; buna karşılık Fed'in faiz artırımına dönüşü gibi bbir başlık ve kaynak kalitesi düşük haberler sınırlı bir baskı oluşturuyor, bu nedenle etki zayıf ve belirsiz.
+Son haber analizi (02.12 02:02): Claude puan **-0.20**, güven 0.40 — Yeni haberlerde en net sinyal, getirilerin yükselmesi ve altının yaklaşık 3.600 dolara doğru geri çekilmesi, kısa vadede altın için baskılayıcı. Trump'ın İran savaşını "bekleyip görme" açıklaması jeopolitik riski sürdürüyor ve güvenli liman talebini destekleyebilir, ancak bu etki sınırlı kalıyor. Eski "Fed faiz artırımına dönüyor" başlığı ve dolar endeksindeki kırılma da bearish tarafı güçlendiriyor; sinyaller karışık olduğu için güven düşük tutuldu.
 
 Son işlemler:
 
@@ -103,8 +103,6 @@ Son işlemler:
 ## Son olaylar
 
 ```
-02.12 00:25 N  NEWS (19 new) score -0.20 conf 0.45: Yeni başlıklar karışık: Trump'ın İran savaşını uzatmaya hazır olduğunu söylemesi jeopolitik risk primini destekleyerek altı desteklese de, petrol fiyatlarının yükselmesi enflasyon ve Fed'in sıkı duruş beklentisini canlandırıyor. Güçlü ABD istihdam verisi, doların 21 aylık zirveye yakın seviyesi ve yükselen tahvil getirileri altı baskılıyor; bu nedenle 1-4 saatlik görünümde hafif negatif eğilim var, ancak güven orta düzeyde.
-02.12 00:37 N  GPT news failed: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.
 02.12 00:37 N  NEWS (8 new) score -0.40 conf 0.55: Güçlü ABD istihdam verisi, doların 21 aylık zirveye yükselmesi ve tahvil getirilerinin artması altın için baskılayıcı; Fed'in faiz artırımına dönüş beklentisi reel faizleri yükseltiyor. İran savaşının sürmesi ve petrol fiyatlarındaki artış sınırlı bir güvenli liman desteği sağlasa da, bu etkiler zaten fiyatlanmış görünüyor ve baskın etki negatif.
 02.12 00:49 N  GPT news failed: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.
 02.12 00:49 N  NEWS (13 new) score -0.40 conf 0.55: Güçlü ABD istihdam verisi, 21 aylık zirveye çıkan doları ve yükselen tahvil getirilerini öne çıkarıyor; Fed'in faiz artırımına dönüş ihtimali altın için baskılayıcı. İran savaşının uzaması jeopolitik korkuyu destekliyor ama petrol fiyatlarındaki yükseliş enflasyon ve sıkı para politikası beklentisini besleyip bu etkiyi dengeliyor.
@@ -118,6 +116,8 @@ Son işlemler:
 02.12 01:38 N  NEWS (7 new) score +0.15 conf 0.30: İran savaşının sürmesi ve Trump'ın "savaşı bekleyip göreceği" yönündeki yeni haberler jeopolitik risk primini hafifçe destekliyor, ancak bu gelişmeler büyük ölçüde fiyatlanmış durumda. Doların zayıf kalması ve "altın toparlanma/dip oluşumu" teknik yorumları da hafif pozitif; buna karşılık Fed'in faiz artırımına dönüşü gibi bbir başlık ve kaynak kalitesi düşük haberler sınırlı bir baskı oluşturuyor, bu nedenle etki zayıf ve belirsiz.
 02.12 01:50 N  GPT news failed: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.
 02.12 01:50 N  NEWS (11 new) score +0.20 conf 0.35: 
+02.12 02:02 N  GPT news failed: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.
+02.12 02:02 N  NEWS (11 new) score -0.20 conf 0.40: Yeni haberlerde en net sinyal, getirilerin yükselmesi ve altının yaklaşık 3.600 dolara doğru geri çekilmesi, kısa vadede altın için baskılayıcı. Trump'ın İran savaşını "bekleyip görme" açıklaması jeopolitik riski sürdürüyor ve güvenli liman talebini destekleyebilir, ancak bu etki sınırlı kalıyor. Eski "Fed faiz artırımına dönüyor" başlığı ve dolar endeksindeki kırılma da bearish tarafı güçlendiriyor; sinyaller karışık olduğu için güven düşük tutuldu.
 ```
 
 Günlük analiz raporları: `reports/` klasörü. Ayarlar: `config.yaml`.
