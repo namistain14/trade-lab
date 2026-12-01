@@ -1,7 +1,7 @@
 # trade-lab — SANAL işlem denemesi
 
 > ⚠️ Bu tamamen **sanal (paper) trading**. Hiçbir borsaya emir gitmez, gerçek para yoktur.
-> Son güncelleme: 01.12.2026 06:59 (İstanbul)
+> Son güncelleme: 01.12.2026 07:02 (İstanbul)
 
 ## Bot A — Kripto 1 saatlik trend (x1)
 
@@ -103,8 +103,6 @@ Son işlemler:
 ## Son olaylar
 
 ```
-01.12 05:30 N  NEWS (8 new) score -0.60 conf 0.70: Altın 3.600 dolar seviyesinin altına düştü; Aralık ayında Fed faiz artırımı beklentilerinin yükselmesi ve doların 20 aylık zirvelere yakın seyretmesi baskı oluşturuyor. Güvenli liman talebini artıracak yeni bir savaş veya kriz başlığı görünmüyor, bu nedenle tablo kısa vadede altın için olumsuz.
-01.12 05:43 N  GPT news failed: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.
 01.12 05:43 N  NEWS (9 new) score -0.40 conf 0.55: Dolar 20 aylık zirvelere yakın seyrediyor, Fed'e dair şahin beklentiler ve güçlü ABD işgücü verisi altın için baskı yaratıyor; altın haftalık zirvesinden geri çekiliyor ve Kasım'da %6,3 değer kaybetmiş. Estonya'nın Rusya sınırını kapatması gibi jeopolitik gelişmeler sınırlı bir güvenli liman talebi sağlasa da, ana etki dolar ve reel faiz kaynaklı olarak aşağı yönlü görünüyor.
 01.12 05:55 N  GPT news failed: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.
 01.12 05:55 N  NEWS (12 new) score -0.40 conf 0.60: Dolar 20 aylık zirvesine yakın seyrediyor ve Fed'e yönelik şahin beklentiler doları destekliyor; bu, altın için 1-4 saatlik perspektifte baskı yaratıyor. Karadeniz ablukası ve Estonya'nın Rusya sınırını kapatması gibi jeopolitik gelişmeler sınırlı bir güvenli liman talebi sağlasa da, ana etki dolar ve faiz beklentilerinden geliyor; ABD işgücü verisi öncesi belirsizlik nedeniyle güven orta düzeyde.
@@ -118,6 +116,8 @@ Son işlemler:
 01.12 06:44 N  NEWS (16 new) score -0.50 conf 0.60: Faiz artırımı beklentileri ve güçlenen dolar altını baskılıyor; altın Kasım'da %6,3 düştü, ETF çıkışları sürüyor ve fiyat 3.600 dolar civarına doğru geriliyor. Güvenli liman talebini destekleyecek bir yeni jeopolitik şok görünmüyor, bu nedenle kısa vadeli görünüm negatif; ancak ABD istihdam verisi öncesi belirsizlik ve kısa vadeli teknik toparlanma riski güveni sınırlıyor.
 01.12 06:56 N  GPT news failed: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.
 01.12 06:56 N  NEWS (8 new) score -0.50 conf 0.60: Güçlü dolar, Fed faiz artırımı beklentileri ve ETF çıkışları altını baskılıyor; altın Kasım'da %6,3 düştü ve uzun süreli düşüş trendinde. İran, Yemen ve Karadeniz kaynaklı jeopolitik gerilimler güvenli liman talebi yaratmıyor gibi görünüyor, bu nedenle bu haberler kısa vadede altını desteklemiyor.
+01.12 07:02 S3  GPT: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.
+01.12 07:02 S3  KURUL BRENT: işlem yok, üç üyeden biri cevap vermedi
 ```
 
 Günlük analiz raporları: `reports/` klasörü. Ayarlar: `config.yaml`.
