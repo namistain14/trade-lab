@@ -1,7 +1,7 @@
 # trade-lab — SANAL işlem denemesi
 
 > ⚠️ Bu tamamen **sanal (paper) trading**. Hiçbir borsaya emir gitmez, gerçek para yoktur.
-> Son güncelleme: 02.12.2026 01:10 (İstanbul)
+> Son güncelleme: 02.12.2026 01:14 (İstanbul)
 
 ## Bot A — Kripto 1 saatlik trend (x1)
 
@@ -34,7 +34,7 @@ Son işlemler:
 
 **Hesap değeri: 5,297.35 $** (başlangıç 5,000 $, +297.35 $ / %+5.95)
 
-Son haber analizi (02.12 01:01): Claude puan **-0.15**, güven 0.40 — Güçlü ABD istihdam verisi, yükselen tahviz getirileri ve dolarda yukarı kırılım altın için baskılayıcı; İran savaşının uzaması ve Husi saldırısı ise güvenli liman talebini destekliyor. Savaş haberleri büyük ölçüde fiyatlanmış olduğu için net etki hafif negatif, güven düşük.
+Son haber analizi (02.12 01:13): Claude puan **+0.10**, güven 0.30 — Haberler karışık: İran savaşının sürmesi ve Trump'ın anlaşma aramadan savaşı "bekleyerek" yürütmesi ile Ukrayna'daki gerilim güvenli liman talebini hafifçe destekliyor. Öte yandan güçlü ABD istihdam verisi, Fed'in faiz artırımına dönüşü ima eden (düşük kaliteli) bir haber ve dolar tarafındaki zayıf beklentiler altını baskılayabilir. Teknik yorumlar ve önceden fiyatlanmış haberler nedeniyle güven düşük.
 
 Son işlemler:
 
@@ -103,8 +103,6 @@ Son işlemler:
 ## Son olaylar
 
 ```
-01.12 22:57 B6  karar turu: Claude «Piyasa teknoloji öncülüğünde güçlü kapanıyor, ancak seans bitimine dakikalar kaldığı için yeni pozisyon açmak için uygun zaman yok.» / GPT «-»
-01.12 23:09 B6  GPT cevap vermedi: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.
 01.12 23:09 B6  karar turu: Claude «Teknoloji öncülüğünde güçlü bir günün ardından piyasa kapandı; seans sonrası düşük likidite ve geniş spreadler nedeniyle yeni pozisyon açılmıyor.» / GPT «-»
 02.12 00:00 N  GPT news failed: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.
 02.12 00:00 N  NEWS (43 new) score -0.60 conf 0.70: Güçlü ABD istihdam verisi, 21 aylık zirveye yükselen doları ve tırmanan tahvil getirilerini beraberinde getirdi; Fed'in faiz artırma ihtimali altın için baskı oluşturuyor. Petrol fiyatlarındaki yükseliş jeopolitik talebi bir miktar destekleyebilir, ancak genel tablo kısa vadede altın için olumsuz.
@@ -118,6 +116,8 @@ Son işlemler:
 02.12 00:49 N  NEWS (13 new) score -0.40 conf 0.55: Güçlü ABD istihdam verisi, 21 aylık zirveye çıkan doları ve yükselen tahvil getirilerini öne çıkarıyor; Fed'in faiz artırımına dönüş ihtimali altın için baskılayıcı. İran savaşının uzaması jeopolitik korkuyu destekliyor ama petrol fiyatlarındaki yükseliş enflasyon ve sıkı para politikası beklentisini besleyip bu etkiyi dengeliyor.
 02.12 01:01 N  GPT news failed: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.
 02.12 01:01 N  NEWS (19 new) score -0.15 conf 0.40: Güçlü ABD istihdam verisi, yükselen tahviz getirileri ve dolarda yukarı kırılım altın için baskılayıcı; İran savaşının uzaması ve Husi saldırısı ise güvenli liman talebini destekliyor. Savaş haberleri büyük ölçüde fiyatlanmış olduğu için net etki hafif negatif, güven düşük.
+02.12 01:14 N  GPT news failed: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.
+02.12 01:14 N  NEWS (18 new) score +0.10 conf 0.30: Haberler karışık: İran savaşının sürmesi ve Trump'ın anlaşma aramadan savaşı "bekleyerek" yürütmesi ile Ukrayna'daki gerilim güvenli liman talebini hafifçe destekliyor. Öte yandan güçlü ABD istihdam verisi, Fed'in faiz artırımına dönüşü ima eden (düşük kaliteli) bir haber ve dolar tarafındaki zayıf beklentiler altını baskılayabilir. Teknik yorumlar ve önceden fiyatlanmış haberler nedeniyle güven düşük.
 ```
 
 Günlük analiz raporları: `reports/` klasörü. Ayarlar: `config.yaml`.
