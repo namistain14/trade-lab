@@ -1,7 +1,7 @@
 # trade-lab — SANAL işlem denemesi
 
 > ⚠️ Bu tamamen **sanal (paper) trading**. Hiçbir borsaya emir gitmez, gerçek para yoktur.
-> Son güncelleme: 01.12.2026 08:30 (İstanbul)
+> Son güncelleme: 01.12.2026 08:33 (İstanbul)
 
 ## Bot A — Kripto 1 saatlik trend (x1)
 
@@ -34,7 +34,7 @@ Son işlemler:
 
 **Hesap değeri: 5,297.35 $** (başlangıç 5,000 $, +297.35 $ / %+5.95)
 
-Son haber analizi (01.12 08:21): Claude puan **-0.45**, güven 0.60 — Dolar 20 aylık zirveye yakın seyrediyor ve Fed faiz artırımı beklentileri altını baskılıyor; altın üst üste üçüncü aylık düşüşe gidiyor. Jeopolitik risk haberleri (İran, Yemen, Ukrayna) güvenli liman talebini destekleyebilir, ancak bu etki şu an dolar ve faiz kaynaklı baskının gerisinde kalıyor; ABD istihdam verisi öncesi belirsizlik de güveni sınırlıyor.
+Son haber analizi (01.12 08:33): Claude puan **-0.30**, güven 0.50 — Altın üzerindeki baskı ağırlıklı olarak güçlü dolar (DXY 20 aylık zirveye yakın) ve Fed faiz artırımı beklentilerinden kaynaklanıyor; bu, kısa vadede altın için negatif. İran/Hürmüz gerilimi ve Ukrayna saldırıları jeopolitik güvenli liman talebini destekleyebilir, ancak bu etki haberlerde kısmen fiyatlanmış görünüyor ve ABD işsizlik verisi beklentisi belirsizlik yaratıyor.
 
 Son işlemler:
 
@@ -103,8 +103,6 @@ Son işlemler:
 ## Son olaylar
 
 ```
-01.12 07:32 N  NEWS (9 new) score -0.60 conf 0.70: Dolar 20 aylık zirvede ve piyasada faiz artırımı beklentileri güçleniyor; bu, altın için 1-4 saatlik vadede baskılayıcı bir etkidir. Jeopolitik (İran savaşı) kaynaklı güvenli liman talebi var ama bu haberler büyük ölçüde fiyatlanmış durumda ve altına destek sağlamıyor.
-01.12 07:44 N  GPT news failed: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.
 01.12 07:44 N  NEWS (5 new) score -0.60 conf 0.60: Altın üzerindeki baskı belirgin: güçlü dolar (DXY ~104.40), Fed faiz artırımı beklentileri ve üst üste üçüncü aylık düşüş öne çıkıyor; yeni başlıklar da düşüşü teyit ediyor. İran savaşı ve Karadeniz gerilimi gibi jeopolitik haberler ise eski ve büyük ölçüde fiyatlanmış olduğundan güvenli liman talebini yukarı çekecek yeni bir etken sunmuyor.
 01.12 07:56 N  GPT news failed: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.
 01.12 07:56 N  NEWS (9 new) score -0.35 conf 0.50: Dolar endeksi 104,40 civarında 20 aylık zirveye yakın seyrediyor ve faiz artırımı beklentileri altına baskı yapıyor; altın üç aylık düşüş yolunda. Yeni haberlerde USD'de hafif geri çekilme ve Iran savaşı kaynaklı güvenli liman talebi görülmüyor, bu nedenle baskı sürüyor. Haberlerin çoğu tekrar ve yerel fiyat raporu niteliğinde olduğundan güven orta düzeyde tutuldu.
@@ -118,6 +116,8 @@ Son işlemler:
 01.12 08:09 ERROR B5P: No market data for BZ=F: https://query2.finance.yahoo.com: HTTP 200 {"chart":{"result":[{"meta":{"currency":"USD","symbol":"BZ=F","exchangeName":"NYM","fullExchangeName":"NY Mercantile","i
 01.12 08:21 N  GPT news failed: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.
 01.12 08:21 N  NEWS (12 new) score -0.45 conf 0.60: Dolar 20 aylık zirveye yakın seyrediyor ve Fed faiz artırımı beklentileri altını baskılıyor; altın üst üste üçüncü aylık düşüşe gidiyor. Jeopolitik risk haberleri (İran, Yemen, Ukrayna) güvenli liman talebini destekleyebilir, ancak bu etki şu an dolar ve faiz kaynaklı baskının gerisinde kalıyor; ABD istihdam verisi öncesi belirsizlik de güveni sınırlıyor.
+01.12 08:33 N  GPT news failed: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.
+01.12 08:33 N  NEWS (8 new) score -0.30 conf 0.50: Altın üzerindeki baskı ağırlıklı olarak güçlü dolar (DXY 20 aylık zirveye yakın) ve Fed faiz artırımı beklentilerinden kaynaklanıyor; bu, kısa vadede altın için negatif. İran/Hürmüz gerilimi ve Ukrayna saldırıları jeopolitik güvenli liman talebini destekleyebilir, ancak bu etki haberlerde kısmen fiyatlanmış görünüyor ve ABD işsizlik verisi beklentisi belirsizlik yaratıyor.
 ```
 
 Günlük analiz raporları: `reports/` klasörü. Ayarlar: `config.yaml`.
