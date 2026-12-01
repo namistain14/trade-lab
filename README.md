@@ -1,7 +1,7 @@
 # trade-lab — SANAL işlem denemesi
 
 > ⚠️ Bu tamamen **sanal (paper) trading**. Hiçbir borsaya emir gitmez, gerçek para yoktur.
-> Son güncelleme: 02.12.2026 01:22 (İstanbul)
+> Son güncelleme: 02.12.2026 01:26 (İstanbul)
 
 ## Bot A — Kripto 1 saatlik trend (x1)
 
@@ -34,7 +34,7 @@ Son işlemler:
 
 **Hesap değeri: 5,297.35 $** (başlangıç 5,000 $, +297.35 $ / %+5.95)
 
-Son haber analizi (02.12 01:13): Claude puan **+0.10**, güven 0.30 — Haberler karışık: İran savaşının sürmesi ve Trump'ın anlaşma aramadan savaşı "bekleyerek" yürütmesi ile Ukrayna'daki gerilim güvenli liman talebini hafifçe destekliyor. Öte yandan güçlü ABD istihdam verisi, Fed'in faiz artırımına dönüşü ima eden (düşük kaliteli) bir haber ve dolar tarafındaki zayıf beklentiler altını baskılayabilir. Teknik yorumlar ve önceden fiyatlanmış haberler nedeniyle güven düşük.
+Son haber analizi (02.12 01:25): Claude puan **-0.10**, güven 0.35 — Haberler karışık: İran savaşının uzaması jeopolitik risk yaratıyor, ancak Trump'ın anlaşma aramadan savaşı "bekleyeceği" açıklaması ani bir kaçış talebi tetiklemiyor. Güçlü ABD istihdam verisi (fiyatı düşüren, Fed sıkılığı beklentisini besleyen bir faktör) ve "Fed'in faiz artırımına dönüşü" başlığı gibi eski/doğrulanmamış haberler altın için hafif negatif, sınırlı bir baskı oluşturuyor.
 
 Son işlemler:
 
@@ -103,8 +103,6 @@ Son işlemler:
 ## Son olaylar
 
 ```
-01.12 23:09 B6  karar turu: Claude «Teknoloji öncülüğünde güçlü bir günün ardından piyasa kapandı; seans sonrası düşük likidite ve geniş spreadler nedeniyle yeni pozisyon açılmıyor.» / GPT «-»
-02.12 00:00 N  GPT news failed: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.
 02.12 00:00 N  NEWS (43 new) score -0.60 conf 0.70: Güçlü ABD istihdam verisi, 21 aylık zirveye yükselen doları ve tırmanan tahvil getirilerini beraberinde getirdi; Fed'in faiz artırma ihtimali altın için baskı oluşturuyor. Petrol fiyatlarındaki yükseliş jeopolitik talebi bir miktar destekleyebilir, ancak genel tablo kısa vadede altın için olumsuz.
 02.12 00:12 N  GPT news failed: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.
 02.12 00:12 N  NEWS (7 new) score -0.35 conf 0.50: Güçlü ABD istihdam verisi, doların 21 aylık zirveye yükselmesi ve tahvil getirilerinin artması (Fed sıkılaştırma beklentisi) altın için baskılayıcı. Petrol fiyatlarının yükselişi enflasyon ve faiz beklentilerini yukarı çekerek altına negatif etki yapıyor. İran savaşının uzaması ve Ukrayna'daki gerilim güvenli liman talebini destekleyebilir, ancak bu etki faiz/dolar kanalının gerisinde kalıyor. Haberlerin büyük kısmı zaten fiyatlanmış olduğu için güven orta düzeyde.
@@ -118,6 +116,8 @@ Son işlemler:
 02.12 01:01 N  NEWS (19 new) score -0.15 conf 0.40: Güçlü ABD istihdam verisi, yükselen tahviz getirileri ve dolarda yukarı kırılım altın için baskılayıcı; İran savaşının uzaması ve Husi saldırısı ise güvenli liman talebini destekliyor. Savaş haberleri büyük ölçüde fiyatlanmış olduğu için net etki hafif negatif, güven düşük.
 02.12 01:14 N  GPT news failed: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.
 02.12 01:14 N  NEWS (18 new) score +0.10 conf 0.30: Haberler karışık: İran savaşının sürmesi ve Trump'ın anlaşma aramadan savaşı "bekleyerek" yürütmesi ile Ukrayna'daki gerilim güvenli liman talebini hafifçe destekliyor. Öte yandan güçlü ABD istihdam verisi, Fed'in faiz artırımına dönüşü ima eden (düşük kaliteli) bir haber ve dolar tarafındaki zayıf beklentiler altını baskılayabilir. Teknik yorumlar ve önceden fiyatlanmış haberler nedeniyle güven düşük.
+02.12 01:26 N  GPT news failed: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.
+02.12 01:26 N  NEWS (11 new) score -0.10 conf 0.35: Haberler karışık: İran savaşının uzaması jeopolitik risk yaratıyor, ancak Trump'ın anlaşma aramadan savaşı "bekleyeceği" açıklaması ani bir kaçış talebi tetiklemiyor. Güçlü ABD istihdam verisi (fiyatı düşüren, Fed sıkılığı beklentisini besleyen bir faktör) ve "Fed'in faiz artırımına dönüşü" başlığı gibi eski/doğrulanmamış haberler altın için hafif negatif, sınırlı bir baskı oluşturuyor.
 ```
 
 Günlük analiz raporları: `reports/` klasörü. Ayarlar: `config.yaml`.
