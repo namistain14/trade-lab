@@ -1,7 +1,7 @@
 # trade-lab — SANAL işlem denemesi
 
 > ⚠️ Bu tamamen **sanal (paper) trading**. Hiçbir borsaya emir gitmez, gerçek para yoktur.
-> Son güncelleme: 01.12.2026 18:14 (İstanbul)
+> Son güncelleme: 01.12.2026 18:18 (İstanbul)
 
 ## Bot A — Kripto 1 saatlik trend (x1)
 
@@ -103,10 +103,6 @@ Son işlemler:
 ## Son olaylar
 
 ```
-01.12 17:40 N  NEWS (6 new) score -0.10 conf 0.30: Haberler karışık: Fed'in faiz artırma ihtimaline dair şahin söylemler ve UBS'in altın fiyat tahminlerini düşürmesi kısa vadede baskı yaratıyor. Buna karşılık merkez bankası alımlarının güçlü olması (321t) ve İran savaşı ile İsrail'e yönelik BM suçlamaları jeopolitik talebi destekliyor; net etki hafif negatif ve düşük güvenilirlikte.
-01.12 17:43 B6  GPT cevap vermedi: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.
-01.12 17:43 B6  karar turu: Claude «Piyasa hafif pozitif ama son bir saatte yatay seyrediyor; hisse bazlı göreceli güç ve zayıflık öne çıkıyor.» / GPT «-»
-01.12 17:46 S3  GPT: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.
 01.12 17:46 S3  KURUL AAPL: işlem yok, üç üyeden biri cevap vermedi
 01.12 17:50 N  GPT news failed: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.
 01.12 17:50 N  NEWS (12 new) score +0.10 conf 0.30: 
@@ -118,6 +114,10 @@ Son işlemler:
 01.12 18:05 B6  karar turu: Claude «Piyasa teknoloji öncülüğünde hafif pozitif seyrediyor ancak son mumda kâr satışı görülüyor; en net avantaj NVDA'daki haber akışında.» / GPT «-»
 01.12 18:14 N  GPT news failed: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.
 01.12 18:14 N  NEWS (5 new) score +0.05 conf 0.30: Haberler karışık: İran savaşı, Hormuz trafiği ve BM'nin İsrail hakkındaki suç bulguları güvenli liman talebini hafifçe destekliyor; merkez bankası altın alımlarının Q3'te 321 ton olması da olumlu. Buna karşılık Fed sıkılaştırma beklentileri, güçlenen dolar ve UBS'nin altın tahminlerini düşürmesi baskı yaratıyor. Yeni gelen başlıklar çoğunlukla gürültü niteliğinde olduğundan etki sınırlı ve yön belirsiz.
+01.12 18:18 B6  GPT cevap vermedi: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.
+01.12 18:18 B6  karar turu: Claude «Piyasa hafif pozitif açıldı ancak son bir saatte zirvelerden geri çekiliyor; göreceli güç ve zayıflık ayrışmaları öne çıkıyor.» / GPT «-»
+01.12 18:18 S3  GPT: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.
+01.12 18:18 S3  KURUL NVDA: işlem yok, üç üyeden biri cevap vermedi
 ```
 
 Günlük analiz raporları: `reports/` klasörü. Ayarlar: `config.yaml`.
