@@ -96,10 +96,6 @@
   },
   "equity_curve": [
    [
-    1795565184,
-    5145.97
-   ],
-   [
     1795565364,
     5145.97
    ],
@@ -12093,6 +12089,10 @@
    ],
    [
     1796151190,
+    5145.97
+   ],
+   [
+    1796151379,
     5145.97
    ]
   ],
@@ -15168,10 +15168,6 @@
   },
   "equity_curve": [
    [
-    1795565184,
-    4868.5
-   ],
-   [
     1795565364,
     4868.5
    ],
@@ -27165,6 +27161,10 @@
    ],
    [
     1796151190,
+    4868.5
+   ],
+   [
+    1796151379,
     4868.5
    ]
   ],
@@ -29939,8 +29939,6 @@
   ]
  },
  "log": [
-  "30.11 21:49 N  NEWS (9 new) score -0.50 conf 0.60: Dolar 20 ayl\u0131k zirveye yak\u0131n seyrediyor ve Fed faiz art\u0131r\u0131m\u0131 beklentileri g\u00fc\u00e7leniyor; alt\u0131n 3.700$ seviyesinden geri \u00e7ekiliyor ve \u00fc\u00e7\u00fcnc\u00fc ayl\u0131k d\u00fc\u015f\u00fc\u015fe gidiyor. \u0130ran sava\u015f\u0131 ve jeopolitik gerilim g\u00fcvenli liman talebini destekleyebilir, ancak piyasada bu etkinin dolar ve faiz bask\u0131s\u0131n\u0131n gerisinde kald\u0131\u011f\u0131 g\u00f6r\u00fcl\u00fcyor; ayr\u0131ca baz\u0131 ba\u015fl\u0131klar tutars\u0131z oldu\u011fu i\u00e7in g\u00fcven s\u0131n\u0131rl\u0131.",
-  "30.11 21:58 B6  GPT cevap vermedi: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.",
   "30.11 21:58 B6  karar turu: Claude \u00abPiyasa g\u00fcn genelinde pozitif ancak son bir saatte hafif yorgunluk g\u00f6steriyor; \u015firkete \u00f6zg\u00fc g\u00f6receli g\u00fc\u00e7 ve zay\u0131fl\u0131k \u00fczerinden se\u00e7ici i\u015flemler tercih ediliyor.\u00bb / GPT \u00ab-\u00bb",
   "30.11 22:01 N  GPT news failed: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.",
   "30.11 22:01 N  NEWS (29 new) score -0.60 conf 0.70: Fed faiz art\u0131r\u0131m\u0131 beklentileri (%95 olas\u0131l\u0131k) ve 20 ayl\u0131k zirvedeki dolar\u0131n y\u00fckseli\u015fi alt\u0131n \u00fczerinde bask\u0131 yarat\u0131yor; alt\u0131n \u00fc\u00e7 ayd\u0131r \u00fcst \u00fcste d\u00fc\u015f\u00fcyor ve 3.700 dolar\u0131n alt\u0131na geriledi. Jeopolitik kaynakl\u0131 g\u00fcvenli liman talebini destekleyen yeni bir geli\u015fme yok; bu nedenle 1-4 saatlik g\u00f6r\u00fcn\u00fcm negatif. Haberlerdeki baz\u0131 \u00e7eli\u015fkiler (3.600 ve 3.700 seviyeleri, ABD i\u015fsizlik verisi \u00f6ncesi toparlanma) g\u00fcveni biraz s\u0131n\u0131rl\u0131yor.",
@@ -30238,7 +30236,9 @@
   "01.12 21:31 B6  GPT cevap vermedi: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.",
   "01.12 21:31 B6  karar turu: Claude \u00abPiyasa teknoloji \u00f6nc\u00fcl\u00fc\u011f\u00fcnde pozitif ancak son bir saatte yatay konsolidasyonda; se\u00e7ici ve hafif y\u00fckseli\u015f y\u00f6nl\u00fc bir duru\u015f uygun.\u00bb / GPT \u00ab-\u00bb",
   "01.12 21:43 B6  GPT cevap vermedi: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.",
-  "01.12 21:43 B6  karar turu: Claude \u00abEndeksler g\u00fcn\u00fc art\u0131da tutuyor ancak son bir saatte momentum s\u00f6nd\u00fc; seans sonuna do\u011fru teknoloji liderlerinde hafif k\u00e2r sat\u0131\u015f\u0131 riski var.\u00bb / GPT \u00ab-\u00bb"
+  "01.12 21:43 B6  karar turu: Claude \u00abEndeksler g\u00fcn\u00fc art\u0131da tutuyor ancak son bir saatte momentum s\u00f6nd\u00fc; seans sonuna do\u011fru teknoloji liderlerinde hafif k\u00e2r sat\u0131\u015f\u0131 riski var.\u00bb / GPT \u00ab-\u00bb",
+  "01.12 21:56 B6  GPT cevap vermedi: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.",
+  "01.12 21:56 B6  karar turu: Claude \u00abPiyasa teknoloji liderli\u011finde pozitif ama son saatte sakin; kapan\u0131\u015fa do\u011fru s\u0131n\u0131rl\u0131 yukar\u0131 e\u011filim bekleniyor.\u00bb / GPT \u00ab-\u00bb"
  ],
  "gold_big": {
   "account": {
@@ -30425,10 +30425,6 @@
   },
   "equity_curve": [
    [
-    1795565184,
-    4963.78
-   ],
-   [
     1795565364,
     4963.78
    ],
@@ -42422,6 +42418,10 @@
    ],
    [
     1796151190,
+    4963.78
+   ],
+   [
+    1796151379,
     4963.78
    ]
   ],
@@ -42537,10 +42537,6 @@
   },
   "equity_curve": [
    [
-    1795565184,
-    4975.18
-   ],
-   [
     1795565364,
     4975.18
    ],
@@ -54534,6 +54530,10 @@
    ],
    [
     1796151190,
+    4975.18
+   ],
+   [
+    1796151379,
     4975.18
    ]
   ],
@@ -54619,10 +54619,6 @@
   },
   "equity_curve": [
    [
-    1795565184,
-    4993.28
-   ],
-   [
     1795565364,
     4993.28
    ],
@@ -66616,6 +66612,10 @@
    ],
    [
     1796151190,
+    4993.28
+   ],
+   [
+    1796151379,
     4993.28
    ]
   ]
@@ -66826,10 +66826,6 @@
   },
   "equity_curve": [
    [
-    1795565184,
-    4969.22
-   ],
-   [
     1795565364,
     4969.22
    ],
@@ -78823,6 +78819,10 @@
    ],
    [
     1796151190,
+    4969.22
+   ],
+   [
+    1796151379,
     4969.22
    ]
   ],
@@ -82901,10 +82901,6 @@
   },
   "equity_curve": [
    [
-    1795565184,
-    5297.35
-   ],
-   [
     1795565364,
     5297.35
    ],
@@ -94898,6 +94894,10 @@
    ],
    [
     1796151190,
+    5297.35
+   ],
+   [
+    1796151379,
     5297.35
    ]
   ],
@@ -96544,10 +96544,6 @@
   },
   "equity_curve": [
    [
-    1795565184,
-    128183.18
-   ],
-   [
     1795565364,
     128183.18
    ],
@@ -108542,15 +108538,19 @@
    [
     1796151190,
     128183.18
+   ],
+   [
+    1796151379,
+    128183.18
    ]
   ],
   "open": {},
   "started": "2026-10-23T14:50:15+00:00",
   "market_open": true,
-  "last_decision_ms": 1796150615833,
+  "last_decision_ms": 1796151369449,
   "view": {
-   "ts": 1796150615833,
-   "claude": "Endeksler g\u00fcn\u00fc art\u0131da tutuyor ancak son bir saatte momentum s\u00f6nd\u00fc; seans sonuna do\u011fru teknoloji liderlerinde hafif k\u00e2r sat\u0131\u015f\u0131 riski var.",
+   "ts": 1796151369449,
+   "claude": "Piyasa teknoloji liderli\u011finde pozitif ama son saatte sakin; kapan\u0131\u015fa do\u011fru s\u0131n\u0131rl\u0131 yukar\u0131 e\u011filim bekleniyor.",
    "gpt": "",
    "gpt_model": null,
    "claude_model": "claude-opus-5-5",
@@ -108558,7 +108558,7 @@
     "SPY": {
      "claude": [
       "none",
-      0.3
+      0.35
      ],
      "gpt": [
       null,
@@ -108567,8 +108567,8 @@
     },
     "QQQ": {
      "claude": [
-      "none",
-      0.3
+      "long",
+      0.52
      ],
      "gpt": [
       null,
@@ -108577,8 +108577,8 @@
     },
     "NVDA": {
      "claude": [
-      "short",
-      0.45
+      "none",
+      0.4
      ],
      "gpt": [
       null,
@@ -108588,7 +108588,7 @@
     "AAPL": {
      "claude": [
       "none",
-      0.3
+      0.35
      ],
      "gpt": [
       null,
@@ -108597,8 +108597,8 @@
     },
     "TSLA": {
      "claude": [
-      "none",
-      0.3
+      "long",
+      0.5
      ],
      "gpt": [
       null,
@@ -108725,10 +108725,6 @@
   },
   "equity_curve": [
    [
-    1795565184,
-    4876.96
-   ],
-   [
     1795565364,
     4876.96
    ],
@@ -120722,6 +120718,10 @@
    ],
    [
     1796151190,
+    4876.96
+   ],
+   [
+    1796151379,
     4876.96
    ]
   ],
@@ -131570,6 +131570,10 @@
    ],
    [
     1796151190,
+    100
+   ],
+   [
+    1796151379,
     100
    ]
   ],
