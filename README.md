@@ -1,7 +1,7 @@
 # trade-lab — SANAL işlem denemesi
 
 > ⚠️ Bu tamamen **sanal (paper) trading**. Hiçbir borsaya emir gitmez, gerçek para yoktur.
-> Son güncelleme: 01.12.2026 04:15 (İstanbul)
+> Son güncelleme: 01.12.2026 04:18 (İstanbul)
 
 ## Bot A — Kripto 1 saatlik trend (x1)
 
@@ -34,7 +34,7 @@ Son işlemler:
 
 **Hesap değeri: 5,297.35 $** (başlangıç 5,000 $, +297.35 $ / %+5.95)
 
-Son haber analizi (01.12 04:06): Claude puan **-0.50**, güven 0.60 — Dolar yıllık zirvelere yaklaşıyor ve Fed faiz artırımı beklentisi %95 seviyesine çıktı; bu, reel faizler ve dolar üzerinden altın için belirgin bir baskı yaratıyor. İran savaşı ve güvenli liman talebi destekleyici olsa da haberlerde altını yukarı taşıyacak bir kriz etkisi görünmüyor; ayrıca enflasyon (PCE 3 yıllık zirvede) ve güçlü büyüme verisi de sıkılaşma yönünde.
+Son haber analizi (01.12 04:18): Claude puan **-0.60**, güven 0.60 — Altın üzerindeki baskı ağırlıklı olarak düşen fiyatlar ve güçlenen dolar/Fed faiz artırımı beklentilerinden geliyor; piyasa faiz artırımı olasılığını yaklaşık %95 fiyatlıyor ve altın üç ay üst üste değer kaybediyor. İran savaşı gibi jeopolitik risk haberleri güvenli liman talebini destekleyebilir, ancak bu haberler büyük ölçüde fiyatlanmış ve eski olduğu için etkisi sınırlı kalıyor.
 
 Son işlemler:
 
@@ -103,8 +103,6 @@ Son işlemler:
 ## Son olaylar
 
 ```
-01.12 02:41 N  NEWS (14 new) score -0.60 conf 0.70: Dolar yıllık zirvelere yaklaşıyor ve piyasada Fed faiz artırım bahisleri yükseldi (oran %95 civarı), bu da altın için net baskı anlamına geliyor. Çekirdek PCE enflasyonunun 3 yılın en yüksek seviyesine çıkması da Fed'in sıkı duruşunu destekliyor; yeni gelen jeopolitik başlıklar (İran, Ukrayna) ise güvenli liman talebini belirgin biçimde artırmıyor.
-01.12 02:53 N  GPT news failed: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.
 01.12 02:53 N  NEWS (6 new) score -0.60 conf 0.70: Güçlenen dolar ve Fed faiz artırımı beklentilerinin yaklaşık %95'e çıkması, altın için kısa vadede baskılayıcı bir etki yaratıyor; altın 3.650 doların altına inmiş durumda. Çekirdek PCE enflasyonunun 3 yılın zirvesine çıkması da faiz artırımı ihtimalini destekliyor. Jeopolitik haberler (İran, Ukrayna) güvenli liman talebi yaratabilir, ancak bu etki fiyatlanmış ve sınırlı görünüyor.
 01.12 03:05 N  GPT news failed: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.
 01.12 03:05 N  NEWS (9 new) score -0.40 conf 0.60: Fed faiz artırımı beklentilerinin %95'e çıkması, çekirdek enflasyon göstergesinin 3 yılın zirvesinde olması ve doların yıllık zirveleri test etmesi altın için baskı yaratıyor; altın 3.650 doların altına geriledi. İran-ABD savaşına dair yeni haberler güvenli liman talebini destekleyebilir, ancak bu etki faiz ve dolar kanalının gerisinde kalıyor.
@@ -118,6 +116,8 @@ Son işlemler:
 01.12 03:53 N  NEWS (7 new) score -0.50 conf 0.60: Fed faiz artırımı beklentisinin %95'e çıkması, güçlenen dolar ve yıllık zirvelere yakın DXY, altını kısa vadede baskılıyor. Çekirdek PCE'nin 3 yılın zirvesine çıkması da Fed'in sıkı duruşunu destekliyor. Iran savaşıyla ilgili haberler güvenli liman talebini artırabilir, ancak bu etki fiyatlanmış görünüyor ve tek başına dolar/faiz etkisini dengeleyemiyor.
 01.12 04:06 N  GPT news failed: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.
 01.12 04:06 N  NEWS (6 new) score -0.50 conf 0.60: Dolar yıllık zirvelere yaklaşıyor ve Fed faiz artırımı beklentisi %95 seviyesine çıktı; bu, reel faizler ve dolar üzerinden altın için belirgin bir baskı yaratıyor. İran savaşı ve güvenli liman talebi destekleyici olsa da haberlerde altını yukarı taşıyacak bir kriz etkisi görünmüyor; ayrıca enflasyon (PCE 3 yıllık zirvede) ve güçlü büyüme verisi de sıkılaşma yönünde.
+01.12 04:18 N  GPT news failed: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.
+01.12 04:18 N  NEWS (10 new) score -0.60 conf 0.60: Altın üzerindeki baskı ağırlıklı olarak düşen fiyatlar ve güçlenen dolar/Fed faiz artırımı beklentilerinden geliyor; piyasa faiz artırımı olasılığını yaklaşık %95 fiyatlıyor ve altın üç ay üst üste değer kaybediyor. İran savaşı gibi jeopolitik risk haberleri güvenli liman talebini destekleyebilir, ancak bu haberler büyük ölçüde fiyatlanmış ve eski olduğu için etkisi sınırlı kalıyor.
 ```
 
 Günlük analiz raporları: `reports/` klasörü. Ayarlar: `config.yaml`.
