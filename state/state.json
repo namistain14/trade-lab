@@ -96,10 +96,6 @@
   },
   "equity_curve": [
    [
-    1795531426,
-    5145.97
-   ],
-   [
     1795531605,
     5145.97
    ],
@@ -12093,6 +12089,10 @@
    ],
    [
     1796117598,
+    5145.97
+   ],
+   [
+    1796117784,
     5145.97
    ]
   ],
@@ -15168,10 +15168,6 @@
   },
   "equity_curve": [
    [
-    1795531426,
-    4868.5
-   ],
-   [
     1795531605,
     4868.5
    ],
@@ -27166,15 +27162,19 @@
    [
     1796117598,
     4868.5
+   ],
+   [
+    1796117784,
+    4868.5
    ]
   ],
   "news": {
-   "score": -0.2,
-   "confidence": 0.35,
+   "score": -0.15,
+   "confidence": 0.4,
    "reason": "Alt\u0131n i\u00e7in ana s\u00fcr\u00fcc\u00fc h\u00e2l\u00e2 g\u00fc\u00e7l\u00fc dolar ve Fed faiz art\u0131r\u0131m\u0131 beklentileri; bu, alt\u0131 bask\u0131l\u0131yor ve haberlerin \u00e7o\u011fu zaten fiyatlanm\u0131\u015f. Yeni jeopolitik haberler (\u0130srail'in L\u00fcbnan'da sava\u015f su\u00e7u iddialar\u0131, Rus kargo gemisinin bat\u0131r\u0131lmas\u0131) g\u00fcvenli liman talebini hafif\u00e7e art\u0131rabilir, ancak bunlar\u0131n etkisi s\u0131n\u0131rl\u0131 ve net bir y\u00fckseli\u015f sinyali vermiyor.",
    "n": 45,
-   "ts": 1796117063444,
-   "new_headlines": 16,
+   "ts": 1796117782380,
+   "new_headlines": 13,
    "key_events": [
     "Fed faiz art\u0131r\u0131m\u0131 beklentileri ve g\u00fc\u00e7l\u00fc dolar alt\u0131n\u0131 bask\u0131l\u0131yor",
     "Alt\u0131n \u00fc\u00e7\u00fcnc\u00fc ayl\u0131k d\u00fc\u015f\u00fc\u015fe gidiyor (Mining.com)",
@@ -27185,15 +27185,6 @@
    "score_note": "none"
   },
   "news_history": [
-   {
-    "ts": 1795617904592,
-    "score": -0.75,
-    "confidence": 0.8,
-    "reason": "S\u0131cak PCE enflasyonu (\u00e7ekirdek %3.3) ve g\u00fc\u00e7l\u00fc GSYH, Aral\u0131k faiz art\u0131r\u0131m\u0131 beklentilerini (%94 olas\u0131l\u0131k) g\u00fc\u00e7lendirdi; dolar y\u00fckseldi ve alt\u0131n 15 ayl\u0131k dibi olan 3.500 dolar civar\u0131na geriledi. Jeopolitik haberler g\u00fcvenli liman talebini art\u0131rm\u0131yor, bu nedenle bask\u0131 1-4 saat i\u00e7inde s\u00fcrmesi muhtemel.",
-    "new": 7,
-    "gpt_score": null,
-    "gpt_confidence": null
-   },
    {
     "ts": 1795618626272,
     "score": -0.5,
@@ -29884,20 +29875,37 @@
     "new": 16,
     "gpt_score": null,
     "gpt_confidence": null
+   },
+   {
+    "ts": 1796117782380,
+    "score": -0.15,
+    "confidence": 0.4,
+    "reason": "",
+    "new": 13,
+    "gpt_score": null,
+    "gpt_confidence": null
    }
   ],
   "news_calls": {
    "date": "2026-12-01",
-   "n": 62
+   "n": 63
   },
   "news_seen": [
+   "UN finds likely Israeli war crimes and crimes against humanity in Lebanon war - South China Morning Post",
+   "Royal Gold at $252: owning the gold price without the diesel bill |... - Quantisnow",
+   "Israel slams UN report on alleged war crimes in Lebanon as 'Ode to Hezbollah' - The Jerusalem Post",
+   "Lebanon: UN Human Rights report charges war crimes and crimes against humanity in Israel\u2019s conflict with Hezbollah - ohchr",
+   "Settlers torch church, declare \u2018religious war\u2019 in West Bank village - The Arab Weekly",
    "APTOPIX Russia Ukraine War - dailyrecordnews.com",
+   "Russia fires drones at Ukraine as Zelenskyy warns of a possible ballistic missile attack - Audacy",
+   "UN says Israel may have committed war crimes in Lebanon since March 2026 - Al Jazeera",
    "Nvidia's extraordinary rise from start-up to multi-trillion-dollar company",
    "Canadian Dollar: Upside risks against US Dollar into 2027 - TD Securities - FXStreet",
    "Below-inflation public sector pay would be a 'disgrace', union says",
+   "Canada imposes sanctions on Russia's missile programme - A News",
    "Markel launches AI tool to speed marine war risk decisions - StreetInsider",
-   "Settlers torch church, declare \u2018religious war\u2019 in West Bank village - The Arab Weekly",
-   "UN says it believes Israel may have committed crimes against humanity in Lebanon - KIRO 7 News Seattle",
+   "Russia's war economy triggers large-scale industrial layoffs - Tomorrow's Affairs",
+   "UN says it believes Israel may have committed crimes against humanity in Lebanon - AP News",
    "Gold price heads for third monthly drop on higher dollar and rate-hike bets - Mining.com",
    "Russia Started the War With 55 Tu-95 Bombers\u2014Now Just 24 Appear Active, Satellite Images Show - UNITED24 Media",
    "Gold price consolidates while buyers defend support and momentum remains mixed - Traders Union",
@@ -29906,11 +29914,11 @@
    "Israel committed war crimes of murder and forcible transfer in Lebanon, UN investigation says - Reuters",
    "Putin's war machine gets record budget as pensions, healthcare face cuts - TVP World",
    "UN cites \u2018reasonable grounds to believe\u2019 Israel may have committed war crimes, crimes against humanity in Lebanon - Idaho State Journal",
-   "Gold Erases Early Slide as Traders Pin Hopes on US Payrolls for January Rate Clue - finance.biggo.com",
+   "Gold Erases Early Slide as Traders Pin Hopes on US Payrolls for January Rate Clue - BigGo Finance",
    "Lord Stace leads Howden mandate to design Ukraine war-risk insurance facility - Insurance Business",
+   "Morton Marcus: Inflation, the dependable companion for life - Daily Journal",
    "CAD Firms as Oil Advances and US Dollar Rally Pauses - TradingPedia",
    "Canada imposes sanctions on Russia\u2019s missile programme - SRN News",
-   "Gold and silver ETFs post three consecutive months of losses in November 2026: Check scheme returns over 1, 3, 5 years - Livemint",
    "Pope Leo XIV and German Chancellor discuss War in Ukraine and diplomatic efforts for Peace - Orthodox Times",
    "Gold price has a real value of over 4,000 USD/ounce, room to increase by another 1,000 USD - Laodong.vn",
    "Major Indian Refiner Stands by Mideast Oil Suppliers Despite War - Bloomberg.com",
@@ -29919,28 +29927,18 @@
    "The Americas\u2019 longest war, and 10 years of an unfinished peace - San Juan Daily Star",
    "Gears of War: E-Day's season 2, titled Legacy, is scheduled for December 1 - Instant Gaming News",
    "World gold price today, December 1st: Mid-session surge helps gold regain green color - Laodong.vn",
+   "Gold Rate Today in Khordha (01 Dec 2026) - Kotak Neo",
    "Thames Water's lenders submit last ditch rescue plan",
    "S. Korean won weakens slightly against US dollar - The Korea Herald",
    "Lynchburg museum to release first-of-its-kind Vietnam War history book following year of community input - Cardinal News",
+   "Gold Rate Today in Darjeeling, 01 Dec 2026 - Live 18K, 22K & 24K Gold Prices - Kotak Neo",
    "Zelensky warns of possible Russian missile attacks on Tuesday - Arab News",
    "EXCLUSIVE: UAE in advanced talks to buy $800 million BrahMos missile system from India - Reuters",
    "U.S. Air Force\u2019s YFQ-42A Vengeance Conducts First Live-Fire Missile Test - Defense Mirror",
-   "U.S. dollar closes lower on Taipei forex market - Focus Taiwan",
-   "Gold Rate Today in Pune (01 Dec 2026) - Kotak Neo",
-   "Trump\u2019s war on EU sustainability rules creates problems for companies - Sustainable Views",
-   "Japanese Yen: Seen in a weaker range against US Dollar \u2013 UOB - FXStreet",
-   "Canada imposes sanctions on Russia\u2019s missile programme - 1470 & 100.3 WMBD",
-   "Gold Forecast 01/12: XAUUSD Struggles Near $3,700 - DailyForex",
-   "War update: 100 combat engagements on front line, most on Kostiantynivka axis - Ukrinform",
-   "UAE in advanced talks to buy $800 million BrahMos missile system from India - TradingView",
-   "Brendan Fraser\u2019s Saving Private Ryan Rival World War 2 Movie Officially Lands on Netflix - IMDb",
-   "Russia\u2019s Troop Losses Hit Record 68,104 in November\u2014the Equivalent of a Regiment a Day - UNITED24 Media",
-   "Gold Rate Today December 1: Check latest Gold prices in Coimbatore, Nagpur, Visakhapatnam, Surat, Jaipur, Lucknow, Chandigarh & Other Cities - BusinessLine"
+   "U.S. dollar closes lower on Taipei forex market - Focus Taiwan"
   ]
  },
  "log": [
-  "30.11 14:07 N  NEWS (11 new) score -0.45 conf 0.60: Dolar endeksi 20 ayl\u0131k zirveye yak\u0131n seviyelerde ve piyasada Fed'in s\u0131k\u0131la\u015ft\u0131rma (faiz art\u0131r\u0131m\u0131) bahisleri g\u00fc\u00e7leniyor; \u00e7ekirdek PCE %3,3 olarak gelirken g\u00fc\u00e7l\u00fc ABD istihdam g\u00f6r\u00fcn\u00fcm\u00fc de dolar\u0131 destekliyor. Bu tablo reel faizleri yukar\u0131 ve dolar\u0131 g\u00fc\u00e7l\u00fc tutarak alt\u0131n i\u00e7in k\u0131sa vadede bask\u0131 yarat\u0131yor; sava\u015f haberleri ise \u00e7o\u011funlukla eski ve fiyatlanm\u0131\u015f oldu\u011fundan g\u00fcvenli liman talebini belirgin bi\u00e7imde art\u0131rm\u0131yor.",
-  "30.11 14:19 N  GPT news failed: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.",
   "30.11 14:19 N  NEWS (18 new) score -0.40 conf 0.60: Dolar 20 ayl\u0131k zirveye yak\u0131n seyrediyor ve Fed'de faiz art\u0131r\u0131m\u0131 bahisleri s\u00fcr\u00fcyor (Core PCE %3,3), bu da alt\u0131n i\u00e7in bask\u0131lay\u0131c\u0131. Risk i\u015ftah\u0131n\u0131n artmas\u0131 (AI rallisi) g\u00fcvenli liman talebini azalt\u0131yor; \u0130ran ve Rusya ile ilgili sava\u015f tehditleri ise s\u0131n\u0131rl\u0131 bir destek sa\u011fl\u0131yor ama yeni bir somut \u00e7at\u0131\u015fma haberi yok.",
   "30.11 14:32 N  GPT news failed: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.",
   "30.11 14:32 N  NEWS (15 new) score -0.30 conf 0.50: Dolar endeksi 20 ayl\u0131k zirveye yak\u0131n ve Fed'in s\u0131k\u0131la\u015ft\u0131rma beklentileri g\u00fc\u00e7leniyor; bu, alt\u0131n i\u00e7in k\u0131sa vadede bask\u0131 yarat\u0131yor. \u0130ran ve Ukrayna'daki sava\u015f riskleri g\u00fcvenli liman talebini destekliyor olsa da, bu haberler b\u00fcy\u00fck \u00f6l\u00e7\u00fcde fiyatlanm\u0131\u015f ve yeni bir t\u0131rman\u0131\u015f sinyali net de\u011fil.",
@@ -30238,7 +30236,9 @@
   "01.12 12:12 N  GPT news failed: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.",
   "01.12 12:12 N  NEWS (13 new) score -0.40 conf 0.60: Alt\u0131n i\u00e7in bask\u0131n etki Fed faiz art\u0131r\u0131m\u0131 beklentileri ve g\u00fc\u00e7l\u00fc dolar nedeniyle negatif; alt\u0131n \u00fc\u00e7\u00fcnc\u00fc ayl\u0131k d\u00fc\u015f\u00fc\u015fe gidiyor ve haberler bu bask\u0131y\u0131 teyit ediyor. L\u00fcbnan'daki \u0130srail'e y\u00f6nelik BM su\u00e7lamalar\u0131 ve Ukrayna sava\u015f\u0131 haberleri g\u00fcvenli liman talebini art\u0131rabilir, ancak bunlar b\u00fcy\u00fck \u00f6l\u00e7\u00fcde fiyatlanm\u0131\u015f ve etkisi s\u0131n\u0131rl\u0131 kalabilir; ayr\u0131ca fiyat konsolidasyon ve k\u0131sa s\u00fcreli toparlanma sinyalleri veriyor.",
   "01.12 12:24 N  GPT news failed: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.",
-  "01.12 12:24 N  NEWS (16 new) score -0.20 conf 0.35: Alt\u0131n i\u00e7in ana s\u00fcr\u00fcc\u00fc h\u00e2l\u00e2 g\u00fc\u00e7l\u00fc dolar ve Fed faiz art\u0131r\u0131m\u0131 beklentileri; bu, alt\u0131 bask\u0131l\u0131yor ve haberlerin \u00e7o\u011fu zaten fiyatlanm\u0131\u015f. Yeni jeopolitik haberler (\u0130srail'in L\u00fcbnan'da sava\u015f su\u00e7u iddialar\u0131, Rus kargo gemisinin bat\u0131r\u0131lmas\u0131) g\u00fcvenli liman talebini hafif\u00e7e art\u0131rabilir, ancak bunlar\u0131n etkisi s\u0131n\u0131rl\u0131 ve net bir y\u00fckseli\u015f sinyali vermiyor."
+  "01.12 12:24 N  NEWS (16 new) score -0.20 conf 0.35: Alt\u0131n i\u00e7in ana s\u00fcr\u00fcc\u00fc h\u00e2l\u00e2 g\u00fc\u00e7l\u00fc dolar ve Fed faiz art\u0131r\u0131m\u0131 beklentileri; bu, alt\u0131 bask\u0131l\u0131yor ve haberlerin \u00e7o\u011fu zaten fiyatlanm\u0131\u015f. Yeni jeopolitik haberler (\u0130srail'in L\u00fcbnan'da sava\u015f su\u00e7u iddialar\u0131, Rus kargo gemisinin bat\u0131r\u0131lmas\u0131) g\u00fcvenli liman talebini hafif\u00e7e art\u0131rabilir, ancak bunlar\u0131n etkisi s\u0131n\u0131rl\u0131 ve net bir y\u00fckseli\u015f sinyali vermiyor.",
+  "01.12 12:36 N  GPT news failed: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.",
+  "01.12 12:36 N  NEWS (13 new) score -0.15 conf 0.40: "
  ],
  "gold_big": {
   "account": {
@@ -30425,10 +30425,6 @@
   },
   "equity_curve": [
    [
-    1795531426,
-    4963.78
-   ],
-   [
     1795531605,
     4963.78
    ],
@@ -42422,6 +42418,10 @@
    ],
    [
     1796117598,
+    4963.78
+   ],
+   [
+    1796117784,
     4963.78
    ]
   ],
@@ -42537,10 +42537,6 @@
   },
   "equity_curve": [
    [
-    1795531426,
-    4975.18
-   ],
-   [
     1795531605,
     4975.18
    ],
@@ -54534,6 +54530,10 @@
    ],
    [
     1796117598,
+    4975.18
+   ],
+   [
+    1796117784,
     4975.18
    ]
   ],
@@ -54619,10 +54619,6 @@
   },
   "equity_curve": [
    [
-    1795531426,
-    4993.28
-   ],
-   [
     1795531605,
     4993.28
    ],
@@ -66616,6 +66612,10 @@
    ],
    [
     1796117598,
+    4993.28
+   ],
+   [
+    1796117784,
     4993.28
    ]
   ]
@@ -66826,10 +66826,6 @@
   },
   "equity_curve": [
    [
-    1795531426,
-    4969.22
-   ],
-   [
     1795531605,
     4969.22
    ],
@@ -78823,6 +78819,10 @@
    ],
    [
     1796117598,
+    4969.22
+   ],
+   [
+    1796117784,
     4969.22
    ]
   ],
@@ -82901,10 +82901,6 @@
   },
   "equity_curve": [
    [
-    1795531426,
-    5297.35
-   ],
-   [
     1795531605,
     5297.35
    ],
@@ -94898,6 +94894,10 @@
    ],
    [
     1796117598,
+    5297.35
+   ],
+   [
+    1796117784,
     5297.35
    ]
   ],
@@ -96544,10 +96544,6 @@
   },
   "equity_curve": [
    [
-    1795531426,
-    128183.18
-   ],
-   [
     1795531605,
     128183.18
    ],
@@ -108541,6 +108537,10 @@
    ],
    [
     1796117598,
+    128183.18
+   ],
+   [
+    1796117784,
     128183.18
    ]
   ],
@@ -108725,10 +108725,6 @@
   },
   "equity_curve": [
    [
-    1795531426,
-    4876.96
-   ],
-   [
     1795531605,
     4876.96
    ],
@@ -120722,6 +120718,10 @@
    ],
    [
     1796117598,
+    4876.96
+   ],
+   [
+    1796117784,
     4876.96
    ]
   ],
@@ -130786,6 +130786,10 @@
    ],
    [
     1796117598,
+    100
+   ],
+   [
+    1796117784,
     100
    ]
   ],
