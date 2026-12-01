@@ -1,7 +1,7 @@
 # trade-lab — SANAL işlem denemesi
 
 > ⚠️ Bu tamamen **sanal (paper) trading**. Hiçbir borsaya emir gitmez, gerçek para yoktur.
-> Son güncelleme: 01.12.2026 08:18 (İstanbul)
+> Son güncelleme: 01.12.2026 08:21 (İstanbul)
 
 ## Bot A — Kripto 1 saatlik trend (x1)
 
@@ -34,7 +34,7 @@ Son işlemler:
 
 **Hesap değeri: 5,297.35 $** (başlangıç 5,000 $, +297.35 $ / %+5.95)
 
-Son haber analizi (01.12 08:09): Claude puan **-0.50**, güven 0.60 — Dolar 20 aylık zirveye yakın ve Fed faiz artırımı beklentileri güçlü; altın üst üste üçüncü aydır düşüyor, bu da kısa vadede baskı oluşturuyor. Yakın vadeli sonuç ABD işsizlik/istihdam verisine bağlı olduğu için güven orta düzeyde tutuldu; jeopolitik (İran savaşı) haberleri ise sınırlı güvenli liman talebi yaratıyor.
+Son haber analizi (01.12 08:21): Claude puan **-0.45**, güven 0.60 — Dolar 20 aylık zirveye yakın seyrediyor ve Fed faiz artırımı beklentileri altını baskılıyor; altın üst üste üçüncü aylık düşüşe gidiyor. Jeopolitik risk haberleri (İran, Yemen, Ukrayna) güvenli liman talebini destekleyebilir, ancak bu etki şu an dolar ve faiz kaynaklı baskının gerisinde kalıyor; ABD istihdam verisi öncesi belirsizlik de güveni sınırlıyor.
 
 Son işlemler:
 
@@ -103,8 +103,6 @@ Son işlemler:
 ## Son olaylar
 
 ```
-01.12 07:20 N  NEWS (8 new) score -0.50 conf 0.60: Dolar endeksi yaklaşık 104,40 civarında ve 20 aylık zirveye yakın seyrediyor; Fed faiz artırımı beklentileri gündemde olduğu için altın üzerindeki baskı sürüyor. Altın üst üste üçüncü aylık düşüşe işaret ediyor ve ETF çıkışları fiyatları aşağı çekiyor. Savaşla ilgili jeopolitik haberler güvenli liman talebini destekleyebilir, ancak bu etki mevcut baskıyı dengelemekte zayıf kalıyor.
-01.12 07:32 N  GPT news failed: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.
 01.12 07:32 N  NEWS (9 new) score -0.60 conf 0.70: Dolar 20 aylık zirvede ve piyasada faiz artırımı beklentileri güçleniyor; bu, altın için 1-4 saatlik vadede baskılayıcı bir etkidir. Jeopolitik (İran savaşı) kaynaklı güvenli liman talebi var ama bu haberler büyük ölçüde fiyatlanmış durumda ve altına destek sağlamıyor.
 01.12 07:44 N  GPT news failed: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.
 01.12 07:44 N  NEWS (5 new) score -0.60 conf 0.60: Altın üzerindeki baskı belirgin: güçlü dolar (DXY ~104.40), Fed faiz artırımı beklentileri ve üst üste üçüncü aylık düşüş öne çıkıyor; yeni başlıklar da düşüşü teyit ediyor. İran savaşı ve Karadeniz gerilimi gibi jeopolitik haberler ise eski ve büyük ölçüde fiyatlanmış olduğundan güvenli liman talebini yukarı çekecek yeni bir etken sunmuyor.
@@ -118,6 +116,8 @@ Son işlemler:
 01.12 08:09 N  GPT news failed: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.
 01.12 08:09 N  NEWS (13 new) score -0.50 conf 0.60: Dolar 20 aylık zirveye yakın ve Fed faiz artırımı beklentileri güçlü; altın üst üste üçüncü aydır düşüyor, bu da kısa vadede baskı oluşturuyor. Yakın vadeli sonuç ABD işsizlik/istihdam verisine bağlı olduğu için güven orta düzeyde tutuldu; jeopolitik (İran savaşı) haberleri ise sınırlı güvenli liman talebi yaratıyor.
 01.12 08:09 ERROR B5P: No market data for BZ=F: https://query2.finance.yahoo.com: HTTP 200 {"chart":{"result":[{"meta":{"currency":"USD","symbol":"BZ=F","exchangeName":"NYM","fullExchangeName":"NY Mercantile","i
+01.12 08:21 N  GPT news failed: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.
+01.12 08:21 N  NEWS (12 new) score -0.45 conf 0.60: Dolar 20 aylık zirveye yakın seyrediyor ve Fed faiz artırımı beklentileri altını baskılıyor; altın üst üste üçüncü aylık düşüşe gidiyor. Jeopolitik risk haberleri (İran, Yemen, Ukrayna) güvenli liman talebini destekleyebilir, ancak bu etki şu an dolar ve faiz kaynaklı baskının gerisinde kalıyor; ABD istihdam verisi öncesi belirsizlik de güveni sınırlıyor.
 ```
 
 Günlük analiz raporları: `reports/` klasörü. Ayarlar: `config.yaml`.
