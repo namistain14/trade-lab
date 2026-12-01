@@ -1,7 +1,7 @@
 # trade-lab — SANAL işlem denemesi
 
 > ⚠️ Bu tamamen **sanal (paper) trading**. Hiçbir borsaya emir gitmez, gerçek para yoktur.
-> Son güncelleme: 01.12.2026 19:48 (İstanbul)
+> Son güncelleme: 01.12.2026 19:51 (İstanbul)
 
 ## Bot A — Kripto 1 saatlik trend (x1)
 
@@ -34,7 +34,7 @@ Son işlemler:
 
 **Hesap değeri: 5,297.35 $** (başlangıç 5,000 $, +297.35 $ / %+5.95)
 
-Son haber analizi (01.12 19:39): Claude puan **-0.40**, güven 0.60 — Fed faiz artırımı beklentileri güçleniyor ve dolar toparlanıyor; bu, altın için baskılayıcı bir etki. Ukrayna'daki saldırılar ve Polonya'daki füze olayı jeopolitik risk kaynağı olsa da, altına güvenli liman talebini artıracak bir etki henüz gözlenmiyor. Bu nedenle net görünüm orta düzeyde negatif.
+Son haber analizi (01.12 19:51): Claude puan **-0.30**, güven 0.50 — Yeni başlıkların ağırlığı altın için hafif negatif: güçlü ABD verileri Fed faiz artırımı beklentilerini destekliyor ve dolar toparlanıyor, petrol fiyatı şoku enflasyon endişesini artırıyor. Ukrayna, Polonya ve Lübnan'a ilişkin jeopolitik gelişmeler güvenli liman talebi yaratabilir ama bunların çoğu zaten fiyatlanmış ve etkisi sınırlı kalabilir.
 
 Son işlemler:
 
@@ -103,8 +103,6 @@ Son işlemler:
 ## Son olaylar
 
 ```
-01.12 19:05 B6  karar turu: Claude «Piyasa teknoloji öncülüğünde risk iştahlı bir görünümde ve öğleden sonra trendin sürmesi olası.» / GPT «-»
-01.12 19:14 N  GPT news failed: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.
 01.12 19:14 N  NEWS (8 new) score -0.25 conf 0.40: Haberler karışık ama net etki hafif negatif: Orta Doğu savaşının enflasyon endişesi yaratması ve Fed sıkılaşma beklentilerini destekleyen güçlü ISM/JOLTS verileri altına baskı yapıyor. Buna karşılık HSBC'nin Fed sıkılaşmasının fazla fiyatlandığı yorumu, savaş/jeopolitik risklerin (Ukrayna, Husi saldırıları) sığınak talebini artırması ve doların rallisinin sönmesi altı kısmen destekleyebilir; bu nedenle güven orta-düşük.
 01.12 19:18 B6  GPT cevap vermedi: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.
 01.12 19:18 B6  karar turu: Claude «Piyasa teknoloji öncülüğünde pozitif seyrediyor, endeks bazlı long pozisyonlar tekil hisse kovalamaktan daha dengeli görünüyor.» / GPT «-»
@@ -118,6 +116,8 @@ Son işlemler:
 01.12 19:39 N  NEWS (5 new) score -0.40 conf 0.60: Fed faiz artırımı beklentileri güçleniyor ve dolar toparlanıyor; bu, altın için baskılayıcı bir etki. Ukrayna'daki saldırılar ve Polonya'daki füze olayı jeopolitik risk kaynağı olsa da, altına güvenli liman talebini artıracak bir etki henüz gözlenmiyor. Bu nedenle net görünüm orta düzeyde negatif.
 01.12 19:42 B6  GPT cevap vermedi: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.
 01.12 19:42 B6  karar turu: Claude «Piyasa teknoloji öncülüğünde pozitif ancak öğle saatlerinde yatay konsolidasyonda; seçici, hisseye özgü pozisyonlar tercih edilmeli.» / GPT «-»
+01.12 19:51 N  GPT news failed: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.
+01.12 19:51 N  NEWS (9 new) score -0.30 conf 0.50: Yeni başlıkların ağırlığı altın için hafif negatif: güçlü ABD verileri Fed faiz artırımı beklentilerini destekliyor ve dolar toparlanıyor, petrol fiyatı şoku enflasyon endişesini artırıyor. Ukrayna, Polonya ve Lübnan'a ilişkin jeopolitik gelişmeler güvenli liman talebi yaratabilir ama bunların çoğu zaten fiyatlanmış ve etkisi sınırlı kalabilir.
 ```
 
 Günlük analiz raporları: `reports/` klasörü. Ayarlar: `config.yaml`.
