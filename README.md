@@ -1,7 +1,7 @@
 # trade-lab — SANAL işlem denemesi
 
 > ⚠️ Bu tamamen **sanal (paper) trading**. Hiçbir borsaya emir gitmez, gerçek para yoktur.
-> Son güncelleme: 01.12.2026 05:40 (İstanbul)
+> Son güncelleme: 01.12.2026 05:43 (İstanbul)
 
 ## Bot A — Kripto 1 saatlik trend (x1)
 
@@ -34,7 +34,7 @@ Son işlemler:
 
 **Hesap değeri: 5,297.35 $** (başlangıç 5,000 $, +297.35 $ / %+5.95)
 
-Son haber analizi (01.12 05:30): Claude puan **-0.60**, güven 0.70 — Altın 3.600 dolar seviyesinin altına düştü; Aralık ayında Fed faiz artırımı beklentilerinin yükselmesi ve doların 20 aylık zirvelere yakın seyretmesi baskı oluşturuyor. Güvenli liman talebini artıracak yeni bir savaş veya kriz başlığı görünmüyor, bu nedenle tablo kısa vadede altın için olumsuz.
+Son haber analizi (01.12 05:43): Claude puan **-0.40**, güven 0.55 — Dolar 20 aylık zirvelere yakın seyrediyor, Fed'e dair şahin beklentiler ve güçlü ABD işgücü verisi altın için baskı yaratıyor; altın haftalık zirvesinden geri çekiliyor ve Kasım'da %6,3 değer kaybetmiş. Estonya'nın Rusya sınırını kapatması gibi jeopolitik gelişmeler sınırlı bir güvenli liman talebi sağlasa da, ana etki dolar ve reel faiz kaynaklı olarak aşağı yönlü görünüyor.
 
 Son işlemler:
 
@@ -103,8 +103,6 @@ Son işlemler:
 ## Son olaylar
 
 ```
-01.12 04:06 N  NEWS (6 new) score -0.50 conf 0.60: Dolar yıllık zirvelere yaklaşıyor ve Fed faiz artırımı beklentisi %95 seviyesine çıktı; bu, reel faizler ve dolar üzerinden altın için belirgin bir baskı yaratıyor. İran savaşı ve güvenli liman talebi destekleyici olsa da haberlerde altını yukarı taşıyacak bir kriz etkisi görünmüyor; ayrıca enflasyon (PCE 3 yıllık zirvede) ve güçlü büyüme verisi de sıkılaşma yönünde.
-01.12 04:18 N  GPT news failed: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.
 01.12 04:18 N  NEWS (10 new) score -0.60 conf 0.60: Altın üzerindeki baskı ağırlıklı olarak düşen fiyatlar ve güçlenen dolar/Fed faiz artırımı beklentilerinden geliyor; piyasa faiz artırımı olasılığını yaklaşık %95 fiyatlıyor ve altın üç ay üst üste değer kaybediyor. İran savaşı gibi jeopolitik risk haberleri güvenli liman talebini destekleyebilir, ancak bu haberler büyük ölçüde fiyatlanmış ve eski olduğu için etkisi sınırlı kalıyor.
 01.12 04:30 N  GPT news failed: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.
 01.12 04:30 N  NEWS (10 new) score -0.50 conf 0.60: Dolar 20 aylık zirvesine yakın seyrediyor, Fed faiz artırımı olasılığı yüzde 95 seviyesinde ve altın 3.650 doların altına inmiş durumda; bu tablo kısa vadede altın için baskılayıcıdır. İran savaşı ve güvenli liman talebi sınırlı bir destek sağlasa da, yaklaşan ABD işgücü verisi ve sert dolar hareketi bu etkiyi büyük ölçüde gölgeliyor.
@@ -118,6 +116,8 @@ Son işlemler:
 01.12 05:18 N  NEWS (15 new) score -0.60 conf 0.70: Piyasada Fed'in faiz artırımı beklentileri yükseliyor, dolar 20 aylık zirveye yakın seyrediyor ve altın 3.600 doların altına düştü; bu, altın için 1-4 saatlik vadede baskılayıcı bir tablo. Jeopolitik risk haberleri (savaş, Starlink ganimeti) güvenli liman talebini sınırlı destekliyor, ancak bunların etkisi bu baskıyı dengelemiyor.
 01.12 05:30 N  GPT news failed: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.
 01.12 05:30 N  NEWS (8 new) score -0.60 conf 0.70: Altın 3.600 dolar seviyesinin altına düştü; Aralık ayında Fed faiz artırımı beklentilerinin yükselmesi ve doların 20 aylık zirvelere yakın seyretmesi baskı oluşturuyor. Güvenli liman talebini artıracak yeni bir savaş veya kriz başlığı görünmüyor, bu nedenle tablo kısa vadede altın için olumsuz.
+01.12 05:43 N  GPT news failed: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.
+01.12 05:43 N  NEWS (9 new) score -0.40 conf 0.55: Dolar 20 aylık zirvelere yakın seyrediyor, Fed'e dair şahin beklentiler ve güçlü ABD işgücü verisi altın için baskı yaratıyor; altın haftalık zirvesinden geri çekiliyor ve Kasım'da %6,3 değer kaybetmiş. Estonya'nın Rusya sınırını kapatması gibi jeopolitik gelişmeler sınırlı bir güvenli liman talebi sağlasa da, ana etki dolar ve reel faiz kaynaklı olarak aşağı yönlü görünüyor.
 ```
 
 Günlük analiz raporları: `reports/` klasörü. Ayarlar: `config.yaml`.
