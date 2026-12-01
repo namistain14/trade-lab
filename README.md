@@ -1,7 +1,7 @@
 # trade-lab — SANAL işlem denemesi
 
 > ⚠️ Bu tamamen **sanal (paper) trading**. Hiçbir borsaya emir gitmez, gerçek para yoktur.
-> Son güncelleme: 01.12.2026 06:41 (İstanbul)
+> Son güncelleme: 01.12.2026 06:44 (İstanbul)
 
 ## Bot A — Kripto 1 saatlik trend (x1)
 
@@ -34,7 +34,7 @@ Son işlemler:
 
 **Hesap değeri: 5,297.35 $** (başlangıç 5,000 $, +297.35 $ / %+5.95)
 
-Son haber analizi (01.12 06:32): Claude puan **-0.50**, güven 0.60 — Altın, güçlenen dolar ve Fed faiz artırımı beklentileri nedeniyle baskı altında; haberlerde altın 3.600 dolara doğru geriliyor ve ETF çıkışları sürüyor. Jeopolitik risk haberleri (Ukrayna, İran) güvenli liman talebini destekleyebilir, ancak bu etki bugünkü faiz ve dolar baskısının gerisinde kalıyor; ABD istihdam verisi kısa vadeli oynaklık yaratabilir.
+Son haber analizi (01.12 06:44): Claude puan **-0.50**, güven 0.60 — Faiz artırımı beklentileri ve güçlenen dolar altını baskılıyor; altın Kasım'da %6,3 düştü, ETF çıkışları sürüyor ve fiyat 3.600 dolar civarına doğru geriliyor. Güvenli liman talebini destekleyecek bir yeni jeopolitik şok görünmüyor, bu nedenle kısa vadeli görünüm negatif; ancak ABD istihdam verisi öncesi belirsizlik ve kısa vadeli teknik toparlanma riski güveni sınırlıyor.
 
 Son işlemler:
 
@@ -103,8 +103,6 @@ Son işlemler:
 ## Son olaylar
 
 ```
-01.12 05:06 N  NEWS (10 new) score -0.40 conf 0.60: Dolar 20 aylık zirvesine yakın seyrediyor ve Fed'in sıkılaştırma beklentileri güçleniyor; bu altın için baskı oluşturuyor. Jeopolitik başlıklar (Ukrayna, İran) ise genel olarak eski ve fiyatlanmış haberler olduğundan güvenli liman talebini belirgin biçimde artırmıyor.
-01.12 05:18 N  GPT news failed: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.
 01.12 05:18 N  NEWS (15 new) score -0.60 conf 0.70: Piyasada Fed'in faiz artırımı beklentileri yükseliyor, dolar 20 aylık zirveye yakın seyrediyor ve altın 3.600 doların altına düştü; bu, altın için 1-4 saatlik vadede baskılayıcı bir tablo. Jeopolitik risk haberleri (savaş, Starlink ganimeti) güvenli liman talebini sınırlı destekliyor, ancak bunların etkisi bu baskıyı dengelemiyor.
 01.12 05:30 N  GPT news failed: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.
 01.12 05:30 N  NEWS (8 new) score -0.60 conf 0.70: Altın 3.600 dolar seviyesinin altına düştü; Aralık ayında Fed faiz artırımı beklentilerinin yükselmesi ve doların 20 aylık zirvelere yakın seyretmesi baskı oluşturuyor. Güvenli liman talebini artıracak yeni bir savaş veya kriz başlığı görünmüyor, bu nedenle tablo kısa vadede altın için olumsuz.
@@ -118,6 +116,8 @@ Son işlemler:
 01.12 06:19 N  NEWS (10 new) score -0.50 conf 0.60: Dolar 20 aylık zirvesine yakın seyrediyor ve Fed'de faiz artırımı beklentileri altını baskılıyor; altın yaklaşık 3.600 dolara doğru geriliyor. Yaklaşan ABD istihdam verisi güçlü çıkarsa bu baskı sürebilir, zayıf çıkarsa tersine dönebilir, bu yüzden güven orta düzeyde tutuldu.
 01.12 06:32 N  GPT news failed: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.
 01.12 06:32 N  NEWS (8 new) score -0.50 conf 0.60: Altın, güçlenen dolar ve Fed faiz artırımı beklentileri nedeniyle baskı altında; haberlerde altın 3.600 dolara doğru geriliyor ve ETF çıkışları sürüyor. Jeopolitik risk haberleri (Ukrayna, İran) güvenli liman talebini destekleyebilir, ancak bu etki bugünkü faiz ve dolar baskısının gerisinde kalıyor; ABD istihdam verisi kısa vadeli oynaklık yaratabilir.
+01.12 06:44 N  GPT news failed: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.
+01.12 06:44 N  NEWS (16 new) score -0.50 conf 0.60: Faiz artırımı beklentileri ve güçlenen dolar altını baskılıyor; altın Kasım'da %6,3 düştü, ETF çıkışları sürüyor ve fiyat 3.600 dolar civarına doğru geriliyor. Güvenli liman talebini destekleyecek bir yeni jeopolitik şok görünmüyor, bu nedenle kısa vadeli görünüm negatif; ancak ABD istihdam verisi öncesi belirsizlik ve kısa vadeli teknik toparlanma riski güveni sınırlıyor.
 ```
 
 Günlük analiz raporları: `reports/` klasörü. Ayarlar: `config.yaml`.
