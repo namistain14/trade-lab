@@ -1,7 +1,7 @@
 # trade-lab — SANAL işlem denemesi
 
 > ⚠️ Bu tamamen **sanal (paper) trading**. Hiçbir borsaya emir gitmez, gerçek para yoktur.
-> Son güncelleme: 01.12.2026 23:05 (İstanbul)
+> Son güncelleme: 01.12.2026 23:09 (İstanbul)
 
 ## Bot A — Kripto 1 saatlik trend (x1)
 
@@ -103,8 +103,6 @@ Son işlemler:
 ## Son olaylar
 
 ```
-01.12 21:31 B6  karar turu: Claude «Piyasa teknoloji öncülüğünde pozitif ancak son bir saatte yatay konsolidasyonda; seçici ve hafif yükseliş yönlü bir duruş uygun.» / GPT «-»
-01.12 21:43 B6  GPT cevap vermedi: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.
 01.12 21:43 B6  karar turu: Claude «Endeksler günü artıda tutuyor ancak son bir saatte momentum söndü; seans sonuna doğru teknoloji liderlerinde hafif kâr satışı riski var.» / GPT «-»
 01.12 21:56 B6  GPT cevap vermedi: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.
 01.12 21:56 B6  karar turu: Claude «Piyasa teknoloji liderliğinde pozitif ama son saatte sakin; kapanışa doğru sınırlı yukarı eğilim bekleniyor.» / GPT «-»
@@ -118,6 +116,8 @@ Son işlemler:
 01.12 22:45 B6  karar turu: Claude «Piyasa teknoloji öncülüğünde pozitif ancak kapanışa çok az süre kaldığından yeni pozisyon açmak için risk-getiri dengesi elverişsiz.» / GPT «-»
 01.12 22:57 B6  GPT cevap vermedi: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.
 01.12 22:57 B6  karar turu: Claude «Piyasa teknoloji öncülüğünde güçlü kapanıyor, ancak seans bitimine dakikalar kaldığı için yeni pozisyon açmak için uygun zaman yok.» / GPT «-»
+01.12 23:09 B6  GPT cevap vermedi: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.
+01.12 23:09 B6  karar turu: Claude «Teknoloji öncülüğünde güçlü bir günün ardından piyasa kapandı; seans sonrası düşük likidite ve geniş spreadler nedeniyle yeni pozisyon açılmıyor.» / GPT «-»
 ```
 
 Günlük analiz raporları: `reports/` klasörü. Ayarlar: `config.yaml`.
