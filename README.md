@@ -1,7 +1,7 @@
 # trade-lab — SANAL işlem denemesi
 
 > ⚠️ Bu tamamen **sanal (paper) trading**. Hiçbir borsaya emir gitmez, gerçek para yoktur.
-> Son güncelleme: 01.12.2026 16:27 (İstanbul)
+> Son güncelleme: 01.12.2026 16:30 (İstanbul)
 
 ## Bot A — Kripto 1 saatlik trend (x1)
 
@@ -103,7 +103,6 @@ Son işlemler:
 ## Son olaylar
 
 ```
-01.12 15:02 N  NEWS (27 new) score -0.30 conf 0.50: Ana baskı faiz artırımı beklentilerinden ve 20 aylık zirveye çıkan dolardan geliyor; altın üçüncü aylık düşüşüne gidiyor ve UBS fiyat tahminlerini düşürdü. Buna karşılık dolar son saatte bir miktar geri çekildi ve altın hafif yükseldi, jeopolitik risk haberleri ise sınırlı ve fiyatlanmış. Bu nedenle yön net değil, hafif negatif eğilim taşıyor.
 01.12 15:14 N  GPT news failed: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.
 01.12 15:14 N  NEWS (28 new) score -0.30 conf 0.50: Fed faiz artırımı beklentileri ve doların yıllık zirvelere yakın seyri altın için baskı oluşturuyor; UBS'nin fiyat tahminlerini düşürmesi ve küresel merkez bankalarının sıkı politika beklentisi de olumsuz. Rusya-Ukrayna ile İsrail-Lübnan/İran gerilimleri güvenli liman talebini destekleyebilir ancak bu etki fiyatlanmış ve sınırlı görünüyor; bu nedenle hafif negatif bir görünüm, orta düzey güven.
 01.12 15:26 N  GPT news failed: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.
@@ -118,6 +117,7 @@ Son işlemler:
 01.12 16:15 N  NEWS (25 new) score -0.15 conf 0.35: Yeni başlıklarda jeopolitik risk (Kiev'e Rus saldırıları, BM'nin İsrail'e savaş suçu suçlaması) altın için hafif destekleyici olsa da, ING'nin "Fed fiyatlaması doları destekliyor" yorumu ve Wall Street'in 2027'de faiz artışı beklentisi (inflasyonun kalıcılığı) altın için baskılayıcı. Dolar ise bir miktar geri çekiliyor ve haberler karışık olduğu için güven düşük.
 01.12 16:27 N  GPT news failed: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.
 01.12 16:27 N  NEWS (10 new) score -0.10 conf 0.35: 
+01.12 16:30 B6  seans öncesi görüş: Endeksler açılış öncesi pozitif ve NVDA haberleri teknoloji iştahını destekliyor, ancak son saatte momentum yatay seyrediyor.
 ```
 
 Günlük analiz raporları: `reports/` klasörü. Ayarlar: `config.yaml`.
