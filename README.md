@@ -1,7 +1,7 @@
 # trade-lab — SANAL işlem denemesi
 
 > ⚠️ Bu tamamen **sanal (paper) trading**. Hiçbir borsaya emir gitmez, gerçek para yoktur.
-> Son güncelleme: 01.12.2026 05:15 (İstanbul)
+> Son güncelleme: 01.12.2026 05:18 (İstanbul)
 
 ## Bot A — Kripto 1 saatlik trend (x1)
 
@@ -34,7 +34,7 @@ Son işlemler:
 
 **Hesap değeri: 5,297.35 $** (başlangıç 5,000 $, +297.35 $ / %+5.95)
 
-Son haber analizi (01.12 05:06): Claude puan **-0.40**, güven 0.60 — Dolar 20 aylık zirvesine yakın seyrediyor ve Fed'in sıkılaştırma beklentileri güçleniyor; bu altın için baskı oluşturuyor. Jeopolitik başlıklar (Ukrayna, İran) ise genel olarak eski ve fiyatlanmış haberler olduğundan güvenli liman talebini belirgin biçimde artırmıyor.
+Son haber analizi (01.12 05:18): Claude puan **-0.60**, güven 0.70 — Piyasada Fed'in faiz artırımı beklentileri yükseliyor, dolar 20 aylık zirveye yakın seyrediyor ve altın 3.600 doların altına düştü; bu, altın için 1-4 saatlik vadede baskılayıcı bir tablo. Jeopolitik risk haberleri (savaş, Starlink ganimeti) güvenli liman talebini sınırlı destekliyor, ancak bunların etkisi bu baskıyı dengelemiyor.
 
 Son işlemler:
 
@@ -103,8 +103,6 @@ Son işlemler:
 ## Son olaylar
 
 ```
-01.12 03:41 N  NEWS (4 new) score -0.50 conf 0.60: Dolar yıllık zirvelere yaklaşıyor ve piyasada Fed faiz artırımı beklentisi (yaklaşık %95) yükseliyor; çekirdek enflasyon göstergesi 3 yılın zirvesinde. Bu makro tablo altın için 1-4 saatlik vadede baskılayıcı. İran savaşına ilişkin yeni haberler (ekonomik felaket tehdidi, Starlink iddiaları) güvenli liman talebini bir miktar destekleyebilir, ancak bu gelişmeler büyük ölçüde fiyatlanmış ve etkisi sınırlı kalıyor.
-01.12 03:53 N  GPT news failed: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.
 01.12 03:53 N  NEWS (7 new) score -0.50 conf 0.60: Fed faiz artırımı beklentisinin %95'e çıkması, güçlenen dolar ve yıllık zirvelere yakın DXY, altını kısa vadede baskılıyor. Çekirdek PCE'nin 3 yılın zirvesine çıkması da Fed'in sıkı duruşunu destekliyor. Iran savaşıyla ilgili haberler güvenli liman talebini artırabilir, ancak bu etki fiyatlanmış görünüyor ve tek başına dolar/faiz etkisini dengeleyemiyor.
 01.12 04:06 N  GPT news failed: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.
 01.12 04:06 N  NEWS (6 new) score -0.50 conf 0.60: Dolar yıllık zirvelere yaklaşıyor ve Fed faiz artırımı beklentisi %95 seviyesine çıktı; bu, reel faizler ve dolar üzerinden altın için belirgin bir baskı yaratıyor. İran savaşı ve güvenli liman talebi destekleyici olsa da haberlerde altını yukarı taşıyacak bir kriz etkisi görünmüyor; ayrıca enflasyon (PCE 3 yıllık zirvede) ve güçlü büyüme verisi de sıkılaşma yönünde.
@@ -118,6 +116,8 @@ Son işlemler:
 01.12 04:54 N  NEWS (8 new) score -0.50 conf 0.60: Dolar 20 aylık zirvesine yakın seyrediyor ve Fed'de sıkılaştırma (faiz artırımı) beklentileri güçleniyor; bu, altın için 1-4 saatlik görünümde baskı yaratıyor. Iran savaşı haberleri jeopolitik risk primi sağlasa da, güvenli liman talebinin dolar ve faiz kaynaklı baskıyı dengelemediği görülüyor; yeni gelen haberlerin çoğu günlük altın fiyatı sayfaları olup bilgi değeri düşük.
 01.12 05:06 N  GPT news failed: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.
 01.12 05:06 N  NEWS (10 new) score -0.40 conf 0.60: Dolar 20 aylık zirvesine yakın seyrediyor ve Fed'in sıkılaştırma beklentileri güçleniyor; bu altın için baskı oluşturuyor. Jeopolitik başlıklar (Ukrayna, İran) ise genel olarak eski ve fiyatlanmış haberler olduğundan güvenli liman talebini belirgin biçimde artırmıyor.
+01.12 05:18 N  GPT news failed: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.
+01.12 05:18 N  NEWS (15 new) score -0.60 conf 0.70: Piyasada Fed'in faiz artırımı beklentileri yükseliyor, dolar 20 aylık zirveye yakın seyrediyor ve altın 3.600 doların altına düştü; bu, altın için 1-4 saatlik vadede baskılayıcı bir tablo. Jeopolitik risk haberleri (savaş, Starlink ganimeti) güvenli liman talebini sınırlı destekliyor, ancak bunların etkisi bu baskıyı dengelemiyor.
 ```
 
 Günlük analiz raporları: `reports/` klasörü. Ayarlar: `config.yaml`.
