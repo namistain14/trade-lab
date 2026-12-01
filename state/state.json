@@ -96,10 +96,6 @@
   },
   "equity_curve": [
    [
-    1795557156,
-    5145.97
-   ],
-   [
     1795557337,
     5145.97
    ],
@@ -12093,6 +12089,10 @@
    ],
    [
     1796143170,
+    5145.97
+   ],
+   [
+    1796143354,
     5145.97
    ]
   ],
@@ -15168,10 +15168,6 @@
   },
   "equity_curve": [
    [
-    1795557156,
-    4868.5
-   ],
-   [
     1795557337,
     4868.5
    ],
@@ -27165,6 +27161,10 @@
    ],
    [
     1796143170,
+    4868.5
+   ],
+   [
+    1796143354,
     4868.5
    ]
   ],
@@ -29939,8 +29939,6 @@
   ]
  },
  "log": [
-  "30.11 20:35 N  NEWS (9 new) score -0.50 conf 0.60: Fed faiz art\u0131r\u0131m\u0131 beklentileri s\u00fcr\u00fcyor, PCE enflasyonu 3 y\u0131l\u0131n zirvesinde ve dolar y\u0131ll\u0131k zirvelere yakla\u015f\u0131yor; bu tablo alt\u0131n i\u00e7in bask\u0131lay\u0131c\u0131. Jeopolitik haberlerin \u00e7o\u011fu (\u0130ran sava\u015f\u0131, Ukrayna) eski veya fiyatlanm\u0131\u015f oldu\u011fundan g\u00fcvenli liman talebini destekleyici bir etki zay\u0131f kal\u0131yor.",
-  "30.11 20:45 B6  GPT cevap vermedi: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.",
   "30.11 20:45 B6  karar turu: Claude \u00abTeknoloji a\u011f\u0131rl\u0131kl\u0131 pozitif bir seans var; QQQ \u00f6nc\u00fcl\u00fc\u011f\u00fcnde \u0131l\u0131ml\u0131 y\u00fckseli\u015f e\u011filimi s\u00fcr\u00fcyor.\u00bb / GPT \u00ab-\u00bb",
   "30.11 20:48 N  GPT news failed: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.",
   "30.11 20:48 N  NEWS (10 new) score -0.50 conf 0.60: Fed faiz art\u0131r\u0131m\u0131 beklentileri y\u00fckselirken dolar g\u00fc\u00e7leniyor ve PCE enflasyonu 3 y\u0131l\u0131n zirvesinde; bu, alt\u0131n i\u00e7in 1-4 saatlik d\u00f6nemde bask\u0131lay\u0131c\u0131 bir etkidir. Jeopolitik haberler (\u0130ran, Ukrayna) b\u00fcy\u00fck \u00f6l\u00e7\u00fcde eski ve fiyatlanm\u0131\u015f oldu\u011fundan g\u00fcvenli liman talebini belirgin bi\u00e7imde art\u0131rm\u0131yor; ayr\u0131ca alt\u0131n bu s\u0131rada %1,69 d\u00fc\u015fm\u00fc\u015f durumda.",
@@ -30238,7 +30236,9 @@
   "01.12 19:30 B6  GPT cevap vermedi: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.",
   "01.12 19:30 B6  karar turu: Claude \u00abPiyasa teknoloji \u00f6nc\u00fcl\u00fc\u011f\u00fcnde pozitif seyrediyor; momentumu kovalamadan g\u00fc\u00e7l\u00fc trendlerde se\u00e7ici long pozisyonlar\u0131 tercih ediyorum.\u00bb / GPT \u00ab-\u00bb",
   "01.12 19:39 N  GPT news failed: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.",
-  "01.12 19:39 N  NEWS (5 new) score -0.40 conf 0.60: Fed faiz art\u0131r\u0131m\u0131 beklentileri g\u00fc\u00e7leniyor ve dolar toparlan\u0131yor; bu, alt\u0131n i\u00e7in bask\u0131lay\u0131c\u0131 bir etki. Ukrayna'daki sald\u0131r\u0131lar ve Polonya'daki f\u00fcze olay\u0131 jeopolitik risk kayna\u011f\u0131 olsa da, alt\u0131na g\u00fcvenli liman talebini art\u0131racak bir etki hen\u00fcz g\u00f6zlenmiyor. Bu nedenle net g\u00f6r\u00fcn\u00fcm orta d\u00fczeyde negatif."
+  "01.12 19:39 N  NEWS (5 new) score -0.40 conf 0.60: Fed faiz art\u0131r\u0131m\u0131 beklentileri g\u00fc\u00e7leniyor ve dolar toparlan\u0131yor; bu, alt\u0131n i\u00e7in bask\u0131lay\u0131c\u0131 bir etki. Ukrayna'daki sald\u0131r\u0131lar ve Polonya'daki f\u00fcze olay\u0131 jeopolitik risk kayna\u011f\u0131 olsa da, alt\u0131na g\u00fcvenli liman talebini art\u0131racak bir etki hen\u00fcz g\u00f6zlenmiyor. Bu nedenle net g\u00f6r\u00fcn\u00fcm orta d\u00fczeyde negatif.",
+  "01.12 19:42 B6  GPT cevap vermedi: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.",
+  "01.12 19:42 B6  karar turu: Claude \u00abPiyasa teknoloji \u00f6nc\u00fcl\u00fc\u011f\u00fcnde pozitif ancak \u00f6\u011fle saatlerinde yatay konsolidasyonda; se\u00e7ici, hisseye \u00f6zg\u00fc pozisyonlar tercih edilmeli.\u00bb / GPT \u00ab-\u00bb"
  ],
  "gold_big": {
   "account": {
@@ -30425,10 +30425,6 @@
   },
   "equity_curve": [
    [
-    1795557156,
-    4963.78
-   ],
-   [
     1795557337,
     4963.78
    ],
@@ -42422,6 +42418,10 @@
    ],
    [
     1796143170,
+    4963.78
+   ],
+   [
+    1796143354,
     4963.78
    ]
   ],
@@ -42537,10 +42537,6 @@
   },
   "equity_curve": [
    [
-    1795557156,
-    4975.18
-   ],
-   [
     1795557337,
     4975.18
    ],
@@ -54534,6 +54530,10 @@
    ],
    [
     1796143170,
+    4975.18
+   ],
+   [
+    1796143354,
     4975.18
    ]
   ],
@@ -54619,10 +54619,6 @@
   },
   "equity_curve": [
    [
-    1795557156,
-    4993.28
-   ],
-   [
     1795557337,
     4993.28
    ],
@@ -66616,6 +66612,10 @@
    ],
    [
     1796143170,
+    4993.28
+   ],
+   [
+    1796143354,
     4993.28
    ]
   ]
@@ -66826,10 +66826,6 @@
   },
   "equity_curve": [
    [
-    1795557156,
-    4969.22
-   ],
-   [
     1795557337,
     4969.22
    ],
@@ -78823,6 +78819,10 @@
    ],
    [
     1796143170,
+    4969.22
+   ],
+   [
+    1796143354,
     4969.22
    ]
   ],
@@ -82901,10 +82901,6 @@
   },
   "equity_curve": [
    [
-    1795557156,
-    5297.35
-   ],
-   [
     1795557337,
     5297.35
    ],
@@ -94898,6 +94894,10 @@
    ],
    [
     1796143170,
+    5297.35
+   ],
+   [
+    1796143354,
     5297.35
    ]
   ],
@@ -96544,10 +96544,6 @@
   },
   "equity_curve": [
    [
-    1795557156,
-    128183.18
-   ],
-   [
     1795557337,
     128183.18
    ],
@@ -108542,20 +108538,34 @@
    [
     1796143170,
     128183.18
+   ],
+   [
+    1796143354,
+    128183.18
    ]
   ],
   "open": {},
   "started": "2026-10-23T14:50:15+00:00",
   "market_open": true,
-  "last_decision_ms": 1796142623862,
+  "last_decision_ms": 1796143343121,
   "view": {
-   "ts": 1796142623862,
-   "claude": "Piyasa teknoloji \u00f6nc\u00fcl\u00fc\u011f\u00fcnde pozitif seyrediyor; momentumu kovalamadan g\u00fc\u00e7l\u00fc trendlerde se\u00e7ici long pozisyonlar\u0131 tercih ediyorum.",
+   "ts": 1796143343121,
+   "claude": "Piyasa teknoloji \u00f6nc\u00fcl\u00fc\u011f\u00fcnde pozitif ancak \u00f6\u011fle saatlerinde yatay konsolidasyonda; se\u00e7ici, hisseye \u00f6zg\u00fc pozisyonlar tercih edilmeli.",
    "gpt": "",
    "gpt_model": null,
    "claude_model": "claude-opus-5-5",
    "picks": {
     "SPY": {
+     "claude": [
+      "none",
+      0.3
+     ],
+     "gpt": [
+      null,
+      null
+     ]
+    },
+    "QQQ": {
      "claude": [
       "none",
       0.35
@@ -108565,20 +108575,10 @@
       null
      ]
     },
-    "QQQ": {
-     "claude": [
-      "long",
-      0.55
-     ],
-     "gpt": [
-      null,
-      null
-     ]
-    },
     "NVDA": {
      "claude": [
       "none",
-      0.45
+      0.4
      ],
      "gpt": [
       null,
@@ -108587,8 +108587,8 @@
     },
     "AAPL": {
      "claude": [
-      "none",
-      0.4
+      "short",
+      0.5
      ],
      "gpt": [
       null,
@@ -108725,10 +108725,6 @@
   },
   "equity_curve": [
    [
-    1795557156,
-    4876.96
-   ],
-   [
     1795557337,
     4876.96
    ],
@@ -120722,6 +120718,10 @@
    ],
    [
     1796143170,
+    4876.96
+   ],
+   [
+    1796143354,
     4876.96
    ]
   ],
@@ -131382,6 +131382,10 @@
    ],
    [
     1796143170,
+    100
+   ],
+   [
+    1796143354,
     100
    ]
   ],
