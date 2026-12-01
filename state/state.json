@@ -96,10 +96,6 @@
   },
   "equity_curve": [
    [
-    1795514789,
-    5145.97
-   ],
-   [
     1795514975,
     5145.97
    ],
@@ -12093,6 +12089,10 @@
    ],
    [
     1796101011,
+    5145.97
+   ],
+   [
+    1796101190,
     5145.97
    ]
   ],
@@ -15168,10 +15168,6 @@
   },
   "equity_curve": [
    [
-    1795514789,
-    4868.5
-   ],
-   [
     1795514975,
     4868.5
    ],
@@ -27165,6 +27161,10 @@
    ],
    [
     1796101011,
+    4868.5
+   ],
+   [
+    1796101190,
     4868.5
    ]
   ],
@@ -29939,8 +29939,6 @@
   ]
  },
  "log": [
-  "30.11 08:51 N  NEWS (14 new) score -0.20 conf 0.45: Fed faiz art\u0131r\u0131m\u0131 beklentileri ve g\u00fc\u00e7l\u00fc dolar, jeopolitik risk primini (\u0130ran sava\u015f\u0131, Ukrayna) b\u00fcy\u00fck \u00f6l\u00e7\u00fcde dengeliyor; alt\u0131n yakla\u015f\u0131k 3.700 dolar civar\u0131nda diren\u00e7 g\u00f6r\u00fcyor ve ayl\u0131k d\u00fc\u015f\u00fc\u015f e\u011filiminde. Yerel piyasalardaki be\u015f g\u00fcnl\u00fck y\u00fckseli\u015f ve Black Friday sat\u0131\u015f\u0131ndan d\u00f6n\u00fc\u015f sinyalleri ise k\u0131sa vadeli toparlanma ihtimalini g\u00f6steriyor, bu y\u00fczden etki hafif negatif ve belirsiz.",
-  "30.11 09:03 N  GPT news failed: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.",
   "30.11 09:03 N  NEWS (22 new) score -0.20 conf 0.40: Ba\u015fl\u0131klarda Fed faiz art\u0131r\u0131m\u0131 beklentileri ve g\u00fc\u00e7l\u00fc dolar, jeopolitik risklerden (\u0130ran sava\u015f\u0131, Sudan, \u0130spanya) kaynaklanan g\u00fcvenli liman talebini bask\u0131l\u0131yor; alt\u0131n \u00fc\u00e7 ayl\u0131k d\u00fc\u015f\u00fc\u015f yolunda. Bug\u00fcnk\u00fc ABD istihdam raporu \u00f6ncesi fiyat 3.700 dolar civar\u0131nda kritik diren\u00e7/destek b\u00f6lgesinde oldu\u011fu i\u00e7in y\u00f6n belirsiz ve sinyaller \u00e7eli\u015fkili, bu nedenle g\u00fcven d\u00fc\u015f\u00fck.",
   "30.11 09:15 N  GPT news failed: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.",
   "30.11 09:15 N  NEWS (16 new) score -0.40 conf 0.60: Fed faiz art\u0131r\u0131m\u0131 beklentileri ve dolar\u0131n 20 ay\u0131n zirvesine yak\u0131n seyretmesi alt\u0131n i\u00e7in bask\u0131 olu\u015fturuyor; alt\u0131n \u00fcst \u00fcste ayl\u0131k kay\u0131p ya\u015f\u0131yor ve jeopolitik riskler (\u0130ran, Sudan) bu bask\u0131y\u0131 dengeleyemiyor. Yakla\u015fan ABD istihdam raporu b\u00fcy\u00fck bir oynakl\u0131k kayna\u011f\u0131 oldu\u011fu i\u00e7in g\u00fcven orta seviyede tutuldu.",
@@ -30238,7 +30236,9 @@
   "01.12 07:44 N  GPT news failed: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.",
   "01.12 07:44 N  NEWS (5 new) score -0.60 conf 0.60: Alt\u0131n \u00fczerindeki bask\u0131 belirgin: g\u00fc\u00e7l\u00fc dolar (DXY ~104.40), Fed faiz art\u0131r\u0131m\u0131 beklentileri ve \u00fcst \u00fcste \u00fc\u00e7\u00fcnc\u00fc ayl\u0131k d\u00fc\u015f\u00fc\u015f \u00f6ne \u00e7\u0131k\u0131yor; yeni ba\u015fl\u0131klar da d\u00fc\u015f\u00fc\u015f\u00fc teyit ediyor. \u0130ran sava\u015f\u0131 ve Karadeniz gerilimi gibi jeopolitik haberler ise eski ve b\u00fcy\u00fck \u00f6l\u00e7\u00fcde fiyatlanm\u0131\u015f oldu\u011fundan g\u00fcvenli liman talebini yukar\u0131 \u00e7ekecek yeni bir etken sunmuyor.",
   "01.12 07:56 N  GPT news failed: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.",
-  "01.12 07:56 N  NEWS (9 new) score -0.35 conf 0.50: Dolar endeksi 104,40 civar\u0131nda 20 ayl\u0131k zirveye yak\u0131n seyrediyor ve faiz art\u0131r\u0131m\u0131 beklentileri alt\u0131na bask\u0131 yap\u0131yor; alt\u0131n \u00fc\u00e7 ayl\u0131k d\u00fc\u015f\u00fc\u015f yolunda. Yeni haberlerde USD'de hafif geri \u00e7ekilme ve Iran sava\u015f\u0131 kaynakl\u0131 g\u00fcvenli liman talebi g\u00f6r\u00fclm\u00fcyor, bu nedenle bask\u0131 s\u00fcr\u00fcyor. Haberlerin \u00e7o\u011fu tekrar ve yerel fiyat raporu niteli\u011finde oldu\u011fundan g\u00fcven orta d\u00fczeyde tutuldu."
+  "01.12 07:56 N  NEWS (9 new) score -0.35 conf 0.50: Dolar endeksi 104,40 civar\u0131nda 20 ayl\u0131k zirveye yak\u0131n seyrediyor ve faiz art\u0131r\u0131m\u0131 beklentileri alt\u0131na bask\u0131 yap\u0131yor; alt\u0131n \u00fc\u00e7 ayl\u0131k d\u00fc\u015f\u00fc\u015f yolunda. Yeni haberlerde USD'de hafif geri \u00e7ekilme ve Iran sava\u015f\u0131 kaynakl\u0131 g\u00fcvenli liman talebi g\u00f6r\u00fclm\u00fcyor, bu nedenle bask\u0131 s\u00fcr\u00fcyor. Haberlerin \u00e7o\u011fu tekrar ve yerel fiyat raporu niteli\u011finde oldu\u011fundan g\u00fcven orta d\u00fczeyde tutuldu.",
+  "01.12 07:59 N  GPT news failed: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.",
+  "01.12 07:59 B5P  NEWS (45 new) score +0.40 conf 0.50: "
  ],
  "gold_big": {
   "account": {
@@ -30425,10 +30425,6 @@
   },
   "equity_curve": [
    [
-    1795514789,
-    4963.78
-   ],
-   [
     1795514975,
     4963.78
    ],
@@ -42422,6 +42418,10 @@
    ],
    [
     1796101011,
+    4963.78
+   ],
+   [
+    1796101190,
     4963.78
    ]
   ],
@@ -42537,10 +42537,6 @@
   },
   "equity_curve": [
    [
-    1795514789,
-    4975.18
-   ],
-   [
     1795514975,
     4975.18
    ],
@@ -54534,6 +54530,10 @@
    ],
    [
     1796101011,
+    4975.18
+   ],
+   [
+    1796101190,
     4975.18
    ]
   ],
@@ -54619,10 +54619,6 @@
   },
   "equity_curve": [
    [
-    1795514789,
-    4993.28
-   ],
-   [
     1795514975,
     4993.28
    ],
@@ -66616,6 +66612,10 @@
    ],
    [
     1796101011,
+    4993.28
+   ],
+   [
+    1796101190,
     4993.28
    ]
   ]
@@ -66826,10 +66826,6 @@
   },
   "equity_curve": [
    [
-    1795514789,
-    4969.22
-   ],
-   [
     1795514975,
     4969.22
    ],
@@ -78823,6 +78819,10 @@
    ],
    [
     1796101011,
+    4969.22
+   ],
+   [
+    1796101190,
     4969.22
    ]
   ],
@@ -82901,10 +82901,6 @@
   },
   "equity_curve": [
    [
-    1795514789,
-    5297.35
-   ],
-   [
     1795514975,
     5297.35
    ],
@@ -94898,6 +94894,10 @@
    ],
    [
     1796101011,
+    5297.35
+   ],
+   [
+    1796101190,
     5297.35
    ]
   ],
@@ -96544,10 +96544,6 @@
   },
   "equity_curve": [
    [
-    1795514789,
-    128183.18
-   ],
-   [
     1795514975,
     128183.18
    ],
@@ -108541,6 +108537,10 @@
    ],
    [
     1796101011,
+    128183.18
+   ],
+   [
+    1796101190,
     128183.18
    ]
   ],
@@ -108725,10 +108725,6 @@
   },
   "equity_curve": [
    [
-    1795514789,
-    4876.96
-   ],
-   [
     1795514975,
     4876.96
    ],
@@ -120723,67 +120719,71 @@
    [
     1796101011,
     4876.96
+   ],
+   [
+    1796101190,
+    4876.96
    ]
   ],
   "news": {
-   "score": 0.15,
-   "confidence": 0.4,
+   "score": 0.4,
+   "confidence": 0.5,
    "reason": "Husi sald\u0131r\u0131lar\u0131 Suudi rafineri ve tesislerini hedef alarak arz riskini art\u0131r\u0131yor ve H\u00fcrm\u00fcz'deki tanker sald\u0131r\u0131lar\u0131 jeopolitik primi destekliyor. Ancak piyasa bu riskleri fiyatlamakta zorlan\u0131yor: k\u00fcresel hisse senedi sat\u0131\u015f\u0131, g\u00fc\u00e7l\u00fc Orta Do\u011fu ihracat\u0131 ve son bir ayda %21'lik d\u00fc\u015f\u00fc\u015f Brent'i a\u015fa\u011f\u0131 \u00e7ekiyor, bu nedenle net etki hafif pozitif ama belirsiz.",
    "n": 45,
    "gpt": null,
-   "ts": 1795802416019,
+   "ts": 1796101189734,
    "new_headlines": 45
   },
   "news_calls": {
    "date": "2026-12-01",
-   "n": 0
+   "n": 1
   },
   "news_seen": [
-   "Photos: Macy\u2019s Thanksgiving Day Parade History and Wacky Moments - The New York Times",
-   "Kyiv offers Black Sea ceasefire, as Putin expands Russia\u2019s navy - Al Jazeera",
-   "Video New questions over Trump-Putin ties amid Ukraine war - ABC News - Breaking News, Latest News and Videos",
-   "Novak: Not heard Iraq, Venezuela could quit OPEC - AzerNews",
-   "Shafaq News..Iraq seizes 36K liters of crude oil in Kirkuk - \u0634\u0641\u0642 \u0646\u064a\u0648\u0632",
-   "Iraq foils attempt to smuggle 36,000 liters of crude oil in Kirkuk, authorities say - Anadolu Ajans\u0131",
-   "Brent crude falls to $94.15 ahead of OPEC+ meeting \u2014 Anadolu Agency - UA.NEWS",
-   "New UN Report Investigates Attacks on Aid Workers During Sri Lanka\u2019s Civil War - Genocide Watch",
-   "US readies Cold War-era nuclear plant to unlock 22.8 tons of advanced reactor fuel - Interesting Engineering",
-   "Oil, gas prices fall as Brent trims weekly gains ahead of OPEC+ meeting - Anadolu Ajans\u0131",
-   "Norse Atlantic\u2019s Norwegian unit files for bankruptcy as Iran war jolts airlines - Arab News",
-   "Venezuela Moves to Repeal Law That Allowed Decades-Long Prison Terms and 60-Year Political Bans - Latin Times",
-   "3 zombie movies that deserve sequels more than World War Z - Undead Walking",
-   "Iran\u2019s Revolutionary Guards Say Tanker Exploded After Hitting Mine Near Strait of Hormuz: 16 outlets compared - NewsCord",
-   "To be an energy superpower, Ottawa must clear the way for third BC pipeline - Northern Beat News",
-   "The Snoqualmie Falls Lumber Company Newsletters: A Portrait of a Community\u2019s Response to World War II - Living Snoqualmie",
-   "\u201cWar Criminals Not Welcome\u201d: add your signature to stop war criminals - Pressenza - International Press Agency",
-   "War, fuel costs and aid cuts raise famine risk across 16 hotspots, UN agencies warn - CBC",
-   "No sanctions and no recrimination: Cricket Australia ball tampering forum to include 2017-18 Ashes series - The Guardian",
-   "US lobbied Iraq and Venezuela to exit Opec, sparking Saudi intervention - Middle East Eye",
-   "Death By Audio finally shrinks down its mega Fuzz War Pedal - now in Mighty Mini Edition just one quarter the size of the original! - Guitar Pedal X",
-   "Brent falls 2.8% with all eyes on OPEC+ meeting - Breakingthenews.net",
-   "Iran ramps up Hormuz attacks, testing White House patience - Al-Monitor",
-   "Hackers Breach US Air Force\u2019s Flagship Cloud One Platform, Putting Sensitive Military Data at Risk - UNITED24 Media",
-   "Putin has sunk trillions of roubles into the war. The scale of the losses revealed - Defence24.com",
-   "Trump says Iran war will end whenever he wants - CBS News",
-   "Russia\u2019s War Dead Are Far More Numerous Than We Thought. Will That Change Anything? - The Moscow Times",
-   "How Russian soldiers are escaping Putin\u2019s war. Five deserters recount their journeys across borders, through forests with bears, and over the English Channel. - Meduza",
-   "Australia Sanctions Alleged Iranian Agents Suspected of Directing Antisemitic Attacks - Algemeiner.com",
-   "City of Thayer City Administrator Brent Collins talks about things going on around Thayer - E Communications",
-   "Vietnam War veterans group ditches Trump in legal battle over triumphal DC arch - The Independent",
-   "Hung Cao says U.S. ready to win war against China - Washington Times",
-   "Middle East Tensions Drive Crude Oil Prices Upward - Ratopati",
-   "Brent Falls Amid Middle East Attacks, on Course for First Weekly Advance in 5 Weeks - marketscreener.com",
-   "White House pressured Iraq, Venezuela to leave OPEC in bid to curb world oil prices: Report - thecradle.co",
-   "Brent crude climbs as Middle East tensions flare - WJRT ABC12",
-   "Iraq in talks with OPEC for higher oil quota, minister says before OPEC+ meeting - Reuters",
-   "OPEC+ expected to hold Q1 2027 output steady amid disputes - Al-Monitor",
-   "56 Years Ago, Harrison's \u2018War and Peace of Rock and Roll\u2019 Topped the US Chart for 7 Weeks - Men's Journal",
-   "A smaller, weaker OPEC could reduce global oil prices, Bob McNally argues - Traders Union",
-   "Trump, NATO chief urge Russia, Ukraine to avoid expanding war after Mar-a-Lago meeting - Florida\u2019s Voice",
-   "Warhammer 40,000: Dawn of War 4 gets a model painter demo, so you can make a mess of your Orks, Necrons, Space Marines and AdMech before they even hit the battlefield - Rock Paper Shotgun",
-   "After the war, prisoner-of-war camps in Ukraine will be converted into prisons \u2014 a decision by the Cabinet of Ministers - UkrMedia News",
-   "Crude Prices Erase Early Gains as Iraq Pushes OPEC for Higher Output - Barchart.com",
-   "Bulgaria holding EU's 22nd Russia sanctions package hostage in bid to extract concessions - The Kyiv Independent"
+   "Former Syrian general arrested for ties to 2013 chemical attack - Al Jazeera",
+   "Minister directs timely completion of petroleum pipeline project - Nepalnews.com",
+   "One of Britain's 'most dangerous' World War I factories was in Stoke-on-Trent\u2014its legacy lives on - Medical Xpress",
+   "Japan expands joint oil reserves with Kuwait, UAE - Quantum Commodity Intelligence",
+   "Summit Secures New Long-Term Permian Gas Pipeline Deals - Yahoo Finance",
+   "Indigenous Consortium in Talks to Acquire $1.5-Billion Stake in Enbridge\u2019s Line 3 Pipeline that delivers crude oil from Edmonton to Wisconsin - CFWE",
+   "Iran calls seized Starlink gear \u2018lawful spoils\u2019 of war - The Washington Post",
+   "U.S. Air Force Uses Drone To Fire Supersonic Missile At Digital Target - Forbes",
+   "Asian Stocks Poised to Gain as Tech Rally Builds: Markets Wrap - Bloomberg.com",
+   "Global crude oil prices decline significantly in November - Nepalnews.com",
+   "Lane closures to be in place on Interstate 71/75 for Brent Spence Bridge work - WLWT",
+   "Bangchak to shut Bangkok refinery until January 8 after fire - Reuters",
+   "Odesa\u2019s residents bear brunt of Black Sea blockade as Putin seeks to make city unlivable - The Guardian",
+   "Iran Uses Anti-Ship Cruise Missiles as 17 Tankers Hit in Hormuz - houseofsaud.com",
+   "Bill would require federal study on burn pit exposure and women veterans\u2019 health - KCRG",
+   "Las Vegas business owner sentenced to 12 years in cryptocurrency fraud case - FOX5 Vegas",
+   "Houthis attack Saudi gas station as fighting in Yemen displaces 370,000 - Al Jazeera",
+   "Disney executive Brent Woodford sells $604,908 in company stock - Investing.com",
+   "Miss Justice Beats the Boys in G2 Man O\u2019 War - Past The Wire",
+   "Recent attacks in Strait of Hormuz threaten a return to all-out war - ABC News & Headlines \u2013 Australian Broadcasting Corporation",
+   "U.S. Strike Destroys Iranian Drone Boat Trying to Lay Mines in Hormuz - The SOFX Report",
+   "China and the Iran War - China Leadership Monitor",
+   "Why Wall Street Is Backing Commodities for 2027 - FXEmpire",
+   "AO3 opens Australian fish oil refinery - Manufacturers' Monthly",
+   "US\u2019 650 mph autonomous fighter drone fires first missile from hidden weapons bay - Interesting Engineering",
+   "India's Raymond locks in freight, fully hedges FX as Iran war lifts costs - Reuters",
+   "Recruiters Lured Brazilians to Fight Russia\u2019s War, Then Stole Their Money - GV Wire",
+   "IP26129 | Why the Cold War Playbook Cannot Answer the AI Security Challenge - S. Rajaratnam School of International Studies (RSIS)",
+   "India\u2019s BPCL Plans to Raise $9 Billion Debt for New Refinery - Bloomberg.com",
+   "Crude Oil Forecast: Could Renewed Strikes in Iran Take WTI Back to $90? - FOREX.com",
+   "COMMENTARY: Asia seaborne crude oil imports hit record high, but fuel remains tight - Reuters",
+   "FORECAST: Goldman Sees 2026 Brent at $80-$90 Until US-Iran Deal or Major Escalation - EnergyNow",
+   "US sanctions bar Iranian students from key exams even abroad - Iran International",
+   "T\u00fcrkiye seeks breakthrough with US on CAATSA sanctions and F-35 programme - TRT World",
+   "Oil Price Forecast: WTI and Brent Risk Deeper Losses as Exports Rise - FXEmpire",
+   "Is Civil War the Best Captain America Movie?! | Road to Avengers: Doomsday - CouchSoup",
+   "Natural Gas, WTI Oil, Brent Oil Forecasts \u2013 Oil Moves Lower As OPEC+ Maintains Production Quotas - FXEmpire",
+   "Air Force conducts live-fire missile test with YFQ-42A Vengeance combat drone - Fox News",
+   "Japan and Kuwait will expand joint crude oil stockpiling - Newsquawk",
+   "[MARKET ANALYSIS] Oil futures are marginally higher but with gains capped after yesterday's choppy performance amid geopolitics and OPEC-related headlines - Newsquawk",
+   "Estonia shuts its border with Russia - Al Jazeera",
+   "Japan, Kuwait to expand joint crude oil stockpiling - Reuters",
+   "Samsung Heavy wins 535.4 billion won in orders for LNG carrier, tanker - Korea JoongAng Daily",
+   "Long-range ultrasonic inspection method screens buried oil and gas pipelines for corrosion without extensive excavation - Energies Media",
+   "Japan, Kuwait to expand joint crude oil stockpiling - TradingView"
   ],
   "news_history": [
    {
@@ -120925,6 +120925,15 @@
     "ts": 1795802416019,
     "score": 0.15,
     "confidence": 0.4,
+    "reason": "",
+    "new": 45,
+    "gpt_score": null,
+    "gpt_confidence": null
+   },
+   {
+    "ts": 1796101189734,
+    "score": 0.4,
+    "confidence": 0.5,
     "reason": "",
     "new": 45,
     "gpt_score": null,
@@ -130389,6 +130398,10 @@
    ],
    [
     1796101011,
+    100
+   ],
+   [
+    1796101190,
     100
    ]
   ],
