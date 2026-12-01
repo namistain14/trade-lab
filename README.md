@@ -1,7 +1,7 @@
 # trade-lab — SANAL işlem denemesi
 
 > ⚠️ Bu tamamen **sanal (paper) trading**. Hiçbir borsaya emir gitmez, gerçek para yoktur.
-> Son güncelleme: 01.12.2026 19:14 (İstanbul)
+> Son güncelleme: 01.12.2026 19:18 (İstanbul)
 
 ## Bot A — Kripto 1 saatlik trend (x1)
 
@@ -103,10 +103,6 @@ Son işlemler:
 ## Son olaylar
 
 ```
-01.12 18:29 B6  karar turu: Claude «Piyasa öğleye doğru hafif pozitif ama yatay seyrediyor; en belirgin avantaj taze haberlerle desteklenen NVDA'da.» / GPT «-»
-01.12 18:38 N  GPT news failed: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.
-01.12 18:38 N  NEWS (20 new) score -0.25 conf 0.50: Kısa vadede altın için karışık ama hafif negatif bir tablo var: güçlü ISM imalat PMI (55.4) ve iş açılışlarındaki artışın faiz artırımı beklentilerini desteklediği haberleri altın fiyatını baskılamış, dolar ise yeniden toparlanma eğiliminde. Buna karşılık Polonya'daki Rus füzesi olayı ve Ukrayna'daki saldırılar jeopolitik risk primini artırabilir, ayrıca tarım ve ABD istihdam verisi ile Fed kararı öncesinde oynaklık yüksek; bu nedenle güven sınırlı.
-01.12 18:41 B6  GPT cevap vermedi: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.
 01.12 18:41 B6  karar turu: Claude «Piyasa sabahki düşüşü telafi ederek hafif pozitif seyrediyor; teknoloji tarafında öncülük NVDA haberlerinde.» / GPT «-»
 01.12 18:50 N  GPT news failed: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.
 01.12 18:50 N  NEWS (9 new) score -0.20 conf 0.40: Haberler karışık: JOLTS iş açılışlarının artışı ve güçlü ISM imalat PMI'ı Fed'in sıkılaşma beklentisini destekleyip altın üzerinde baskı yaratıyor, dolar ise güçlü kalmaya devam ediyor. Öte yandan dolar momentumunun zayıflaması ve altının toparlanma haberleri kısa vadeli destek sağlıyor. Ayrıca Kiev'e yönelik saldırılar ve İran savaşı gibi jeopolitik gelişmeler güvenli liman talebini artırabilir, fakat etkisi sınırlı kalıyor. Yaklaşan tarım dışı istihdam verisi ve Fed kararı yüksek volatilite yaratacağı için güven düzeyi orta-düşük tutuldu.
@@ -118,6 +114,10 @@ Son işlemler:
 01.12 19:05 B6  karar turu: Claude «Piyasa teknoloji öncülüğünde risk iştahlı bir görünümde ve öğleden sonra trendin sürmesi olası.» / GPT «-»
 01.12 19:14 N  GPT news failed: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.
 01.12 19:14 N  NEWS (8 new) score -0.25 conf 0.40: Haberler karışık ama net etki hafif negatif: Orta Doğu savaşının enflasyon endişesi yaratması ve Fed sıkılaşma beklentilerini destekleyen güçlü ISM/JOLTS verileri altına baskı yapıyor. Buna karşılık HSBC'nin Fed sıkılaşmasının fazla fiyatlandığı yorumu, savaş/jeopolitik risklerin (Ukrayna, Husi saldırıları) sığınak talebini artırması ve doların rallisinin sönmesi altı kısmen destekleyebilir; bu nedenle güven orta-düşük.
+01.12 19:18 B6  GPT cevap vermedi: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.
+01.12 19:18 B6  karar turu: Claude «Piyasa teknoloji öncülüğünde pozitif seyrediyor, endeks bazlı long pozisyonlar tekil hisse kovalamaktan daha dengeli görünüyor.» / GPT «-»
+01.12 19:18 S3  GPT: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.
+01.12 19:18 S3  KURUL TSLA: işlem yok, üç üyeden biri cevap vermedi
 ```
 
 Günlük analiz raporları: `reports/` klasörü. Ayarlar: `config.yaml`.
