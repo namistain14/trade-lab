@@ -1,7 +1,7 @@
 # trade-lab — SANAL işlem denemesi
 
 > ⚠️ Bu tamamen **sanal (paper) trading**. Hiçbir borsaya emir gitmez, gerçek para yoktur.
-> Son güncelleme: 01.12.2026 15:59 (İstanbul)
+> Son güncelleme: 01.12.2026 16:03 (İstanbul)
 
 ## Bot A — Kripto 1 saatlik trend (x1)
 
@@ -34,7 +34,7 @@ Son işlemler:
 
 **Hesap değeri: 5,297.35 $** (başlangıç 5,000 $, +297.35 $ / %+5.95)
 
-Son haber analizi (01.12 15:50): Claude puan **+0.08**, güven 0.30 — Dolar endeksi 20 aylık zirvesinden geri çekiliyor ve zayıflamaya başlamış, bu altın için hafif olumlu. Buna karşılık Wall Street'in 2027'de Fed faiz artırımı beklentisi ve Netanyahu'nun İran'a saldırıdan vazgeçmesi gibi haberler altın için karışık sinyal veriyor. Rusya-Ukrayna ve İsrail-Lübnan gelişmeleri büyük ölçüde fiyatlanmış durumda, bu yüzden kısa vadede belirgin bir yön çıkarmıyor.
+Son haber analizi (01.12 16:02): Claude puan **-0.20**, güven 0.40 — Haberlerin çoğu altın için hafif negatif: Fed faiz artırımı beklentileri ve doların yıllık zirveye yakın seyri, Wall Street'in 2027'de faiz artırımı öngörmesi ve merkez bankalarının sıkılaştırıcı yıl sonu kararları reel faiz baskısını artırıyor. UBS altın hedeflerini düşürdü. Buna karşılık dolar bir miktar geri çekiliyor ve jeopolitik tarafta (Kore, Haiti, DR Kongo, Batı Şeria) doğrudan bir güvenli liman şoku yok; bu nedenle etki sınırlı ve güven düşük.
 
 Son işlemler:
 
@@ -103,8 +103,6 @@ Son işlemler:
 ## Son olaylar
 
 ```
-01.12 14:25 N  NEWS (16 new) score -0.40 conf 0.55: Fed faiz artırımı beklentileri ve doların yılın zirvesine yakın seyri altın için baskı oluşturuyor; UBS'nin altın tahminlerini düşürmesi ve altının üçüncü aylık düşüşe işaret etmesi de olumsuz. Jeopolitik gerilim (İsrail-Lebanon, Ukrayna, İran savaşı) güvenli liman talebini desteklese de bu risklerin büyük ölçüde fiyatlandığı ve etkisinin sınırlı kaldığı değerlendiriliyor. Haberlerdeki dolar ve altın yönüne dair çelişkili başlıklar güveni biraz düşürüyor.
-01.12 14:38 N  GPT news failed: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.
 01.12 14:38 N  NEWS (25 new) score -0.15 conf 0.35: 
 01.12 14:50 N  GPT news failed: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.
 01.12 14:50 N  NEWS (9 new) score -0.20 conf 0.40: Fed faiz artırımı beklentileri ve merkez bankalarının sıkılaşma eğilimi altın için baskılayıcı; ancak doların 20 aylık zirveden geri çekilmesi ve İran/Rusya/Orta Doğu gerilimleri kısmi destek sağlıyor. Haberler çelişkili ve bazıları eski olduğundan güven düşük tutuldu.
@@ -118,6 +116,8 @@ Son işlemler:
 01.12 15:38 N  NEWS (14 new) score +0.10 conf 0.35: Dolar 20 aylık zirveden geri çekiliyor ve jeopolitik gerilim (Yemen/Suudi sınırı, Ukrayna, Lübnan) güvenli liman talebini hafif destekliyor; ancak Wall Street'in 2027'de Fed faiz artırımı beklentisi ve UBS'in altın hedeflerini düşürmesi baskı yaratıyor. Karışık sinyaller nedeniyle etki sınırlı ve güven düşük.
 01.12 15:50 N  GPT news failed: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.
 01.12 15:50 N  NEWS (13 new) score +0.08 conf 0.30: Dolar endeksi 20 aylık zirvesinden geri çekiliyor ve zayıflamaya başlamış, bu altın için hafif olumlu. Buna karşılık Wall Street'in 2027'de Fed faiz artırımı beklentisi ve Netanyahu'nun İran'a saldırıdan vazgeçmesi gibi haberler altın için karışık sinyal veriyor. Rusya-Ukrayna ve İsrail-Lübnan gelişmeleri büyük ölçüde fiyatlanmış durumda, bu yüzden kısa vadede belirgin bir yön çıkarmıyor.
+01.12 16:03 N  GPT news failed: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.
+01.12 16:03 N  NEWS (26 new) score -0.20 conf 0.40: Haberlerin çoğu altın için hafif negatif: Fed faiz artırımı beklentileri ve doların yıllık zirveye yakın seyri, Wall Street'in 2027'de faiz artırımı öngörmesi ve merkez bankalarının sıkılaştırıcı yıl sonu kararları reel faiz baskısını artırıyor. UBS altın hedeflerini düşürdü. Buna karşılık dolar bir miktar geri çekiliyor ve jeopolitik tarafta (Kore, Haiti, DR Kongo, Batı Şeria) doğrudan bir güvenli liman şoku yok; bu nedenle etki sınırlı ve güven düşük.
 ```
 
 Günlük analiz raporları: `reports/` klasörü. Ayarlar: `config.yaml`.
