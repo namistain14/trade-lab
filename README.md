@@ -1,7 +1,7 @@
 # trade-lab — SANAL işlem denemesi
 
 > ⚠️ Bu tamamen **sanal (paper) trading**. Hiçbir borsaya emir gitmez, gerçek para yoktur.
-> Son güncelleme: 01.12.2026 17:12 (İstanbul)
+> Son güncelleme: 01.12.2026 17:16 (İstanbul)
 
 ## Bot A — Kripto 1 saatlik trend (x1)
 
@@ -34,7 +34,7 @@ Son işlemler:
 
 **Hesap değeri: 5,297.35 $** (başlangıç 5,000 $, +297.35 $ / %+5.95)
 
-Son haber analizi (01.12 17:04): Claude puan **-0.15**, güven 0.35 — Başlıkların çoğu jeopolitik gürültü ve eski, fiyatlanmış İran savaşı haberleri; altın için net bir güvenli liman tetikleyicisi yok. Fed faiz artırımı beklentileri, dolar ve Treasury getirilerindeki yükseliş altın üzerinde hafif baskı yaratırken, ABD işsizlik verisi öncesi doların zayıflaması ve gümüşün yükselişi kısmen destekleyici; bu karışık sinyaller nedeniyle hafif negatif, düşük güvenli bir görünüm.
+Son haber analizi (01.12 17:16): Claude puan **+0.10**, güven 0.35 — Dolar zayıflaması ve ABD istihdam verisi öncesi altındaki toparlanma kısa vadede altı destekliyor, ancak Fed faiz artırımı beklentileri ve yükselen ABD tahvil getirileri baskı yaratıyor. Savaş haberleri çok yoğun olsa da çoğu zaten fiyatlanmış olduğu için güvenli liman etkisi sınırlı; sinyaller karışık olduğundan güven düşük.
 
 Son işlemler:
 
@@ -103,8 +103,6 @@ Son işlemler:
 ## Son olaylar
 
 ```
-01.12 15:50 N  GPT news failed: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.
-01.12 15:50 N  NEWS (13 new) score +0.08 conf 0.30: Dolar endeksi 20 aylık zirvesinden geri çekiliyor ve zayıflamaya başlamış, bu altın için hafif olumlu. Buna karşılık Wall Street'in 2027'de Fed faiz artırımı beklentisi ve Netanyahu'nun İran'a saldırıdan vazgeçmesi gibi haberler altın için karışık sinyal veriyor. Rusya-Ukrayna ve İsrail-Lübnan gelişmeleri büyük ölçüde fiyatlanmış durumda, bu yüzden kısa vadede belirgin bir yön çıkarmıyor.
 01.12 16:03 N  GPT news failed: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.
 01.12 16:03 N  NEWS (26 new) score -0.20 conf 0.40: Haberlerin çoğu altın için hafif negatif: Fed faiz artırımı beklentileri ve doların yıllık zirveye yakın seyri, Wall Street'in 2027'de faiz artırımı öngörmesi ve merkez bankalarının sıkılaştırıcı yıl sonu kararları reel faiz baskısını artırıyor. UBS altın hedeflerini düşürdü. Buna karşılık dolar bir miktar geri çekiliyor ve jeopolitik tarafta (Kore, Haiti, DR Kongo, Batı Şeria) doğrudan bir güvenli liman şoku yok; bu nedenle etki sınırlı ve güven düşük.
 01.12 16:15 N  GPT news failed: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.
@@ -118,6 +116,8 @@ Son işlemler:
 01.12 16:51 N  NEWS (15 new) score -0.15 conf 0.40: Yeni başlıklar karışık: Fed faiz artırım beklentileri ve doların yıllık zirveleri altın üzerinde baskı yaratıyor, ancak Kitco haberi dolardaki gevşemeyle altının yükseldiğini gösteriyor ve Ukrayna/İran/Gazze çatışmaları jeopolitik talebi destekliyor. Yaklaşan ABD istihdam verisi kısa vadede yüksek oynaklık yaratabilir, bu nedenle güven düşük tutuldu.
 01.12 17:04 N  GPT news failed: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.
 01.12 17:04 N  NEWS (9 new) score -0.15 conf 0.35: Başlıkların çoğu jeopolitik gürültü ve eski, fiyatlanmış İran savaşı haberleri; altın için net bir güvenli liman tetikleyicisi yok. Fed faiz artırımı beklentileri, dolar ve Treasury getirilerindeki yükseliş altın üzerinde hafif baskı yaratırken, ABD işsizlik verisi öncesi doların zayıflaması ve gümüşün yükselişi kısmen destekleyici; bu karışık sinyaller nedeniyle hafif negatif, düşük güvenli bir görünüm.
+01.12 17:16 N  GPT news failed: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.
+01.12 17:16 N  NEWS (20 new) score +0.10 conf 0.35: Dolar zayıflaması ve ABD istihdam verisi öncesi altındaki toparlanma kısa vadede altı destekliyor, ancak Fed faiz artırımı beklentileri ve yükselen ABD tahvil getirileri baskı yaratıyor. Savaş haberleri çok yoğun olsa da çoğu zaten fiyatlanmış olduğu için güvenli liman etkisi sınırlı; sinyaller karışık olduğundan güven düşük.
 ```
 
 Günlük analiz raporları: `reports/` klasörü. Ayarlar: `config.yaml`.
