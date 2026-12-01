@@ -1,7 +1,7 @@
 # trade-lab — SANAL işlem denemesi
 
 > ⚠️ Bu tamamen **sanal (paper) trading**. Hiçbir borsaya emir gitmez, gerçek para yoktur.
-> Son güncelleme: 01.12.2026 22:41 (İstanbul)
+> Son güncelleme: 01.12.2026 22:45 (İstanbul)
 
 ## Bot A — Kripto 1 saatlik trend (x1)
 
@@ -103,8 +103,6 @@ Son işlemler:
 ## Son olaylar
 
 ```
-01.12 21:07 B6  karar turu: Claude «Piyasa teknoloji öncülüğünde pozitif seyrediyor ancak son saatte momentum yavaşladı, endeks bazlı ılımlı long tercih ediliyor.» / GPT «-»
-01.12 21:19 B6  GPT cevap vermedi: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.
 01.12 21:19 B6  karar turu: Claude «Piyasa teknoloji öncülüğünde pozitif ancak öğleden sonra yatay ve düşük volatiliteyle konsolide oluyor.» / GPT «-»
 01.12 21:31 B6  GPT cevap vermedi: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.
 01.12 21:31 B6  karar turu: Claude «Piyasa teknoloji öncülüğünde pozitif ancak son bir saatte yatay konsolidasyonda; seçici ve hafif yükseliş yönlü bir duruş uygun.» / GPT «-»
@@ -118,6 +116,8 @@ Son işlemler:
 01.12 22:20 B6  karar turu: Claude «Piyasa güçlü ve teknoloji öncülüğünde yükselişte, ancak kapanışa yaklaşık 40 dakika kaldığı için %1.5 hedefe ulaşma ihtimali sınırlı.» / GPT «-»
 01.12 22:32 B6  GPT cevap vermedi: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.
 01.12 22:32 B6  karar turu: Claude «Teknoloji öncülüğünde güçlü bir gün yaşanıyor ancak kapanışa az zaman kaldığından yalnızca en net momentumu (NVDA) düşük güvenle değerlendiriyorum; pozisyon kapanış öncesi kapatılmalı.» / GPT «-»
+01.12 22:45 B6  GPT cevap vermedi: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.
+01.12 22:45 B6  karar turu: Claude «Piyasa teknoloji öncülüğünde pozitif ancak kapanışa çok az süre kaldığından yeni pozisyon açmak için risk-getiri dengesi elverişsiz.» / GPT «-»
 ```
 
 Günlük analiz raporları: `reports/` klasörü. Ayarlar: `config.yaml`.
