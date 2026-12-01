@@ -96,10 +96,6 @@
   },
   "equity_curve": [
    [
-    1795551319,
-    5145.97
-   ],
-   [
     1795551503,
     5145.97
    ],
@@ -12093,6 +12089,10 @@
    ],
    [
     1796137329,
+    5145.97
+   ],
+   [
+    1796137514,
     5145.97
    ]
   ],
@@ -15168,10 +15168,6 @@
   },
   "equity_curve": [
    [
-    1795551319,
-    4868.5
-   ],
-   [
     1795551503,
     4868.5
    ],
@@ -27165,6 +27161,10 @@
    ],
    [
     1796137329,
+    4868.5
+   ],
+   [
+    1796137514,
     4868.5
    ]
   ],
@@ -29939,8 +29939,6 @@
   ]
  },
  "log": [
-  "30.11 18:58 N  NEWS (11 new) score -0.20 conf 0.40: Haberlerin \u00e7o\u011fu g\u00fcr\u00fclt\u00fc veya eski/fiyatlanm\u0131\u015f. Enflasyon verisinin Aral\u0131k'ta faiz art\u0131\u015f\u0131 ihtimalini g\u00fc\u00e7lendirdi\u011fi ve Fed art\u0131r\u0131m beklentilerinin y\u00fckseldi\u011fi haberleri alt\u0131n i\u00e7in bir miktar negatif; g\u00fcvenli liman talebini destekleyecek \u0130ran/Ukrayna/Rusya gerilimi ise yeni ve net bir k\u0131r\u0131lma de\u011fil. Bu nedenle hafif negatif, d\u00fc\u015f\u00fck g\u00fcven.",
-  "30.11 19:08 B6  GPT cevap vermedi: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.",
   "30.11 19:08 B6  karar turu: Claude \u00abPiyasa teknoloji liderli\u011finde hafif pozitif seyrediyor, bu ortamda g\u00f6receli g\u00fc\u00e7 ve zay\u0131fl\u0131\u011fa g\u00f6re se\u00e7ici pozisyon almak mant\u0131kl\u0131.\u00bb / GPT \u00ab-\u00bb",
   "30.11 19:11 N  GPT news failed: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.",
   "30.11 19:11 N  NEWS (14 new) score -0.20 conf 0.35: Yeni ba\u015fl\u0131klar kar\u0131\u015f\u0131k ama hafif negatif a\u011f\u0131rl\u0131kl\u0131: Fed'in politika hatas\u0131 uyar\u0131s\u0131, enflasyon verisinin Aral\u0131k'ta faiz art\u0131r\u0131m\u0131 ihtimalini g\u00fc\u00e7lendirmesi ve dolar g\u00fcc\u00fc alt\u0131n i\u00e7in bask\u0131 yarat\u0131yor. Buna kar\u015f\u0131l\u0131k Polonya'ya Rus f\u00fczesi isabeti ve \u0130ran sava\u015f\u0131n\u0131n yeniden ba\u015flama riski g\u00fcvenli liman talebini destekliyor; ancak bu riskler b\u00fcy\u00fck \u00f6l\u00e7\u00fcde fiyatlanm\u0131\u015f ve haberler \u00e7eli\u015fkili oldu\u011fu i\u00e7in g\u00fcven d\u00fc\u015f\u00fck.",
@@ -30238,7 +30236,9 @@
   "01.12 17:53 B6  GPT cevap vermedi: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.",
   "01.12 17:53 B6  karar turu: Claude \u00abPiyasa teknoloji \u00f6nc\u00fcl\u00fc\u011f\u00fcnde \u0131l\u0131ml\u0131 pozitif seyrediyor; g\u00f6receli g\u00fc\u00e7 ve zay\u0131fl\u0131\u011fa g\u00f6re se\u00e7ici pozisyon al\u0131nmal\u0131.\u00bb / GPT \u00ab-\u00bb",
   "01.12 18:02 N  GPT news failed: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.",
-  "01.12 18:02 N  NEWS (10 new) score +0.05 conf 0.35: Yeni haberler kar\u0131\u015f\u0131k: Dolar toparlanmas\u0131 ve istihdam verisi \u00f6ncesi alt\u0131n kazan\u00e7lar\u0131n\u0131 kaybetti (k\u0131sa vadede bask\u0131), UBS g\u00fcm\u00fc\u015f/alt\u0131n fiyat tahminlerini d\u00fc\u015f\u00fcrd\u00fc ve HSBC Fed s\u0131k\u0131la\u015ft\u0131rmas\u0131n\u0131 fazla fiyatlad\u0131\u011f\u0131n\u0131 s\u00f6yledi (destekleyici). Merkez bankas\u0131 al\u0131mlar\u0131n\u0131n g\u00fc\u00e7l\u00fc olmas\u0131 ve \u0130srail/L\u00fcbnan ile Ukrayna'daki \u00e7at\u0131\u015fma haberleri hafif g\u00fcvenli liman talebi yaratabilir, ancak bunlar\u0131n etkisi b\u00fcy\u00fck \u00f6l\u00e7\u00fcde fiyatlanm\u0131\u015f durumda; net etki s\u0131n\u0131rl\u0131."
+  "01.12 18:02 N  NEWS (10 new) score +0.05 conf 0.35: Yeni haberler kar\u0131\u015f\u0131k: Dolar toparlanmas\u0131 ve istihdam verisi \u00f6ncesi alt\u0131n kazan\u00e7lar\u0131n\u0131 kaybetti (k\u0131sa vadede bask\u0131), UBS g\u00fcm\u00fc\u015f/alt\u0131n fiyat tahminlerini d\u00fc\u015f\u00fcrd\u00fc ve HSBC Fed s\u0131k\u0131la\u015ft\u0131rmas\u0131n\u0131 fazla fiyatlad\u0131\u011f\u0131n\u0131 s\u00f6yledi (destekleyici). Merkez bankas\u0131 al\u0131mlar\u0131n\u0131n g\u00fc\u00e7l\u00fc olmas\u0131 ve \u0130srail/L\u00fcbnan ile Ukrayna'daki \u00e7at\u0131\u015fma haberleri hafif g\u00fcvenli liman talebi yaratabilir, ancak bunlar\u0131n etkisi b\u00fcy\u00fck \u00f6l\u00e7\u00fcde fiyatlanm\u0131\u015f durumda; net etki s\u0131n\u0131rl\u0131.",
+  "01.12 18:05 B6  GPT cevap vermedi: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.",
+  "01.12 18:05 B6  karar turu: Claude \u00abPiyasa teknoloji \u00f6nc\u00fcl\u00fc\u011f\u00fcnde hafif pozitif seyrediyor ancak son mumda k\u00e2r sat\u0131\u015f\u0131 g\u00f6r\u00fcl\u00fcyor; en net avantaj NVDA'daki haber ak\u0131\u015f\u0131nda.\u00bb / GPT \u00ab-\u00bb"
  ],
  "gold_big": {
   "account": {
@@ -30425,10 +30425,6 @@
   },
   "equity_curve": [
    [
-    1795551319,
-    4963.78
-   ],
-   [
     1795551503,
     4963.78
    ],
@@ -42422,6 +42418,10 @@
    ],
    [
     1796137329,
+    4963.78
+   ],
+   [
+    1796137514,
     4963.78
    ]
   ],
@@ -42537,10 +42537,6 @@
   },
   "equity_curve": [
    [
-    1795551319,
-    4975.18
-   ],
-   [
     1795551503,
     4975.18
    ],
@@ -54534,6 +54530,10 @@
    ],
    [
     1796137329,
+    4975.18
+   ],
+   [
+    1796137514,
     4975.18
    ]
   ],
@@ -54619,10 +54619,6 @@
   },
   "equity_curve": [
    [
-    1795551319,
-    4993.28
-   ],
-   [
     1795551503,
     4993.28
    ],
@@ -66616,6 +66612,10 @@
    ],
    [
     1796137329,
+    4993.28
+   ],
+   [
+    1796137514,
     4993.28
    ]
   ]
@@ -66826,10 +66826,6 @@
   },
   "equity_curve": [
    [
-    1795551319,
-    4969.22
-   ],
-   [
     1795551503,
     4969.22
    ],
@@ -78823,6 +78819,10 @@
    ],
    [
     1796137329,
+    4969.22
+   ],
+   [
+    1796137514,
     4969.22
    ]
   ],
@@ -82901,10 +82901,6 @@
   },
   "equity_curve": [
    [
-    1795551319,
-    5297.35
-   ],
-   [
     1795551503,
     5297.35
    ],
@@ -94898,6 +94894,10 @@
    ],
    [
     1796137329,
+    5297.35
+   ],
+   [
+    1796137514,
     5297.35
    ]
   ],
@@ -96544,10 +96544,6 @@
   },
   "equity_curve": [
    [
-    1795551319,
-    128183.18
-   ],
-   [
     1795551503,
     128183.18
    ],
@@ -108542,15 +108538,19 @@
    [
     1796137329,
     128183.18
+   ],
+   [
+    1796137514,
+    128183.18
    ]
   ],
   "open": {},
   "started": "2026-10-23T14:50:15+00:00",
   "market_open": true,
-  "last_decision_ms": 1796136781400,
+  "last_decision_ms": 1796137501634,
   "view": {
-   "ts": 1796136781400,
-   "claude": "Piyasa teknoloji \u00f6nc\u00fcl\u00fc\u011f\u00fcnde \u0131l\u0131ml\u0131 pozitif seyrediyor; g\u00f6receli g\u00fc\u00e7 ve zay\u0131fl\u0131\u011fa g\u00f6re se\u00e7ici pozisyon al\u0131nmal\u0131.",
+   "ts": 1796137501634,
+   "claude": "Piyasa teknoloji \u00f6nc\u00fcl\u00fc\u011f\u00fcnde hafif pozitif seyrediyor ancak son mumda k\u00e2r sat\u0131\u015f\u0131 g\u00f6r\u00fcl\u00fcyor; en net avantaj NVDA'daki haber ak\u0131\u015f\u0131nda.",
    "gpt": "",
    "gpt_model": null,
    "claude_model": "claude-opus-5-5",
@@ -108558,7 +108558,7 @@
     "SPY": {
      "claude": [
       "none",
-      0.35
+      0.3
      ],
      "gpt": [
       null,
@@ -108567,8 +108567,8 @@
     },
     "QQQ": {
      "claude": [
-      "long",
-      0.45
+      "none",
+      0.3
      ],
      "gpt": [
       null,
@@ -108577,8 +108577,8 @@
     },
     "NVDA": {
      "claude": [
-      "none",
-      0.4
+      "long",
+      0.5
      ],
      "gpt": [
       null,
@@ -108588,7 +108588,7 @@
     "AAPL": {
      "claude": [
       "short",
-      0.5
+      0.4
      ],
      "gpt": [
       null,
@@ -108597,8 +108597,8 @@
     },
     "TSLA": {
      "claude": [
-      "long",
-      0.55
+      "none",
+      0.3
      ],
      "gpt": [
       null,
@@ -108725,10 +108725,6 @@
   },
   "equity_curve": [
    [
-    1795551319,
-    4876.96
-   ],
-   [
     1795551503,
     4876.96
    ],
@@ -120722,6 +120718,10 @@
    ],
    [
     1796137329,
+    4876.96
+   ],
+   [
+    1796137514,
     4876.96
    ]
   ],
@@ -131246,6 +131246,10 @@
    ],
    [
     1796137329,
+    100
+   ],
+   [
+    1796137514,
     100
    ]
   ],
