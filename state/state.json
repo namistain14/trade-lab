@@ -96,10 +96,6 @@
   },
   "equity_curve": [
    [
-    1795554817,
-    5145.97
-   ],
-   [
     1795554996,
     5145.97
    ],
@@ -12093,6 +12089,10 @@
    ],
    [
     1796140968,
+    5145.97
+   ],
+   [
+    1796141151,
     5145.97
    ]
   ],
@@ -15168,10 +15168,6 @@
   },
   "equity_curve": [
    [
-    1795554817,
-    4868.5
-   ],
-   [
     1795554996,
     4868.5
    ],
@@ -27165,6 +27161,10 @@
    ],
    [
     1796140968,
+    4868.5
+   ],
+   [
+    1796141151,
     4868.5
    ]
   ],
@@ -29939,8 +29939,6 @@
   ]
  },
  "log": [
-  "30.11 19:59 N  NEWS (10 new) score -0.40 conf 0.50: Yeni ba\u015fl\u0131klar a\u011f\u0131rl\u0131kl\u0131 olarak dolar g\u00fc\u00e7lenmesine ve Fed faiz art\u0131r\u0131m\u0131 beklentilerine i\u015faret ediyor; bu, alt\u0131n i\u00e7in k\u0131sa vadede bask\u0131 yarat\u0131yor. Jolts, ISM ve NFP verileri de \u015fahin taraf\u0131 destekliyor. Jeopolitik ba\u015fl\u0131klar (\u0130ran, Ukrayna) g\u00fcvenli liman talebini art\u0131rabilir, ancak bunlar\u0131n \u00e7o\u011fu zaten fiyatlanm\u0131\u015f veya tekrar eden haberler oldu\u011fu i\u00e7in etkisi s\u0131n\u0131rl\u0131 kalabilir.",
-  "30.11 20:03 S3  GPT: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.",
   "30.11 20:03 S3  KURUL AAPL: i\u015flem yok, \u00fc\u00e7 \u00fcyeden biri cevap vermedi",
   "30.11 20:09 B6  GPT cevap vermedi: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.",
   "30.11 20:09 B6  karar turu: Claude \u00abTeknoloji a\u011f\u0131rl\u0131kl\u0131 al\u0131mlarla piyasa pozitif; \u00f6\u011fle saatlerindeki geri \u00e7ekilme sonras\u0131 endeksler yeniden y\u00fckseli\u015f e\u011filiminde.\u00bb / GPT \u00ab-\u00bb",
@@ -30238,7 +30236,9 @@
   "01.12 18:53 B6  GPT cevap vermedi: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.",
   "01.12 18:53 B6  karar turu: Claude \u00abPiyasa g\u00fcn i\u00e7i d\u00fc\u015f\u00fc\u015f\u00fc al\u0131mla kar\u015f\u0131lad\u0131; NVDA haberleri teknoloji taraf\u0131nda hafif bir y\u00fckseli\u015f e\u011filimi yarat\u0131yor.\u00bb / GPT \u00ab-\u00bb",
   "01.12 19:02 N  GPT news failed: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.",
-  "01.12 19:02 N  NEWS (10 new) score -0.30 conf 0.50: Haberlerin a\u011f\u0131rl\u0131\u011f\u0131 alt\u0131n i\u00e7in bask\u0131lay\u0131c\u0131: ISM imalat PMI'\u0131n\u0131n 55.4'e y\u00fckselmesi ve i\u015f a\u00e7\u0131l\u0131\u015flar\u0131ndaki art\u0131\u015f\u0131n faiz art\u0131r\u0131m beklentilerini desteklemesi alt\u0131nda sat\u0131\u015f bask\u0131s\u0131 yarat\u0131yor, dolar yeniden g\u00fc\u00e7leniyor. Ukrayna, Sudan ve \u0130ran sava\u015f\u0131 haberleri ise b\u00fcy\u00fck \u00f6l\u00e7\u00fcde fiyatlanm\u0131\u015f ve yeni bir g\u00fcvenli liman talebi sinyali vermiyor. Yakla\u015fan tar\u0131m d\u0131\u015f\u0131 istihdam verisi ve Fed karar\u0131 \u00f6nemli bir oynakl\u0131k riski ta\u015f\u0131d\u0131\u011f\u0131 i\u00e7in g\u00fcven orta d\u00fczeyde."
+  "01.12 19:02 N  NEWS (10 new) score -0.30 conf 0.50: Haberlerin a\u011f\u0131rl\u0131\u011f\u0131 alt\u0131n i\u00e7in bask\u0131lay\u0131c\u0131: ISM imalat PMI'\u0131n\u0131n 55.4'e y\u00fckselmesi ve i\u015f a\u00e7\u0131l\u0131\u015flar\u0131ndaki art\u0131\u015f\u0131n faiz art\u0131r\u0131m beklentilerini desteklemesi alt\u0131nda sat\u0131\u015f bask\u0131s\u0131 yarat\u0131yor, dolar yeniden g\u00fc\u00e7leniyor. Ukrayna, Sudan ve \u0130ran sava\u015f\u0131 haberleri ise b\u00fcy\u00fck \u00f6l\u00e7\u00fcde fiyatlanm\u0131\u015f ve yeni bir g\u00fcvenli liman talebi sinyali vermiyor. Yakla\u015fan tar\u0131m d\u0131\u015f\u0131 istihdam verisi ve Fed karar\u0131 \u00f6nemli bir oynakl\u0131k riski ta\u015f\u0131d\u0131\u011f\u0131 i\u00e7in g\u00fcven orta d\u00fczeyde.",
+  "01.12 19:05 B6  GPT cevap vermedi: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.",
+  "01.12 19:05 B6  karar turu: Claude \u00abPiyasa teknoloji \u00f6nc\u00fcl\u00fc\u011f\u00fcnde risk i\u015ftahl\u0131 bir g\u00f6r\u00fcn\u00fcmde ve \u00f6\u011fleden sonra trendin s\u00fcrmesi olas\u0131.\u00bb / GPT \u00ab-\u00bb"
  ],
  "gold_big": {
   "account": {
@@ -30425,10 +30425,6 @@
   },
   "equity_curve": [
    [
-    1795554817,
-    4963.78
-   ],
-   [
     1795554996,
     4963.78
    ],
@@ -42422,6 +42418,10 @@
    ],
    [
     1796140968,
+    4963.78
+   ],
+   [
+    1796141151,
     4963.78
    ]
   ],
@@ -42537,10 +42537,6 @@
   },
   "equity_curve": [
    [
-    1795554817,
-    4975.18
-   ],
-   [
     1795554996,
     4975.18
    ],
@@ -54534,6 +54530,10 @@
    ],
    [
     1796140968,
+    4975.18
+   ],
+   [
+    1796141151,
     4975.18
    ]
   ],
@@ -54619,10 +54619,6 @@
   },
   "equity_curve": [
    [
-    1795554817,
-    4993.28
-   ],
-   [
     1795554996,
     4993.28
    ],
@@ -66616,6 +66612,10 @@
    ],
    [
     1796140968,
+    4993.28
+   ],
+   [
+    1796141151,
     4993.28
    ]
   ]
@@ -66826,10 +66826,6 @@
   },
   "equity_curve": [
    [
-    1795554817,
-    4969.22
-   ],
-   [
     1795554996,
     4969.22
    ],
@@ -78823,6 +78819,10 @@
    ],
    [
     1796140968,
+    4969.22
+   ],
+   [
+    1796141151,
     4969.22
    ]
   ],
@@ -82901,10 +82901,6 @@
   },
   "equity_curve": [
    [
-    1795554817,
-    5297.35
-   ],
-   [
     1795554996,
     5297.35
    ],
@@ -94898,6 +94894,10 @@
    ],
    [
     1796140968,
+    5297.35
+   ],
+   [
+    1796141151,
     5297.35
    ]
   ],
@@ -96544,10 +96544,6 @@
   },
   "equity_curve": [
    [
-    1795554817,
-    128183.18
-   ],
-   [
     1795554996,
     128183.18
    ],
@@ -108542,23 +108538,27 @@
    [
     1796140968,
     128183.18
+   ],
+   [
+    1796141151,
+    128183.18
    ]
   ],
   "open": {},
   "started": "2026-10-23T14:50:15+00:00",
   "market_open": true,
-  "last_decision_ms": 1796140422913,
+  "last_decision_ms": 1796141142781,
   "view": {
-   "ts": 1796140422913,
-   "claude": "Piyasa g\u00fcn i\u00e7i d\u00fc\u015f\u00fc\u015f\u00fc al\u0131mla kar\u015f\u0131lad\u0131; NVDA haberleri teknoloji taraf\u0131nda hafif bir y\u00fckseli\u015f e\u011filimi yarat\u0131yor.",
+   "ts": 1796141142781,
+   "claude": "Piyasa teknoloji \u00f6nc\u00fcl\u00fc\u011f\u00fcnde risk i\u015ftahl\u0131 bir g\u00f6r\u00fcn\u00fcmde ve \u00f6\u011fleden sonra trendin s\u00fcrmesi olas\u0131.",
    "gpt": "",
    "gpt_model": null,
    "claude_model": "claude-opus-5-5",
    "picks": {
     "SPY": {
      "claude": [
-      "none",
-      0.4
+      "long",
+      0.55
      ],
      "gpt": [
       null,
@@ -108568,7 +108568,7 @@
     "QQQ": {
      "claude": [
       "long",
-      0.52
+      0.6
      ],
      "gpt": [
       null,
@@ -108578,7 +108578,7 @@
     "NVDA": {
      "claude": [
       "long",
-      0.58
+      0.5
      ],
      "gpt": [
       null,
@@ -108588,7 +108588,7 @@
     "AAPL": {
      "claude": [
       "none",
-      0.35
+      0.3
      ],
      "gpt": [
       null,
@@ -108725,10 +108725,6 @@
   },
   "equity_curve": [
    [
-    1795554817,
-    4876.96
-   ],
-   [
     1795554996,
     4876.96
    ],
@@ -120722,6 +120718,10 @@
    ],
    [
     1796140968,
+    4876.96
+   ],
+   [
+    1796141151,
     4876.96
    ]
   ],
@@ -131330,6 +131330,10 @@
    ],
    [
     1796140968,
+    100
+   ],
+   [
+    1796141151,
     100
    ]
   ],
