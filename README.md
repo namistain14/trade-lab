@@ -1,7 +1,7 @@
 # trade-lab — SANAL işlem denemesi
 
 > ⚠️ Bu tamamen **sanal (paper) trading**. Hiçbir borsaya emir gitmez, gerçek para yoktur.
-> Son güncelleme: 01.12.2026 20:03 (İstanbul)
+> Son güncelleme: 01.12.2026 20:06 (İstanbul)
 
 ## Bot A — Kripto 1 saatlik trend (x1)
 
@@ -103,8 +103,6 @@ Son işlemler:
 ## Son olaylar
 
 ```
-01.12 19:18 S3  KURUL TSLA: işlem yok, üç üyeden biri cevap vermedi
-01.12 19:27 N  GPT news failed: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.
 01.12 19:27 N  NEWS (11 new) score -0.40 conf 0.55: Piyasalarda Fed'in Aralık ve Ocak'ta faiz artırabileceği beklentisi güçleniyor ve güçlü ABD verileri doları destekliyor; bu, altın için baskı yaratıyor. Rusya'nın Polonya'daki füze olayı ve Baltık'a yayılma riski jeopolitik talebi artırsa da bu etki, zaten fiyatlanmış olan faiz baskısının gerisinde kalıyor.
 01.12 19:30 B6  GPT cevap vermedi: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.
 01.12 19:30 B6  karar turu: Claude «Piyasa teknoloji öncülüğünde pozitif seyrediyor; momentumu kovalamadan güçlü trendlerde seçici long pozisyonları tercih ediyorum.» / GPT «-»
@@ -118,6 +116,8 @@ Son işlemler:
 01.12 19:54 B6  karar turu: Claude «Piyasa teknoloji öncülüğünde pozitif seyrediyor ancak öğle saatlerinde momentum zayıfladı ve fiyatlar konsolidasyona girdi.» / GPT «-»
 01.12 20:03 N  GPT news failed: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.
 01.12 20:03 N  NEWS (7 new) score -0.45 conf 0.60: Güçlü ABD iş açılışları verisi, Fed faiz artırımı beklentilerini ve tahvil getirilerini yükseltirken doları destekliyor; bu, altın için baskılayıcı. UBS'nin altın fiyat tahminlerini düşürmesi de negatif, Polonya'daki Rus füzesi olayı ise sınırlı bir güvenli liman talebi yaratıyor.
+01.12 20:06 B6  GPT cevap vermedi: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.
+01.12 20:06 B6  karar turu: Claude «Piyasa teknoloji öncülüğünde pozitif seyrediyor ancak öğle saatlerinde yatay konsolidasyona geçmiş durumda.» / GPT «-»
 ```
 
 Günlük analiz raporları: `reports/` klasörü. Ayarlar: `config.yaml`.
