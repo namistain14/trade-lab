@@ -1,7 +1,7 @@
 # trade-lab — SANAL işlem denemesi
 
 > ⚠️ Bu tamamen **sanal (paper) trading**. Hiçbir borsaya emir gitmez, gerçek para yoktur.
-> Son güncelleme: 02.12.2026 07:15 (İstanbul)
+> Son güncelleme: 02.12.2026 07:18 (İstanbul)
 
 ## Bot A — Kripto 1 saatlik trend (x1)
 
@@ -34,7 +34,7 @@ Son işlemler:
 
 **Hesap değeri: 5,297.35 $** (başlangıç 5,000 $, +297.35 $ / %+5.95)
 
-Son haber analizi (02.12 07:06): Claude puan **-0.60**, güven 0.72 — Altın, güçlü ABD doları (21 aylık zirveye yakın), yükselen tahviz getirileri (%5 üzeri) ve Fed'in faiz artırımı beklentileri nedeniyle baskı altında; güçlü ABD istihdam verisi bu beklentileri pekiştirdi. Savaş ve jeopolitik haberleri (İran, Ukrayna, Yemen) ise yeni ve fiyatlanmamış bir güvenli liman talebi sinyali vermiyor, bu nedenle yukarı yönlü etkisi sınırlı.
+Son haber analizi (02.12 07:18): Claude puan **-0.60**, güven 0.70 — Güçlü ABD istihdam verisi ve Fed'de faiz artırımı beklentilerinin yükselmesi, doları 21 aylık zirveye yakın tutarak altın üzerinde ciddi baskı yaratıyor. Orta Doğu ve Lübnan kaynaklı jeopolitik haberler jeopolitik talebi destekleyebilir, ancak bunlar büyük ölçüde fiyatlanmış durumda olduğundan etkisi sınırlı kalmalı.
 
 Son işlemler:
 
@@ -103,8 +103,6 @@ Son işlemler:
 ## Son olaylar
 
 ```
-02.12 05:41 N  NEWS (5 new) score -0.60 conf 0.70: Dolar 21 aylık zirveye yakın, tahvil getirileri yükseliyor ve faiz artırımı beklentileri güçleniyor; bu ortam altın için net olarak baskılayıcı. Meksika ve Ukrayna kaynaklı jeopolitik haberler sınırlı bir güvenli liman talebi yaratabilir, ancak mevcut fiyatlamada etkileri zayıf kalıyor.
-02.12 05:53 N  GPT news failed: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.
 02.12 05:53 N  NEWS (18 new) score -0.60 conf 0.70: Güçlü ABD istihdam verisi, Fed faiz artırımı beklentilerini canlandırıyor ve dolar 21 aylık zirveye yakın seyrediyor; tahvil getirileri yükselirken altın 3.600 dolar seviyesine geriledi. Savaş haberleri (Ukrayna, Lübnan, İran) güvenli liman talebini destekleyebilir, ancak bu gelişmeler büyük ölçüde fiyatlanmış durumda, bu nedenle kısa vadede baskı sürmesi bekleniyor.
 02.12 06:05 N  GPT news failed: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.
 02.12 06:05 N  NEWS (11 new) score -0.60 conf 0.60: Dolar 21 aylık zirve yakınında ve Fed'de sıkılaşma beklentileri güçleniyor; 10 yıllık tahvil getirisi %5 civarında, altın 3.600 doların altına indi. Jeopolitik riskler (Ukrayna, Orta Doğu, Meksika) güvenli liman talebini sınırlı destekliyor, ancak baskın etki dolar ve faiz kaynaklı düşüş yönünde; güven orta düzeyde çünkü bazı haberler zaten fiyatlanmış.
@@ -118,6 +116,8 @@ Son işlemler:
 02.12 06:54 N  NEWS (4 new) score -0.60 conf 0.75: Güçlü ABD doları (21 aylık zirveye yakın), yükselen tahvil getirileri ve Fed'in faiz artırımı beklentileri altına baskı yapıyor; güçlü ABD istihdam verisi de faiz artırımı bahislerini besliyor. Jeopolitik gelişmeler (Ukrayna, Lübnan, Meksika) güvenli liman talebini sınırlı artırıyor, bu nedenle baskı ağırlıklı olarak düşüş yönünde.
 02.12 07:06 N  GPT news failed: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.
 02.12 07:06 N  NEWS (11 new) score -0.60 conf 0.72: Altın, güçlü ABD doları (21 aylık zirveye yakın), yükselen tahviz getirileri (%5 üzeri) ve Fed'in faiz artırımı beklentileri nedeniyle baskı altında; güçlü ABD istihdam verisi bu beklentileri pekiştirdi. Savaş ve jeopolitik haberleri (İran, Ukrayna, Yemen) ise yeni ve fiyatlanmamış bir güvenli liman talebi sinyali vermiyor, bu nedenle yukarı yönlü etkisi sınırlı.
+02.12 07:18 N  GPT news failed: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.
+02.12 07:18 N  NEWS (15 new) score -0.60 conf 0.70: Güçlü ABD istihdam verisi ve Fed'de faiz artırımı beklentilerinin yükselmesi, doları 21 aylık zirveye yakın tutarak altın üzerinde ciddi baskı yaratıyor. Orta Doğu ve Lübnan kaynaklı jeopolitik haberler jeopolitik talebi destekleyebilir, ancak bunlar büyük ölçüde fiyatlanmış durumda olduğundan etkisi sınırlı kalmalı.
 ```
 
 Günlük analiz raporları: `reports/` klasörü. Ayarlar: `config.yaml`.
