@@ -1,7 +1,7 @@
 # trade-lab — SANAL işlem denemesi
 
 > ⚠️ Bu tamamen **sanal (paper) trading**. Hiçbir borsaya emir gitmez, gerçek para yoktur.
-> Son güncelleme: 02.12.2026 17:26 (İstanbul)
+> Son güncelleme: 02.12.2026 17:29 (İstanbul)
 
 ## Bot A — Kripto 1 saatlik trend (x1)
 
@@ -34,7 +34,7 @@ Son işlemler:
 
 **Hesap değeri: 5,297.35 $** (başlangıç 5,000 $, +297.35 $ / %+5.95)
 
-Son haber analizi (02.12 17:17): Claude puan **-0.20**, güven 0.40 — Haberlerin çoğu gold için baskılayıcı: Citigroup Ocak faiz artırımı ekliyor, ING güçlü faizlerin doları desteklediğini söylüyor ve reel faiz yüksek kalmaya devam ediyor. Jeopolitik riskler (Kharkiv füze saldırısı, Rubio'nun savaşın yayılma riski uyarısı) güvenli liman talebini bir miktar destekliyor, ancak bu etki fed beklentileri ve dolar baskısının gerisinde kalabilir. Yeni ADP verisi ve NFP odağı kısa vadede oynaklık yaratabilir, yön net değil.
+Son haber analizi (02.12 17:29): Claude puan **+0.10**, güven 0.35 — Haberler karışık: ABD özel sektör istihdamının zayıf seyretmesi ve Kitco'nun altın yükselişi bildirmesi kısa vadede destekleyici, Rubio'nun Rusya-Ukrayna savaşının yayılma uyarısı güvenli liman talebini artırabilir. Buna karşılık Fed'in bu ay ve gelecek yıl başında yeniden faiz artırabileceği, Citigroup'un Ocak artışı eklemesi ve güçlü doların baskısı altın için olumsuz; bu çelişkiler güveni düşürüyor.
 
 Son işlemler:
 
@@ -103,8 +103,6 @@ Son işlemler:
 ## Son olaylar
 
 ```
-02.12 16:28 N  GPT news failed: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.
-02.12 16:28 N  NEWS (13 new) score -0.30 conf 0.50: Fed faiz artırımı beklentileri ve güçlü dolar (ADP/veri sonrası) altın için baskı oluşturuyor; Rubio'nun Ukrayna savaşının yayılma riski uyarısı ise sınırlı bir güvenli liman talebi yaratabilir. Haberlerin çoğu zaten fiyatlanmış olduğu ve jeopolitik etki sınırlı kaldığı için orta düzeyde negatif bir görünüm, düşük-orta güvenle.
 02.12 16:32 B6  seans öncesi görüş: Piyasa öncesi risk iştahı güçlü ve teknoloji öncülük ediyor, ancak hareketin büyük kısmı fiyatlanmış; şirkete özgü haberlere odaklanılmalı.
 02.12 16:41 N  GPT news failed: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.
 02.12 16:41 N  NEWS (9 new) score -0.10 conf 0.35: Fed faiz artırımı beklentileri ve güçlenen dolar altın için baskı oluşturuyor, ancak ADP istihdam verisinin zayıf kalması ve Ukrayna'daki savaşın yayılma riskine dair Rubio uyarıları güvenli liman talebini bir miktar destekliyor. Bu çelişkili haberler nedeniyle etki hafif negatif ve güven düşük.
@@ -118,6 +116,8 @@ Son işlemler:
 02.12 17:05 N  NEWS (15 new) score -0.30 conf 0.50: Başlıkların çoğu jeopolitik gürültü (Ukrayna, Sudan, Gazze) ve altın için doğrudan yeni bir güvenli liman şoku içermiyor. Baskın sinyal, sıkılaşma yönünde Fed beklentileri (Citigroup'un Ocak faiz artırımı eklemesi, "hawkish Fed" bahisleri), güçlenen ABD doları ve yüksek reel getiri görüşleri yönünde olduğu için hafif negatif; ADP ve ödemeler verisi ise karışık tepki yaratıyor.
 02.12 17:17 N  GPT news failed: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.
 02.12 17:17 N  NEWS (12 new) score -0.20 conf 0.40: Haberlerin çoğu gold için baskılayıcı: Citigroup Ocak faiz artırımı ekliyor, ING güçlü faizlerin doları desteklediğini söylüyor ve reel faiz yüksek kalmaya devam ediyor. Jeopolitik riskler (Kharkiv füze saldırısı, Rubio'nun savaşın yayılma riski uyarısı) güvenli liman talebini bir miktar destekliyor, ancak bu etki fed beklentileri ve dolar baskısının gerisinde kalabilir. Yeni ADP verisi ve NFP odağı kısa vadede oynaklık yaratabilir, yön net değil.
+02.12 17:29 N  GPT news failed: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.
+02.12 17:29 N  NEWS (10 new) score +0.10 conf 0.35: Haberler karışık: ABD özel sektör istihdamının zayıf seyretmesi ve Kitco'nun altın yükselişi bildirmesi kısa vadede destekleyici, Rubio'nun Rusya-Ukrayna savaşının yayılma uyarısı güvenli liman talebini artırabilir. Buna karşılık Fed'in bu ay ve gelecek yıl başında yeniden faiz artırabileceği, Citigroup'un Ocak artışı eklemesi ve güçlü doların baskısı altın için olumsuz; bu çelişkiler güveni düşürüyor.
 ```
 
 Günlük analiz raporları: `reports/` klasörü. Ayarlar: `config.yaml`.
