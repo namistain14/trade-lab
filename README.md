@@ -1,7 +1,7 @@
 # trade-lab — SANAL işlem denemesi
 
 > ⚠️ Bu tamamen **sanal (paper) trading**. Hiçbir borsaya emir gitmez, gerçek para yoktur.
-> Son güncelleme: 02.12.2026 21:45 (İstanbul)
+> Son güncelleme: 02.12.2026 21:48 (İstanbul)
 
 ## Bot A — Kripto 1 saatlik trend (x1)
 
@@ -103,8 +103,6 @@ Son işlemler:
 ## Son olaylar
 
 ```
-02.12 20:11 B6  karar turu: Claude «SPY yatay ancak QQQ, NVDA kaynaklı baskıyla zayıf; piyasa genelinde yön belirsiz ve şirkete özel haberler öne çıkıyor.» / GPT «-»
-02.12 20:23 B6  GPT cevap vermedi: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.
 02.12 20:23 B6  karar turu: Claude «Piyasa genel olarak yatay; teknoloji tarafında hafif zayıflık var ve en net fırsat taze olumsuz haberlerle zayıflayan TSLA'da kısa pozisyon.» / GPT «-»
 02.12 20:35 B6  GPT cevap vermedi: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.
 02.12 20:35 B6  karar turu: Claude «Piyasa öğleden sonra teknoloji öncülüğünde hafif toparlanıyor, ancak şirkete özel olumsuz haberler TSLA üzerinde baskı yaratıyor.» / GPT «-»
@@ -118,6 +116,8 @@ Son işlemler:
 02.12 21:24 B6  karar turu: Claude «Piyasa öğleden sonra sakin ve hafif pozitif seyrediyor; teknoloji hisselerinde sabahki satıştan sonra temkinli bir toparlanma görülüyor.» / GPT «-»
 02.12 21:36 B6  GPT cevap vermedi: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.
 02.12 21:36 B6  karar turu: Claude «Piyasa yatay ile hafif negatif seyrediyor; teknoloji hisselerinde gün sonuna doğru hafif satış baskısı görülüyor.» / GPT «-»
+02.12 21:48 B6  GPT cevap vermedi: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.
+02.12 21:48 B6  karar turu: Claude «Piyasa kapanışa doğru yatay ve hafif zayıf seyrediyor; yalnızca NVDA'da sınırlı bir tepki alımı fırsatı öne çıkıyor.» / GPT «-»
 ```
 
 Günlük analiz raporları: `reports/` klasörü. Ayarlar: `config.yaml`.
