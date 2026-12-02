@@ -96,10 +96,6 @@
   },
   "equity_curve": [
    [
-    1795601492,
-    5145.97
-   ],
-   [
     1795601672,
     5145.97
    ],
@@ -12093,6 +12089,10 @@
    ],
    [
     1796187659,
+    5145.97
+   ],
+   [
+    1796187838,
     5145.97
    ]
   ],
@@ -15168,10 +15168,6 @@
   },
   "equity_curve": [
    [
-    1795601492,
-    4868.5
-   ],
-   [
     1795601672,
     4868.5
    ],
@@ -27165,6 +27161,10 @@
    ],
    [
     1796187659,
+    4868.5
+   ],
+   [
+    1796187838,
     4868.5
    ]
   ],
@@ -29939,7 +29939,6 @@
   ]
  },
  "log": [
-  "01.12 05:55 N  GPT news failed: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.",
   "01.12 05:55 N  NEWS (12 new) score -0.40 conf 0.60: Dolar 20 ayl\u0131k zirvesine yak\u0131n seyrediyor ve Fed'e y\u00f6nelik \u015fahin beklentiler dolar\u0131 destekliyor; bu, alt\u0131n i\u00e7in 1-4 saatlik perspektifte bask\u0131 yarat\u0131yor. Karadeniz ablukas\u0131 ve Estonya'n\u0131n Rusya s\u0131n\u0131r\u0131n\u0131 kapatmas\u0131 gibi jeopolitik geli\u015fmeler s\u0131n\u0131rl\u0131 bir g\u00fcvenli liman talebi sa\u011flasa da, ana etki dolar ve faiz beklentilerinden geliyor; ABD i\u015fg\u00fcc\u00fc verisi \u00f6ncesi belirsizlik nedeniyle g\u00fcven orta d\u00fczeyde.",
   "01.12 06:07 N  GPT news failed: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.",
   "01.12 06:07 N  NEWS (16 new) score -0.50 conf 0.60: Yeni ba\u015fl\u0131klar a\u011f\u0131rl\u0131kl\u0131 olarak alt\u0131n i\u00e7in bask\u0131lay\u0131c\u0131: g\u00fc\u00e7l\u00fc dolar, Fed faiz art\u0131r\u0131m\u0131 beklentileri ve dolar endeksinin 20 ayl\u0131k zirvelere yak\u0131n seyri alt\u0131n\u0131 a\u015fa\u011f\u0131 \u00e7ekiyor. Jeopolitik tarafta (\u0130ran, Ukrayna, Karadeniz) g\u00fcvenli liman talebini destekleyecek yeni bir t\u0131rman\u0131\u015f g\u00f6r\u00fcnm\u00fcyor; ayr\u0131ca bir\u00e7ok haber zaten fiyatlanm\u0131\u015f veya tekrar niteli\u011finde oldu\u011fu i\u00e7in g\u00fcveni s\u0131n\u0131rl\u0131yorum.",
@@ -30238,7 +30237,8 @@
   "02.12 07:42 N  NEWS (10 new) score -0.60 conf 0.70: G\u00fc\u00e7l\u00fc ABD i\u015fg\u00fcc\u00fc verisi ve Fed'in faiz art\u0131r\u0131m\u0131 beklentileri (50 baz puanl\u0131k art\u0131\u015f olas\u0131l\u0131\u011f\u0131) dolar\u0131 21 ayl\u0131k zirvelere ta\u015f\u0131d\u0131 ve tahvil getirilerini y\u00fckseltti; bu da alt\u0131n\u0131 bask\u0131l\u0131yor. Jeopolitik haberler (\u0130ran sava\u015f\u0131, \u0130srail-L\u00fcbnan) g\u00fcvenli liman talebini s\u0131n\u0131rl\u0131 destekliyor, ancak dolar ve faiz etkisi bask\u0131n g\u00f6r\u00fcn\u00fcyor.",
   "02.12 07:54 N  GPT news failed: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.",
   "02.12 07:54 N  NEWS (12 new) score -0.60 conf 0.60: Dolar yakla\u015f\u0131k 21 ayl\u0131k zirvede ve Fed'de s\u0131k\u0131la\u015fma (faiz art\u0131r\u0131m\u0131) beklentileri g\u00fc\u00e7leniyor; getiriler %5'in \u00fczerinde seyrediyor. Bu tablo alt\u0131n \u00fczerinde 1-4 saat i\u00e7inde bask\u0131 yarat\u0131yor. \u0130ran'\u0131n K\u00f6rfez petrol ihracat\u0131n\u0131 tehdit etmesi jeopolitik risk prim deste\u011fi sa\u011flasa da, bu etki dolar ve faiz bask\u0131s\u0131n\u0131n gerisinde kal\u0131yor; ayr\u0131ca ABD istihdam verisi \u00f6ncesi belirsizlik var.",
-  "02.12 08:00 ERROR B5P: No market data for BZ=F: https://query2.finance.yahoo.com: HTTP 200 {\"chart\":{\"result\":[{\"meta\":{\"currency\":\"USD\",\"symbol\":\"BZ=F\",\"exchangeName\":\"NYM\",\"fullExchangeName\":\"NY Mercantile\",\"i"
+  "02.12 08:00 ERROR B5P: No market data for BZ=F: https://query2.finance.yahoo.com: HTTP 200 {\"chart\":{\"result\":[{\"meta\":{\"currency\":\"USD\",\"symbol\":\"BZ=F\",\"exchangeName\":\"NYM\",\"fullExchangeName\":\"NY Mercantile\",\"i",
+  "02.12 08:03 ERROR B5P: No market data for BZ=F: https://query2.finance.yahoo.com: HTTP 200 {\"chart\":{\"result\":[{\"meta\":{\"currency\":\"USD\",\"symbol\":\"BZ=F\",\"exchangeName\":\"NYM\",\"fullExchangeName\":\"NY Mercantile\",\"i"
  ],
  "gold_big": {
   "account": {
@@ -30425,10 +30425,6 @@
   },
   "equity_curve": [
    [
-    1795601492,
-    4963.78
-   ],
-   [
     1795601672,
     4963.78
    ],
@@ -42422,6 +42418,10 @@
    ],
    [
     1796187659,
+    4963.78
+   ],
+   [
+    1796187838,
     4963.78
    ]
   ],
@@ -42537,10 +42537,6 @@
   },
   "equity_curve": [
    [
-    1795601492,
-    4975.18
-   ],
-   [
     1795601672,
     4975.18
    ],
@@ -54534,6 +54530,10 @@
    ],
    [
     1796187659,
+    4975.18
+   ],
+   [
+    1796187838,
     4975.18
    ]
   ],
@@ -54619,10 +54619,6 @@
   },
   "equity_curve": [
    [
-    1795601492,
-    4993.28
-   ],
-   [
     1795601672,
     4993.28
    ],
@@ -66616,6 +66612,10 @@
    ],
    [
     1796187659,
+    4993.28
+   ],
+   [
+    1796187838,
     4993.28
    ]
   ]
@@ -66826,10 +66826,6 @@
   },
   "equity_curve": [
    [
-    1795601492,
-    4969.22
-   ],
-   [
     1795601672,
     4969.22
    ],
@@ -78823,6 +78819,10 @@
    ],
    [
     1796187659,
+    4969.22
+   ],
+   [
+    1796187838,
     4969.22
    ]
   ],
@@ -82901,10 +82901,6 @@
   },
   "equity_curve": [
    [
-    1795601492,
-    5297.35
-   ],
-   [
     1795601672,
     5297.35
    ],
@@ -94898,6 +94894,10 @@
    ],
    [
     1796187659,
+    5297.35
+   ],
+   [
+    1796187838,
     5297.35
    ]
   ],
@@ -96544,10 +96544,6 @@
   },
   "equity_curve": [
    [
-    1795601492,
-    128183.18
-   ],
-   [
     1795601672,
     128183.18
    ],
@@ -108541,6 +108537,10 @@
    ],
    [
     1796187659,
+    128183.18
+   ],
+   [
+    1796187838,
     128183.18
    ]
   ],
@@ -108725,10 +108725,6 @@
   },
   "equity_curve": [
    [
-    1795601492,
-    4876.96
-   ],
-   [
     1795601672,
     4876.96
    ],
@@ -120722,6 +120718,10 @@
    ],
    [
     1796187659,
+    4876.96
+   ],
+   [
+    1796187838,
     4876.96
    ]
   ],
@@ -132418,6 +132418,10 @@
    ],
    [
     1796187659,
+    100
+   ],
+   [
+    1796187838,
     100
    ]
   ],
