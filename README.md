@@ -1,7 +1,7 @@
 # trade-lab — SANAL işlem denemesi
 
 > ⚠️ Bu tamamen **sanal (paper) trading**. Hiçbir borsaya emir gitmez, gerçek para yoktur.
-> Son güncelleme: 02.12.2026 14:20 (İstanbul)
+> Son güncelleme: 02.12.2026 14:23 (İstanbul)
 
 ## Bot A — Kripto 1 saatlik trend (x1)
 
@@ -34,7 +34,7 @@ Son işlemler:
 
 **Hesap değeri: 5,297.35 $** (başlangıç 5,000 $, +297.35 $ / %+5.95)
 
-Son haber analizi (02.12 14:11): Claude puan **-0.35**, güven 0.50 — Faiz artırımı beklentileri ve doların 21 aylık zirvesine yakın seyretmesi altın üzerinde baskı oluşturuyor; altın 3.600 doların üzerinde tutunsa da yükselişleri sınırlı. Ukrayna'da savaşın yayılma riski ve Çin'in yeni uzay silahı testi gibi jeopolitik gelişmeler güvenli liman talebini bir miktar destekleyebilir, ancak bu etki sınırlı ve büyük ölçüde fiyatlanmış görünüyor.
+Son haber analizi (02.12 14:23): Claude puan **-0.20**, güven 0.40 — Faiz artırımı beklentileri ve doların 21 aylık zirvesine yakın seyretmesi altın üzerinde baskı oluşturuyor; altın 3.600 doların üzerinde tutunsa da yükselişleri sınırlı. Ukrayna'da savaşın yayılma riski ve Çin'in yeni uzay silahı testi gibi jeopolitik gelişmeler güvenli liman talebini bir miktar destekleyebilir, ancak bu etki sınırlı ve büyük ölçüde fiyatlanmış görünüyor.
 
 Son işlemler:
 
@@ -103,8 +103,6 @@ Son işlemler:
 ## Son olaylar
 
 ```
-02.12 12:46 N  NEWS (24 new) score -0.60 conf 0.60: Dolar 21 aylık zirvesine yakın, Fed faiz artırımı beklentileri ve yükselen tahvil getirileri (%5 üzeri) altın üzerinde baskı yaratıyor; altın $3.600 civarında ve ABD işsizlik verisi öncesi temkinli. ABD-İran savaşına rağmen güvenli liman talebinin zayıf kalması ve ABD istihdam verisinin güçlü gelmesi kısa vadede düşüş riskini artırıyor; yine de aşırı satım ve haberlerdeki çelişkiler güveni sınırlıyor.
-02.12 12:58 N  GPT news failed: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.
 02.12 12:58 N  NEWS (27 new) score -0.30 conf 0.50: Baskın sinyal, Fed'in sıkılaşma beklentisi ve güçlenen doları ile yükselen ABD tahvil getirilerinin altın üzerinde baskı yaratması yönünde. Ukrayna ve Orta Doğu'daki saldırılar güvenli liman talebini destekleyebilir, ancak bu haberler büyük ölçüde fiyatlanmış ve etkisi sınırlı görünüyor. ABD istihdam verisi öncesi belirsizlik olduğundan güven orta düzeyde.
 02.12 13:10 N  GPT news failed: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.
 02.12 13:10 N  NEWS (15 new) score +0.25 conf 0.40: Yeni haberlerde altın için hafif yukarı yönlü bir tablo var: dolar zayıflaması altını $3,600 üzerinde toparlatıyor ve Trump'ın İran ile anlaşmayı reddetmesi ile Rusya-Ukrayna savaşının genişleme riski güvenli liman talebini destekliyor. Buna karşın erken dönemdeki şahin Fed beklentileri, yükselen ABD tahvil faizleri ve bekleyen ABD istihdam verisi aşağı yönlü riskleri koruyor; bu çelişkiler güveni sınırlıyor.
@@ -118,6 +116,8 @@ Son işlemler:
 02.12 13:59 N  NEWS (25 new) score -0.15 conf 0.40: Ukrayna savaşının yayılma riski ve Rusya-İran füze iddiaları jeopolitik güvenli liman talebini destekliyor, ancak bu haberlerin büyük kısmı zaten fiyatlanmış görünüyor. Doların 21 aylık zirveye yakın seyretmesi, ABD faiz oranlarının sert kalması ve yen müdahalesi beklentileri altın için 1-4 saatlik dönemde baskılayıcı bir etki yaratabilir; net etki hafif negatif.
 02.12 14:11 N  GPT news failed: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.
 02.12 14:11 N  NEWS (12 new) score -0.35 conf 0.50: Faiz artırımı beklentileri ve doların 21 aylık zirvesine yakın seyretmesi altın üzerinde baskı oluşturuyor; altın 3.600 doların üzerinde tutunsa da yükselişleri sınırlı. Ukrayna'da savaşın yayılma riski ve Çin'in yeni uzay silahı testi gibi jeopolitik gelişmeler güvenli liman talebini bir miktar destekleyebilir, ancak bu etki sınırlı ve büyük ölçüde fiyatlanmış görünüyor.
+02.12 14:23 N  GPT news failed: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.
+02.12 14:23 N  NEWS (17 new) score -0.20 conf 0.40: 
 ```
 
 Günlük analiz raporları: `reports/` klasörü. Ayarlar: `config.yaml`.
