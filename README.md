@@ -1,7 +1,7 @@
 # trade-lab — SANAL işlem denemesi
 
 > ⚠️ Bu tamamen **sanal (paper) trading**. Hiçbir borsaya emir gitmez, gerçek para yoktur.
-> Son güncelleme: 02.12.2026 08:15 (İstanbul)
+> Son güncelleme: 02.12.2026 08:19 (İstanbul)
 
 ## Bot A — Kripto 1 saatlik trend (x1)
 
@@ -34,7 +34,7 @@ Son işlemler:
 
 **Hesap değeri: 5,297.35 $** (başlangıç 5,000 $, +297.35 $ / %+5.95)
 
-Son haber analizi (02.12 08:06): Claude puan **-0.50**, güven 0.60 — Faiz artırımı beklentileri (hatta 50 baz puanlık artış ihtimali) ve 21 aylık zirveye yakın dolar, altın üzerinde baskı yaratıyor; FXStreet de altının 3.600 doların altında kırılgan olduğunu belirtiyor. Ortadaki Orta Doğu gerilimi ve İran'ın Körfez petrol ihracatını tehdit etmesi güvenli liman talebi yaratabilir, ancak bu etkiler petrol kaynaklı enflasyon ve sertleşen Fed beklentileri yoluyla altını yine aşağı çekebilir; ABD işsizlik verisi öncesi belirsizlik nedeniyle güven sınırlı.
+Son haber analizi (02.12 08:18): Claude puan **-0.40**, güven 0.55 — Altın üzerindeki baskı ağırlıklı olarak şahin Fed beklentilerinden ve güçlenen dolardan geliyor: DXY 104.50 üzerinde seyrediyor, piyasa faiz artırımı ihtimallerini fiyatlıyor ve ABD istihdam verisi (ADP/NFP) öncesinde altın düşüyor. Orta Doğu'daki gerilim ve İran'ın Körfez petrol ihracatını tehdit etmesi sınırlı bir güvenli liman desteği sağlasa da, bu etki hem daha eski hem de ana baskıyı dengeleyecek kadar güçlü değil. Güven orta düzeyde, çünkü veri sonucu (ADP/NFP) yönü hızla değiştirebilir.
 
 Son işlemler:
 
@@ -103,9 +103,6 @@ Son işlemler:
 ## Son olaylar
 
 ```
-02.12 07:18 N  NEWS (15 new) score -0.60 conf 0.70: Güçlü ABD istihdam verisi ve Fed'de faiz artırımı beklentilerinin yükselmesi, doları 21 aylık zirveye yakın tutarak altın üzerinde ciddi baskı yaratıyor. Orta Doğu ve Lübnan kaynaklı jeopolitik haberler jeopolitik talebi destekleyebilir, ancak bunlar büyük ölçüde fiyatlanmış durumda olduğundan etkisi sınırlı kalmalı.
-02.12 07:30 N  GPT news failed: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.
-02.12 07:30 N  NEWS (14 new) score -0.50 conf 0.60: Yeni başlıklarda dolar endeksi 104.50 üzerinde seyrediyor, Fed'de faiz artırımı beklentileri güçleniyor ve getiriler %5'in üzerinde; bu, altın için 1-4 saatlik dönemde baskı oluşturan bir tablo. Jeopolitik gerilim (İsrail-Lübnan, İran savaşı) haberleri risk primi destekleyebilir, ancak bunlar büyük ölçüde fiyatlanmış ve güçlü ABD iş verisi bu etkiyi geride bırakıyor; ADP verisi kısa vadede yeni bir oynaklık kaynağı olabilir.
 02.12 07:42 N  GPT news failed: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.
 02.12 07:42 N  NEWS (10 new) score -0.60 conf 0.70: Güçlü ABD işgücü verisi ve Fed'in faiz artırımı beklentileri (50 baz puanlık artış olasılığı) doları 21 aylık zirvelere taşıdı ve tahvil getirilerini yükseltti; bu da altını baskılıyor. Jeopolitik haberler (İran savaşı, İsrail-Lübnan) güvenli liman talebini sınırlı destekliyor, ancak dolar ve faiz etkisi baskın görünüyor.
 02.12 07:54 N  GPT news failed: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.
@@ -118,6 +115,9 @@ Son işlemler:
 02.12 08:09 ERROR B5P: No market data for BZ=F: https://query2.finance.yahoo.com: HTTP 200 {"chart":{"result":[{"meta":{"currency":"USD","symbol":"BZ=F","exchangeName":"NYM","fullExchangeName":"NY Mercantile","i
 02.12 08:12 ERROR B5P: No market data for BZ=F: https://query2.finance.yahoo.com: HTTP 200 {"chart":{"result":[{"meta":{"currency":"USD","symbol":"BZ=F","exchangeName":"NYM","fullExchangeName":"NY Mercantile","i
 02.12 08:15 ERROR B5P: No market data for BZ=F: https://query2.finance.yahoo.com: HTTP 200 {"chart":{"result":[{"meta":{"currency":"USD","symbol":"BZ=F","exchangeName":"NYM","fullExchangeName":"NY Mercantile","i
+02.12 08:19 N  GPT news failed: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.
+02.12 08:19 N  NEWS (13 new) score -0.40 conf 0.55: Altın üzerindeki baskı ağırlıklı olarak şahin Fed beklentilerinden ve güçlenen dolardan geliyor: DXY 104.50 üzerinde seyrediyor, piyasa faiz artırımı ihtimallerini fiyatlıyor ve ABD istihdam verisi (ADP/NFP) öncesinde altın düşüyor. Orta Doğu'daki gerilim ve İran'ın Körfez petrol ihracatını tehdit etmesi sınırlı bir güvenli liman desteği sağlasa da, bu etki hem daha eski hem de ana baskıyı dengeleyecek kadar güçlü değil. Güven orta düzeyde, çünkü veri sonucu (ADP/NFP) yönü hızla değiştirebilir.
+02.12 08:19 ERROR B5P: No market data for BZ=F: https://query2.finance.yahoo.com: HTTP 200 {"chart":{"result":[{"meta":{"currency":"USD","symbol":"BZ=F","exchangeName":"NYM","fullExchangeName":"NY Mercantile","i
 ```
 
 Günlük analiz raporları: `reports/` klasörü. Ayarlar: `config.yaml`.
