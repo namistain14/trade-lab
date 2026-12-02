@@ -1,7 +1,7 @@
 # trade-lab — SANAL işlem denemesi
 
 > ⚠️ Bu tamamen **sanal (paper) trading**. Hiçbir borsaya emir gitmez, gerçek para yoktur.
-> Son güncelleme: 02.12.2026 16:13 (İstanbul)
+> Son güncelleme: 02.12.2026 16:16 (İstanbul)
 
 ## Bot A — Kripto 1 saatlik trend (x1)
 
@@ -34,7 +34,7 @@ Son işlemler:
 
 **Hesap değeri: 5,297.35 $** (başlangıç 5,000 $, +297.35 $ / %+5.95)
 
-Son haber analizi (02.12 16:04): Claude puan **-0.35**, güven 0.40 — Fed'in bu ay ve gelecek yıl başında faiz artırabileceği yönündeki haberler ile güçlü doların (JOLTS verisi, yen 161) birleşimi altın için kısa vadede baskı yaratır. Ukrayna, İran ve Sudan'daki savaş haberleri güvenli liman talebini sınırlı artırabilir, ancak bu gerilimler büyük ölçüde fiyatlanmış durumda; ayrıca altın fiyatı kaynakları arasında çelişkili (3.600$ altı ve 3.920$ hedefi) olduğu için güven düşük.
+Son haber analizi (02.12 16:16): Claude puan **-0.40**, güven 0.55 — Fed faiz artırımı beklentileri ve güçlü ABD verileri doların yükselişini destekliyor; bu, reel faiz ve dolar kanalıyla altı kısa vadede baskılıyor. Jeopolitik gerilim (Ukrayna, İran) güvenli liman talebini bir miktar destekleyebilir, ancak bu etki haberlerde büyük ölçüde fiyatlanmış görünüyor ve çelişkili sinyaller (haftalık kazançlar, "yedi saat sonra yükseliş" başlığı) güveni sınırlıyor.
 
 Son işlemler:
 
@@ -103,8 +103,6 @@ Son işlemler:
 ## Son olaylar
 
 ```
-02.12 14:47 N  NEWS (13 new) score -0.25 conf 0.50: Rubio'nun Ukrayna savaşının yayılma riski uyarısı jeopolitik talebi hafifçe destekliyor, ancak bu haber tekrar tekrar geçtiği için büyük ölçüde fiyatlanmış durumda. DXY'nin 21 aylık zirvesi ve Fed faiz artırımı beklentilerinin yükselmesi ise altın için belirgin bir baskı oluşturuyor; bu nedenle kısa vadede hafif negatif bir görünüm var.
-02.12 15:00 N  GPT news failed: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.
 02.12 15:00 N  NEWS (14 new) score +0.05 conf 0.20: Yeni başlıkların çoğu (Buffett'ın ölümü, MLB lokavtı, Jensen Huang ifadesi, yerel haberler) altının fiyatını doğrudan etkileyecek nitelikte değil. Çin'in uzay silahı testi ve İngiltere'nin Rus uydu sistemine yaptırımı gibi jeopolitik haberler sınırlı bir güvenli liman talebi yaratabilir, ancak etkisi küçük ve büyük ölçüde fiyatlanmış görünüyor; Fed, dolar veya enflasyon tarafında yeni bir veri yok.
 02.12 15:12 N  GPT news failed: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.
 02.12 15:12 N  NEWS (1 new) score +0.03 conf 0.30: Yeni başlıkların çoğu altın fiyatıyla ilgisiz (Buffett'ın ölümü, spor, yerel haberler). Fed beklentileri, reel faizler, dolar veya enflasyon hakkında yeni bir veri ya da açıklama yok; jeopolitik tarafta yalnızca Çin'in uzay silahı testi ve İngiltere'nin Rus uydu sistemine yaptırımı gibi sınırlı, büyük ölçüde fiyatlanmış haberler var. Bu nedenle etki sınırlı ve nötr olarak değerlendiriliyor.
@@ -118,6 +116,8 @@ Son işlemler:
 02.12 15:52 N  NEWS (37 new) score -0.60 conf 0.70: Fed'in faiz artırımı beklentileri güçleniyor, dolar 21 aylık zirvede ve gerçek faizler yükseliyor; bu altın için net baskı. Jeopolitik tarafta güvenli liman talebini destekleyecek yeni bir kriz başlığı yok, bu nedenle düşüş yönlü görüş hakim.
 02.12 16:04 N  GPT news failed: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.
 02.12 16:04 N  NEWS (26 new) score -0.35 conf 0.40: Fed'in bu ay ve gelecek yıl başında faiz artırabileceği yönündeki haberler ile güçlü doların (JOLTS verisi, yen 161) birleşimi altın için kısa vadede baskı yaratır. Ukrayna, İran ve Sudan'daki savaş haberleri güvenli liman talebini sınırlı artırabilir, ancak bu gerilimler büyük ölçüde fiyatlanmış durumda; ayrıca altın fiyatı kaynakları arasında çelişkili (3.600$ altı ve 3.920$ hedefi) olduğu için güven düşük.
+02.12 16:16 N  GPT news failed: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.
+02.12 16:16 N  NEWS (14 new) score -0.40 conf 0.55: Fed faiz artırımı beklentileri ve güçlü ABD verileri doların yükselişini destekliyor; bu, reel faiz ve dolar kanalıyla altı kısa vadede baskılıyor. Jeopolitik gerilim (Ukrayna, İran) güvenli liman talebini bir miktar destekleyebilir, ancak bu etki haberlerde büyük ölçüde fiyatlanmış görünüyor ve çelişkili sinyaller (haftalık kazançlar, "yedi saat sonra yükseliş" başlığı) güveni sınırlıyor.
 ```
 
 Günlük analiz raporları: `reports/` klasörü. Ayarlar: `config.yaml`.
