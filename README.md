@@ -1,7 +1,7 @@
 # trade-lab — SANAL işlem denemesi
 
 > ⚠️ Bu tamamen **sanal (paper) trading**. Hiçbir borsaya emir gitmez, gerçek para yoktur.
-> Son güncelleme: 02.12.2026 16:37 (İstanbul)
+> Son güncelleme: 02.12.2026 16:41 (İstanbul)
 
 ## Bot A — Kripto 1 saatlik trend (x1)
 
@@ -34,7 +34,7 @@ Son işlemler:
 
 **Hesap değeri: 5,297.35 $** (başlangıç 5,000 $, +297.35 $ / %+5.95)
 
-Son haber analizi (02.12 16:28): Claude puan **-0.30**, güven 0.50 — Fed faiz artırımı beklentileri ve güçlü dolar (ADP/veri sonrası) altın için baskı oluşturuyor; Rubio'nun Ukrayna savaşının yayılma riski uyarısı ise sınırlı bir güvenli liman talebi yaratabilir. Haberlerin çoğu zaten fiyatlanmış olduğu ve jeopolitik etki sınırlı kaldığı için orta düzeyde negatif bir görünüm, düşük-orta güvenle.
+Son haber analizi (02.12 16:41): Claude puan **-0.10**, güven 0.35 — Fed faiz artırımı beklentileri ve güçlenen dolar altın için baskı oluşturuyor, ancak ADP istihdam verisinin zayıf kalması ve Ukrayna'daki savaşın yayılma riskine dair Rubio uyarıları güvenli liman talebini bir miktar destekliyor. Bu çelişkili haberler nedeniyle etki hafif negatif ve güven düşük.
 
 Son işlemler:
 
@@ -57,7 +57,7 @@ Son işlemler:
 
 **Hesap değeri: 4,876.96 $** (başlangıç 5,000 $, -123.04 $ / %-2.46)
 
-Son haber analizi (02.12 15:43): Claude puan **+0.60**, güven 0.60 — Hürmüz Boğazı'nda tanker yangını ve mayın çarpmaları haberleri (IRGC iddiası, bağımsız doğrulama yok) arz riskini artırıyor ve Brent'i 96 doları üzerine taşıyan yükselişi destekliyor. Bu haberler fiyatta kısmen yansımış olduğu ve kaynakların bir kısmı doğrulanmadığı için güven orta düzeyde tutuldu.
+Son haber analizi (02.12 16:41): Claude puan **+0.50**, güven 0.50 — Hürmüz Boğazı'ndaki tanker saldırıları ve mayın iddiaları arz riskini artırdığı için Brent'i destekleyici yönde. Ancak Brent'teki yükselişin büyük kısmı zaten 96 dolar civarında fiyatlanmış durumda ve Ukrayna haberleri doğrudan petrol arzını etkilemiyor; bu nedenle güven orta düzeyde tutuldu.
 
 Son işlemler:
 
@@ -103,10 +103,6 @@ Son işlemler:
 ## Son olaylar
 
 ```
-02.12 15:27 N  GPT news failed: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.
-02.12 15:27 N  NEWS (1 new) score +0.05 conf 0.20: Yeni başlıkların çoğu altın fiyatıyla doğrudan ilişkili değil (Buffett'ın ölümü, spor, kültür haberleri). Çin'in uzay tabanlı silah testi ve Kuzey Kore-Çin yakınlaşması gibi jeopolitik gelişmeler hafif bir güvenli liman talebi yaratabilir, ancak etkisi sınırlı ve ağırlıklı olarak zaten fiyatlanmış görünüyor; Fed, enflasyon, dolar veya merkez bankası altın alımlarına dair yeni bir sinyal yok.
-02.12 15:39 N  GPT news failed: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.
-02.12 15:39 N  NEWS (1 new) score +0.05 conf 0.15: Başlıkların büyük çoğunluğu altın fiyatını doğrudan etkilemeyen konular (Buffett'ın ölümü, MLB lokavtı, havalimanı adı vb.). Fed, reel faiz, dolar, enflasyon veya merkez bankası alımlarına dair yeni bir haber yok; yalnızca Çin'in uzay tabanlı silah testi ve İngiltere'nin yaptırım duyurusu gibi zayıf jeopolitik gerilim sinyalleri var, bunların güvenli liman talebini belirgin biçimde artırması beklenmez.
 02.12 15:43 N  GPT news failed: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.
 02.12 15:43 B5P  NEWS (45 new) score +0.60 conf 0.60: Hürmüz Boğazı'nda tanker yangını ve mayın çarpmaları haberleri (IRGC iddiası, bağımsız doğrulama yok) arz riskini artırıyor ve Brent'i 96 doları üzerine taşıyan yükselişi destekliyor. Bu haberler fiyatta kısmen yansımış olduğu ve kaynakların bir kısmı doğrulanmadığı için güven orta düzeyde tutuldu.
 02.12 15:52 N  GPT news failed: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.
@@ -118,6 +114,10 @@ Son işlemler:
 02.12 16:28 N  GPT news failed: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.
 02.12 16:28 N  NEWS (13 new) score -0.30 conf 0.50: Fed faiz artırımı beklentileri ve güçlü dolar (ADP/veri sonrası) altın için baskı oluşturuyor; Rubio'nun Ukrayna savaşının yayılma riski uyarısı ise sınırlı bir güvenli liman talebi yaratabilir. Haberlerin çoğu zaten fiyatlanmış olduğu ve jeopolitik etki sınırlı kaldığı için orta düzeyde negatif bir görünüm, düşük-orta güvenle.
 02.12 16:32 B6  seans öncesi görüş: Piyasa öncesi risk iştahı güçlü ve teknoloji öncülük ediyor, ancak hareketin büyük kısmı fiyatlanmış; şirkete özgü haberlere odaklanılmalı.
+02.12 16:41 N  GPT news failed: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.
+02.12 16:41 N  NEWS (9 new) score -0.10 conf 0.35: Fed faiz artırımı beklentileri ve güçlenen dolar altın için baskı oluşturuyor, ancak ADP istihdam verisinin zayıf kalması ve Ukrayna'daki savaşın yayılma riskine dair Rubio uyarıları güvenli liman talebini bir miktar destekliyor. Bu çelişkili haberler nedeniyle etki hafif negatif ve güven düşük.
+02.12 16:41 N  GPT news failed: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.
+02.12 16:41 B5P  NEWS (23 new) score +0.50 conf 0.50: Hürmüz Boğazı'ndaki tanker saldırıları ve mayın iddiaları arz riskini artırdığı için Brent'i destekleyici yönde. Ancak Brent'teki yükselişin büyük kısmı zaten 96 dolar civarında fiyatlanmış durumda ve Ukrayna haberleri doğrudan petrol arzını etkilemiyor; bu nedenle güven orta düzeyde tutuldu.
 ```
 
 Günlük analiz raporları: `reports/` klasörü. Ayarlar: `config.yaml`.

@@ -96,10 +96,6 @@
   },
   "equity_curve": [
    [
-    1795704215,
-    5145.97
-   ],
-   [
     1795704395,
     5145.97
    ],
@@ -12093,6 +12089,10 @@
    ],
    [
     1796218677,
+    5145.97
+   ],
+   [
+    1796218866,
     5145.97
    ]
   ],
@@ -15168,10 +15168,6 @@
   },
   "equity_curve": [
    [
-    1795704215,
-    4868.5
-   ],
-   [
     1795704395,
     4868.5
    ],
@@ -27166,15 +27162,19 @@
    [
     1796218677,
     4868.5
+   ],
+   [
+    1796218866,
+    4868.5
    ]
   ],
   "news": {
-   "score": -0.3,
-   "confidence": 0.5,
-   "reason": "Fed faiz art\u0131r\u0131m\u0131 beklentileri ve g\u00fc\u00e7l\u00fc dolar (ADP/veri sonras\u0131) alt\u0131n i\u00e7in bask\u0131 olu\u015fturuyor; Rubio'nun Ukrayna sava\u015f\u0131n\u0131n yay\u0131lma riski uyar\u0131s\u0131 ise s\u0131n\u0131rl\u0131 bir g\u00fcvenli liman talebi yaratabilir. Haberlerin \u00e7o\u011fu zaten fiyatlanm\u0131\u015f oldu\u011fu ve jeopolitik etki s\u0131n\u0131rl\u0131 kald\u0131\u011f\u0131 i\u00e7in orta d\u00fczeyde negatif bir g\u00f6r\u00fcn\u00fcm, d\u00fc\u015f\u00fck-orta g\u00fcvenle.",
+   "score": -0.1,
+   "confidence": 0.35,
+   "reason": "Fed faiz art\u0131r\u0131m\u0131 beklentileri ve g\u00fc\u00e7lenen dolar alt\u0131n i\u00e7in bask\u0131 olu\u015fturuyor, ancak ADP istihdam verisinin zay\u0131f kalmas\u0131 ve Ukrayna'daki sava\u015f\u0131n yay\u0131lma riskine dair Rubio uyar\u0131lar\u0131 g\u00fcvenli liman talebini bir miktar destekliyor. Bu \u00e7eli\u015fkili haberler nedeniyle etki hafif negatif ve g\u00fcven d\u00fc\u015f\u00fck.",
    "n": 45,
-   "ts": 1796218097864,
-   "new_headlines": 13,
+   "ts": 1796218860909,
+   "new_headlines": 9,
    "key_events": [
     "Fed'in bu ay ve gelecek y\u0131l ba\u015f\u0131nda faiz art\u0131rmas\u0131 beklentisi (Reuters)",
     "DXY 21 ayl\u0131k zirvede; JOLTS i\u015fg\u00fcc\u00fc verisi g\u00fc\u00e7l\u00fc (7,74 milyon)",
@@ -27185,15 +27185,6 @@
    "score_note": "none"
   },
   "news_history": [
-   {
-    "ts": 1795775586152,
-    "score": -0.1,
-    "confidence": 0.4,
-    "reason": "Sava\u015f kaynakl\u0131 g\u00fcvenli liman talebi ve alt\u0131n\u0131n 3.700 dolar\u0131n \u00fczerine \u00e7\u0131kmas\u0131 destekleyici olsa da, Fed'in faiz art\u0131r\u0131m\u0131 beklentileri ve y\u00fcksek PCE enflasyonu (%3,8) alt\u0131n i\u00e7in bask\u0131 yarat\u0131yor. Yapay zeka korkular\u0131n\u0131n azalmas\u0131 risk i\u015ftah\u0131n\u0131 art\u0131rarak g\u00fcvenli liman talebini zay\u0131flatabilir; sinyaller kar\u0131\u015f\u0131k oldu\u011fu i\u00e7in hafif negatif, d\u00fc\u015f\u00fck g\u00fcvenle de\u011ferlendiriliyor.",
-    "new": 10,
-    "gpt_score": null,
-    "gpt_confidence": null
-   },
    {
     "ts": 1795776305784,
     "score": -0.2,
@@ -29884,18 +29875,33 @@
     "new": 13,
     "gpt_score": null,
     "gpt_confidence": null
+   },
+   {
+    "ts": 1796218860909,
+    "score": -0.1,
+    "confidence": 0.35,
+    "reason": "Fed faiz art\u0131r\u0131m\u0131 beklentileri ve g\u00fc\u00e7lenen dolar alt\u0131n i\u00e7in bask\u0131 olu\u015fturuyor, ancak ADP istihdam verisinin zay\u0131f kalmas\u0131 ve Ukrayna'daki sava\u015f\u0131n yay\u0131lma riskine dair Rubio uyar\u0131lar\u0131 g\u00fcvenli liman talebini bir miktar destekliyor. Bu \u00e7eli\u015fkili haberler nedeniyle etki hafif negatif ve g\u00fcven d\u00fc\u015f\u00fck.",
+    "new": 9,
+    "gpt_score": null,
+    "gpt_confidence": null
    }
   ],
   "news_calls": {
    "date": "2026-12-02",
-   "n": 82
+   "n": 83
   },
   "news_seen": [
+   "Increased Prosperity Among Retirees Is A Success Story, Giving Reason to Rethink Benefits - Tax Policy Center",
+   "Northern Star unmoved by new Gold Fields bid: Bloomberg - Capital Brief",
+   "Iran, the damn war and the war over dams | Guest Commentary - Lompoc Record",
+   "Russia Says It Won\u2019t Pay Ukraine in War Reparations\u2014Despite EU Loan Plans - UNITED24 Media",
    "Rubio warns of a growing risk of war in Ukraine spreading to other countries - The Washington Post",
    "Endeavour hits gold jackpot at Senegal\u2019s biggest mine - Mining.com",
    "Russia\u2019s war against Ukraine could spread across the globe, US warns - The Guardian",
+   "Gold prices trading near session highs as ADP says 76k jobs created in November - Kitco",
    "Stocks mixed as dollar holds gains on hawkish Fed bets - \u0634\u0628\u0643\u0629 \u062a\u0648\u0627\u0635\u0644 \u0627\u0644\u0625\u062e\u0628\u0627\u0631\u064a\u0629",
    "Is India\u2019s air defence push enough to deter a \u2018two-front\u2019 threat? - South China Morning Post",
+   "Trump Says Turkey Will Give Up Russian Missile Systems and Get F-35 Jets - The South Shore Press",
    "\u2018It\u2019s humiliating\u2019: Common Iranians bear the brunt of US siege - Al Jazeera",
    "Japanese Yen: Weakness against US Dollar raises intervention risk - ING - FXStreet",
    "Where will Warren Buffett's billions go?",
@@ -29907,14 +29913,14 @@
    "US Dollar: Cyclical upswing extends on strong data \u2013 BBH - FXStreet",
    "Gold prices rise seven hours after cut - Daily Sun",
    "Gold price forecast: Recovery hinges on holding $3,600 support - Traders Union",
-   "Italy and U.K. Issue Sanctions Warnings Against Israel - WSJ",
+   "Israel advancing Arrow 4, Iron Beam laser, microwave anti-drone systems - The Jerusalem Post",
    "Gold prices remain stable in Syrian market - \u0633\u0627\u0646\u0627",
    "US dollar firm on Fed hike bets, yen at 161 puts Japan intervention in focus - The Business Times",
    "British Pound remains stuck near yearly lows ahead of US ADP jobs data - FXStreet",
    "Silver price today, Wednesday, December 2, 2026: Silver prices up 8.2% week-over-week - Yahoo Finance",
    "Gold X2 Pushes Ahead at Moss as Ontario Land Package Expands - kalkine.ca",
-   "Gold Fields raises cash in Northern Star bid to A$9.75 - businessnewssouthafrica.co.za",
    "Dollar firm on Fed hike bets, yen at 161 puts Japan intervention in focus - \u0634\u0628\u0643\u0629 \u062a\u0648\u0627\u0635\u0644 \u0627\u0644\u0625\u062e\u0628\u0627\u0631\u064a\u0629",
+   "Michael Caine, world renowned Korean War veteran, dies at 93 - Washington Times",
    "Moscow Photographer Captures How War in Ukraine Became Part of Everyday Life - The Moscow Times",
    "The War Room - Inside the USC Trojan football program - 247Sports",
    "Australian Dollar: Likely to range-trade against US Dollar \u2013 UOB - Mitrade",
@@ -29924,25 +29930,15 @@
    "Dollar firm on Fed hike bets, yen at 161 puts Japan intervention in focus - The Lufkin Daily News",
    "Human Rights: EU renews EU sanctions regime for five years - EU NEIGHBOURS east",
    "Why Britain\u2019s stepping up war readiness, and what that means - Al Jazeera",
+   "Russia Ukraine War - Idaho State Journal",
    "Gold Price Today 2 Dec 2026: Gold Below $3,600 on Jobs Data - Admirals",
    "California officials vote to strip John Wayne's name from airport",
    "US Dollar Falls Early Wednesday Ahead of ADP Private Payrolls, Weekly Oil Stocks - marketscreener.com",
    "Bengaluru Bullion Rates Dec 2: Gold & Silver Closing Prices - Rediff Money",
-   "Rubio warns of growing Russia-Ukraine war spillover threats - Al Jazeera",
-   "Gold Price Drops Rs 2,000 to Rs 1.26 Lakh/10gm for 3rd Day - Rediff Money",
-   "Gold Rate Today in Hyderabad (02 Dec 2026) - Kotak Neo",
-   "Why a campaign for children to pray at dawn is dividing Algeria",
-   "Israel says tests of new Arrow-4 missile defence system a success - Reuters",
-   "US Dollar: Strong rates backdrop supports Greenback \u2013 ING - FXStreet",
-   "UAE withdraws from Quad group set up to end war in Sudan - Al Jazeera",
-   "Trump wants Dems to defund Iran war and own defeat \u2013 let it be - Asia Times"
+   "Rubio warns of growing Russia-Ukraine war spillover threats - Al Jazeera"
   ]
  },
  "log": [
-  "01.12 14:25 N  NEWS (16 new) score -0.40 conf 0.55: Fed faiz art\u0131r\u0131m\u0131 beklentileri ve dolar\u0131n y\u0131l\u0131n zirvesine yak\u0131n seyri alt\u0131n i\u00e7in bask\u0131 olu\u015fturuyor; UBS'nin alt\u0131n tahminlerini d\u00fc\u015f\u00fcrmesi ve alt\u0131n\u0131n \u00fc\u00e7\u00fcnc\u00fc ayl\u0131k d\u00fc\u015f\u00fc\u015fe i\u015faret etmesi de olumsuz. Jeopolitik gerilim (\u0130srail-Lebanon, Ukrayna, \u0130ran sava\u015f\u0131) g\u00fcvenli liman talebini desteklese de bu risklerin b\u00fcy\u00fck \u00f6l\u00e7\u00fcde fiyatland\u0131\u011f\u0131 ve etkisinin s\u0131n\u0131rl\u0131 kald\u0131\u011f\u0131 de\u011ferlendiriliyor. Haberlerdeki dolar ve alt\u0131n y\u00f6n\u00fcne dair \u00e7eli\u015fkili ba\u015fl\u0131klar g\u00fcveni biraz d\u00fc\u015f\u00fcr\u00fcyor.",
-  "01.12 14:38 N  GPT news failed: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.",
-  "01.12 14:38 N  NEWS (25 new) score -0.15 conf 0.35: ",
-  "01.12 14:50 N  GPT news failed: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.",
   "01.12 14:50 N  NEWS (9 new) score -0.20 conf 0.40: Fed faiz art\u0131r\u0131m\u0131 beklentileri ve merkez bankalar\u0131n\u0131n s\u0131k\u0131la\u015fma e\u011filimi alt\u0131n i\u00e7in bask\u0131lay\u0131c\u0131; ancak dolar\u0131n 20 ayl\u0131k zirveden geri \u00e7ekilmesi ve \u0130ran/Rusya/Orta Do\u011fu gerilimleri k\u0131smi destek sa\u011fl\u0131yor. Haberler \u00e7eli\u015fkili ve baz\u0131lar\u0131 eski oldu\u011fundan g\u00fcven d\u00fc\u015f\u00fck tutuldu.",
   "01.12 15:02 N  GPT news failed: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.",
   "01.12 15:02 N  NEWS (27 new) score -0.30 conf 0.50: Ana bask\u0131 faiz art\u0131r\u0131m\u0131 beklentilerinden ve 20 ayl\u0131k zirveye \u00e7\u0131kan dolardan geliyor; alt\u0131n \u00fc\u00e7\u00fcnc\u00fc ayl\u0131k d\u00fc\u015f\u00fc\u015f\u00fcne gidiyor ve UBS fiyat tahminlerini d\u00fc\u015f\u00fcrd\u00fc. Buna kar\u015f\u0131l\u0131k dolar son saatte bir miktar geri \u00e7ekildi ve alt\u0131n hafif y\u00fckseldi, jeopolitik risk haberleri ise s\u0131n\u0131rl\u0131 ve fiyatlanm\u0131\u015f. Bu nedenle y\u00f6n net de\u011fil, hafif negatif e\u011filim ta\u015f\u0131yor.",
@@ -30238,7 +30234,11 @@
   "02.12 16:16 N  NEWS (14 new) score -0.40 conf 0.55: Fed faiz art\u0131r\u0131m\u0131 beklentileri ve g\u00fc\u00e7l\u00fc ABD verileri dolar\u0131n y\u00fckseli\u015fini destekliyor; bu, reel faiz ve dolar kanal\u0131yla alt\u0131 k\u0131sa vadede bask\u0131l\u0131yor. Jeopolitik gerilim (Ukrayna, \u0130ran) g\u00fcvenli liman talebini bir miktar destekleyebilir, ancak bu etki haberlerde b\u00fcy\u00fck \u00f6l\u00e7\u00fcde fiyatlanm\u0131\u015f g\u00f6r\u00fcn\u00fcyor ve \u00e7eli\u015fkili sinyaller (haftal\u0131k kazan\u00e7lar, \"yedi saat sonra y\u00fckseli\u015f\" ba\u015fl\u0131\u011f\u0131) g\u00fcveni s\u0131n\u0131rl\u0131yor.",
   "02.12 16:28 N  GPT news failed: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.",
   "02.12 16:28 N  NEWS (13 new) score -0.30 conf 0.50: Fed faiz art\u0131r\u0131m\u0131 beklentileri ve g\u00fc\u00e7l\u00fc dolar (ADP/veri sonras\u0131) alt\u0131n i\u00e7in bask\u0131 olu\u015fturuyor; Rubio'nun Ukrayna sava\u015f\u0131n\u0131n yay\u0131lma riski uyar\u0131s\u0131 ise s\u0131n\u0131rl\u0131 bir g\u00fcvenli liman talebi yaratabilir. Haberlerin \u00e7o\u011fu zaten fiyatlanm\u0131\u015f oldu\u011fu ve jeopolitik etki s\u0131n\u0131rl\u0131 kald\u0131\u011f\u0131 i\u00e7in orta d\u00fczeyde negatif bir g\u00f6r\u00fcn\u00fcm, d\u00fc\u015f\u00fck-orta g\u00fcvenle.",
-  "02.12 16:32 B6  seans \u00f6ncesi g\u00f6r\u00fc\u015f: Piyasa \u00f6ncesi risk i\u015ftah\u0131 g\u00fc\u00e7l\u00fc ve teknoloji \u00f6nc\u00fcl\u00fck ediyor, ancak hareketin b\u00fcy\u00fck k\u0131sm\u0131 fiyatlanm\u0131\u015f; \u015firkete \u00f6zg\u00fc haberlere odaklan\u0131lmal\u0131."
+  "02.12 16:32 B6  seans \u00f6ncesi g\u00f6r\u00fc\u015f: Piyasa \u00f6ncesi risk i\u015ftah\u0131 g\u00fc\u00e7l\u00fc ve teknoloji \u00f6nc\u00fcl\u00fck ediyor, ancak hareketin b\u00fcy\u00fck k\u0131sm\u0131 fiyatlanm\u0131\u015f; \u015firkete \u00f6zg\u00fc haberlere odaklan\u0131lmal\u0131.",
+  "02.12 16:41 N  GPT news failed: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.",
+  "02.12 16:41 N  NEWS (9 new) score -0.10 conf 0.35: Fed faiz art\u0131r\u0131m\u0131 beklentileri ve g\u00fc\u00e7lenen dolar alt\u0131n i\u00e7in bask\u0131 olu\u015fturuyor, ancak ADP istihdam verisinin zay\u0131f kalmas\u0131 ve Ukrayna'daki sava\u015f\u0131n yay\u0131lma riskine dair Rubio uyar\u0131lar\u0131 g\u00fcvenli liman talebini bir miktar destekliyor. Bu \u00e7eli\u015fkili haberler nedeniyle etki hafif negatif ve g\u00fcven d\u00fc\u015f\u00fck.",
+  "02.12 16:41 N  GPT news failed: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.",
+  "02.12 16:41 B5P  NEWS (23 new) score +0.50 conf 0.50: H\u00fcrm\u00fcz Bo\u011faz\u0131'ndaki tanker sald\u0131r\u0131lar\u0131 ve may\u0131n iddialar\u0131 arz riskini art\u0131rd\u0131\u011f\u0131 i\u00e7in Brent'i destekleyici y\u00f6nde. Ancak Brent'teki y\u00fckseli\u015fin b\u00fcy\u00fck k\u0131sm\u0131 zaten 96 dolar civar\u0131nda fiyatlanm\u0131\u015f durumda ve Ukrayna haberleri do\u011frudan petrol arz\u0131n\u0131 etkilemiyor; bu nedenle g\u00fcven orta d\u00fczeyde tutuldu."
  ],
  "gold_big": {
   "account": {
@@ -30425,10 +30425,6 @@
   },
   "equity_curve": [
    [
-    1795704215,
-    4963.78
-   ],
-   [
     1795704395,
     4963.78
    ],
@@ -42422,6 +42418,10 @@
    ],
    [
     1796218677,
+    4963.78
+   ],
+   [
+    1796218866,
     4963.78
    ]
   ],
@@ -42537,10 +42537,6 @@
   },
   "equity_curve": [
    [
-    1795704215,
-    4975.18
-   ],
-   [
     1795704395,
     4975.18
    ],
@@ -54534,6 +54530,10 @@
    ],
    [
     1796218677,
+    4975.18
+   ],
+   [
+    1796218866,
     4975.18
    ]
   ],
@@ -54619,10 +54619,6 @@
   },
   "equity_curve": [
    [
-    1795704215,
-    4993.28
-   ],
-   [
     1795704395,
     4993.28
    ],
@@ -66616,6 +66612,10 @@
    ],
    [
     1796218677,
+    4993.28
+   ],
+   [
+    1796218866,
     4993.28
    ]
   ]
@@ -66826,10 +66826,6 @@
   },
   "equity_curve": [
    [
-    1795704215,
-    4969.22
-   ],
-   [
     1795704395,
     4969.22
    ],
@@ -78823,6 +78819,10 @@
    ],
    [
     1796218677,
+    4969.22
+   ],
+   [
+    1796218866,
     4969.22
    ]
   ],
@@ -82901,10 +82901,6 @@
   },
   "equity_curve": [
    [
-    1795704215,
-    5297.35
-   ],
-   [
     1795704395,
     5297.35
    ],
@@ -94898,6 +94894,10 @@
    ],
    [
     1796218677,
+    5297.35
+   ],
+   [
+    1796218866,
     5297.35
    ]
   ],
@@ -96544,10 +96544,6 @@
   },
   "equity_curve": [
    [
-    1795704215,
-    128183.18
-   ],
-   [
     1795704395,
     128183.18
    ],
@@ -108541,6 +108537,10 @@
    ],
    [
     1796218677,
+    128183.18
+   ],
+   [
+    1796218866,
     128183.18
    ]
   ],
@@ -108673,10 +108673,6 @@
   },
   "equity_curve": [
    [
-    1795704215,
-    4876.96
-   ],
-   [
     1795704395,
     4876.96
    ],
@@ -120671,16 +120667,20 @@
    [
     1796218677,
     4876.96
+   ],
+   [
+    1796218866,
+    4876.96
    ]
   ],
   "news": {
-   "score": 0.6,
-   "confidence": 0.6,
-   "reason": "H\u00fcrm\u00fcz Bo\u011faz\u0131'nda tanker yang\u0131n\u0131 ve may\u0131n \u00e7arpmalar\u0131 haberleri (IRGC iddias\u0131, ba\u011f\u0131ms\u0131z do\u011frulama yok) arz riskini art\u0131r\u0131yor ve Brent'i 96 dolar\u0131 \u00fczerine ta\u015f\u0131yan y\u00fckseli\u015fi destekliyor. Bu haberler fiyatta k\u0131smen yans\u0131m\u0131\u015f oldu\u011fu ve kaynaklar\u0131n bir k\u0131sm\u0131 do\u011frulanmad\u0131\u011f\u0131 i\u00e7in g\u00fcven orta d\u00fczeyde tutuldu.",
+   "score": 0.5,
+   "confidence": 0.5,
+   "reason": "H\u00fcrm\u00fcz Bo\u011faz\u0131'ndaki tanker sald\u0131r\u0131lar\u0131 ve may\u0131n iddialar\u0131 arz riskini art\u0131rd\u0131\u011f\u0131 i\u00e7in Brent'i destekleyici y\u00f6nde. Ancak Brent'teki y\u00fckseli\u015fin b\u00fcy\u00fck k\u0131sm\u0131 zaten 96 dolar civar\u0131nda fiyatlanm\u0131\u015f durumda ve Ukrayna haberleri do\u011frudan petrol arz\u0131n\u0131 etkilemiyor; bu nedenle g\u00fcven orta d\u00fczeyde tutuldu.",
    "n": 45,
    "gpt": null,
-   "ts": 1796215398999,
-   "new_headlines": 45,
+   "ts": 1796218865306,
+   "new_headlines": 23,
    "key_events": [
     "H\u00fcrm\u00fcz Bo\u011faz\u0131'nda iki tankerin patlamas\u0131/yang\u0131n\u0131 ve 5 may\u0131n \u00e7arpmas\u0131 iddias\u0131 (IRGC)",
     "Brent 96 dolar\u0131 \u00fczerine \u00e7\u0131kt\u0131, WTI 87 dolar\u0131 a\u015ft\u0131",
@@ -120689,54 +120689,54 @@
   },
   "news_calls": {
    "date": "2026-12-02",
-   "n": 1
+   "n": 2
   },
   "news_seen": [
-   "Kenya starts commercial oil production in bid to diversify exports - Seattle Post-Intelligencer",
-   "Moscow Photographer Captures How War in Ukraine Became Part of Everyday Life - The Moscow Times",
-   "The War Room - Inside the USC Trojan football program - 247Sports",
-   "Tha\u00e7i appeals Kosovo war crimes conviction - Tamil Guardian",
-   "France urges greater commitment to NATO as 'war is at Europe's doorstep' - Anadolu Ajans\u0131",
-   "Human Rights: EU renews EU sanctions regime for five years - EU NEIGHBOURS east",
+   "STATS opens Saudi plant to support emergency pipeline repairs - Engineer Live",
+   "Slovenia publishes draft plan for gas pipeline to Hungary - CEEnergynews",
+   "Iran, the damn war and the war over dams | Guest Commentary - Lompoc Record",
+   "Russia Says It Won\u2019t Pay Ukraine in War Reparations\u2014Despite EU Loan Plans - UNITED24 Media",
+   "Rubio warns of a growing risk of war in Ukraine spreading to other countries - The Washington Post",
+   "Russia\u2019s war against Ukraine could spread across the globe, US warns - The Guardian",
+   "Is India\u2019s air defence push enough to deter a \u2018two-front\u2019 threat? - South China Morning Post",
+   "Key Lindsey oil refinery assets integrated into Phillips 66 network - Energy Voice",
+   "Trump Says Turkey Will Give Up Russian Missile Systems and Get F-35 Jets - The South Shore Press",
+   "\u2018It\u2019s humiliating\u2019: Common Iranians bear the brunt of US siege - Al Jazeera",
    "Where will Warren Buffett's billions go?",
+   "Rubio warns against widening the Ukraine war as Poland seeks missile shootdowns at NATO - 5 EYEWITNESS NEWS",
+   "Beyond refineries, Ukraine targets Russia's explosives and missile-fuel chain. Drones reportedly attack Tambov gunpowder plant, fourth site since 20 November - Euromaidan Press",
+   "Russian strike kills six at Kharkiv bus station, Zelenskiy demands sanctions - Reuters",
+   "MLB players and owners are officially at war: baseball\u2019s battle of the century explained - The Guardian",
+   "Gulf oil exports edge down in November as ship attacks stay near record high - Reuters",
+   "Israel advancing Arrow 4, Iron Beam laser, microwave anti-drone systems - The Jerusalem Post",
+   "#Daily_Brief: #Kenya begins commercial oil production 14 years after discovery in #Turkana The overall development is estimated to require an investment of approximately $6 billion, with the Kenyan government projecting substantial long-term revenues, em - Facebook",
+   "Kenya starts commercial oil production in bid to diversify exports - Seattle Post-Intelligencer",
+   "Michael Caine, world renowned Korean War veteran, dies at 93 - Washington Times",
+   "Gulf Energy Weighs Turkana-to-Coast Pipeline to Fuel Proposed Lamu Refinery - Pipeline Technology Journal",
+   "Moscow Photographer Captures How War in Ukraine Became Part of Everyday Life - The Moscow Times",
+   "Oil Prices Extend Gains on Shipping Attacks in Strait of Hormuz - ASHARQ AL-AWSAT English",
+   "The War Room - Inside the USC Trojan football program - 247Sports",
+   "Human Rights: EU renews EU sanctions regime for five years - EU NEIGHBOURS east",
    "Why Britain\u2019s stepping up war readiness, and what that means - Al Jazeera",
+   "10 Indian Seafarers Safe After Drone Attack On Liberia-Flagged Tanker MT Leader In Strait Of Hormuz - Marine Insight",
    "Russia Ukraine War - Idaho State Journal",
-   "United Arab Emirates quits US-led Sudan peace group, citing lack of consensus as war grinds on - WTOP News",
-   "Current price of oil as of December 2, 2026 - Fortune",
    "Rubio warns of growing Russia-Ukraine war spillover threats - Al Jazeera",
    "Why Dangote\u2019s Mega-Refinery IPO Is Such a Big Deal for Africa - Bloomberg.com",
-   "Govt approves Tk15,332cr crude oil imports for 2027 - The Business Standard",
-   "UN renews Al-Shabaab sanctions to 2027, drops Somali waters inspections in sovereignty shift - Somali Guardian",
+   "Israel says tests of new Arrow-4 missile defence system a success - Al-Monitor",
    "UAE withdraws from Quad group set up to end war in Sudan - Al Jazeera",
    "Trump wants Dems to defund Iran war and own defeat \u2013 let it be - Asia Times",
    "Oil Pipeline Stocks To Watch As Enbridge And TC Energy Face Fresh Demand Tests - Yahoo Finance",
-   "War Eagles winless over Thanksgiving - The Eatonton Messenger",
-   "Ukraine war could trigger wider conflict, Rubio says - Tehran Times",
    "Iran Claims Tanker Fire, 5 Mine Strikes In Strait Of Hormuz - https://houseofsaud.com/",
-   "Rubio warns of growing threat of Ukraine war spilling over - RFI",
-   "US sees sanctions strangulating Iran\u2019s economy, vows more pressure - The Arab Weekly",
+   "Rubio warns of growing threat of Ukraine war spilling over - France 24",
    "Oil Prices Extend Rally as Strait of Hormuz Shipping Attacks Push WTI Above $87 and Brent Above $96 - EnergyNow.com",
+   "US sees sanctions strangulating Iran\u2019s economy, vows more pressure - The Arab Weekly",
    "Japan passes law to subsidize oil shipments bypassing Strait of Hormuz - safety4sea",
    "Why US LPG Is India\u2019s Best Hedge Against the Next Hormuz Shock - The National Interest",
-   "UK Sanctions the Company Behind Russia\u2019s Starlink Rival - mediasat.info",
    "'War until victory' mindset preventing peace in Gaza, the Middle East - The Washington Post",
-   "'I want us to be known for more than the war:' Young Montagnards on forging their community's next chapter - WUNC News",
    "Rubio Warns Russia-Ukraine War Could Trigger Dangerous Regional Spillover - Modern Diplomacy",
-   "Germany rejects call for Nato to shoot down Russian missiles over Ukraine - The Guardian",
-   "EU naval force boards Russian shadow-fleet tanker in Arabian Sea for first time - The National",
-   "Iran\u2019s IRGC Navy Says Two Oil Tankers Exploded, Caught Fire After Striking Mines in Strait of Hormuz - NewsCord",
-   "Israel\u2019s \u2018religious war\u2019 threatens Christian survival in the Holy Land - Al Jazeera",
    "Crude Oil Prices Today: Brent Nears $96 as Hormuz Tensions Trigger Fresh Rally. Can Oil Cross $100? - Coinpedia",
-   "Rubio warns of Russia-Ukraine war spillover with 'unimaginable' dangers - Reuters",
-   "Israel Discloses Inaugural Arrow 4 Test, Plans Production Ramp-Up - Aviation Week",
-   "UAE Withdraws from Four-Nation Initiative to End Sudan\u2019s Civil War - Modern Diplomacy",
-   "Israel Says Tests of New Arrow-4 Missile Defense System a Success - ASHARQ AL-AWSAT English",
-   "Exclusive | Dangote Oil Refinery Would Mull International Listing After Nigeria IPO Raises $2 Billion - WSJ",
-   "UAE withdraws from four-country group seeking to end Sudan's civil war - Reuters",
-   "History made as President Ruto turns on Kenya\u2019s US$ 6 billion commercial oil production tap in Turkana County - The Detroit News",
-   "EU: Protect the ICC from financial strangulation under US sanctions - Amnesty International",
-   "Rosneft Profit Surges as Vostok Oil Project Starts Production - Rigzone",
-   "UK Sanctions Rassvet Developers and Filchenkov Ahead of NATO Talks in Brussels: 12 outlets compared - NewsCord"
+   "Germany rejects call for Nato to shoot down Russian missiles over Ukraine - The Guardian",
+   "EU naval force boards Russian shadow-fleet tanker in Arabian Sea for first time - The National"
   ],
   "news_history": [
    {
@@ -120900,6 +120900,15 @@
     "new": 45,
     "gpt_score": null,
     "gpt_confidence": null
+   },
+   {
+    "ts": 1796218865306,
+    "score": 0.5,
+    "confidence": 0.5,
+    "reason": "H\u00fcrm\u00fcz Bo\u011faz\u0131'ndaki tanker sald\u0131r\u0131lar\u0131 ve may\u0131n iddialar\u0131 arz riskini art\u0131rd\u0131\u011f\u0131 i\u00e7in Brent'i destekleyici y\u00f6nde. Ancak Brent'teki y\u00fckseli\u015fin b\u00fcy\u00fck k\u0131sm\u0131 zaten 96 dolar civar\u0131nda fiyatlanm\u0131\u015f durumda ve Ukrayna haberleri do\u011frudan petrol arz\u0131n\u0131 etkilemiyor; bu nedenle g\u00fcven orta d\u00fczeyde tutuldu.",
+    "new": 23,
+    "gpt_score": null,
+    "gpt_confidence": null
    }
   ]
  },
@@ -120918,10 +120927,6 @@
    "last_check_ms": 0
   },
   "equity_curve": [
-   [
-    1795704215,
-    100
-   ],
    [
     1795704395,
     100
@@ -132916,6 +132921,10 @@
    ],
    [
     1796218677,
+    100
+   ],
+   [
+    1796218866,
     100
    ]
   ],
