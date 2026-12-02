@@ -1,7 +1,7 @@
 # trade-lab — SANAL işlem denemesi
 
 > ⚠️ Bu tamamen **sanal (paper) trading**. Hiçbir borsaya emir gitmez, gerçek para yoktur.
-> Son güncelleme: 02.12.2026 09:44 (İstanbul)
+> Son güncelleme: 02.12.2026 09:49 (İstanbul)
 
 ## Bot A — Kripto 1 saatlik trend (x1)
 
@@ -103,8 +103,6 @@ Son işlemler:
 ## Son olaylar
 
 ```
-02.12 08:31 N  NEWS (9 new) score -0.30 conf 0.50: 
-02.12 08:43 N  GPT news failed: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.
 02.12 08:43 N  NEWS (7 new) score -0.45 conf 0.55: Sıkılaşma beklentileri (Fed'in 50 baz puanlık faiz artırımı olasılığı), güçlü dolar ve 160'ı aşan yen, altın üzerinde baskı oluşturuyor; altının 3.600 doların altında kırılgan olduğu yorumları da bunu destekliyor. Orta Doğu'daki gerilim ve Hürmüz/Körfez petrol akışına yönelik tehditler güvenli liman talebini artırabilir, ancak bu etki sınırlı kalıyor. Başlıklardaki çelişkiler (UBS'in 4.250 dolarlık hedefi, düşüş haberleri) ve ABD işsizlik verisinin beklenmesi güveni düşürüyor.
 02.12 08:47 S3  GPT: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.
 02.12 08:47 S3  KURUL BRENT: işlem yok, üç üyeden biri cevap vermedi
@@ -118,6 +116,8 @@ Son işlemler:
 02.12 09:32 N  NEWS (7 new) score -0.40 conf 0.60: Baskın etki faiz artırımı beklentileri ve güçlü dolar yönünde: Ekim enflasyon verisi Aralık faiz artırımını destekliyor, Fed'in şahin olduğu ve dolar/yen 160 seviyesinde güçlü seyrediyor, bu da altını baskılıyor. İran savaşı ve Hürmüz/Körfez petrol riski güvenli liman talebini destekleyebilir, ancak bu risk haberlerinin büyük kısmı zaten fiyatlanmış ve etkisi şahin Fed mesajının gerisinde kalıyor. Haberlerin çoğu tekrar ve gürültü içerdiğinden güven orta seviyede tutuldu.
 02.12 09:44 N  GPT news failed: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.
 02.12 09:44 N  NEWS (11 new) score -0.50 conf 0.60: Haberlerin çoğu sıkılaşma beklentilerini ve güçlü doları öne çıkarıyor: Fed'in şahin duruşu, Ekim enflasyonunun Aralık faiz artırımını desteklemesi ve dolar/yen'in güçlenmesi altın için olumsuz. İran savaşı ve petrol risk primi kısmen destekleyici olsa da bu etki baskın değil; ayrıca altının $3.571 desteğine yaklaşması ve düşüş haberleri kısa vadeli baskıyı gösteriyor.
+02.12 09:49 S3  GPT: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.
+02.12 09:49 S3  KURUL WTI: işlem yok, üç üyeden biri cevap vermedi
 ```
 
 Günlük analiz raporları: `reports/` klasörü. Ayarlar: `config.yaml`.

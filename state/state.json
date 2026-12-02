@@ -96,10 +96,6 @@
   },
   "equity_curve": [
    [
-    1795607721,
-    5145.97
-   ],
-   [
     1795607896,
     5145.97
    ],
@@ -12093,6 +12089,10 @@
    ],
    [
     1796193846,
+    5145.97
+   ],
+   [
+    1796194159,
     5145.97
    ]
   ],
@@ -15168,10 +15168,6 @@
   },
   "equity_curve": [
    [
-    1795607721,
-    4868.5
-   ],
-   [
     1795607896,
     4868.5
    ],
@@ -27165,6 +27161,10 @@
    ],
    [
     1796193846,
+    4868.5
+   ],
+   [
+    1796194159,
     4868.5
    ]
   ],
@@ -29939,8 +29939,6 @@
   ]
  },
  "log": [
-  "01.12 08:02 ERROR B5P: No market data for BZ=F: https://query2.finance.yahoo.com: HTTP 200 {\"chart\":{\"result\":[{\"meta\":{\"currency\":\"USD\",\"symbol\":\"BZ=F\",\"exchangeName\":\"NYM\",\"fullExchangeName\":\"NY Mercantile\",\"i",
-  "01.12 08:03 ERROR B5P: No market data for BZ=F: https://query2.finance.yahoo.com: HTTP 200 {\"chart\":{\"result\":[{\"meta\":{\"currency\":\"USD\",\"symbol\":\"BZ=F\",\"exchangeName\":\"NYM\",\"fullExchangeName\":\"NY Mercantile\",\"i",
   "01.12 08:06 ERROR B5P: No market data for BZ=F: https://query2.finance.yahoo.com: HTTP 200 {\"chart\":{\"result\":[{\"meta\":{\"currency\":\"USD\",\"symbol\":\"BZ=F\",\"exchangeName\":\"NYM\",\"fullExchangeName\":\"NY Mercantile\",\"i",
   "01.12 08:09 N  GPT news failed: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.",
   "01.12 08:09 N  NEWS (13 new) score -0.50 conf 0.60: Dolar 20 ayl\u0131k zirveye yak\u0131n ve Fed faiz art\u0131r\u0131m\u0131 beklentileri g\u00fc\u00e7l\u00fc; alt\u0131n \u00fcst \u00fcste \u00fc\u00e7\u00fcnc\u00fc ayd\u0131r d\u00fc\u015f\u00fcyor, bu da k\u0131sa vadede bask\u0131 olu\u015fturuyor. Yak\u0131n vadeli sonu\u00e7 ABD i\u015fsizlik/istihdam verisine ba\u011fl\u0131 oldu\u011fu i\u00e7in g\u00fcven orta d\u00fczeyde tutuldu; jeopolitik (\u0130ran sava\u015f\u0131) haberleri ise s\u0131n\u0131rl\u0131 g\u00fcvenli liman talebi yarat\u0131yor.",
@@ -30238,7 +30236,9 @@
   "02.12 09:32 N  GPT news failed: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.",
   "02.12 09:32 N  NEWS (7 new) score -0.40 conf 0.60: Bask\u0131n etki faiz art\u0131r\u0131m\u0131 beklentileri ve g\u00fc\u00e7l\u00fc dolar y\u00f6n\u00fcnde: Ekim enflasyon verisi Aral\u0131k faiz art\u0131r\u0131m\u0131n\u0131 destekliyor, Fed'in \u015fahin oldu\u011fu ve dolar/yen 160 seviyesinde g\u00fc\u00e7l\u00fc seyrediyor, bu da alt\u0131n\u0131 bask\u0131l\u0131yor. \u0130ran sava\u015f\u0131 ve H\u00fcrm\u00fcz/K\u00f6rfez petrol riski g\u00fcvenli liman talebini destekleyebilir, ancak bu risk haberlerinin b\u00fcy\u00fck k\u0131sm\u0131 zaten fiyatlanm\u0131\u015f ve etkisi \u015fahin Fed mesaj\u0131n\u0131n gerisinde kal\u0131yor. Haberlerin \u00e7o\u011fu tekrar ve g\u00fcr\u00fclt\u00fc i\u00e7erdi\u011finden g\u00fcven orta seviyede tutuldu.",
   "02.12 09:44 N  GPT news failed: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.",
-  "02.12 09:44 N  NEWS (11 new) score -0.50 conf 0.60: Haberlerin \u00e7o\u011fu s\u0131k\u0131la\u015fma beklentilerini ve g\u00fc\u00e7l\u00fc dolar\u0131 \u00f6ne \u00e7\u0131kar\u0131yor: Fed'in \u015fahin duru\u015fu, Ekim enflasyonunun Aral\u0131k faiz art\u0131r\u0131m\u0131n\u0131 desteklemesi ve dolar/yen'in g\u00fc\u00e7lenmesi alt\u0131n i\u00e7in olumsuz. \u0130ran sava\u015f\u0131 ve petrol risk primi k\u0131smen destekleyici olsa da bu etki bask\u0131n de\u011fil; ayr\u0131ca alt\u0131n\u0131n $3.571 deste\u011fine yakla\u015fmas\u0131 ve d\u00fc\u015f\u00fc\u015f haberleri k\u0131sa vadeli bask\u0131y\u0131 g\u00f6steriyor."
+  "02.12 09:44 N  NEWS (11 new) score -0.50 conf 0.60: Haberlerin \u00e7o\u011fu s\u0131k\u0131la\u015fma beklentilerini ve g\u00fc\u00e7l\u00fc dolar\u0131 \u00f6ne \u00e7\u0131kar\u0131yor: Fed'in \u015fahin duru\u015fu, Ekim enflasyonunun Aral\u0131k faiz art\u0131r\u0131m\u0131n\u0131 desteklemesi ve dolar/yen'in g\u00fc\u00e7lenmesi alt\u0131n i\u00e7in olumsuz. \u0130ran sava\u015f\u0131 ve petrol risk primi k\u0131smen destekleyici olsa da bu etki bask\u0131n de\u011fil; ayr\u0131ca alt\u0131n\u0131n $3.571 deste\u011fine yakla\u015fmas\u0131 ve d\u00fc\u015f\u00fc\u015f haberleri k\u0131sa vadeli bask\u0131y\u0131 g\u00f6steriyor.",
+  "02.12 09:49 S3  GPT: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.",
+  "02.12 09:49 S3  KURUL WTI: i\u015flem yok, \u00fc\u00e7 \u00fcyeden biri cevap vermedi"
  ],
  "gold_big": {
   "account": {
@@ -30425,10 +30425,6 @@
   },
   "equity_curve": [
    [
-    1795607721,
-    4963.78
-   ],
-   [
     1795607896,
     4963.78
    ],
@@ -42422,6 +42418,10 @@
    ],
    [
     1796193846,
+    4963.78
+   ],
+   [
+    1796194159,
     4963.78
    ]
   ],
@@ -42537,10 +42537,6 @@
   },
   "equity_curve": [
    [
-    1795607721,
-    4975.18
-   ],
-   [
     1795607896,
     4975.18
    ],
@@ -54534,6 +54530,10 @@
    ],
    [
     1796193846,
+    4975.18
+   ],
+   [
+    1796194159,
     4975.18
    ]
   ],
@@ -54619,10 +54619,6 @@
   },
   "equity_curve": [
    [
-    1795607721,
-    4993.28
-   ],
-   [
     1795607896,
     4993.28
    ],
@@ -66616,6 +66612,10 @@
    ],
    [
     1796193846,
+    4993.28
+   ],
+   [
+    1796194159,
     4993.28
    ]
   ]
@@ -66826,10 +66826,6 @@
   },
   "equity_curve": [
    [
-    1795607721,
-    4969.22
-   ],
-   [
     1795607896,
     4969.22
    ],
@@ -78823,6 +78819,10 @@
    ],
    [
     1796193846,
+    4969.22
+   ],
+   [
+    1796194159,
     4969.22
    ]
   ],
@@ -82901,10 +82901,6 @@
   },
   "equity_curve": [
    [
-    1795607721,
-    5297.35
-   ],
-   [
     1795607896,
     5297.35
    ],
@@ -94898,6 +94894,10 @@
    ],
    [
     1796193846,
+    5297.35
+   ],
+   [
+    1796194159,
     5297.35
    ]
   ],
@@ -96544,10 +96544,6 @@
   },
   "equity_curve": [
    [
-    1795607721,
-    128183.18
-   ],
-   [
     1795607896,
     128183.18
    ],
@@ -108541,6 +108537,10 @@
    ],
    [
     1796193846,
+    128183.18
+   ],
+   [
+    1796194159,
     128183.18
    ]
   ],
@@ -108725,10 +108725,6 @@
   },
   "equity_curve": [
    [
-    1795607721,
-    4876.96
-   ],
-   [
     1795607896,
     4876.96
    ],
@@ -120722,6 +120718,10 @@
    ],
    [
     1796193846,
+    4876.96
+   ],
+   [
+    1796194159,
     4876.96
    ]
   ],
@@ -132563,6 +132563,10 @@
    [
     1796193846,
     100
+   ],
+   [
+    1796194159,
+    100
    ]
   ],
   "score": {},
@@ -132740,19 +132744,28 @@
      "fable": "long",
      "deepseek": "wait"
     }
+   },
+   {
+    "t": 1796194159509,
+    "sym": "WTI",
+    "ref": 87.37999725341797,
+    "votes": {
+     "fable": "long",
+     "deepseek": "long"
+    }
    }
   ],
   "block_note": null,
   "day": {
    "date": "2026-12-02",
-   "councils": 1
+   "councils": 2
   },
   "seen": {
    "NVDA": 1796173191000,
    "AAPL": 1796173183000,
    "TSLA": 1796173191000,
-   "BRENT": 1796192100000,
-   "WTI": 1796192100000
+   "BRENT": 1796193081000,
+   "WTI": 1796193000000
   },
   "cal": {
    "ts": 1796190388100,
@@ -132772,18 +132785,18 @@
    ],
    "ok": true
   },
-  "last_council": 1796190389147,
+  "last_council": 1796194022830,
   "last_sym": {
    "AAPL": 1796136359253,
    "TSLA": 1796141874926,
-   "WTI": 1796065279817,
+   "WTI": 1796194022830,
    "BRENT": 1796190389147,
    "NVDA": 1796138232390
   },
   "view": {
-   "ts": 1796190457508,
-   "claude": "Brent crude oil \u2014 long (0.62): 1 saatlik ve 15 dakikal\u0131k trend yukar\u0131, fiyat 5 g\u00fcnl\u00fck zirveyi k\u0131rd\u0131 ve H\u00fcrm\u00fcz Bo\u011faz\u0131'ndaki tanker sald\u0131r\u0131lar\u0131 haber ak\u0131\u015f\u0131n\u0131 ayn\u0131 y\u00f6nde destekliyor. Stop, 92.1 civar\u0131ndaki konsolidasyon taban\u0131n\u0131n alt\u0131na konuldu; RSI y\u00fcksek oldu\u011fu i\u00e7in g\u00fcven",
-   "gpt": "DeepSeek: wait (0.30) 4 saatlik trend belirsiz ve fiyat 12 saatlik direncin hemen alt\u0131nda; ayr\u0131ca RSI'lar a\u015f\u0131r\u0131 al\u0131m b\u00f6lgesinde. Haberler bo\u011fa olsa da teyit i\u00e7in 92.86 \u00fczeri kal\u0131c\u0131 kapan\u0131\u015f veya sa\u011fl\u0131kl\u0131 bir geri \u00e7ekilme bekliyorum."
+   "ts": 1796194159509,
+   "claude": "WTI crude oil \u2014 long (0.62): H\u00fcrm\u00fcz'deki tanker ve may\u0131n sald\u0131r\u0131lar\u0131 arz riskini canl\u0131 tutuyor; fiyat 12 saatlik konsolidasyonu yukar\u0131 k\u0131rd\u0131 ve 1 saatlik ile 15 dakikal\u0131k trend yukar\u0131. RSI \u015fi\u015fkin oldu\u011fu i\u00e7in stop konsolidasyonun alt\u0131na (yakla\u015f\u0131k 86.6) geni\u015f konuldu, he",
+   "gpt": "DeepSeek: long (0.62) 1 saatlik trend yukar\u0131, 15 dakikal\u0131k kapan\u0131\u015f 12 saatlik direnci a\u015ft\u0131 ve H\u00fcrm\u00fcz haberleri arz riskini art\u0131r\u0131yor; stop son y\u00fckselen dip alt\u0131nda, hedef maliyet sonras\u0131 stopun en az 1.5 kat\u0131."
   }
  }
 }
