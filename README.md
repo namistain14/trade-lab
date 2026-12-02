@@ -1,7 +1,7 @@
 # trade-lab — SANAL işlem denemesi
 
 > ⚠️ Bu tamamen **sanal (paper) trading**. Hiçbir borsaya emir gitmez, gerçek para yoktur.
-> Son güncelleme: 02.12.2026 21:08 (İstanbul)
+> Son güncelleme: 02.12.2026 21:11 (İstanbul)
 
 ## Bot A — Kripto 1 saatlik trend (x1)
 
@@ -103,8 +103,6 @@ Son işlemler:
 ## Son olaylar
 
 ```
-02.12 19:55 N  NEWS (10 new) score -0.30 conf 0.50: Fed faiz artırımı beklentileri ve dolardaki yükseliş altın için baskı oluşturuyor; Rubio'nun Ukrayna savaşının yayılma riski uyarısı ise büyük ölçüde söylem düzeyinde ve kısmen fiyatlanmış olduğu için güvenli liman talebini sınırlı artırıyor. Bu nedenle kısa vadede hafif negatif bir görünüm var.
-02.12 19:59 B6  GPT cevap vermedi: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.
 02.12 19:59 B6  karar turu: Claude «Piyasa genel olarak yatay; teknoloji NVDA kaynaklı baskı altında, en net fırsat taze olumsuz haberlere sahip TSLA'da açığa satış.» / GPT «-»
 02.12 20:07 N  GPT news failed: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.
 02.12 20:07 N  NEWS (10 new) score -0.20 conf 0.40: Rusya-Ukrayna savaşının yayılma riski ve Rubio uyarıları güvenli liman talebini bir miktar destekliyor, ancak haberlerin çoğu tekrar niteliğinde. Fed'in üç faiz artırımı beklentisi ve dolardaki yükseliş (yen 161'i aşarken) altın için baskılayıcı; net etki hafif negatif.
@@ -118,6 +116,8 @@ Son işlemler:
 02.12 20:47 B6  karar turu: Claude «Piyasa öğleden sonra hafif yukarı eğilimli. Teknoloji gün içi zayıf ancak son saatte toparlanıyor; seçici ve temkinli işlem uygun.» / GPT «-»
 02.12 20:59 B6  GPT cevap vermedi: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.
 02.12 20:59 B6  karar turu: Claude «Piyasa öğleden sonra hafif pozitif bir toparlanma içinde, teknoloji hisseleri günün kayıplarını geri almaya çalışıyor.» / GPT «-»
+02.12 21:11 B6  GPT cevap vermedi: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.
+02.12 21:11 B6  karar turu: Claude «Piyasa hafif pozitif ve yatay seyrediyor; teknoloji tarafında gün içi düşüşten sınırlı bir toparlanma var.» / GPT «-»
 ```
 
 Günlük analiz raporları: `reports/` klasörü. Ayarlar: `config.yaml`.
