@@ -1,7 +1,7 @@
 # trade-lab — SANAL işlem denemesi
 
 > ⚠️ Bu tamamen **sanal (paper) trading**. Hiçbir borsaya emir gitmez, gerçek para yoktur.
-> Son güncelleme: 02.12.2026 05:14 (İstanbul)
+> Son güncelleme: 02.12.2026 05:17 (İstanbul)
 
 ## Bot A — Kripto 1 saatlik trend (x1)
 
@@ -34,7 +34,7 @@ Son işlemler:
 
 **Hesap değeri: 5,297.35 $** (başlangıç 5,000 $, +297.35 $ / %+5.95)
 
-Son haber analizi (02.12 05:04): Claude puan **-0.45**, güven 0.60 — Güçlü ABD istihdam verisi faiz artırımı beklentilerini yükseltti, dolar yeniden güçlendi ve altın düşüşte; UBS altın hedefini düşürdü. İran savaşı ve jeopolitik gerilim güvenli liman talebini destekliyor, ancak bu etki şu an dolar ve faiz baskısının gerisinde kalıyor.
+Son haber analizi (02.12 05:17): Claude puan **-0.45**, güven 0.60 — Güçlü ABD doları, güçlü ABD istihdam verisi ve faiz artırımı beklentilerinin yükselmesi altın için baskı oluşturuyor; 10 yıllık tahvil getirisinin %5 civarında olması da reel faiz tarafından bearish bir sinyal. Savaş haberleri (İran, Ukrayna) güvenli liman talebini destekleyebilir, ancak bu etki mevcut dolar ve faiz baskısının gerisinde kalıyor; bazı haberlerin eski ya da çelişkili olması güveni sınırlıyor.
 
 Son işlemler:
 
@@ -103,8 +103,6 @@ Son işlemler:
 ## Son olaylar
 
 ```
-02.12 03:39 N  NEWS (4 new) score -0.50 conf 0.60: Güçlü ABD istihdam ve JOLTS verileri faiz artırımı beklentilerini yükseltiyor, 10 yıllık tahvil getirisi %5'e yaklaşırken dolar yeni zirvelere çıkıyor; bu, altın için belirgin bir baskı oluşturuyor. İran savaşıyla ilgili finansman tartışmaları ise jeopolitik korku alımını destekleyebilir, ancak haberler büyük ölçüde fiyatlanmış ve etkisi sınırlı görünüyor.
-02.12 03:51 N  GPT news failed: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.
 02.12 03:51 N  NEWS (15 new) score -0.45 conf 0.70: Güçlü ABD işsizlik/JOLTS verileri faiz artırımı beklentilerini yükseltti, dolar yeni zirveler test ediyor ve tahvil getirileri yükseliyor; bu altın için net baskı oluşturuyor. Iran savaşı ve jeopolitik haberleri güvenli liman talebini destekleyebilir ancak fiyatlanmış ve etkisi sınırlı görünüyor.
 02.12 04:03 N  GPT news failed: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.
 02.12 04:03 N  NEWS (11 new) score -0.50 conf 0.70: Güçlü ABD istihdam/JOLTS verileri faiz artışı beklentilerini yükseltti, dolar yeni zirvelere yaklaşırken tahvil getirileri (10 yıllık %5 üzeri) yükseldi; bu da altın için baskı oluşturuyor. Iran savaşı ve bütçe tartışmaları jeopolitik talebi destekliyor ancak etkisi sınırlı kaldı.
@@ -118,6 +116,8 @@ Son işlemler:
 02.12 04:52 N  NEWS (13 new) score -0.40 conf 0.60: Güçlü ABD istihdam verisi faiz artırımı beklentilerini yükseltiyor ve dolar yeniden güçleniyor; bu da altın üzerinde baskı yaratıyor. İran savaşıyla ilgili haberler jeopolitik güvenli liman talebi oluşturmadığı için bu baskıyı dengeleyemiyor.
 02.12 05:04 N  GPT news failed: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.
 02.12 05:04 N  NEWS (10 new) score -0.45 conf 0.60: Güçlü ABD istihdam verisi faiz artırımı beklentilerini yükseltti, dolar yeniden güçlendi ve altın düşüşte; UBS altın hedefini düşürdü. İran savaşı ve jeopolitik gerilim güvenli liman talebini destekliyor, ancak bu etki şu an dolar ve faiz baskısının gerisinde kalıyor.
+02.12 05:17 N  GPT news failed: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.
+02.12 05:17 N  NEWS (10 new) score -0.45 conf 0.60: Güçlü ABD doları, güçlü ABD istihdam verisi ve faiz artırımı beklentilerinin yükselmesi altın için baskı oluşturuyor; 10 yıllık tahvil getirisinin %5 civarında olması da reel faiz tarafından bearish bir sinyal. Savaş haberleri (İran, Ukrayna) güvenli liman talebini destekleyebilir, ancak bu etki mevcut dolar ve faiz baskısının gerisinde kalıyor; bazı haberlerin eski ya da çelişkili olması güveni sınırlıyor.
 ```
 
 Günlük analiz raporları: `reports/` klasörü. Ayarlar: `config.yaml`.
