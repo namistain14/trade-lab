@@ -96,10 +96,6 @@
   },
   "equity_curve": [
    [
-    1795717381,
-    5145.97
-   ],
-   [
     1795717562,
     5145.97
    ],
@@ -12093,6 +12089,10 @@
    ],
    [
     1796231991,
+    5145.97
+   ],
+   [
+    1796232183,
     5145.97
    ]
   ],
@@ -15168,10 +15168,6 @@
   },
   "equity_curve": [
    [
-    1795717381,
-    4868.5
-   ],
-   [
     1795717562,
     4868.5
    ],
@@ -27165,6 +27161,10 @@
    ],
    [
     1796231991,
+    4868.5
+   ],
+   [
+    1796232183,
     4868.5
    ]
   ],
@@ -29939,8 +29939,6 @@
   ]
  },
  "log": [
-  "01.12 19:18 S3  GPT: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.",
-  "01.12 19:18 S3  KURUL TSLA: i\u015flem yok, \u00fc\u00e7 \u00fcyeden biri cevap vermedi",
   "01.12 19:27 N  GPT news failed: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.",
   "01.12 19:27 N  NEWS (11 new) score -0.40 conf 0.55: Piyasalarda Fed'in Aral\u0131k ve Ocak'ta faiz art\u0131rabilece\u011fi beklentisi g\u00fc\u00e7leniyor ve g\u00fc\u00e7l\u00fc ABD verileri dolar\u0131 destekliyor; bu, alt\u0131n i\u00e7in bask\u0131 yarat\u0131yor. Rusya'n\u0131n Polonya'daki f\u00fcze olay\u0131 ve Balt\u0131k'a yay\u0131lma riski jeopolitik talebi art\u0131rsa da bu etki, zaten fiyatlanm\u0131\u015f olan faiz bask\u0131s\u0131n\u0131n gerisinde kal\u0131yor.",
   "01.12 19:30 B6  GPT cevap vermedi: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.",
@@ -30238,7 +30236,9 @@
   "02.12 20:07 N  GPT news failed: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.",
   "02.12 20:07 N  NEWS (10 new) score -0.20 conf 0.40: Rusya-Ukrayna sava\u015f\u0131n\u0131n yay\u0131lma riski ve Rubio uyar\u0131lar\u0131 g\u00fcvenli liman talebini bir miktar destekliyor, ancak haberlerin \u00e7o\u011fu tekrar niteli\u011finde. Fed'in \u00fc\u00e7 faiz art\u0131r\u0131m\u0131 beklentisi ve dolardaki y\u00fckseli\u015f (yen 161'i a\u015farken) alt\u0131n i\u00e7in bask\u0131lay\u0131c\u0131; net etki hafif negatif.",
   "02.12 20:11 B6  GPT cevap vermedi: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.",
-  "02.12 20:11 B6  karar turu: Claude \u00abSPY yatay ancak QQQ, NVDA kaynakl\u0131 bask\u0131yla zay\u0131f; piyasa genelinde y\u00f6n belirsiz ve \u015firkete \u00f6zel haberler \u00f6ne \u00e7\u0131k\u0131yor.\u00bb / GPT \u00ab-\u00bb"
+  "02.12 20:11 B6  karar turu: Claude \u00abSPY yatay ancak QQQ, NVDA kaynakl\u0131 bask\u0131yla zay\u0131f; piyasa genelinde y\u00f6n belirsiz ve \u015firkete \u00f6zel haberler \u00f6ne \u00e7\u0131k\u0131yor.\u00bb / GPT \u00ab-\u00bb",
+  "02.12 20:23 B6  GPT cevap vermedi: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.",
+  "02.12 20:23 B6  karar turu: Claude \u00abPiyasa genel olarak yatay; teknoloji taraf\u0131nda hafif zay\u0131fl\u0131k var ve en net f\u0131rsat taze olumsuz haberlerle zay\u0131flayan TSLA'da k\u0131sa pozisyon.\u00bb / GPT \u00ab-\u00bb"
  ],
  "gold_big": {
   "account": {
@@ -30425,10 +30425,6 @@
   },
   "equity_curve": [
    [
-    1795717381,
-    4963.78
-   ],
-   [
     1795717562,
     4963.78
    ],
@@ -42422,6 +42418,10 @@
    ],
    [
     1796231991,
+    4963.78
+   ],
+   [
+    1796232183,
     4963.78
    ]
   ],
@@ -42537,10 +42537,6 @@
   },
   "equity_curve": [
    [
-    1795717381,
-    4975.18
-   ],
-   [
     1795717562,
     4975.18
    ],
@@ -54534,6 +54530,10 @@
    ],
    [
     1796231991,
+    4975.18
+   ],
+   [
+    1796232183,
     4975.18
    ]
   ],
@@ -54619,10 +54619,6 @@
   },
   "equity_curve": [
    [
-    1795717381,
-    4993.28
-   ],
-   [
     1795717562,
     4993.28
    ],
@@ -66616,6 +66612,10 @@
    ],
    [
     1796231991,
+    4993.28
+   ],
+   [
+    1796232183,
     4993.28
    ]
   ]
@@ -66826,10 +66826,6 @@
   },
   "equity_curve": [
    [
-    1795717381,
-    4969.22
-   ],
-   [
     1795717562,
     4969.22
    ],
@@ -78823,6 +78819,10 @@
    ],
    [
     1796231991,
+    4969.22
+   ],
+   [
+    1796232183,
     4969.22
    ]
   ],
@@ -82901,10 +82901,6 @@
   },
   "equity_curve": [
    [
-    1795717381,
-    5297.35
-   ],
-   [
     1795717562,
     5297.35
    ],
@@ -94898,6 +94894,10 @@
    ],
    [
     1796231991,
+    5297.35
+   ],
+   [
+    1796232183,
     5297.35
    ]
   ],
@@ -96544,10 +96544,6 @@
   },
   "equity_curve": [
    [
-    1795717381,
-    128183.18
-   ],
-   [
     1795717562,
     128183.18
    ],
@@ -108542,23 +108538,27 @@
    [
     1796231991,
     128183.18
+   ],
+   [
+    1796232183,
+    128183.18
    ]
   ],
   "open": {},
   "started": "2026-10-23T14:50:15+00:00",
   "market_open": true,
-  "last_decision_ms": 1796231449447,
+  "last_decision_ms": 1796232171408,
   "view": {
-   "ts": 1796231449447,
-   "claude": "SPY yatay ancak QQQ, NVDA kaynakl\u0131 bask\u0131yla zay\u0131f; piyasa genelinde y\u00f6n belirsiz ve \u015firkete \u00f6zel haberler \u00f6ne \u00e7\u0131k\u0131yor.",
+   "ts": 1796232171408,
+   "claude": "Piyasa genel olarak yatay; teknoloji taraf\u0131nda hafif zay\u0131fl\u0131k var ve en net f\u0131rsat taze olumsuz haberlerle zay\u0131flayan TSLA'da k\u0131sa pozisyon.",
    "gpt": "",
    "gpt_model": null,
    "claude_model": "claude-opus-5-5",
    "picks": {
     "SPY": {
      "claude": [
-      null,
-      null
+      "none",
+      0.3
      ],
      "gpt": [
       null,
@@ -108567,8 +108567,8 @@
     },
     "QQQ": {
      "claude": [
-      null,
-      null
+      "none",
+      0.3
      ],
      "gpt": [
       null,
@@ -108598,7 +108598,7 @@
     "TSLA": {
      "claude": [
       "short",
-      0.45
+      0.55
      ],
      "gpt": [
       null,
@@ -108725,10 +108725,6 @@
   },
   "equity_curve": [
    [
-    1795717381,
-    4876.96
-   ],
-   [
     1795717562,
     4876.96
    ],
@@ -120722,6 +120718,10 @@
    ],
    [
     1796231991,
+    4876.96
+   ],
+   [
+    1796232183,
     4876.96
    ]
   ],
@@ -120980,10 +120980,6 @@
   },
   "equity_curve": [
    [
-    1795717381,
-    100
-   ],
-   [
     1795717562,
     100
    ],
@@ -132977,6 +132973,10 @@
    ],
    [
     1796231991,
+    100
+   ],
+   [
+    1796232183,
     100
    ]
   ],
