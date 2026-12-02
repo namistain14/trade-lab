@@ -1,7 +1,7 @@
 # trade-lab — SANAL işlem denemesi
 
 > ⚠️ Bu tamamen **sanal (paper) trading**. Hiçbir borsaya emir gitmez, gerçek para yoktur.
-> Son güncelleme: 02.12.2026 07:57 (İstanbul)
+> Son güncelleme: 02.12.2026 08:00 (İstanbul)
 
 ## Bot A — Kripto 1 saatlik trend (x1)
 
@@ -103,7 +103,6 @@ Son işlemler:
 ## Son olaylar
 
 ```
-02.12 06:29 N  NEWS (14 new) score -0.60 conf 0.70: Dolar 21 aylık zirvesine yakın seyrediyor, tahvil getirileri %5'in üzerinde ve piyasa Fed'de sıkılaşma (faiz artırımı) beklentisini fiyatlıyor; bu ortam altın için baskılayıcı. Altın 3.600 doların altına sarkmış durumda. Jeopolitik haberler (Ukrayna, Orta Doğu) güvenli liman talebini sınırlı destekliyor, ancak ana etki dolar ve faiz kanalından geliyor.
 02.12 06:41 N  GPT news failed: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.
 02.12 06:41 N  NEWS (9 new) score -0.60 conf 0.70: Güçlü ABD istihdam verisi, Fed faiz artırımı beklentilerinin yükselmesi, doların 21 aylık zirvesine yakın seyretmesi ve 10 yıllık getirinin %5 üzerine çıkması altın üzerinde belirgin baskı yaratıyor. Savaş haberleri (Ukrayna, Meksika) güvenli liman talebini destekleyecek ölçekte değil ve zaten fiyatlanmış durumda; bu nedenle kısa vadede düşüş eğilimi güçlü.
 02.12 06:54 N  GPT news failed: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.
@@ -118,6 +117,7 @@ Son işlemler:
 02.12 07:42 N  NEWS (10 new) score -0.60 conf 0.70: Güçlü ABD işgücü verisi ve Fed'in faiz artırımı beklentileri (50 baz puanlık artış olasılığı) doları 21 aylık zirvelere taşıdı ve tahvil getirilerini yükseltti; bu da altını baskılıyor. Jeopolitik haberler (İran savaşı, İsrail-Lübnan) güvenli liman talebini sınırlı destekliyor, ancak dolar ve faiz etkisi baskın görünüyor.
 02.12 07:54 N  GPT news failed: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.
 02.12 07:54 N  NEWS (12 new) score -0.60 conf 0.60: Dolar yaklaşık 21 aylık zirvede ve Fed'de sıkılaşma (faiz artırımı) beklentileri güçleniyor; getiriler %5'in üzerinde seyrediyor. Bu tablo altın üzerinde 1-4 saat içinde baskı yaratıyor. İran'ın Körfez petrol ihracatını tehdit etmesi jeopolitik risk prim desteği sağlasa da, bu etki dolar ve faiz baskısının gerisinde kalıyor; ayrıca ABD istihdam verisi öncesi belirsizlik var.
+02.12 08:00 ERROR B5P: No market data for BZ=F: https://query2.finance.yahoo.com: HTTP 200 {"chart":{"result":[{"meta":{"currency":"USD","symbol":"BZ=F","exchangeName":"NYM","fullExchangeName":"NY Mercantile","i
 ```
 
 Günlük analiz raporları: `reports/` klasörü. Ayarlar: `config.yaml`.
