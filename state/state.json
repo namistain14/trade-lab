@@ -96,10 +96,6 @@
   },
   "equity_curve": [
    [
-    1795725423,
-    5145.97
-   ],
-   [
     1795725605,
     5145.97
    ],
@@ -12093,6 +12089,10 @@
    ],
    [
     1796240018,
+    5145.97
+   ],
+   [
+    1796240207,
     5145.97
    ]
   ],
@@ -15168,10 +15168,6 @@
   },
   "equity_curve": [
    [
-    1795725423,
-    4868.5
-   ],
-   [
     1795725605,
     4868.5
    ],
@@ -27165,6 +27161,10 @@
    ],
    [
     1796240018,
+    4868.5
+   ],
+   [
+    1796240207,
     4868.5
    ]
   ],
@@ -29939,8 +29939,6 @@
   ]
  },
  "log": [
-  "01.12 20:43 B6  GPT cevap vermedi: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.",
-  "01.12 20:43 B6  karar turu: Claude \u00abPiyasa teknoloji liderli\u011finde pozitif ama \u00f6\u011fleden sonra konsolidasyon modunda, bu y\u00fczden yaln\u0131zca se\u00e7ici long pozisyonlar mant\u0131kl\u0131.\u00bb / GPT \u00ab-\u00bb",
   "01.12 20:55 B6  GPT cevap vermedi: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.",
   "01.12 20:55 B6  karar turu: Claude \u00abPiyasa teknoloji \u00f6nc\u00fcl\u00fc\u011f\u00fcnde pozitif ve \u00f6\u011fleden sonra yukar\u0131 y\u00f6nl\u00fc momentum korunuyor.\u00bb / GPT \u00ab-\u00bb",
   "01.12 21:07 B6  GPT cevap vermedi: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.",
@@ -30238,7 +30236,9 @@
   "02.12 22:12 B6  GPT cevap vermedi: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.",
   "02.12 22:12 B6  karar turu: Claude \u00abPiyasa kapan\u0131\u015fa do\u011fru yatay seyrediyor; se\u00e7ici olarak g\u00fc\u00e7l\u00fc momentumlu hisselerde s\u0131n\u0131rl\u0131 al\u0131m avantaj\u0131 var.\u00bb / GPT \u00ab-\u00bb",
   "02.12 22:24 B6  GPT cevap vermedi: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.",
-  "02.12 22:24 B6  karar turu: Claude \u00abPiyasa kapan\u0131\u015fa yak\u0131n yatay seyrediyor ve kalan s\u00fcre bracket hedefleri i\u00e7in yetersiz oldu\u011fundan yeni pozisyon a\u00e7mamak en mant\u0131kl\u0131s\u0131.\u00bb / GPT \u00ab-\u00bb"
+  "02.12 22:24 B6  karar turu: Claude \u00abPiyasa kapan\u0131\u015fa yak\u0131n yatay seyrediyor ve kalan s\u00fcre bracket hedefleri i\u00e7in yetersiz oldu\u011fundan yeni pozisyon a\u00e7mamak en mant\u0131kl\u0131s\u0131.\u00bb / GPT \u00ab-\u00bb",
+  "02.12 22:36 B6  GPT cevap vermedi: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.",
+  "02.12 22:36 B6  karar turu: Claude \u00abPiyasa kapan\u0131\u015fa yakla\u015f\u0131k 25 dakika kala yatay ve d\u00fc\u015f\u00fck volatilitede seyrediyor; 1-3 saatlik vade ve braket seviyeleri bu kalan s\u00fcreyle uyumsuz oldu\u011fu i\u00e7in yeni pozisyon a\u00e7mamak en disiplinli tercih.\u00bb / GPT \u00ab-\u00bb"
  ],
  "gold_big": {
   "account": {
@@ -30425,10 +30425,6 @@
   },
   "equity_curve": [
    [
-    1795725423,
-    4963.78
-   ],
-   [
     1795725605,
     4963.78
    ],
@@ -42422,6 +42418,10 @@
    ],
    [
     1796240018,
+    4963.78
+   ],
+   [
+    1796240207,
     4963.78
    ]
   ],
@@ -42537,10 +42537,6 @@
   },
   "equity_curve": [
    [
-    1795725423,
-    4975.18
-   ],
-   [
     1795725605,
     4975.18
    ],
@@ -54534,6 +54530,10 @@
    ],
    [
     1796240018,
+    4975.18
+   ],
+   [
+    1796240207,
     4975.18
    ]
   ],
@@ -54619,10 +54619,6 @@
   },
   "equity_curve": [
    [
-    1795725423,
-    4993.28
-   ],
-   [
     1795725605,
     4993.28
    ],
@@ -66616,6 +66612,10 @@
    ],
    [
     1796240018,
+    4993.28
+   ],
+   [
+    1796240207,
     4993.28
    ]
   ]
@@ -66826,10 +66826,6 @@
   },
   "equity_curve": [
    [
-    1795725423,
-    4969.22
-   ],
-   [
     1795725605,
     4969.22
    ],
@@ -78823,6 +78819,10 @@
    ],
    [
     1796240018,
+    4969.22
+   ],
+   [
+    1796240207,
     4969.22
    ]
   ],
@@ -82901,10 +82901,6 @@
   },
   "equity_curve": [
    [
-    1795725423,
-    5297.35
-   ],
-   [
     1795725605,
     5297.35
    ],
@@ -94898,6 +94894,10 @@
    ],
    [
     1796240018,
+    5297.35
+   ],
+   [
+    1796240207,
     5297.35
    ]
   ],
@@ -96544,10 +96544,6 @@
   },
   "equity_curve": [
    [
-    1795725423,
-    128183.18
-   ],
-   [
     1795725605,
     128183.18
    ],
@@ -108542,15 +108538,19 @@
    [
     1796240018,
     128183.18
+   ],
+   [
+    1796240207,
+    128183.18
    ]
   ],
   "open": {},
   "started": "2026-10-23T14:50:15+00:00",
   "market_open": true,
-  "last_decision_ms": 1796239476930,
+  "last_decision_ms": 1796240195797,
   "view": {
-   "ts": 1796239476930,
-   "claude": "Piyasa kapan\u0131\u015fa yak\u0131n yatay seyrediyor ve kalan s\u00fcre bracket hedefleri i\u00e7in yetersiz oldu\u011fundan yeni pozisyon a\u00e7mamak en mant\u0131kl\u0131s\u0131.",
+   "ts": 1796240195797,
+   "claude": "Piyasa kapan\u0131\u015fa yakla\u015f\u0131k 25 dakika kala yatay ve d\u00fc\u015f\u00fck volatilitede seyrediyor; 1-3 saatlik vade ve braket seviyeleri bu kalan s\u00fcreyle uyumsuz oldu\u011fu i\u00e7in yeni pozisyon a\u00e7mamak en disiplinli tercih.",
    "gpt": "",
    "gpt_model": null,
    "claude_model": "claude-opus-5-5",
@@ -108588,7 +108588,7 @@
     "AAPL": {
      "claude": [
       "none",
-      0.2
+      0.25
      ],
      "gpt": [
       null,
@@ -108598,7 +108598,7 @@
     "TSLA": {
      "claude": [
       "none",
-      0.35
+      0.3
      ],
      "gpt": [
       null,
@@ -108725,10 +108725,6 @@
   },
   "equity_curve": [
    [
-    1795725423,
-    4876.96
-   ],
-   [
     1795725605,
     4876.96
    ],
@@ -120722,6 +120718,10 @@
    ],
    [
     1796240018,
+    4876.96
+   ],
+   [
+    1796240207,
     4876.96
    ]
   ],
@@ -120980,10 +120980,6 @@
   },
   "equity_curve": [
    [
-    1795725423,
-    100
-   ],
-   [
     1795725605,
     100
    ],
@@ -132977,6 +132973,10 @@
    ],
    [
     1796240018,
+    100
+   ],
+   [
+    1796240207,
     100
    ]
   ],
