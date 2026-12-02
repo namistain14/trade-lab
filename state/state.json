@@ -96,10 +96,6 @@
   },
   "equity_curve": [
    [
-    1795707906,
-    5145.97
-   ],
-   [
     1795708085,
     5145.97
    ],
@@ -12093,6 +12089,10 @@
    ],
    [
     1796222508,
+    5145.97
+   ],
+   [
+    1796222694,
     5145.97
    ]
   ],
@@ -15168,10 +15168,6 @@
   },
   "equity_curve": [
    [
-    1795707906,
-    4868.5
-   ],
-   [
     1795708085,
     4868.5
    ],
@@ -27165,6 +27161,10 @@
    ],
    [
     1796222508,
+    4868.5
+   ],
+   [
+    1796222694,
     4868.5
    ]
   ],
@@ -29939,8 +29939,6 @@
   ]
  },
  "log": [
-  "01.12 16:15 N  NEWS (25 new) score -0.15 conf 0.35: Yeni ba\u015fl\u0131klarda jeopolitik risk (Kiev'e Rus sald\u0131r\u0131lar\u0131, BM'nin \u0130srail'e sava\u015f su\u00e7u su\u00e7lamas\u0131) alt\u0131n i\u00e7in hafif destekleyici olsa da, ING'nin \"Fed fiyatlamas\u0131 dolar\u0131 destekliyor\" yorumu ve Wall Street'in 2027'de faiz art\u0131\u015f\u0131 beklentisi (inflasyonun kal\u0131c\u0131l\u0131\u011f\u0131) alt\u0131n i\u00e7in bask\u0131lay\u0131c\u0131. Dolar ise bir miktar geri \u00e7ekiliyor ve haberler kar\u0131\u015f\u0131k oldu\u011fu i\u00e7in g\u00fcven d\u00fc\u015f\u00fck.",
-  "01.12 16:27 N  GPT news failed: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.",
   "01.12 16:27 N  NEWS (10 new) score -0.10 conf 0.35: ",
   "01.12 16:30 B6  seans \u00f6ncesi g\u00f6r\u00fc\u015f: Endeksler a\u00e7\u0131l\u0131\u015f \u00f6ncesi pozitif ve NVDA haberleri teknoloji i\u015ftah\u0131n\u0131 destekliyor, ancak son saatte momentum yatay seyrediyor.",
   "01.12 16:39 N  GPT news failed: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.",
@@ -30238,7 +30236,9 @@
   "02.12 17:32 B6  GPT cevap vermedi: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.",
   "02.12 17:32 B6  karar turu: Claude \u00abSPY yatay seyrederken QQQ teknoloji a\u011f\u0131rl\u0131kl\u0131 sat\u0131\u015flarla hafif ekside; se\u00e7ici ve habere dayal\u0131 i\u015flemler \u00f6ne \u00e7\u0131k\u0131yor.\u00bb / GPT \u00ab-\u00bb",
   "02.12 17:41 N  GPT news failed: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.",
-  "02.12 17:41 N  NEWS (11 new) score -0.20 conf 0.40: Fed'in bu ay ve gelecek y\u0131l ba\u015f\u0131nda faiz art\u0131rabilece\u011fine dair haberler (Reuters, Citigroup, Dudley) ve g\u00fc\u00e7l\u00fc dolar reel faiz beklentilerini y\u00fckselterek alt\u0131 bask\u0131l\u0131yor. Buna kar\u015f\u0131l\u0131k Ukrayna/Hormuz kaynakl\u0131 jeopolitik gerilim ve zay\u0131f ABD \u00f6zel istihdam\u0131 (Kitco'da alt\u0131n\u0131n 3.700 dolara y\u00fckseli\u015fi) k\u0131smen destekleyici; bu kar\u0131\u015f\u0131k sinyaller ve b\u00fcy\u00fck b\u00f6l\u00fcm\u00fc zaten fiyatlanm\u0131\u015f haberler g\u00fcveni s\u0131n\u0131rl\u0131yor."
+  "02.12 17:41 N  NEWS (11 new) score -0.20 conf 0.40: Fed'in bu ay ve gelecek y\u0131l ba\u015f\u0131nda faiz art\u0131rabilece\u011fine dair haberler (Reuters, Citigroup, Dudley) ve g\u00fc\u00e7l\u00fc dolar reel faiz beklentilerini y\u00fckselterek alt\u0131 bask\u0131l\u0131yor. Buna kar\u015f\u0131l\u0131k Ukrayna/Hormuz kaynakl\u0131 jeopolitik gerilim ve zay\u0131f ABD \u00f6zel istihdam\u0131 (Kitco'da alt\u0131n\u0131n 3.700 dolara y\u00fckseli\u015fi) k\u0131smen destekleyici; bu kar\u0131\u015f\u0131k sinyaller ve b\u00fcy\u00fck b\u00f6l\u00fcm\u00fc zaten fiyatlanm\u0131\u015f haberler g\u00fcveni s\u0131n\u0131rl\u0131yor.",
+  "02.12 17:44 B6  GPT cevap vermedi: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.",
+  "02.12 17:44 B6  karar turu: Claude \u00abGeni\u015f piyasa yatay seyrederken teknoloji, NVDA \u00f6nc\u00fcl\u00fc\u011f\u00fcnde zay\u0131f; \u015firkete \u00f6zel olumsuz haber ta\u015f\u0131yan isimlerde a\u015fa\u011f\u0131 y\u00f6nl\u00fc momentum \u00f6ne \u00e7\u0131k\u0131yor.\u00bb / GPT \u00ab-\u00bb"
  ],
  "gold_big": {
   "account": {
@@ -30425,10 +30425,6 @@
   },
   "equity_curve": [
    [
-    1795707906,
-    4963.78
-   ],
-   [
     1795708085,
     4963.78
    ],
@@ -42422,6 +42418,10 @@
    ],
    [
     1796222508,
+    4963.78
+   ],
+   [
+    1796222694,
     4963.78
    ]
   ],
@@ -42537,10 +42537,6 @@
   },
   "equity_curve": [
    [
-    1795707906,
-    4975.18
-   ],
-   [
     1795708085,
     4975.18
    ],
@@ -54534,6 +54530,10 @@
    ],
    [
     1796222508,
+    4975.18
+   ],
+   [
+    1796222694,
     4975.18
    ]
   ],
@@ -54619,10 +54619,6 @@
   },
   "equity_curve": [
    [
-    1795707906,
-    4993.28
-   ],
-   [
     1795708085,
     4993.28
    ],
@@ -66616,6 +66612,10 @@
    ],
    [
     1796222508,
+    4993.28
+   ],
+   [
+    1796222694,
     4993.28
    ]
   ]
@@ -66826,10 +66826,6 @@
   },
   "equity_curve": [
    [
-    1795707906,
-    4969.22
-   ],
-   [
     1795708085,
     4969.22
    ],
@@ -78823,6 +78819,10 @@
    ],
    [
     1796222508,
+    4969.22
+   ],
+   [
+    1796222694,
     4969.22
    ]
   ],
@@ -82901,10 +82901,6 @@
   },
   "equity_curve": [
    [
-    1795707906,
-    5297.35
-   ],
-   [
     1795708085,
     5297.35
    ],
@@ -94898,6 +94894,10 @@
    ],
    [
     1796222508,
+    5297.35
+   ],
+   [
+    1796222694,
     5297.35
    ]
   ],
@@ -96544,10 +96544,6 @@
   },
   "equity_curve": [
    [
-    1795707906,
-    128183.18
-   ],
-   [
     1795708085,
     128183.18
    ],
@@ -108542,23 +108538,27 @@
    [
     1796222508,
     128183.18
+   ],
+   [
+    1796222694,
+    128183.18
    ]
   ],
   "open": {},
   "started": "2026-10-23T14:50:15+00:00",
   "market_open": true,
-  "last_decision_ms": 1796221961821,
+  "last_decision_ms": 1796222681511,
   "view": {
-   "ts": 1796221961821,
-   "claude": "SPY yatay seyrederken QQQ teknoloji a\u011f\u0131rl\u0131kl\u0131 sat\u0131\u015flarla hafif ekside; se\u00e7ici ve habere dayal\u0131 i\u015flemler \u00f6ne \u00e7\u0131k\u0131yor.",
+   "ts": 1796222681511,
+   "claude": "Geni\u015f piyasa yatay seyrederken teknoloji, NVDA \u00f6nc\u00fcl\u00fc\u011f\u00fcnde zay\u0131f; \u015firkete \u00f6zel olumsuz haber ta\u015f\u0131yan isimlerde a\u015fa\u011f\u0131 y\u00f6nl\u00fc momentum \u00f6ne \u00e7\u0131k\u0131yor.",
    "gpt": "",
    "gpt_model": null,
    "claude_model": "claude-opus-5-5",
    "picks": {
     "SPY": {
      "claude": [
-      null,
-      null
+      "none",
+      0.2
      ],
      "gpt": [
       null,
@@ -108567,8 +108567,8 @@
     },
     "QQQ": {
      "claude": [
-      null,
-      null
+      "none",
+      0.3
      ],
      "gpt": [
       null,
@@ -108578,7 +108578,7 @@
     "NVDA": {
      "claude": [
       "short",
-      0.55
+      0.5
      ],
      "gpt": [
       null,
@@ -108587,7 +108587,7 @@
     },
     "AAPL": {
      "claude": [
-      "none",
+      "short",
       0.4
      ],
      "gpt": [
@@ -108725,10 +108725,6 @@
   },
   "equity_curve": [
    [
-    1795707906,
-    4876.96
-   ],
-   [
     1795708085,
     4876.96
    ],
@@ -120722,6 +120718,10 @@
    ],
    [
     1796222508,
+    4876.96
+   ],
+   [
+    1796222694,
     4876.96
    ]
   ],
@@ -120980,10 +120980,6 @@
   },
   "equity_curve": [
    [
-    1795707906,
-    100
-   ],
-   [
     1795708085,
     100
    ],
@@ -132977,6 +132973,10 @@
    ],
    [
     1796222508,
+    100
+   ],
+   [
+    1796222694,
     100
    ]
   ],
