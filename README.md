@@ -1,7 +1,7 @@
 # trade-lab — SANAL işlem denemesi
 
 > ⚠️ Bu tamamen **sanal (paper) trading**. Hiçbir borsaya emir gitmez, gerçek para yoktur.
-> Son güncelleme: 03.12.2026 01:11 (İstanbul)
+> Son güncelleme: 03.12.2026 01:14 (İstanbul)
 
 ## Bot A — Kripto 1 saatlik trend (x1)
 
@@ -34,7 +34,7 @@ Son işlemler:
 
 **Hesap değeri: 5,297.35 $** (başlangıç 5,000 $, +297.35 $ / %+5.95)
 
-Son haber analizi (03.12 01:02): Claude puan **-0.20**, güven 0.40 — Jeopolitik gerilim (Hürmüz'de İran saldırıları, Ukrayna'nın yayılma riski) güvenli liman talebi yaratarak altı destekler; ancak en yeni ve en somut finansal başlıklar sıkılaşma beklentilerini ve güçlenen doları öne çıkarıyor (USD yeni zirvelerde, "Fed faiz artırımı" bahisleri). Bu faktörler altı baskılayabileceği için net etki hafif negatif, güven düşük çünkü sinyaller çelişkili ve bir kısmı zaten fiyatlanmış olabilir.
+Son haber analizi (03.12 01:14): Claude puan **-0.30**, güven 0.50 — Yeni gelen en önemli haber, doların 21 aylık zirveye çıkması ve Fed faiz artırımı beklentilerinin güçlenmesi; bu, altın için 1-4 saatlik vadede baskılayıcıdır. Hormuz'daki İran kaynaklı çatışmanın tırmanması ve Ukrayna savaşının yayılma riski güvenli liman talebini destekliyor, ancak bu jeopolitik etki kısmen fiyatlanmış ve haberler karışık olduğu için güven sınırlı tutuldu.
 
 Son işlemler:
 
@@ -103,8 +103,6 @@ Son işlemler:
 ## Son olaylar
 
 ```
-02.12 23:01 B6  karar turu: Claude «Saat 16:01 itibarıyla normal seans kapandı; endeksler yatay kapanırken mesai sonrası düşük likidite ve geniş spreadler yeni pozisyon açmayı cazip kılmıyor.» / GPT «-»
-02.12 23:13 B6  GPT cevap vermedi: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.
 02.12 23:13 B6  karar turu: Claude «Saat 16:13 itibarıyla normal seans kapandı; seans sonrası düşük likidite ve sınırlı haber akışı nedeniyle yeni pozisyon açmak için yeterli avantaj görülmüyor.» / GPT «-»
 03.12 00:01 N  GPT news failed: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.
 03.12 00:01 N  NEWS (43 new) score +0.10 conf 0.35: Haberler çelişkili: Fed'in Aralık'ta faiz artırma olasılığının %100 fiyatlanması ve dolar yükselişi altın için baskılayıcı, ancak zayıf ABD istihdam verisinin faiz artırma beklentilerini törpülemesi ve altının bu habere sert tepki vermesi destekleyici. Ukrayna savaşının yayılma riski ve Orta Doğu gerilimleri sınırlı güvenli liman talebi yaratabilir; Goldman'ın hedef düşürmesi ise olumsuz. Net etki hafif pozitif ama düşük güvenle.
@@ -118,6 +116,8 @@ Son işlemler:
 03.12 00:50 N  NEWS (10 new) score -0.20 conf 0.40: Jeopolitik risk (Ukrayna'da yayılma uyarısı, Hormuz'da İran çatışmaları) güvenli liman talebiyle altı destekliyor; ancak Fed faiz artırımı beklentileri ve dolar'ın yeni zirvelere yakın seyri altı baskılıyor. Bu hawkish/dolar etkisi daha belirgin olduğu için net görünüm hafif negatif, birbiriyle çelişen haberler nedeniyle güven düşük.
 03.12 01:02 N  GPT news failed: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.
 03.12 01:02 N  NEWS (11 new) score -0.20 conf 0.40: Jeopolitik gerilim (Hürmüz'de İran saldırıları, Ukrayna'nın yayılma riski) güvenli liman talebi yaratarak altı destekler; ancak en yeni ve en somut finansal başlıklar sıkılaşma beklentilerini ve güçlenen doları öne çıkarıyor (USD yeni zirvelerde, "Fed faiz artırımı" bahisleri). Bu faktörler altı baskılayabileceği için net etki hafif negatif, güven düşük çünkü sinyaller çelişkili ve bir kısmı zaten fiyatlanmış olabilir.
+03.12 01:14 N  GPT news failed: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.
+03.12 01:14 N  NEWS (6 new) score -0.30 conf 0.50: Yeni gelen en önemli haber, doların 21 aylık zirveye çıkması ve Fed faiz artırımı beklentilerinin güçlenmesi; bu, altın için 1-4 saatlik vadede baskılayıcıdır. Hormuz'daki İran kaynaklı çatışmanın tırmanması ve Ukrayna savaşının yayılma riski güvenli liman talebini destekliyor, ancak bu jeopolitik etki kısmen fiyatlanmış ve haberler karışık olduğu için güven sınırlı tutuldu.
 ```
 
 Günlük analiz raporları: `reports/` klasörü. Ayarlar: `config.yaml`.
