@@ -1,7 +1,7 @@
 # trade-lab — SANAL işlem denemesi
 
 > ⚠️ Bu tamamen **sanal (paper) trading**. Hiçbir borsaya emir gitmez, gerçek para yoktur.
-> Son güncelleme: 02.12.2026 20:56 (İstanbul)
+> Son güncelleme: 02.12.2026 20:59 (İstanbul)
 
 ## Bot A — Kripto 1 saatlik trend (x1)
 
@@ -103,8 +103,6 @@ Son işlemler:
 ## Son olaylar
 
 ```
-02.12 19:47 S3  KURUL WTI: işlem yok, üç üyeden biri cevap vermedi
-02.12 19:55 N  GPT news failed: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.
 02.12 19:55 N  NEWS (10 new) score -0.30 conf 0.50: Fed faiz artırımı beklentileri ve dolardaki yükseliş altın için baskı oluşturuyor; Rubio'nun Ukrayna savaşının yayılma riski uyarısı ise büyük ölçüde söylem düzeyinde ve kısmen fiyatlanmış olduğu için güvenli liman talebini sınırlı artırıyor. Bu nedenle kısa vadede hafif negatif bir görünüm var.
 02.12 19:59 B6  GPT cevap vermedi: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.
 02.12 19:59 B6  karar turu: Claude «Piyasa genel olarak yatay; teknoloji NVDA kaynaklı baskı altında, en net fırsat taze olumsuz haberlere sahip TSLA'da açığa satış.» / GPT «-»
@@ -118,6 +116,8 @@ Son işlemler:
 02.12 20:35 B6  karar turu: Claude «Piyasa öğleden sonra teknoloji öncülüğünde hafif toparlanıyor, ancak şirkete özel olumsuz haberler TSLA üzerinde baskı yaratıyor.» / GPT «-»
 02.12 20:47 B6  GPT cevap vermedi: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.
 02.12 20:47 B6  karar turu: Claude «Piyasa öğleden sonra hafif yukarı eğilimli. Teknoloji gün içi zayıf ancak son saatte toparlanıyor; seçici ve temkinli işlem uygun.» / GPT «-»
+02.12 20:59 B6  GPT cevap vermedi: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.
+02.12 20:59 B6  karar turu: Claude «Piyasa öğleden sonra hafif pozitif bir toparlanma içinde, teknoloji hisseleri günün kayıplarını geri almaya çalışıyor.» / GPT «-»
 ```
 
 Günlük analiz raporları: `reports/` klasörü. Ayarlar: `config.yaml`.
