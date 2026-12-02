@@ -1,7 +1,7 @@
 # trade-lab — SANAL işlem denemesi
 
 > ⚠️ Bu tamamen **sanal (paper) trading**. Hiçbir borsaya emir gitmez, gerçek para yoktur.
-> Son güncelleme: 02.12.2026 16:01 (İstanbul)
+> Son güncelleme: 02.12.2026 16:04 (İstanbul)
 
 ## Bot A — Kripto 1 saatlik trend (x1)
 
@@ -34,7 +34,7 @@ Son işlemler:
 
 **Hesap değeri: 5,297.35 $** (başlangıç 5,000 $, +297.35 $ / %+5.95)
 
-Son haber analizi (02.12 15:52): Claude puan **-0.60**, güven 0.70 — Fed'in faiz artırımı beklentileri güçleniyor, dolar 21 aylık zirvede ve gerçek faizler yükseliyor; bu altın için net baskı. Jeopolitik tarafta güvenli liman talebini destekleyecek yeni bir kriz başlığı yok, bu nedenle düşüş yönlü görüş hakim.
+Son haber analizi (02.12 16:04): Claude puan **-0.35**, güven 0.40 — Fed'in bu ay ve gelecek yıl başında faiz artırabileceği yönündeki haberler ile güçlü doların (JOLTS verisi, yen 161) birleşimi altın için kısa vadede baskı yaratır. Ukrayna, İran ve Sudan'daki savaş haberleri güvenli liman talebini sınırlı artırabilir, ancak bu gerilimler büyük ölçüde fiyatlanmış durumda; ayrıca altın fiyatı kaynakları arasında çelişkili (3.600$ altı ve 3.920$ hedefi) olduğu için güven düşük.
 
 Son işlemler:
 
@@ -103,8 +103,6 @@ Son işlemler:
 ## Son olaylar
 
 ```
-02.12 14:35 N  NEWS (11 new) score -0.35 conf 0.50: Dolar endeksi 21 aylık zirvede ve piyasada Fed faiz artırımı beklentisi altında altın üzerindeki baskı sürüyor; ADP istihdam verisi öncesinde bu baskı kısa vadede sürebilir. Rubio'nun Ukrayna savaşının NATO topraklarına yayılma riski uyarısı jeopolitik talebi bir miktar destekleyebilir, ancak bu uyarılar büyük ölçüde fiyatlanmış ve somut bir yeni tırmanma yok, bu yüzden etkisi sınırlı kalır.
-02.12 14:47 N  GPT news failed: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.
 02.12 14:47 N  NEWS (13 new) score -0.25 conf 0.50: Rubio'nun Ukrayna savaşının yayılma riski uyarısı jeopolitik talebi hafifçe destekliyor, ancak bu haber tekrar tekrar geçtiği için büyük ölçüde fiyatlanmış durumda. DXY'nin 21 aylık zirvesi ve Fed faiz artırımı beklentilerinin yükselmesi ise altın için belirgin bir baskı oluşturuyor; bu nedenle kısa vadede hafif negatif bir görünüm var.
 02.12 15:00 N  GPT news failed: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.
 02.12 15:00 N  NEWS (14 new) score +0.05 conf 0.20: Yeni başlıkların çoğu (Buffett'ın ölümü, MLB lokavtı, Jensen Huang ifadesi, yerel haberler) altının fiyatını doğrudan etkileyecek nitelikte değil. Çin'in uzay silahı testi ve İngiltere'nin Rus uydu sistemine yaptırımı gibi jeopolitik haberler sınırlı bir güvenli liman talebi yaratabilir, ancak etkisi küçük ve büyük ölçüde fiyatlanmış görünüyor; Fed, dolar veya enflasyon tarafında yeni bir veri yok.
@@ -118,6 +116,8 @@ Son işlemler:
 02.12 15:43 B5P  NEWS (45 new) score +0.60 conf 0.60: Hürmüz Boğazı'nda tanker yangını ve mayın çarpmaları haberleri (IRGC iddiası, bağımsız doğrulama yok) arz riskini artırıyor ve Brent'i 96 doları üzerine taşıyan yükselişi destekliyor. Bu haberler fiyatta kısmen yansımış olduğu ve kaynakların bir kısmı doğrulanmadığı için güven orta düzeyde tutuldu.
 02.12 15:52 N  GPT news failed: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.
 02.12 15:52 N  NEWS (37 new) score -0.60 conf 0.70: Fed'in faiz artırımı beklentileri güçleniyor, dolar 21 aylık zirvede ve gerçek faizler yükseliyor; bu altın için net baskı. Jeopolitik tarafta güvenli liman talebini destekleyecek yeni bir kriz başlığı yok, bu nedenle düşüş yönlü görüş hakim.
+02.12 16:04 N  GPT news failed: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.
+02.12 16:04 N  NEWS (26 new) score -0.35 conf 0.40: Fed'in bu ay ve gelecek yıl başında faiz artırabileceği yönündeki haberler ile güçlü doların (JOLTS verisi, yen 161) birleşimi altın için kısa vadede baskı yaratır. Ukrayna, İran ve Sudan'daki savaş haberleri güvenli liman talebini sınırlı artırabilir, ancak bu gerilimler büyük ölçüde fiyatlanmış durumda; ayrıca altın fiyatı kaynakları arasında çelişkili (3.600$ altı ve 3.920$ hedefi) olduğu için güven düşük.
 ```
 
 Günlük analiz raporları: `reports/` klasörü. Ayarlar: `config.yaml`.
