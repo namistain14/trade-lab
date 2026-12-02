@@ -1,7 +1,7 @@
 # trade-lab — SANAL işlem denemesi
 
 > ⚠️ Bu tamamen **sanal (paper) trading**. Hiçbir borsaya emir gitmez, gerçek para yoktur.
-> Son güncelleme: 03.12.2026 00:10 (İstanbul)
+> Son güncelleme: 03.12.2026 00:13 (İstanbul)
 
 ## Bot A — Kripto 1 saatlik trend (x1)
 
@@ -34,7 +34,7 @@ Son işlemler:
 
 **Hesap değeri: 5,297.35 $** (başlangıç 5,000 $, +297.35 $ / %+5.95)
 
-Son haber analizi (03.12 00:01): Claude puan **+0.10**, güven 0.35 — Haberler çelişkili: Fed'in Aralık'ta faiz artırma olasılığının %100 fiyatlanması ve dolar yükselişi altın için baskılayıcı, ancak zayıf ABD istihdam verisinin faiz artırma beklentilerini törpülemesi ve altının bu habere sert tepki vermesi destekleyici. Ukrayna savaşının yayılma riski ve Orta Doğu gerilimleri sınırlı güvenli liman talebi yaratabilir; Goldman'ın hedef düşürmesi ise olumsuz. Net etki hafif pozitif ama düşük güvenle.
+Son haber analizi (03.12 00:13): Claude puan **-0.15**, güven 0.40 — Fed faiz artırımı beklentileri (Aralık toplantısı için piyasa olasılığı %100) ve doların yeni zirvelere yakın seyretmesi altın için baskılayıcı; buna karşın Ukrayna'daki saldırıların yayılma riski ve Rubio'nun uyarıları sınırlı bir güvenli liman talebi destekliyor. Güvenli liman etkisi zayıf ve büyük ölçüde fiyatlanmış olduğundan genel etki hafif negatif.
 
 Son işlemler:
 
@@ -103,8 +103,6 @@ Son işlemler:
 ## Son olaylar
 
 ```
-02.12 22:00 B6  karar turu: Claude «Piyasa yatay ve hafif zayıf bir seyirde; teknoloji hisselerinde baskı sürüyor ancak kapanışa doğru güçlü bir yön sinyali yok.» / GPT «-»
-02.12 22:12 B6  GPT cevap vermedi: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.
 02.12 22:12 B6  karar turu: Claude «Piyasa kapanışa doğru yatay seyrediyor; seçici olarak güçlü momentumlu hisselerde sınırlı alım avantajı var.» / GPT «-»
 02.12 22:24 B6  GPT cevap vermedi: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.
 02.12 22:24 B6  karar turu: Claude «Piyasa kapanışa yakın yatay seyrediyor ve kalan süre bracket hedefleri için yetersiz olduğundan yeni pozisyon açmamak en mantıklısı.» / GPT «-»
@@ -118,6 +116,8 @@ Son işlemler:
 02.12 23:13 B6  karar turu: Claude «Saat 16:13 itibarıyla normal seans kapandı; seans sonrası düşük likidite ve sınırlı haber akışı nedeniyle yeni pozisyon açmak için yeterli avantaj görülmüyor.» / GPT «-»
 03.12 00:01 N  GPT news failed: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.
 03.12 00:01 N  NEWS (43 new) score +0.10 conf 0.35: Haberler çelişkili: Fed'in Aralık'ta faiz artırma olasılığının %100 fiyatlanması ve dolar yükselişi altın için baskılayıcı, ancak zayıf ABD istihdam verisinin faiz artırma beklentilerini törpülemesi ve altının bu habere sert tepki vermesi destekleyici. Ukrayna savaşının yayılma riski ve Orta Doğu gerilimleri sınırlı güvenli liman talebi yaratabilir; Goldman'ın hedef düşürmesi ise olumsuz. Net etki hafif pozitif ama düşük güvenle.
+03.12 00:13 N  GPT news failed: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.
+03.12 00:13 N  NEWS (12 new) score -0.15 conf 0.40: Fed faiz artırımı beklentileri (Aralık toplantısı için piyasa olasılığı %100) ve doların yeni zirvelere yakın seyretmesi altın için baskılayıcı; buna karşın Ukrayna'daki saldırıların yayılma riski ve Rubio'nun uyarıları sınırlı bir güvenli liman talebi destekliyor. Güvenli liman etkisi zayıf ve büyük ölçüde fiyatlanmış olduğundan genel etki hafif negatif.
 ```
 
 Günlük analiz raporları: `reports/` klasörü. Ayarlar: `config.yaml`.
