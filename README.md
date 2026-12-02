@@ -1,7 +1,7 @@
 # trade-lab — SANAL işlem denemesi
 
 > ⚠️ Bu tamamen **sanal (paper) trading**. Hiçbir borsaya emir gitmez, gerçek para yoktur.
-> Son güncelleme: 03.12.2026 02:36 (İstanbul)
+> Son güncelleme: 03.12.2026 02:39 (İstanbul)
 
 ## Bot A — Kripto 1 saatlik trend (x1)
 
@@ -34,7 +34,7 @@ Son işlemler:
 
 **Hesap değeri: 5,297.35 $** (başlangıç 5,000 $, +297.35 $ / %+5.95)
 
-Son haber analizi (03.12 02:27): Claude puan **+0.20**, güven 0.35 — Yeni ve en önemli haber, zayıf ADP istihdam verisinin faiz artışı beklentilerini törpüleyip altını 3.650 doları üzerine taşıması, kısa vadede hafif yükseliş yönlü. Buna karşılık doların yeni zirvelere yaklaşması ve sert Fed beklentileri altı baskılıyor, Ukrayna'daki savaşın yayılma riskine dair haberler ise sınırlı bir güvenli liman talebi yaratabilir; bu sinyaller çelişkili ve bir kısmı zaten fiyatlanmış olduğu için güven düşük.
+Son haber analizi (03.12 02:39): Claude puan **+0.15**, güven 0.40 — Haberler karışık: zayıf ADP istihdam verisi faiz artırımı beklentilerini törpüleyip altını 3.650 doların üzerine taşıdı ve "Fed'e rağmen altın direniyor" başlığı destekleyici. Buna karşılık doların yeni zirvelere yaklaşması ve şahin Fed bahisleri altı baskılıyor. Ukrayna savaşının yayılma riski için Rubio uyarısı küçük bir güvenli liman talebi sağlıyor ama fiyatlanmış ve somut bir tırmanış yok; bu nedenle sinyal zayıf ve güven düşük.
 
 Son işlemler:
 
@@ -103,8 +103,6 @@ Son işlemler:
 ## Son olaylar
 
 ```
-03.12 01:02 N  NEWS (11 new) score -0.20 conf 0.40: Jeopolitik gerilim (Hürmüz'de İran saldırıları, Ukrayna'nın yayılma riski) güvenli liman talebi yaratarak altı destekler; ancak en yeni ve en somut finansal başlıklar sıkılaşma beklentilerini ve güçlenen doları öne çıkarıyor (USD yeni zirvelerde, "Fed faiz artırımı" bahisleri). Bu faktörler altı baskılayabileceği için net etki hafif negatif, güven düşük çünkü sinyaller çelişkili ve bir kısmı zaten fiyatlanmış olabilir.
-03.12 01:14 N  GPT news failed: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.
 03.12 01:14 N  NEWS (6 new) score -0.30 conf 0.50: Yeni gelen en önemli haber, doların 21 aylık zirveye çıkması ve Fed faiz artırımı beklentilerinin güçlenmesi; bu, altın için 1-4 saatlik vadede baskılayıcıdır. Hormuz'daki İran kaynaklı çatışmanın tırmanması ve Ukrayna savaşının yayılma riski güvenli liman talebini destekliyor, ancak bu jeopolitik etki kısmen fiyatlanmış ve haberler karışık olduğu için güven sınırlı tutuldu.
 03.12 01:27 N  GPT news failed: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.
 03.12 01:27 N  NEWS (11 new) score -0.20 conf 0.40: Jeopolitik gerilim (Ukrayna'da saldırılar, Rubio'nun savaşın yayılma riski uyarısı) altın için güvenli liman desteği sağlıyor. Ancak Fed'in faiz artırımı beklentileri, güçlü doların yeniden zirveye yaklaşması ve Goldman'ın altın hedeflerini düşürmesi daha ağır bastığı için net etki hafif negatif. Bu haberlerin çoğu zaten fiyatlanmış olabileceğinden güven düşük.
@@ -118,6 +116,8 @@ Son işlemler:
 03.12 02:15 N  NEWS (6 new) score +0.10 conf 0.35: Jeopolitik gerilim (Ukrayna'da yayılma riski, Hürmüz Boğazı'ndaki İran cephesi) güvenli liman talebini hafifçe destekliyor; ancak güçlenen dolar, "sert" Fed beklentisi ve yapışkan tahvil getirileri altın üzerinde baskı yaratıyor. Altının sert Fed'e rağmen direnç göstermesi kısa vadeli yukarı eğilimi destekliyor, yine de sinyaller karışık ve büyük ölçüde fiyatlanmış.
 03.12 02:27 N  GPT news failed: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.
 03.12 02:27 N  NEWS (5 new) score +0.20 conf 0.35: Yeni ve en önemli haber, zayıf ADP istihdam verisinin faiz artışı beklentilerini törpüleyip altını 3.650 doları üzerine taşıması, kısa vadede hafif yükseliş yönlü. Buna karşılık doların yeni zirvelere yaklaşması ve sert Fed beklentileri altı baskılıyor, Ukrayna'daki savaşın yayılma riskine dair haberler ise sınırlı bir güvenli liman talebi yaratabilir; bu sinyaller çelişkili ve bir kısmı zaten fiyatlanmış olduğu için güven düşük.
+03.12 02:39 N  GPT news failed: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.
+03.12 02:39 N  NEWS (11 new) score +0.15 conf 0.40: Haberler karışık: zayıf ADP istihdam verisi faiz artırımı beklentilerini törpüleyip altını 3.650 doların üzerine taşıdı ve "Fed'e rağmen altın direniyor" başlığı destekleyici. Buna karşılık doların yeni zirvelere yaklaşması ve şahin Fed bahisleri altı baskılıyor. Ukrayna savaşının yayılma riski için Rubio uyarısı küçük bir güvenli liman talebi sağlıyor ama fiyatlanmış ve somut bir tırmanış yok; bu nedenle sinyal zayıf ve güven düşük.
 ```
 
 Günlük analiz raporları: `reports/` klasörü. Ayarlar: `config.yaml`.
