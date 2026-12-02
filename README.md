@@ -1,7 +1,7 @@
 # trade-lab — SANAL işlem denemesi
 
 > ⚠️ Bu tamamen **sanal (paper) trading**. Hiçbir borsaya emir gitmez, gerçek para yoktur.
-> Son güncelleme: 02.12.2026 21:33 (İstanbul)
+> Son güncelleme: 02.12.2026 21:36 (İstanbul)
 
 ## Bot A — Kripto 1 saatlik trend (x1)
 
@@ -103,8 +103,6 @@ Son işlemler:
 ## Son olaylar
 
 ```
-02.12 20:07 N  NEWS (10 new) score -0.20 conf 0.40: Rusya-Ukrayna savaşının yayılma riski ve Rubio uyarıları güvenli liman talebini bir miktar destekliyor, ancak haberlerin çoğu tekrar niteliğinde. Fed'in üç faiz artırımı beklentisi ve dolardaki yükseliş (yen 161'i aşarken) altın için baskılayıcı; net etki hafif negatif.
-02.12 20:11 B6  GPT cevap vermedi: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.
 02.12 20:11 B6  karar turu: Claude «SPY yatay ancak QQQ, NVDA kaynaklı baskıyla zayıf; piyasa genelinde yön belirsiz ve şirkete özel haberler öne çıkıyor.» / GPT «-»
 02.12 20:23 B6  GPT cevap vermedi: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.
 02.12 20:23 B6  karar turu: Claude «Piyasa genel olarak yatay; teknoloji tarafında hafif zayıflık var ve en net fırsat taze olumsuz haberlerle zayıflayan TSLA'da kısa pozisyon.» / GPT «-»
@@ -118,6 +116,8 @@ Son işlemler:
 02.12 21:11 B6  karar turu: Claude «Piyasa hafif pozitif ve yatay seyrediyor; teknoloji tarafında gün içi düşüşten sınırlı bir toparlanma var.» / GPT «-»
 02.12 21:24 B6  GPT cevap vermedi: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.
 02.12 21:24 B6  karar turu: Claude «Piyasa öğleden sonra sakin ve hafif pozitif seyrediyor; teknoloji hisselerinde sabahki satıştan sonra temkinli bir toparlanma görülüyor.» / GPT «-»
+02.12 21:36 B6  GPT cevap vermedi: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.
+02.12 21:36 B6  karar turu: Claude «Piyasa yatay ile hafif negatif seyrediyor; teknoloji hisselerinde gün sonuna doğru hafif satış baskısı görülüyor.» / GPT «-»
 ```
 
 Günlük analiz raporları: `reports/` klasörü. Ayarlar: `config.yaml`.
