@@ -1,7 +1,7 @@
 # trade-lab — SANAL işlem denemesi
 
 > ⚠️ Bu tamamen **sanal (paper) trading**. Hiçbir borsaya emir gitmez, gerçek para yoktur.
-> Son güncelleme: 02.12.2026 08:07 (İstanbul)
+> Son güncelleme: 02.12.2026 08:09 (İstanbul)
 
 ## Bot A — Kripto 1 saatlik trend (x1)
 
@@ -103,7 +103,6 @@ Son işlemler:
 ## Son olaylar
 
 ```
-02.12 07:06 N  GPT news failed: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.
 02.12 07:06 N  NEWS (11 new) score -0.60 conf 0.72: Altın, güçlü ABD doları (21 aylık zirveye yakın), yükselen tahviz getirileri (%5 üzeri) ve Fed'in faiz artırımı beklentileri nedeniyle baskı altında; güçlü ABD istihdam verisi bu beklentileri pekiştirdi. Savaş ve jeopolitik haberleri (İran, Ukrayna, Yemen) ise yeni ve fiyatlanmamış bir güvenli liman talebi sinyali vermiyor, bu nedenle yukarı yönlü etkisi sınırlı.
 02.12 07:18 N  GPT news failed: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.
 02.12 07:18 N  NEWS (15 new) score -0.60 conf 0.70: Güçlü ABD istihdam verisi ve Fed'de faiz artırımı beklentilerinin yükselmesi, doları 21 aylık zirveye yakın tutarak altın üzerinde ciddi baskı yaratıyor. Orta Doğu ve Lübnan kaynaklı jeopolitik haberler jeopolitik talebi destekleyebilir, ancak bunlar büyük ölçüde fiyatlanmış durumda olduğundan etkisi sınırlı kalmalı.
@@ -118,6 +117,7 @@ Son işlemler:
 02.12 08:07 N  GPT news failed: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.
 02.12 08:07 N  NEWS (11 new) score -0.50 conf 0.60: Faiz artırımı beklentileri (hatta 50 baz puanlık artış ihtimali) ve 21 aylık zirveye yakın dolar, altın üzerinde baskı yaratıyor; FXStreet de altının 3.600 doların altında kırılgan olduğunu belirtiyor. Ortadaki Orta Doğu gerilimi ve İran'ın Körfez petrol ihracatını tehdit etmesi güvenli liman talebi yaratabilir, ancak bu etkiler petrol kaynaklı enflasyon ve sertleşen Fed beklentileri yoluyla altını yine aşağı çekebilir; ABD işsizlik verisi öncesi belirsizlik nedeniyle güven sınırlı.
 02.12 08:07 ERROR B5P: No market data for BZ=F: https://query2.finance.yahoo.com: HTTP 200 {"chart":{"result":[{"meta":{"currency":"USD","symbol":"BZ=F","exchangeName":"NYM","fullExchangeName":"NY Mercantile","i
+02.12 08:09 ERROR B5P: No market data for BZ=F: https://query2.finance.yahoo.com: HTTP 200 {"chart":{"result":[{"meta":{"currency":"USD","symbol":"BZ=F","exchangeName":"NYM","fullExchangeName":"NY Mercantile","i
 ```
 
 Günlük analiz raporları: `reports/` klasörü. Ayarlar: `config.yaml`.
