@@ -1,7 +1,7 @@
 # trade-lab — SANAL işlem denemesi
 
 > ⚠️ Bu tamamen **sanal (paper) trading**. Hiçbir borsaya emir gitmez, gerçek para yoktur.
-> Son güncelleme: 03.12.2026 01:59 (İstanbul)
+> Son güncelleme: 03.12.2026 02:03 (İstanbul)
 
 ## Bot A — Kripto 1 saatlik trend (x1)
 
@@ -34,7 +34,7 @@ Son işlemler:
 
 **Hesap değeri: 5,297.35 $** (başlangıç 5,000 $, +297.35 $ / %+5.95)
 
-Son haber analizi (03.12 01:51): Claude puan **-0.05**, güven 0.30 — Jeopolitik tarafta Ukrayna'daki yayılma uyarıları ve Kyiv'deki büyükelçilik hasarı güvenli liman talebini destekliyor, ancak bunların çoğu zaten fiyatlanmış ve yeni bir kırılma yok. Öte yandan "Fed'in sıkılaşma beklentisi" ve ABD dolarının yeni zirvelere yaklaşması altın için net olarak baskı yaratıyor; bu nedenle etki hafif negatif ve düşük güvenli.
+Son haber analizi (03.12 02:03): Claude puan **+0.02**, güven 0.30 — Ukrayna'daki savaş ve Rubio'nun yayılma uyarıları güvenli liman talebini hafif destekliyor, ancak bu haberlerin büyük çoğunluğu eski ve zaten fiyatlanmış. Dolar gücü ile yükselen/inatçı tahvil getirileri ve yaklaşan Fed kararı altın için baskılayıcı; bu nedenle net etki nötre yakın.
 
 Son işlemler:
 
@@ -103,8 +103,6 @@ Son işlemler:
 ## Son olaylar
 
 ```
-03.12 00:25 N  NEWS (16 new) score -0.15 conf 0.40: Fed faiz artırımı beklentisi (Aralık toplantısı için %100 olasılık) ve güçlenen dolar/yüksek Treasury getirileri altın için baskılayıcı; buna karşılık İran-Hürmüz çatışmalarının tırmanması ve Ukrayna'daki savaş haberleri güvenli liman talebini destekliyor. Zayıf ADP/tarım dışı verisinin yarattığı kısa vadeli yükseliş ve Goldman'ın hedef düşürmesi karışık sinyal veriyor, bu yüzden güven düşük tutuldu.
-03.12 00:38 N  GPT news failed: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.
 03.12 00:38 N  NEWS (10 new) score -0.40 conf 0.60: Dolar 21 aylık zirveye çıkarken Fed faiz artırımı beklentileri güçleniyor; bu, reel faiz ve dolar kanalıyla altı baskılıyor. Ukrayna ve Hürmüz'deki tırmanış güvenli liman talebini destekliyor, ancak etkisi daha az belirgin ve kısmen fiyatlanmış durumda. Net görünüm, kısa vadede hafif-orta düzeyde negatif.
 03.12 00:50 N  GPT news failed: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.
 03.12 00:50 N  NEWS (10 new) score -0.20 conf 0.40: Jeopolitik risk (Ukrayna'da yayılma uyarısı, Hormuz'da İran çatışmaları) güvenli liman talebiyle altı destekliyor; ancak Fed faiz artırımı beklentileri ve dolar'ın yeni zirvelere yakın seyri altı baskılıyor. Bu hawkish/dolar etkisi daha belirgin olduğu için net görünüm hafif negatif, birbiriyle çelişen haberler nedeniyle güven düşük.
@@ -118,6 +116,8 @@ Son işlemler:
 03.12 01:39 N  NEWS (6 new) score -0.20 conf 0.40: Dolar yeni zirvelere yaklaşıyor ve piyasalar Fed'in sıkılaştırma (faiz artırımı) ihtimaline fiyat veriyor; bu, reel faizleri yukarı çekip altın için baskı oluşturuyor. Ukrayna'daki tırmanış haberleri (Rubio uyarıları, Kiev'deki Alman büyükelçiliğinin hasar görmesi) jeopolitik talebi destekliyor, ancak bu haberlerin büyük kısmı eski ve kısmen fiyatlanmış olduğundan etkisi sınırlı kalıyor.
 03.12 01:51 N  GPT news failed: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.
 03.12 01:51 N  NEWS (7 new) score -0.05 conf 0.30: Jeopolitik tarafta Ukrayna'daki yayılma uyarıları ve Kyiv'deki büyükelçilik hasarı güvenli liman talebini destekliyor, ancak bunların çoğu zaten fiyatlanmış ve yeni bir kırılma yok. Öte yandan "Fed'in sıkılaşma beklentisi" ve ABD dolarının yeni zirvelere yaklaşması altın için net olarak baskı yaratıyor; bu nedenle etki hafif negatif ve düşük güvenli.
+03.12 02:03 N  GPT news failed: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.
+03.12 02:03 N  NEWS (10 new) score +0.02 conf 0.30: Ukrayna'daki savaş ve Rubio'nun yayılma uyarıları güvenli liman talebini hafif destekliyor, ancak bu haberlerin büyük çoğunluğu eski ve zaten fiyatlanmış. Dolar gücü ile yükselen/inatçı tahvil getirileri ve yaklaşan Fed kararı altın için baskılayıcı; bu nedenle net etki nötre yakın.
 ```
 
 Günlük analiz raporları: `reports/` klasörü. Ayarlar: `config.yaml`.
