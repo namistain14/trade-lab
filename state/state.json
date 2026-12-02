@@ -96,10 +96,6 @@
   },
   "equity_curve": [
    [
-    1795584171,
-    5145.97
-   ],
-   [
     1795584351,
     5145.97
    ],
@@ -12093,6 +12089,10 @@
    ],
    [
     1796170330,
+    5145.97
+   ],
+   [
+    1796170517,
     5145.97
    ]
   ],
@@ -15168,10 +15168,6 @@
   },
   "equity_curve": [
    [
-    1795584171,
-    4868.5
-   ],
-   [
     1795584351,
     4868.5
    ],
@@ -27166,34 +27162,29 @@
    [
     1796170330,
     4868.5
+   ],
+   [
+    1796170517,
+    4868.5
    ]
   ],
   "news": {
-   "score": -0.4,
-   "confidence": 0.6,
-   "reason": "G\u00fc\u00e7l\u00fc ABD verileri (JOLTS ve istihdam), y\u00fckselen tahvil getirileri ve dolar\u0131n yeni zirvelere yak\u0131n i\u015flem g\u00f6rmesi alt\u0131n \u00fczerinde bask\u0131 yarat\u0131yor; alt\u0131n 3.600 dolar civar\u0131na gerilemi\u015f durumda. \u0130ran sava\u015f\u0131 ve b\u00fct\u00e7e/kapanma riski g\u00fcvenli liman talebini destekleyebilir, ancak bu haber ak\u0131\u015f\u0131 dolar\u0131n ve faizlerin etkisinin gerisinde kal\u0131yor; bu nedenle net g\u00f6r\u00fcn\u00fcm hafif negatif.",
+   "score": -0.6,
+   "confidence": 0.72,
+   "reason": "G\u00fc\u00e7l\u00fc ABD istihdam ve JOLTS verileri faiz art\u0131r\u0131m\u0131 beklentilerini y\u00fckseltti, 10 y\u0131ll\u0131k tahvil getirisi %5'e yakla\u015ft\u0131 ve dolar yeni zirvelere \u00e7\u0131kt\u0131; bu \u00fc\u00e7l\u00fc alt\u0131n i\u00e7in net olarak bask\u0131 olu\u015fturuyor. \u0130ran sava\u015f\u0131 ve Ukrayna g\u00f6r\u00fc\u015fmeleri gibi jeopolitik haberler g\u00fcvenli liman talebini destekleyebilir, ancak bu geli\u015fmeler b\u00fcy\u00fck \u00f6l\u00e7\u00fcde fiyatlanm\u0131\u015f ve etkisi s\u0131n\u0131rl\u0131 g\u00f6r\u00fcn\u00fcyor.",
    "n": 45,
-   "ts": 1796169794312,
-   "new_headlines": 5,
+   "ts": 1796170516115,
+   "new_headlines": 17,
    "key_events": [
-    "ABD JOLTS ve istihdam verileri beklentileri a\u015ft\u0131, dolar y\u00fckseldi",
-    "10 y\u0131ll\u0131k ABD tahvil getirisi %5'in \u00fczerine \u00e7\u0131kt\u0131, alt\u0131n ~3.600$'a geriledi",
-    "\u0130ran sava\u015f\u0131na ili\u015fkin fon ve kapatma tart\u0131\u015fmalar\u0131 g\u00fcvenli liman talebini s\u0131n\u0131rl\u0131 destekliyor"
+    "ABD istihdam ve JOLTS verileri g\u00fc\u00e7l\u00fc geldi, faiz art\u0131r\u0131m\u0131 beklentileri y\u00fckseldi",
+    "Dolar yeni zirvelere \u00e7\u0131kt\u0131, 10 y\u0131ll\u0131k getiri %5 yak\u0131n\u0131nda",
+    "Alt\u0131n yakla\u015f\u0131k 3.600 dolara geriledi; \u0130ran sava\u015f\u0131 finansman k\u0131s\u0131tlamas\u0131 giri\u015fimi s\u0131n\u0131rl\u0131 g\u00fcvenli liman etkisi"
    ],
    "gpt": null,
    "score_placeholder": "none",
    "score_note": "none"
   },
   "news_history": [
-   {
-    "ts": 1795727409442,
-    "score": -0.3,
-    "confidence": 0.4,
-    "reason": "G\u00fc\u00e7l\u00fc GSY\u0130H ve daha sert PCE enflasyonu Fed faiz art\u0131r\u0131m\u0131 beklentilerini g\u00fc\u00e7lendirerek alt\u0131 bask\u0131l\u0131yor; ayr\u0131ca ABD dolar\u0131 toparlanma sinyali veriyor. Ukrayna ve \u0130ran kaynakl\u0131 jeopolitik gerilim alt\u0131n i\u00e7in destekleyici olsa da bu risk primi b\u00fcy\u00fck \u00f6l\u00e7\u00fcde fiyatlanm\u0131\u015f g\u00f6r\u00fcn\u00fcyor, bu nedenle hafif negatif bir g\u00f6r\u00fcn\u00fcm uygun.",
-    "new": 8,
-    "gpt_score": null,
-    "gpt_confidence": null
-   },
    {
     "ts": 1795728127865,
     "score": -0.5,
@@ -29884,63 +29875,70 @@
     "new": 5,
     "gpt_score": null,
     "gpt_confidence": null
+   },
+   {
+    "ts": 1796170516115,
+    "score": -0.6,
+    "confidence": 0.72,
+    "reason": "G\u00fc\u00e7l\u00fc ABD istihdam ve JOLTS verileri faiz art\u0131r\u0131m\u0131 beklentilerini y\u00fckseltti, 10 y\u0131ll\u0131k tahvil getirisi %5'e yakla\u015ft\u0131 ve dolar yeni zirvelere \u00e7\u0131kt\u0131; bu \u00fc\u00e7l\u00fc alt\u0131n i\u00e7in net olarak bask\u0131 olu\u015fturuyor. \u0130ran sava\u015f\u0131 ve Ukrayna g\u00f6r\u00fc\u015fmeleri gibi jeopolitik haberler g\u00fcvenli liman talebini destekleyebilir, ancak bu geli\u015fmeler b\u00fcy\u00fck \u00f6l\u00e7\u00fcde fiyatlanm\u0131\u015f ve etkisi s\u0131n\u0131rl\u0131 g\u00f6r\u00fcn\u00fcyor.",
+    "new": 17,
+    "gpt_score": null,
+    "gpt_confidence": null
    }
   ],
   "news_calls": {
    "date": "2026-12-02",
-   "n": 16
+   "n": 17
   },
   "news_seen": [
-   "\u2018General Hospital\u2019 Spoilers Wednesday, December 2: Ava Declares War, Justine\u2019s Vicious Threat, Drew\u2019s Dirty Scheme, Sonny Under Attack - IMDb",
-   "US Dollar in Beast Mode as Kiwi Cracks Historical Support - StoneX",
+   "Duckworth, Kaine, Merkley Announce New Amendment to Cut Off Funding from Trump\u2019s Illegal Iran War - Merkley (.gov)",
+   "Warren Buffett: 'The world's greatest investor' who pledged to give his fortune away",
+   "US Envoy Sees 'Positive Progress' In Ukraine War Talks - Barron's",
+   "Senate Democrats propose adding Iran War funding restrictions to CR - Breaking Defense",
+   "Gold Holds Drop as Strong US Jobs Data Keeps Rate-Hike Bets High - Bloomberg.com",
+   "Kushner strikes an upbeat tone on Russia-Ukraine talks after rare Senate briefing - AP News",
+   "Gold price rebound: margin, capex and project timing signals for mine planners - Geomechanics.io",
+   "Gold price today (December 2nd): Rising again, heading towards the $3,700/ounce mark. - Vietnam.vn",
+   "Trump Removes Longtime Sanctions on Azerbaijan - The New York Times",
+   "Gold prices today, December 2nd: SJC gold continues to face pressure, will world gold prices fall sharply? - Vietnam.vn",
+   "U.N. cites \u2018reasonable grounds to believe\u2019 Israel committed war crimes in Lebanon - The Washington Post",
    "Gold (XAUUSD), Silver, Platinum Forecasts \u2013 Gold Retreats As Dollar Tests New Highs - FXEmpire",
+   "Gold prices today (December 2nd): Declining across the board. - Vietnam.vn",
+   "US Dollar in Beast Mode as Kiwi Cracks Historical Support - FOREX.com",
    "Trump permanently lifts 30-year US sanctions on Azerbaijan - TRT World",
    "Rates should start to come down since the dollar is now strong: Steve Forbes - Fox Business",
    "COMMENTARY: US inflation could soon hit 2%, but be careful what you wish for - Reuters",
+   "Yen at Weakest Since July Puts Traders on Intervention Watch - Bloomberg.com",
    "Sudan\u2019s War Without an Exit - www.lvivherald.com",
    "U.S. Federal Reserve Ends Foreign and Canadian Check Processing on December 4: 8 outlets compared - NewsCord",
    "Telluride Bluegrass Confirms 2027 Lineup: Caamp, Stephen Wilson Jr., The War on Drugs, More - Live For Live Music",
    "Gold declines to near $3,600 on stronger US jobs data - FXStreet",
    "Aris Mining: More Gold Is Coming, But So Are Larger Commitments (NYSE:ARIS) - Seeking Alpha",
-   "Editorial | Hong Kong right to step up war on cyberattacks - South China Morning Post",
    "U.S. Dollar Tests New Highs As JOLTs Report Beats Estimates: Analysis For EUR/USD, GBP/USD, USD/CAD, USD/JPY - FXEmpire",
-   "UN Report: \u2018Israel\u2019 Committed War Crimes in Lebanon - \u0627\u0633\u0644\u0627\u0645 \u062a\u0627\u064a\u0645\u0632",
    "Dollar-Yen Climbs Into 160 Range as U.S. Job Openings, Construction Spending Beat Forecasts; 10-Year Treasury Yield Breaching 5% Accelerates Dollar Buying - BigGo Finance",
+   "Gold prices today, December 2nd, 2026: SJC gold bars, BTMC 9999 plain rings, and world gold prices. - Vietnam.vn",
+   "Gold prices today, December 2nd: World gold prices rise sharply, SJC gold price is 20 million higher than international price. - Vietnam.vn",
+   "Senators intro bolder deal to stop US blockade, most war funds - Responsible Statecraft",
    "Gold retreats toward $3,600 as yields rise, silver holds gains amid Wall Street rally - Kitco PM Report - Kitco",
    "What the USD Index\u2019s Invalidated Breakout Means for Gold - FXEmpire",
-   "No Gulf Airspace Closure Announced, but Iran-War Strikes and Record El Ni\u00f1o Complicate December Charter Planning - Avi-Go",
    "CBA Albany chases redemption in Holy War state title rematch vs. CBA Syracuse - WRGB",
    "A guide to major U.S. sanctions imposed during Trump\u2019s second term - NBC News",
    "Chinese YJ-21E/S Air-Launched Ballistic Missile That Can Be Carried By A Fighter Emerges - TWZ",
-   "Duckworth, Kaine, Merkley Announce New Amendment to Cut Off Funding from Trump\u2019s Illegal Iran War - Merkley (.gov)",
    "Senators closing in on government funding agreement - The Hill",
    "Mass trial of more than 560 alleged gang members begins in El Salvador",
    "Dec 9 Could Be A Huge Day For The Stock Market - The Motley Fool",
+   "US Dollar Price Action Setups: USD/JPY, GBP/USD, USD/CAD - FOREX.com",
    "Series of car bombs shake north-central Mexico as cartel turf war rages - AP News",
-   "Iranian use of Starlink is the tip of the iceberg in U.S. foreign policy blowback - Orange County Register",
    "Discount retailer Poundstretcher up for sale, boss tells staff",
    "Fed finalizes rule to open FedNow to intermediary banks - American Banker",
    "Gold Rate Today in Bangalore, 02 Dec 2026 - Live 18K, 22K & 24K Gold Prices - Kotak Neo",
-   "Interest to take 29 cents of every federal dollar by 2037, model says - \u0634\u0628\u0643\u0629 \u062a\u0648\u0627\u0635\u0644 \u0627\u0644\u0625\u062e\u0628\u0627\u0631\u064a\u0629",
    "Silver Price Prediction December 2026: What the Experts Expect - MoneyMagpie",
-   "AML and Sanctions Compliance Jordan: A Budget and Operating Plan for Founders - Global Advisory Experts",
    "Congress faces funding deadline as Iran war dispute raises shutdown risk - KUTV",
-   "Contracts for Dec. 1, 2026 - U.S. Department of War (.gov)",
    "\u2018Broadview Six\u2019 Judge Calls DOJ Bid to Block Testimony in High-Stakes Hearing \u2018Overbroad,\u2019 Warns of Sanctions - WTTW News",
-   "Gold (XAU/USD) Price Forecast: Pullback Tests Breakout as Bottoming Pattern Develops - FXEmpire",
-   "Dawn Of War IV Has Finally Given Me The Figure Painter Mode I've Craved In A Warhammer Game - Kotaku",
-   "Call for Submissions: Deterrence in the Pacific - Modern War Institute -",
-   "UK ambassador residence in Kyiv damaged as Russia pounds Ukraine with drones and missiles - AP News",
-   "Gold Rate Today in Doda, 02 Dec 2026 - Live 18K, 22K & 24K Gold Prices - Kotak Neo",
-   "Watch Auburn\u2019s Byrum Brown try to get former Alabama star to say \u2018War Eagle\u2019 - AL.com",
-   "Trump says Turkey agreed to get rid of Russian S-400 defenses - Reuters",
-   "Senate Democrats Finalize Proposal to Cut Off Funds for Trump's Illegal Iran War - Common Dreams",
-   "Gold: First Bullish Signals - Investing.com"
+   "Gold (XAU/USD) Price Forecast: Pullback Tests Breakout as Bottoming Pattern Develops - FXEmpire"
   ]
  },
  "log": [
-  "01.12 00:51 N  NEWS (10 new) score -0.60 conf 0.70: Piyasa 9 Aral\u0131k'ta Fed faiz art\u0131r\u0131m\u0131 olas\u0131l\u0131\u011f\u0131n\u0131 %100 fiyatl\u0131yor ve tahvil yat\u0131r\u0131mc\u0131lar\u0131 Aral\u0131k \u00f6tesinde de art\u0131r\u0131m bahsi yap\u0131yor; bu, reel faiz beklentilerini y\u00fckseltti\u011fi ve dolar\u0131 g\u00fc\u00e7lendirdi\u011fi i\u00e7in alt\u0131n \u00fczerinde bask\u0131 yarat\u0131yor. Sava\u015f ve jeopolitik ba\u015fl\u0131klar \u00e7o\u011funlukla eski veya bilinen haberler olup g\u00fcvenli liman talebini belirgin bi\u00e7imde art\u0131rm\u0131yor; bu nedenle k\u0131sa vadeli etki negatif, ancak Ukrayna ve Orta Do\u011fu'daki gerilimler ani bir g\u00fcvenli liman al\u0131m\u0131 tetikleyebilece\u011finden g\u00fcven orta d\u00fczeyde tutuldu.",
-  "01.12 01:03 N  GPT news failed: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.",
   "01.12 01:03 N  NEWS (8 new) score -0.40 conf 0.50: Piyasa, Aral\u0131k'ta Fed faiz art\u0131r\u0131m\u0131 olas\u0131l\u0131\u011f\u0131n\u0131n %100 fiyatlanmas\u0131yla ve dolar\u0131n g\u00fc\u00e7lenmesiyle alt\u0131n \u00fczerinde bask\u0131 yarat\u0131yor; bu, k\u0131sa vadede alt\u0131n i\u00e7in negatif bir sinyal. Jeopolitik ba\u015fl\u0131klar (\u0130ran riyali, Ukrayna, Yemen) ise \u00e7o\u011funlukla eski veya zaten fiyatlanm\u0131\u015f haberler, bu nedenle g\u00fcvenli liman talebini belirgin bi\u00e7imde art\u0131rm\u0131yor.",
   "01.12 01:15 N  GPT news failed: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.",
   "01.12 01:15 N  NEWS (7 new) score -0.50 conf 0.60: Piyasa, Aral\u0131k'taki Fed toplant\u0131s\u0131nda faiz art\u0131r\u0131m\u0131n\u0131 %100 fiyatlam\u0131\u015f durumda ve dolar g\u00fc\u00e7leniyor; bu s\u0131k\u0131la\u015fma beklentisi ve g\u00fc\u00e7l\u00fc dolar alt\u0131n i\u00e7in bask\u0131 yarat\u0131yor. Jeopolitik haberlerin (\u0130ran sava\u015f\u0131, Ukrayna) \u00e7o\u011fu eski ve zaten fiyatlanm\u0131\u015f oldu\u011fundan g\u00fcvenli liman talebini art\u0131racak yeni bir \u015fok g\u00f6r\u00fcnm\u00fcyor.",
@@ -30238,7 +30236,9 @@
   "02.12 02:51 N  GPT news failed: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.",
   "02.12 02:51 N  NEWS (11 new) score -0.60 conf 0.70: Yeni ba\u015fl\u0131klar net bi\u00e7imde alt\u0131n i\u00e7in bask\u0131lay\u0131c\u0131: g\u00fc\u00e7l\u00fc JOLTS ve istihdam verileri, 10 y\u0131ll\u0131k tahvil getirisinin %5'e yakla\u015fmas\u0131 ve dolar\u0131n yeni zirvelere yak\u0131n i\u015flem g\u00f6rmesi, faiz beklentilerini s\u0131k\u0131la\u015ft\u0131rarak alt\u0131n\u0131 geriletiyor. Jeopolitik ba\u015fl\u0131klar (\u0130ran sava\u015f\u0131, Senato'daki sava\u015f fonu tart\u0131\u015fmalar\u0131) g\u00fcvenli liman talebini destekleyebilir, ancak bu etki \u015fu an dolar ve getiri kaynakl\u0131 bask\u0131n\u0131n gerisinde kal\u0131yor. G\u00fcven, haberlerin b\u00fcy\u00fck \u00f6l\u00e7\u00fcde zaten fiyatlanm\u0131\u015f olabilece\u011fi ve k\u0131sa vadede tepki al\u0131mlar\u0131n\u0131n gelebilece\u011fi riski nedeniyle s\u0131n\u0131rl\u0131 tutuldu.",
   "02.12 03:03 N  GPT news failed: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.",
-  "02.12 03:03 N  NEWS (5 new) score -0.40 conf 0.60: G\u00fc\u00e7l\u00fc ABD verileri (JOLTS ve istihdam), y\u00fckselen tahvil getirileri ve dolar\u0131n yeni zirvelere yak\u0131n i\u015flem g\u00f6rmesi alt\u0131n \u00fczerinde bask\u0131 yarat\u0131yor; alt\u0131n 3.600 dolar civar\u0131na gerilemi\u015f durumda. \u0130ran sava\u015f\u0131 ve b\u00fct\u00e7e/kapanma riski g\u00fcvenli liman talebini destekleyebilir, ancak bu haber ak\u0131\u015f\u0131 dolar\u0131n ve faizlerin etkisinin gerisinde kal\u0131yor; bu nedenle net g\u00f6r\u00fcn\u00fcm hafif negatif."
+  "02.12 03:03 N  NEWS (5 new) score -0.40 conf 0.60: G\u00fc\u00e7l\u00fc ABD verileri (JOLTS ve istihdam), y\u00fckselen tahvil getirileri ve dolar\u0131n yeni zirvelere yak\u0131n i\u015flem g\u00f6rmesi alt\u0131n \u00fczerinde bask\u0131 yarat\u0131yor; alt\u0131n 3.600 dolar civar\u0131na gerilemi\u015f durumda. \u0130ran sava\u015f\u0131 ve b\u00fct\u00e7e/kapanma riski g\u00fcvenli liman talebini destekleyebilir, ancak bu haber ak\u0131\u015f\u0131 dolar\u0131n ve faizlerin etkisinin gerisinde kal\u0131yor; bu nedenle net g\u00f6r\u00fcn\u00fcm hafif negatif.",
+  "02.12 03:15 N  GPT news failed: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.",
+  "02.12 03:15 N  NEWS (17 new) score -0.60 conf 0.72: G\u00fc\u00e7l\u00fc ABD istihdam ve JOLTS verileri faiz art\u0131r\u0131m\u0131 beklentilerini y\u00fckseltti, 10 y\u0131ll\u0131k tahvil getirisi %5'e yakla\u015ft\u0131 ve dolar yeni zirvelere \u00e7\u0131kt\u0131; bu \u00fc\u00e7l\u00fc alt\u0131n i\u00e7in net olarak bask\u0131 olu\u015fturuyor. \u0130ran sava\u015f\u0131 ve Ukrayna g\u00f6r\u00fc\u015fmeleri gibi jeopolitik haberler g\u00fcvenli liman talebini destekleyebilir, ancak bu geli\u015fmeler b\u00fcy\u00fck \u00f6l\u00e7\u00fcde fiyatlanm\u0131\u015f ve etkisi s\u0131n\u0131rl\u0131 g\u00f6r\u00fcn\u00fcyor."
  ],
  "gold_big": {
   "account": {
@@ -30425,10 +30425,6 @@
   },
   "equity_curve": [
    [
-    1795584171,
-    4963.78
-   ],
-   [
     1795584351,
     4963.78
    ],
@@ -42422,6 +42418,10 @@
    ],
    [
     1796170330,
+    4963.78
+   ],
+   [
+    1796170517,
     4963.78
    ]
   ],
@@ -42537,10 +42537,6 @@
   },
   "equity_curve": [
    [
-    1795584171,
-    4975.18
-   ],
-   [
     1795584351,
     4975.18
    ],
@@ -54534,6 +54530,10 @@
    ],
    [
     1796170330,
+    4975.18
+   ],
+   [
+    1796170517,
     4975.18
    ]
   ],
@@ -54619,10 +54619,6 @@
   },
   "equity_curve": [
    [
-    1795584171,
-    4993.28
-   ],
-   [
     1795584351,
     4993.28
    ],
@@ -66616,6 +66612,10 @@
    ],
    [
     1796170330,
+    4993.28
+   ],
+   [
+    1796170517,
     4993.28
    ]
   ]
@@ -66826,10 +66826,6 @@
   },
   "equity_curve": [
    [
-    1795584171,
-    4969.22
-   ],
-   [
     1795584351,
     4969.22
    ],
@@ -78823,6 +78819,10 @@
    ],
    [
     1796170330,
+    4969.22
+   ],
+   [
+    1796170517,
     4969.22
    ]
   ],
@@ -82901,10 +82901,6 @@
   },
   "equity_curve": [
    [
-    1795584171,
-    5297.35
-   ],
-   [
     1795584351,
     5297.35
    ],
@@ -94898,6 +94894,10 @@
    ],
    [
     1796170330,
+    5297.35
+   ],
+   [
+    1796170517,
     5297.35
    ]
   ],
@@ -96544,10 +96544,6 @@
   },
   "equity_curve": [
    [
-    1795584171,
-    128183.18
-   ],
-   [
     1795584351,
     128183.18
    ],
@@ -108541,6 +108537,10 @@
    ],
    [
     1796170330,
+    128183.18
+   ],
+   [
+    1796170517,
     128183.18
    ]
   ],
@@ -108725,10 +108725,6 @@
   },
   "equity_curve": [
    [
-    1795584171,
-    4876.96
-   ],
-   [
     1795584351,
     4876.96
    ],
@@ -120722,6 +120718,10 @@
    ],
    [
     1796170330,
+    4876.96
+   ],
+   [
+    1796170517,
     4876.96
    ]
   ],
@@ -132015,6 +132015,10 @@
    [
     1796170330,
     100
+   ],
+   [
+    1796170517,
+    100
    ]
   ],
   "score": {},
@@ -132191,11 +132195,11 @@
    "councils": 0
   },
   "seen": {
-   "NVDA": 1796168700000,
-   "AAPL": 1796168700000,
-   "TSLA": 1796168700000,
-   "BRENT": 1796168261000,
-   "WTI": 1796168700000
+   "NVDA": 1796169600000,
+   "AAPL": 1796169600000,
+   "TSLA": 1796169600000,
+   "BRENT": 1796169600000,
+   "WTI": 1796169600000
   },
   "cal": {
    "ts": 1796121995766,
