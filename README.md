@@ -1,7 +1,7 @@
 # trade-lab — SANAL işlem denemesi
 
 > ⚠️ Bu tamamen **sanal (paper) trading**. Hiçbir borsaya emir gitmez, gerçek para yoktur.
-> Son güncelleme: 02.12.2026 18:55 (İstanbul)
+> Son güncelleme: 02.12.2026 18:58 (İstanbul)
 
 ## Bot A — Kripto 1 saatlik trend (x1)
 
@@ -103,8 +103,6 @@ Son işlemler:
 ## Son olaylar
 
 ```
-02.12 18:18 N  NEWS (11 new) score -0.10 conf 0.40: 
-02.12 18:21 B6  GPT cevap vermedi: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.
 02.12 18:21 B6  karar turu: Claude «Piyasa genelde yatay, teknoloji NVDA'nın düzenleyici haberleriyle baskı altında; hisseye özgü haber akışı ön planda.» / GPT «-»
 02.12 18:30 N  GPT news failed: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.
 02.12 18:30 N  NEWS (10 new) score +0.30 conf 0.45: Yeni haberlerde zayıf istihdam verisinin faiz artırımı beklentilerini yumuşatması altın için olumlu; ABD-İran savaşında barış anlaşmasının reddedilmesi ve Ukrayna savaşının yayılma riski de güvenli liman talebini destekliyor. Buna karşın Fed'in faiz artırımı tartışmaları ve dolar/petrol kaynaklı baskı gibi eski haberler altını sınırlayabilir, bu nedenle güven orta düzeyde tutuldu.
@@ -118,6 +116,8 @@ Son işlemler:
 02.12 18:46 S3  KURUL BRENT: işlem yok, üç üyeden biri cevap vermedi
 02.12 18:54 N  GPT news failed: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.
 02.12 18:54 N  NEWS (9 new) score -0.20 conf 0.40: 
+02.12 18:58 B6  GPT cevap vermedi: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.
+02.12 18:58 B6  karar turu: Claude «Piyasa genel olarak yatay, teknoloji ise NVDA kaynaklı baskı altında; öğle saatlerinde düşük volatilite bekleniyor.» / GPT «-»
 ```
 
 Günlük analiz raporları: `reports/` klasörü. Ayarlar: `config.yaml`.

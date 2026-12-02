@@ -96,10 +96,6 @@
   },
   "equity_curve": [
    [
-    1795712443,
-    5145.97
-   ],
-   [
     1795712624,
     5145.97
    ],
@@ -12093,6 +12089,10 @@
    ],
    [
     1796226914,
+    5145.97
+   ],
+   [
+    1796227100,
     5145.97
    ]
   ],
@@ -15168,10 +15168,6 @@
   },
   "equity_curve": [
    [
-    1795712443,
-    4868.5
-   ],
-   [
     1795712624,
     4868.5
    ],
@@ -27165,6 +27161,10 @@
    ],
    [
     1796226914,
+    4868.5
+   ],
+   [
+    1796227100,
     4868.5
    ]
   ],
@@ -29939,8 +29939,6 @@
   ]
  },
  "log": [
-  "01.12 18:05 B6  GPT cevap vermedi: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.",
-  "01.12 18:05 B6  karar turu: Claude \u00abPiyasa teknoloji \u00f6nc\u00fcl\u00fc\u011f\u00fcnde hafif pozitif seyrediyor ancak son mumda k\u00e2r sat\u0131\u015f\u0131 g\u00f6r\u00fcl\u00fcyor; en net avantaj NVDA'daki haber ak\u0131\u015f\u0131nda.\u00bb / GPT \u00ab-\u00bb",
   "01.12 18:14 N  GPT news failed: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.",
   "01.12 18:14 N  NEWS (5 new) score +0.05 conf 0.30: Haberler kar\u0131\u015f\u0131k: \u0130ran sava\u015f\u0131, Hormuz trafi\u011fi ve BM'nin \u0130srail hakk\u0131ndaki su\u00e7 bulgular\u0131 g\u00fcvenli liman talebini hafif\u00e7e destekliyor; merkez bankas\u0131 alt\u0131n al\u0131mlar\u0131n\u0131n Q3'te 321 ton olmas\u0131 da olumlu. Buna kar\u015f\u0131l\u0131k Fed s\u0131k\u0131la\u015ft\u0131rma beklentileri, g\u00fc\u00e7lenen dolar ve UBS'nin alt\u0131n tahminlerini d\u00fc\u015f\u00fcrmesi bask\u0131 yarat\u0131yor. Yeni gelen ba\u015fl\u0131klar \u00e7o\u011funlukla g\u00fcr\u00fclt\u00fc niteli\u011finde oldu\u011fundan etki s\u0131n\u0131rl\u0131 ve y\u00f6n belirsiz.",
   "01.12 18:18 B6  GPT cevap vermedi: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.",
@@ -30238,7 +30236,9 @@
   "02.12 18:46 S3  GPT: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.",
   "02.12 18:46 S3  KURUL BRENT: i\u015flem yok, \u00fc\u00e7 \u00fcyeden biri cevap vermedi",
   "02.12 18:54 N  GPT news failed: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.",
-  "02.12 18:54 N  NEWS (9 new) score -0.20 conf 0.40: "
+  "02.12 18:54 N  NEWS (9 new) score -0.20 conf 0.40: ",
+  "02.12 18:58 B6  GPT cevap vermedi: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.",
+  "02.12 18:58 B6  karar turu: Claude \u00abPiyasa genel olarak yatay, teknoloji ise NVDA kaynakl\u0131 bask\u0131 alt\u0131nda; \u00f6\u011fle saatlerinde d\u00fc\u015f\u00fck volatilite bekleniyor.\u00bb / GPT \u00ab-\u00bb"
  ],
  "gold_big": {
   "account": {
@@ -30425,10 +30425,6 @@
   },
   "equity_curve": [
    [
-    1795712443,
-    4963.78
-   ],
-   [
     1795712624,
     4963.78
    ],
@@ -42422,6 +42418,10 @@
    ],
    [
     1796226914,
+    4963.78
+   ],
+   [
+    1796227100,
     4963.78
    ]
   ],
@@ -42537,10 +42537,6 @@
   },
   "equity_curve": [
    [
-    1795712443,
-    4975.18
-   ],
-   [
     1795712624,
     4975.18
    ],
@@ -54534,6 +54530,10 @@
    ],
    [
     1796226914,
+    4975.18
+   ],
+   [
+    1796227100,
     4975.18
    ]
   ],
@@ -54619,10 +54619,6 @@
   },
   "equity_curve": [
    [
-    1795712443,
-    4993.28
-   ],
-   [
     1795712624,
     4993.28
    ],
@@ -66616,6 +66612,10 @@
    ],
    [
     1796226914,
+    4993.28
+   ],
+   [
+    1796227100,
     4993.28
    ]
   ]
@@ -66826,10 +66826,6 @@
   },
   "equity_curve": [
    [
-    1795712443,
-    4969.22
-   ],
-   [
     1795712624,
     4969.22
    ],
@@ -78823,6 +78819,10 @@
    ],
    [
     1796226914,
+    4969.22
+   ],
+   [
+    1796227100,
     4969.22
    ]
   ],
@@ -82901,10 +82901,6 @@
   },
   "equity_curve": [
    [
-    1795712443,
-    5297.35
-   ],
-   [
     1795712624,
     5297.35
    ],
@@ -94898,6 +94894,10 @@
    ],
    [
     1796226914,
+    5297.35
+   ],
+   [
+    1796227100,
     5297.35
    ]
   ],
@@ -96544,10 +96544,6 @@
   },
   "equity_curve": [
    [
-    1795712443,
-    128183.18
-   ],
-   [
     1795712624,
     128183.18
    ],
@@ -108542,15 +108538,19 @@
    [
     1796226914,
     128183.18
+   ],
+   [
+    1796227100,
+    128183.18
    ]
   ],
   "open": {},
   "started": "2026-10-23T14:50:15+00:00",
   "market_open": true,
-  "last_decision_ms": 1796226330637,
+  "last_decision_ms": 1796227092263,
   "view": {
-   "ts": 1796226330637,
-   "claude": "Piyasa NVDA kaynakl\u0131 teknoloji bask\u0131s\u0131yla hafif negatif seyrediyor; se\u00e7ici, hisse bazl\u0131 g\u00f6reli g\u00fc\u00e7 f\u0131rsatlar\u0131 \u00f6ne \u00e7\u0131k\u0131yor.",
+   "ts": 1796227092263,
+   "claude": "Piyasa genel olarak yatay, teknoloji ise NVDA kaynakl\u0131 bask\u0131 alt\u0131nda; \u00f6\u011fle saatlerinde d\u00fc\u015f\u00fck volatilite bekleniyor.",
    "gpt": "",
    "gpt_model": null,
    "claude_model": "claude-opus-5-5",
@@ -108558,7 +108558,7 @@
     "SPY": {
      "claude": [
       "none",
-      0.3
+      0.25
      ],
      "gpt": [
       null,
@@ -108568,7 +108568,7 @@
     "QQQ": {
      "claude": [
       "none",
-      0.35
+      0.3
      ],
      "gpt": [
       null,
@@ -108577,8 +108577,8 @@
     },
     "NVDA": {
      "claude": [
-      "none",
-      0.4
+      "short",
+      0.55
      ],
      "gpt": [
       null,
@@ -108588,7 +108588,7 @@
     "AAPL": {
      "claude": [
       "none",
-      0.35
+      0.3
      ],
      "gpt": [
       null,
@@ -108597,8 +108597,8 @@
     },
     "TSLA": {
      "claude": [
-      "long",
-      0.55
+      "short",
+      0.45
      ],
      "gpt": [
       null,
@@ -108725,10 +108725,6 @@
   },
   "equity_curve": [
    [
-    1795712443,
-    4876.96
-   ],
-   [
     1795712624,
     4876.96
    ],
@@ -120722,6 +120718,10 @@
    ],
    [
     1796226914,
+    4876.96
+   ],
+   [
+    1796227100,
     4876.96
    ]
   ],
@@ -120980,10 +120980,6 @@
   },
   "equity_curve": [
    [
-    1795712443,
-    100
-   ],
-   [
     1795712624,
     100
    ],
@@ -132977,6 +132973,10 @@
    ],
    [
     1796226914,
+    100
+   ],
+   [
+    1796227100,
     100
    ]
   ],
