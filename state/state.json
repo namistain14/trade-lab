@@ -96,10 +96,6 @@
   },
   "equity_curve": [
    [
-    1795736519,
-    5145.97
-   ],
-   [
     1795736699,
     5145.97
    ],
@@ -12093,6 +12089,10 @@
    ],
    [
     1796250959,
+    5145.97
+   ],
+   [
+    1796251144,
     5145.97
    ]
   ],
@@ -15168,10 +15168,6 @@
   },
   "equity_curve": [
    [
-    1795736519,
-    4868.5
-   ],
-   [
     1795736699,
     4868.5
    ],
@@ -27166,15 +27162,19 @@
    [
     1796250959,
     4868.5
+   ],
+   [
+    1796251144,
+    4868.5
    ]
   ],
   "news": {
    "score": -0.2,
    "confidence": 0.4,
-   "reason": "Jeopolitik gerilim (Ukrayna'da sald\u0131r\u0131lar, Rubio'nun sava\u015f\u0131n yay\u0131lma riski uyar\u0131s\u0131) alt\u0131n i\u00e7in g\u00fcvenli liman deste\u011fi sa\u011fl\u0131yor. Ancak Fed'in faiz art\u0131r\u0131m\u0131 beklentileri, g\u00fc\u00e7l\u00fc dolar\u0131n yeniden zirveye yakla\u015fmas\u0131 ve Goldman'\u0131n alt\u0131n hedeflerini d\u00fc\u015f\u00fcrmesi daha a\u011f\u0131r bast\u0131\u011f\u0131 i\u00e7in net etki hafif negatif. Bu haberlerin \u00e7o\u011fu zaten fiyatlanm\u0131\u015f olabilece\u011finden g\u00fcven d\u00fc\u015f\u00fck.",
+   "reason": "Dolar yeni zirvelere yakla\u015f\u0131yor ve piyasalar Fed'in s\u0131k\u0131la\u015ft\u0131rma (faiz art\u0131r\u0131m\u0131) ihtimaline fiyat veriyor; bu, reel faizleri yukar\u0131 \u00e7ekip alt\u0131n i\u00e7in bask\u0131 olu\u015fturuyor. Ukrayna'daki t\u0131rman\u0131\u015f haberleri (Rubio uyar\u0131lar\u0131, Kiev'deki Alman b\u00fcy\u00fckel\u00e7ili\u011finin hasar g\u00f6rmesi) jeopolitik talebi destekliyor, ancak bu haberlerin b\u00fcy\u00fck k\u0131sm\u0131 eski ve k\u0131smen fiyatlanm\u0131\u015f oldu\u011fundan etkisi s\u0131n\u0131rl\u0131 kal\u0131yor.",
    "n": 45,
-   "ts": 1796250422909,
-   "new_headlines": 11,
+   "ts": 1796251143025,
+   "new_headlines": 6,
    "key_events": [
     "Fed'in \u00fc\u00e7 faiz art\u0131r\u0131m\u0131 beklentisi ve dolar y\u00fckseli\u015fi (bask\u0131)",
     "Rubio'nun Ukrayna sava\u015f\u0131n\u0131n yay\u0131lma riski uyar\u0131s\u0131 (g\u00fcvenli liman deste\u011fi)",
@@ -27185,15 +27185,6 @@
    "score_note": "none"
   },
   "news_history": [
-   {
-    "ts": 1795794550093,
-    "score": 0.2,
-    "confidence": 0.4,
-    "reason": "",
-    "new": 9,
-    "gpt_score": null,
-    "gpt_confidence": null
-   },
    {
     "ts": 1795795269651,
     "score": -0.2,
@@ -29884,23 +29875,37 @@
     "new": 11,
     "gpt_score": null,
     "gpt_confidence": null
+   },
+   {
+    "ts": 1796251143025,
+    "score": -0.2,
+    "confidence": 0.4,
+    "reason": "Dolar yeni zirvelere yakla\u015f\u0131yor ve piyasalar Fed'in s\u0131k\u0131la\u015ft\u0131rma (faiz art\u0131r\u0131m\u0131) ihtimaline fiyat veriyor; bu, reel faizleri yukar\u0131 \u00e7ekip alt\u0131n i\u00e7in bask\u0131 olu\u015fturuyor. Ukrayna'daki t\u0131rman\u0131\u015f haberleri (Rubio uyar\u0131lar\u0131, Kiev'deki Alman b\u00fcy\u00fckel\u00e7ili\u011finin hasar g\u00f6rmesi) jeopolitik talebi destekliyor, ancak bu haberlerin b\u00fcy\u00fck k\u0131sm\u0131 eski ve k\u0131smen fiyatlanm\u0131\u015f oldu\u011fundan etkisi s\u0131n\u0131rl\u0131 kal\u0131yor.",
+    "new": 6,
+    "gpt_score": null,
+    "gpt_confidence": null
    }
   ],
   "news_calls": {
    "date": "2026-12-03",
-   "n": 8
+   "n": 9
   },
   "news_seen": [
-   "German embassy in Kyiv damaged as 25 killed in Russian attacks across Ukraine, officials say",
-   "Recruiting Community's Top Performers Recognized at Pentagon - U.S. Department of War (.gov)",
-   "US Supreme Court weighs state bans on assault-style rifles",
+   "Decision on Rosebank oil field likely to be pushed into next year",
    "Rubio warns of a growing risk of Ukraine war spreading to other countries - The Washington Post",
    "Gold (XAU/USD) Price Forecast: Buyers Defend Retracement as Bottoming Process Advances - FXEmpire",
+   "German embassy in Kyiv damaged as 25 killed in Russian attacks across Ukraine, officials say",
+   "GDX: Beware The Value Trap (NYSEARCA:GDX) - Seeking Alpha",
+   "Recruiting Community's Top Performers Recognized at Pentagon - U.S. Department of War (.gov)",
+   "US Supreme Court weighs state bans on assault-style rifles",
+   "Europe Subcommittee Chairman Self Delivers Opening Remarks at Hearing on The War in Ukraine Lessons Learned and Future Threats - House.gov",
    "Contracts for Dec. 2, 2026 - U.S. Department of War (.gov)",
    "Lorain County approves nearly $300,000 for veterans posts, Civil War memorial - Cleveland.com",
+   "Bitcoin may stay in $60K\u2013$90K range until inflation eases: CoinShares - TradingView",
    "Gulf\u2019s Vast Wartime Spending Spans Theme Parks, Airports and Pipelines - Bloomberg.com",
    "Gold (XAUUSD), Silver, Platinum Forecasts \u2013 Gold Tests The $3650 Level - FXEmpire",
    "Chinese Yuan: Limited downside against US Dollar \u2013 UOB - FXStreet",
+   "Civil war in the Daughters of the American Revolution - Washington Times",
    "Truth or Fake - Ukraine war: Viral \u2018Flying Sword\u2019 bladed drones are AI fakes - France 24",
    "\u2018We haven't found the bottom': Banyan's Tara Christie says this year's drilling isn't in AurMac's C$3.3 billion study yet - Kitco",
    "US Stablecoin Regulation: The Race to Meet the GENIUS Act 2027 Deadline - FF News",
@@ -29915,32 +29920,25 @@
    "Lebanon extradites Syrian general to France over 2013 chemical attacks - Al Jazeera",
    "Japanese copper smelters eyeing 2027 TC/RCs without being tied to China\u2019s benchmark - Mining.com",
    "Departments of War and Veterans Affairs strategic partnerships support beneficiaries \u2014 past, present, and future - DVIDS",
+   "Rubio warns of growing threat of Ukraine war spilling over - Canadian Affairs",
    "Arrow 4: Inside Israel's Next-generation Missile Defense System - i24NEWS",
    "Yen\u2019s Slide Past 160 Tests Tokyo as Traders Eye Fed Decision: JPY/INR - Bloomberg.com",
    "Democrats Cool to Shutdown Fight Over Defunding the Iran War - The New York Times",
    "War heroes, Old West ghosts and antique treasures: The best of 2026\u2019s \u2018Where We Live\u2019 - KGET.com",
    "Shutdown Talks Pick Up as Democrats Press to Limit Iran War - Bloomberg.com",
-   "Van Hollen lost the Democratic leadership battle. Will progressives win the war? - WPEC",
    "The U.A.E. Quits Group Aiming to End Sudan\u2019s War - The New York Times",
    "Secretary of War General Officer Announcements for December 2, 2026 - U.S. Department of War (.gov)",
-   "Ukraine confirms Sapsan ballistic missile tested on Russia - The Defence Blog",
-   "Gold Price Forecast: XAU/USD Rebounds Off Support, While Goldman Sachs Cutting Gold Targets - FXLeaders",
    "Russia would gain foothold in Estonia in military attack, war simulation finds - The Guardian",
    "The S&P 500 Lose Momentum as Rates and the Dollar Approach Breakouts - Mott Capital Management",
    "Trump tariffs may complicate Fed policy, pressure S&P 500: report - Crypto Briefing",
    "\u201cOur Country Is at War With Our People\u201d - Word on the Street | Jeremy Ben-Ami",
    "U.S. Dollar Tests New Highs As Traders Bet On Hawkish Fed: Analysis For EUR/USD, GBP/USD, USD/CAD, USD/JPY - FXEmpire",
    "XRP Price Falls To $0.94 On Federal Reserve Rate Hike Bets - MarketForces Africa",
-   "Russia Ukraine War - TelegraphHerald.com",
    "CORRECTION Russia Ukraine War - TelegraphHerald.com",
-   "Gold slides as market liquidity evaporates, but U.S. and China currency debasement will supercharge it \u2013 Sprott\u2019s Paul Wong - Kitco",
-   "Rubio: Russia-Ukraine war could spread across the globe - Al Jazeera",
-   "Saudi-led coalition says it destroyed Houthi cruise missile, ballistic missile launch platform - Anadolu Ajans\u0131"
+   "Russia Ukraine War - TelegraphHerald.com"
   ]
  },
  "log": [
-  "01.12 23:09 B6  GPT cevap vermedi: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.",
-  "01.12 23:09 B6  karar turu: Claude \u00abTeknoloji \u00f6nc\u00fcl\u00fc\u011f\u00fcnde g\u00fc\u00e7l\u00fc bir g\u00fcn\u00fcn ard\u0131ndan piyasa kapand\u0131; seans sonras\u0131 d\u00fc\u015f\u00fck likidite ve geni\u015f spreadler nedeniyle yeni pozisyon a\u00e7\u0131lm\u0131yor.\u00bb / GPT \u00ab-\u00bb",
   "02.12 00:00 N  GPT news failed: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.",
   "02.12 00:00 N  NEWS (43 new) score -0.60 conf 0.70: G\u00fc\u00e7l\u00fc ABD istihdam verisi, 21 ayl\u0131k zirveye y\u00fckselen dolar\u0131 ve t\u0131rmanan tahvil getirilerini beraberinde getirdi; Fed'in faiz art\u0131rma ihtimali alt\u0131n i\u00e7in bask\u0131 olu\u015fturuyor. Petrol fiyatlar\u0131ndaki y\u00fckseli\u015f jeopolitik talebi bir miktar destekleyebilir, ancak genel tablo k\u0131sa vadede alt\u0131n i\u00e7in olumsuz.",
   "02.12 00:12 N  GPT news failed: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.",
@@ -30238,7 +30236,9 @@
   "03.12 01:14 N  GPT news failed: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.",
   "03.12 01:14 N  NEWS (6 new) score -0.30 conf 0.50: Yeni gelen en \u00f6nemli haber, dolar\u0131n 21 ayl\u0131k zirveye \u00e7\u0131kmas\u0131 ve Fed faiz art\u0131r\u0131m\u0131 beklentilerinin g\u00fc\u00e7lenmesi; bu, alt\u0131n i\u00e7in 1-4 saatlik vadede bask\u0131lay\u0131c\u0131d\u0131r. Hormuz'daki \u0130ran kaynakl\u0131 \u00e7at\u0131\u015fman\u0131n t\u0131rmanmas\u0131 ve Ukrayna sava\u015f\u0131n\u0131n yay\u0131lma riski g\u00fcvenli liman talebini destekliyor, ancak bu jeopolitik etki k\u0131smen fiyatlanm\u0131\u015f ve haberler kar\u0131\u015f\u0131k oldu\u011fu i\u00e7in g\u00fcven s\u0131n\u0131rl\u0131 tutuldu.",
   "03.12 01:27 N  GPT news failed: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.",
-  "03.12 01:27 N  NEWS (11 new) score -0.20 conf 0.40: Jeopolitik gerilim (Ukrayna'da sald\u0131r\u0131lar, Rubio'nun sava\u015f\u0131n yay\u0131lma riski uyar\u0131s\u0131) alt\u0131n i\u00e7in g\u00fcvenli liman deste\u011fi sa\u011fl\u0131yor. Ancak Fed'in faiz art\u0131r\u0131m\u0131 beklentileri, g\u00fc\u00e7l\u00fc dolar\u0131n yeniden zirveye yakla\u015fmas\u0131 ve Goldman'\u0131n alt\u0131n hedeflerini d\u00fc\u015f\u00fcrmesi daha a\u011f\u0131r bast\u0131\u011f\u0131 i\u00e7in net etki hafif negatif. Bu haberlerin \u00e7o\u011fu zaten fiyatlanm\u0131\u015f olabilece\u011finden g\u00fcven d\u00fc\u015f\u00fck."
+  "03.12 01:27 N  NEWS (11 new) score -0.20 conf 0.40: Jeopolitik gerilim (Ukrayna'da sald\u0131r\u0131lar, Rubio'nun sava\u015f\u0131n yay\u0131lma riski uyar\u0131s\u0131) alt\u0131n i\u00e7in g\u00fcvenli liman deste\u011fi sa\u011fl\u0131yor. Ancak Fed'in faiz art\u0131r\u0131m\u0131 beklentileri, g\u00fc\u00e7l\u00fc dolar\u0131n yeniden zirveye yakla\u015fmas\u0131 ve Goldman'\u0131n alt\u0131n hedeflerini d\u00fc\u015f\u00fcrmesi daha a\u011f\u0131r bast\u0131\u011f\u0131 i\u00e7in net etki hafif negatif. Bu haberlerin \u00e7o\u011fu zaten fiyatlanm\u0131\u015f olabilece\u011finden g\u00fcven d\u00fc\u015f\u00fck.",
+  "03.12 01:39 N  GPT news failed: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.",
+  "03.12 01:39 N  NEWS (6 new) score -0.20 conf 0.40: Dolar yeni zirvelere yakla\u015f\u0131yor ve piyasalar Fed'in s\u0131k\u0131la\u015ft\u0131rma (faiz art\u0131r\u0131m\u0131) ihtimaline fiyat veriyor; bu, reel faizleri yukar\u0131 \u00e7ekip alt\u0131n i\u00e7in bask\u0131 olu\u015fturuyor. Ukrayna'daki t\u0131rman\u0131\u015f haberleri (Rubio uyar\u0131lar\u0131, Kiev'deki Alman b\u00fcy\u00fckel\u00e7ili\u011finin hasar g\u00f6rmesi) jeopolitik talebi destekliyor, ancak bu haberlerin b\u00fcy\u00fck k\u0131sm\u0131 eski ve k\u0131smen fiyatlanm\u0131\u015f oldu\u011fundan etkisi s\u0131n\u0131rl\u0131 kal\u0131yor."
  ],
  "gold_big": {
   "account": {
@@ -30425,10 +30425,6 @@
   },
   "equity_curve": [
    [
-    1795736519,
-    4963.78
-   ],
-   [
     1795736699,
     4963.78
    ],
@@ -42422,6 +42418,10 @@
    ],
    [
     1796250959,
+    4963.78
+   ],
+   [
+    1796251144,
     4963.78
    ]
   ],
@@ -42537,10 +42537,6 @@
   },
   "equity_curve": [
    [
-    1795736519,
-    4975.18
-   ],
-   [
     1795736699,
     4975.18
    ],
@@ -54534,6 +54530,10 @@
    ],
    [
     1796250959,
+    4975.18
+   ],
+   [
+    1796251144,
     4975.18
    ]
   ],
@@ -54619,10 +54619,6 @@
   },
   "equity_curve": [
    [
-    1795736519,
-    4993.28
-   ],
-   [
     1795736699,
     4993.28
    ],
@@ -66616,6 +66612,10 @@
    ],
    [
     1796250959,
+    4993.28
+   ],
+   [
+    1796251144,
     4993.28
    ]
   ]
@@ -66826,10 +66826,6 @@
   },
   "equity_curve": [
    [
-    1795736519,
-    4969.22
-   ],
-   [
     1795736699,
     4969.22
    ],
@@ -78823,6 +78819,10 @@
    ],
    [
     1796250959,
+    4969.22
+   ],
+   [
+    1796251144,
     4969.22
    ]
   ],
@@ -82901,10 +82901,6 @@
   },
   "equity_curve": [
    [
-    1795736519,
-    5297.35
-   ],
-   [
     1795736699,
     5297.35
    ],
@@ -94898,6 +94894,10 @@
    ],
    [
     1796250959,
+    5297.35
+   ],
+   [
+    1796251144,
     5297.35
    ]
   ],
@@ -96544,10 +96544,6 @@
   },
   "equity_curve": [
    [
-    1795736519,
-    128183.18
-   ],
-   [
     1795736699,
     128183.18
    ],
@@ -108541,6 +108537,10 @@
    ],
    [
     1796250959,
+    128183.18
+   ],
+   [
+    1796251144,
     128183.18
    ]
   ],
@@ -108725,10 +108725,6 @@
   },
   "equity_curve": [
    [
-    1795736519,
-    4876.96
-   ],
-   [
     1795736699,
     4876.96
    ],
@@ -120722,6 +120718,10 @@
    ],
    [
     1796250959,
+    4876.96
+   ],
+   [
+    1796251144,
     4876.96
    ]
   ],
@@ -120980,10 +120980,6 @@
   },
   "equity_curve": [
    [
-    1795736519,
-    100
-   ],
-   [
     1795736699,
     100
    ],
@@ -132977,6 +132973,10 @@
    ],
    [
     1796250959,
+    100
+   ],
+   [
+    1796251144,
     100
    ]
   ],
