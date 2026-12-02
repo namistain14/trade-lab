@@ -96,10 +96,6 @@
   },
   "equity_curve": [
    [
-    1795616280,
-    5145.97
-   ],
-   [
     1795616467,
     5145.97
    ],
@@ -12093,6 +12089,10 @@
    ],
    [
     1796202405,
+    5145.97
+   ],
+   [
+    1796202591,
     5145.97
    ]
   ],
@@ -15168,10 +15168,6 @@
   },
   "equity_curve": [
    [
-    1795616280,
-    4868.5
-   ],
-   [
     1795616467,
     4868.5
    ],
@@ -27166,34 +27162,29 @@
    [
     1796202405,
     4868.5
+   ],
+   [
+    1796202591,
+    4868.5
    ]
   ],
   "news": {
-   "score": -0.4,
+   "score": -0.3,
    "confidence": 0.5,
-   "reason": "Dolar 21 ayl\u0131k zirvesine yak\u0131n ve yen 160'\u0131 a\u015ft\u0131; g\u00fc\u00e7l\u00fc JOLTS verisi ve Aral\u0131k'ta Fed faiz art\u0131r\u0131m\u0131 beklentisi reel faizleri y\u00fckselterek alt\u0131n \u00fczerinde bask\u0131 yarat\u0131yor. ABD-\u0130ran sava\u015f\u0131 ve jeopolitik gerilim g\u00fcvenli liman talebini destekleyebilir, ancak haberlerde alt\u0131n\u0131n bu riske ra\u011fmen d\u00fc\u015ft\u00fc\u011f\u00fc belirtiliyor, bu da jeopolitik etkinin s\u0131n\u0131rl\u0131 kald\u0131\u011f\u0131n\u0131 g\u00f6steriyor.",
+   "reason": "Dolar 21 ayl\u0131k zirveye yak\u0131n seyrediyor ve g\u00fc\u00e7l\u00fc JOLTS verisi dolar\u0131 destekledi\u011fi i\u00e7in alt\u0131n \u00fczerinde bask\u0131 var. Jeopolitik riskler (Rusya sald\u0131r\u0131lar\u0131, ABD-\u0130ran sava\u015f\u0131) g\u00fcvenli liman talebi yaratmad\u0131\u011f\u0131ndan, haberlerde alt\u0131n d\u00fc\u015f\u00fc\u015f\u00fc s\u00fcr\u00fcyor; ayr\u0131ca ABD istihdam verisi beklentisi k\u0131sa vadede oynakl\u0131k yaratabilir.",
    "n": 45,
-   "ts": 1796201868578,
-   "new_headlines": 16,
+   "ts": 1796202589559,
+   "new_headlines": 15,
    "key_events": [
-    "Dolar 21 ayl\u0131k zirvede, yen 160'\u0131 a\u015ft\u0131 (m\u00fcdahale riski)",
-    "G\u00fc\u00e7l\u00fc ABD JOLTS verisi; Aral\u0131k'ta Fed faiz art\u0131r\u0131m\u0131 tart\u0131\u015f\u0131l\u0131yor",
-    "ABD-\u0130ran sava\u015f\u0131na ra\u011fmen alt\u0131n d\u00fc\u015f\u00fc\u015fte, g\u00fcvenli liman talebi zay\u0131f"
+    "Dolar 21 ayl\u0131k zirveye yak\u0131n; g\u00fc\u00e7l\u00fc JOLTS verisi dolar\u0131 destekliyor",
+    "Alt\u0131n d\u00fc\u015f\u00fc\u015fte; jeopolitik riskler g\u00fcvenli liman talebine d\u00f6n\u00fc\u015fm\u00fcyor",
+    "ABD istihdam verisi (ADP/NFP) beklentisi ve Japon yen m\u00fcdahale riski"
    ],
    "gpt": null,
    "score_placeholder": "none",
    "score_note": "none"
   },
   "news_history": [
-   {
-    "ts": 1795759508470,
-    "score": -0.1,
-    "confidence": 0.3,
-    "reason": "Yeni ba\u015fl\u0131klar kar\u0131\u015f\u0131k: Fed'de faiz art\u0131r\u0131m\u0131 ihtimali ve g\u00fc\u00e7l\u00fc ABD b\u00fcy\u00fcmesi alt\u0131n i\u00e7in bask\u0131lay\u0131c\u0131, \u0130ran sava\u015f\u0131 ve Kuwait dron olay\u0131 ise g\u00fcvenli liman talebini destekliyor. ETF giri\u015fleri ve bir y\u0131ll\u0131k dipten toparlanma k\u0131sa vadeli al\u0131c\u0131 ilgisine i\u015faret ederken, bir\u00e7ok ba\u015fl\u0131k eski veya \u00e7eli\u015fkili oldu\u011fundan (farkl\u0131 fiyat seviyeleri, tekrarlayan yerel fiyat haberleri) g\u00fcven d\u00fc\u015f\u00fck.",
-    "new": 6,
-    "gpt_score": null,
-    "gpt_confidence": null
-   },
    {
     "ts": 1795760228056,
     "score": -0.2,
@@ -29884,19 +29875,37 @@
     "new": 16,
     "gpt_score": null,
     "gpt_confidence": null
+   },
+   {
+    "ts": 1796202589559,
+    "score": -0.3,
+    "confidence": 0.5,
+    "reason": "Dolar 21 ayl\u0131k zirveye yak\u0131n seyrediyor ve g\u00fc\u00e7l\u00fc JOLTS verisi dolar\u0131 destekledi\u011fi i\u00e7in alt\u0131n \u00fczerinde bask\u0131 var. Jeopolitik riskler (Rusya sald\u0131r\u0131lar\u0131, ABD-\u0130ran sava\u015f\u0131) g\u00fcvenli liman talebi yaratmad\u0131\u011f\u0131ndan, haberlerde alt\u0131n d\u00fc\u015f\u00fc\u015f\u00fc s\u00fcr\u00fcyor; ayr\u0131ca ABD istihdam verisi beklentisi k\u0131sa vadede oynakl\u0131k yaratabilir.",
+    "new": 15,
+    "gpt_score": null,
+    "gpt_confidence": null
    }
   ],
   "news_calls": {
    "date": "2026-12-02",
-   "n": 60
+   "n": 61
   },
   "news_seen": [
+   "\u2018Syrians are coming home\u2019: A journey through a country rebuilding after war - UN World Food Programme",
+   "US dollar hits over three-month high against Vietnamese dong - VnExpress International",
+   "Italy condemns Israeli settler violence and opens the door to tougher EU sanctions - Decode39",
+   "World gold price today, December 2: Unexpected reversal after a deep drop - Laodong.vn",
+   "Russia Strikes Kharkiv Bus Station With Banderol Missile, Killing Six and Injuring 13 - UNITED24 Media",
+   "Euro: US labour resilience limits upside against US Dollar - Commerzbank - FXStreet",
    "Russia Spent Over $100M on Missiles in One Attack\u2014Equal to Pskov\u2019s Entire Annual Budget - UNITED24 Media",
    "Israel successfully tests next-generation Arrow 4 missile interceptor - www.calcalistech.com",
-   "Gold Prices Fall to JD 74.10 per Gram in Jordan... - www.jordannews.jo",
+   "Gold Prices Fall to JD 74.10 per Gram in Jordan... - Jordan News",
    "Naguib Sawiris discusses future of gold and potential surprises - Egypt Independent",
+   "Flag Football: War Eagles cruise into Final 4 - Forsyth County News",
+   "There will be no end to the war: Putin approved Russia\u2019s budget with a record 21.3 trillion rubles for the army - \u0423\u043a\u0440\u0430\u0457\u043d\u0441\u044c\u043a\u0456 \u041d\u0430\u0446\u0456\u043e\u043d\u0430\u043b\u044c\u043d\u0456 \u041d\u043e\u0432\u0438\u043d\u0438 (\u0423\u041d\u041d)",
    "Israel successfully completes first flight test of next-generation Arrow 4 missile defense system - Ynetnews",
    "UAE withdraws from Quad grouping set up to end war in Sudan - Reuters",
+   "Gold Rate Today in Andhra Pradesh, 02 Dec 2026 - Live 18K, 22K & 24K Gold Prices - Kotak Neo",
    "Commentary: Ohio Republican lawmakers push extremist culture war bills instead of doing the people's business - Ohio Capital Journal",
    "Mapping the Nvidia Scandal - War on the Rocks",
    "Gold price forecast: Will prices fall further or rebound after recent losses? These factors can influence rates - Livemint",
@@ -29906,41 +29915,30 @@
    "Treasury Sanctions Australian and Italian Drug Trafficking Organizations - The Presidential Prayer Team",
    "Chinese cuisine gains Unesco cultural heritage status",
    "Japanese Yen: Could extend losses against US Dollar \u2013 UOB - FXStreet",
-   "Gold loan borrowers: Why lenders are auctioning pledged jewellery amid falling gold prices and what you should do now - Livemint",
    "Falling Gold Prices Put Lenders on RBI\u2019s Radar, Test Growth Plans - Bloomberg.com",
    "ADP Employment Change expected to show steady US job growth in November - FXStreet",
+   "Gold Rate Today in Cooch Behar (02 Dec 2026) - Kotak Neo",
    "Swiss Franc nears 20-month lows as CPI figures hint at more SNB dovishness - FXStreet",
    "U.S. dollar closes higher on Taipei forex market - Focus Taiwan",
-   "Reuters survey: The dollar's upward cycle may stop in 2027 - \u0627\u0644\u0645\u062a\u062f\u0627\u0648\u0644 \u0627\u0644\u0639\u0631\u0628\u064a",
    "Gold Fields Sweetens Its Northern Star Bid With More Cash - Finimize",
-   "Gold Rate Today December 2: Check latest Gold prices in Coimbatore, Nagpur, Visakhapatnam, Surat, Jaipur, Lucknow, Chandigarh & Other Cities - BusinessLine",
-   "Gold Rate Today December 2: Check latest Gold prices in Delhi, Mumbai, Kolkata, Chennai, Bengaluru, Hyderabad, Pune & Other Cities - BusinessLine",
    "Strong US JOLTS data lifts dollar; Eurozone inflation decelerates - www.equiti.com",
    "Gold is falling despite the US-Iran war: Why the safe-haven asset is losing its shine and will it rise again? - TradingView",
    "Ugandan music legend Jose Chameleone dies aged 47",
    "UK targets Russia\u2019s answer to Starlink with new sanctions - The Independent",
    "Dollar Holds Near 21-Month High as Yen Risks Intervention - Global Banking & Finance Review",
+   "Dollar holds near 21-month high, yen faces rising intervention risk - The Lufkin Daily News",
    "Ukraine\u2019s Special Forces Seize Strategic High Ground in Donetsk After Crushing Russian Positions - UNITED24 Media",
-   "World gold prices reverse direction, prospects become increasingly gloomy - Laodong.vn",
+   "Gold Rate Today in Korba, 02 Dec 2026 - Live 18K, 22K & 24K Gold Prices - Kotak Neo",
+   "Gold Rate Today in West Godavari (02 Dec 2026) - Kotak Neo",
    "Gold, Silver Prices Rise in Futures Trade on Firm Global Trends - Deccan Chronicle",
    "UK targets Russia's space ambitions with new round of sanctions - Reuters",
+   "Gold subdued as investors await US jobs data - \u0635\u062d\u064a\u0641\u0629 \u0645\u0627\u0644",
    "After UK sanctions hit Israel, charity backing Israeli settlements shuts down as Egypt denounces expansion and delivers 2,596 tonnes of food to Gaza - Business Insider Africa",
    "Japanese Yen weakens against US Dollar, reinforces fears of Japan\u2019s intervention - FXStreet",
-   "UK\u2019s Pound Struggles Against a Buoyant Dollar - Bloomberg.com",
-   "India\u2019s Rupee Slipped Back After Hitting An 8-Month High - Finimize",
-   "Silver's Rebound Fizzles After One Day... $42.66 an Ounce as Rates, Dollar Weigh - BigGo Finance",
-   "Gold price outlook: December Fed hike and US jobs data in focus - www.equiti.com",
-   "Dubai gold prices fall again: Will 22K drop below Dh400 this week? - Gulf News",
-   "Guterres warns Iran war has come at a heavy global cost - Middle East Online",
-   "Euro: Falls against US Dollar as US labour demand strengthens - Danske Bank - FXStreet",
-   "Oil Prices Rise as Attacks on Shipping Renew Supply Concerns - WSJ",
-   "Chinese man to be charged with murder after pushing woman onto Tokyo train tracks",
-   "Lockheed Martin Targets $500 Billion Backlog as Missile Production Ramps Up - Yahoo Finance"
+   "UK\u2019s Pound Struggles Against a Buoyant Dollar - Bloomberg.com"
   ]
  },
  "log": [
-  "01.12 09:58 N  GPT news failed: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.",
-  "01.12 09:58 N  NEWS (13 new) score -0.35 conf 0.50: Dolar endeksi (DXY) yakla\u015f\u0131k 104 seviyesinde, 20 ayl\u0131k zirveye yak\u0131n seyrediyor ve Fed faiz art\u0131r\u0131m beklentileri dolara destek veriyor; bu, alt\u0131n i\u00e7in 1-4 saatlik vadede bask\u0131lay\u0131c\u0131 bir etken. \u0130ran sava\u015f\u0131 ve Ukrayna'daki geli\u015fmeler g\u00fcvenli liman talebini destekleyebilir, ancak bu haberler uzun s\u00fcredir fiyatlanm\u0131\u015f durumda, bu y\u00fczden etkisi s\u0131n\u0131rl\u0131 kal\u0131yor.",
   "01.12 10:10 N  GPT news failed: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.",
   "01.12 10:10 N  NEWS (5 new) score -0.20 conf 0.35: Dolar endeksi (DXY) yakla\u015f\u0131k 20 ayl\u0131k zirvede (104 civar\u0131) ve Fed faiz art\u0131r\u0131m\u0131 beklentileri dolara destek veriyor; bu, alt\u0131n i\u00e7in k\u0131sa vadede bask\u0131 yarat\u0131yor. Jeopolitik gerilim (\u0130ran sava\u015f\u0131, Rusya-Estonya s\u0131n\u0131r\u0131) g\u00fcvenli liman talebini destekliyor ancak etkisi b\u00fcy\u00fck \u00f6l\u00e7\u00fcde fiyatlanm\u0131\u015f durumda. Alt\u0131n ~3.630$ civar\u0131nda ABD istihdam verisini bekliyor, bu da yak\u0131n vadede y\u00f6n belirsizli\u011fi yarat\u0131yor.",
   "01.12 10:22 N  GPT news failed: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.",
@@ -30238,7 +30236,9 @@
   "02.12 11:45 N  GPT news failed: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.",
   "02.12 11:45 N  NEWS (13 new) score -0.50 conf 0.60: Dolar 21 ayl\u0131k zirvesine yak\u0131n seyrediyor ve piyasalar Aral\u0131k'ta Fed faiz art\u0131r\u0131m\u0131 ihtimalini fiyatl\u0131yor; g\u00fc\u00e7l\u00fc JOLTS verisi ve \u015fahin Fed beklentileri alt\u0131n\u0131 bask\u0131l\u0131yor. ABD-\u0130ran sava\u015f\u0131na ra\u011fmen g\u00fcvenli liman talebi alt\u0131n\u0131 destekleyemiyor, bu nedenle k\u0131sa vadeli bask\u0131 devam edebilir; ancak haberlerin bir k\u0131sm\u0131 zaten fiyatlanm\u0131\u015f oldu\u011fu i\u00e7in g\u00fcveni s\u0131n\u0131rl\u0131 tutuyorum.",
   "02.12 11:57 N  GPT news failed: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.",
-  "02.12 11:57 N  NEWS (16 new) score -0.40 conf 0.50: Dolar 21 ayl\u0131k zirvesine yak\u0131n ve yen 160'\u0131 a\u015ft\u0131; g\u00fc\u00e7l\u00fc JOLTS verisi ve Aral\u0131k'ta Fed faiz art\u0131r\u0131m\u0131 beklentisi reel faizleri y\u00fckselterek alt\u0131n \u00fczerinde bask\u0131 yarat\u0131yor. ABD-\u0130ran sava\u015f\u0131 ve jeopolitik gerilim g\u00fcvenli liman talebini destekleyebilir, ancak haberlerde alt\u0131n\u0131n bu riske ra\u011fmen d\u00fc\u015ft\u00fc\u011f\u00fc belirtiliyor, bu da jeopolitik etkinin s\u0131n\u0131rl\u0131 kald\u0131\u011f\u0131n\u0131 g\u00f6steriyor."
+  "02.12 11:57 N  NEWS (16 new) score -0.40 conf 0.50: Dolar 21 ayl\u0131k zirvesine yak\u0131n ve yen 160'\u0131 a\u015ft\u0131; g\u00fc\u00e7l\u00fc JOLTS verisi ve Aral\u0131k'ta Fed faiz art\u0131r\u0131m\u0131 beklentisi reel faizleri y\u00fckselterek alt\u0131n \u00fczerinde bask\u0131 yarat\u0131yor. ABD-\u0130ran sava\u015f\u0131 ve jeopolitik gerilim g\u00fcvenli liman talebini destekleyebilir, ancak haberlerde alt\u0131n\u0131n bu riske ra\u011fmen d\u00fc\u015ft\u00fc\u011f\u00fc belirtiliyor, bu da jeopolitik etkinin s\u0131n\u0131rl\u0131 kald\u0131\u011f\u0131n\u0131 g\u00f6steriyor.",
+  "02.12 12:09 N  GPT news failed: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.",
+  "02.12 12:09 N  NEWS (15 new) score -0.30 conf 0.50: Dolar 21 ayl\u0131k zirveye yak\u0131n seyrediyor ve g\u00fc\u00e7l\u00fc JOLTS verisi dolar\u0131 destekledi\u011fi i\u00e7in alt\u0131n \u00fczerinde bask\u0131 var. Jeopolitik riskler (Rusya sald\u0131r\u0131lar\u0131, ABD-\u0130ran sava\u015f\u0131) g\u00fcvenli liman talebi yaratmad\u0131\u011f\u0131ndan, haberlerde alt\u0131n d\u00fc\u015f\u00fc\u015f\u00fc s\u00fcr\u00fcyor; ayr\u0131ca ABD istihdam verisi beklentisi k\u0131sa vadede oynakl\u0131k yaratabilir."
  ],
  "gold_big": {
   "account": {
@@ -30425,10 +30425,6 @@
   },
   "equity_curve": [
    [
-    1795616280,
-    4963.78
-   ],
-   [
     1795616467,
     4963.78
    ],
@@ -42422,6 +42418,10 @@
    ],
    [
     1796202405,
+    4963.78
+   ],
+   [
+    1796202591,
     4963.78
    ]
   ],
@@ -42537,10 +42537,6 @@
   },
   "equity_curve": [
    [
-    1795616280,
-    4975.18
-   ],
-   [
     1795616467,
     4975.18
    ],
@@ -54534,6 +54530,10 @@
    ],
    [
     1796202405,
+    4975.18
+   ],
+   [
+    1796202591,
     4975.18
    ]
   ],
@@ -54619,10 +54619,6 @@
   },
   "equity_curve": [
    [
-    1795616280,
-    4993.28
-   ],
-   [
     1795616467,
     4993.28
    ],
@@ -66616,6 +66612,10 @@
    ],
    [
     1796202405,
+    4993.28
+   ],
+   [
+    1796202591,
     4993.28
    ]
   ]
@@ -66826,10 +66826,6 @@
   },
   "equity_curve": [
    [
-    1795616280,
-    4969.22
-   ],
-   [
     1795616467,
     4969.22
    ],
@@ -78823,6 +78819,10 @@
    ],
    [
     1796202405,
+    4969.22
+   ],
+   [
+    1796202591,
     4969.22
    ]
   ],
@@ -82901,10 +82901,6 @@
   },
   "equity_curve": [
    [
-    1795616280,
-    5297.35
-   ],
-   [
     1795616467,
     5297.35
    ],
@@ -94898,6 +94894,10 @@
    ],
    [
     1796202405,
+    5297.35
+   ],
+   [
+    1796202591,
     5297.35
    ]
   ],
@@ -96544,10 +96544,6 @@
   },
   "equity_curve": [
    [
-    1795616280,
-    128183.18
-   ],
-   [
     1795616467,
     128183.18
    ],
@@ -108541,6 +108537,10 @@
    ],
    [
     1796202405,
+    128183.18
+   ],
+   [
+    1796202591,
     128183.18
    ]
   ],
@@ -108725,10 +108725,6 @@
   },
   "equity_curve": [
    [
-    1795616280,
-    4876.96
-   ],
-   [
     1795616467,
     4876.96
    ],
@@ -120722,6 +120718,10 @@
    ],
    [
     1796202405,
+    4876.96
+   ],
+   [
+    1796202591,
     4876.96
    ]
   ],
@@ -132762,6 +132762,10 @@
    ],
    [
     1796202405,
+    100
+   ],
+   [
+    1796202591,
     100
    ]
   ],
