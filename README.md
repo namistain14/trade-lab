@@ -1,7 +1,7 @@
 # trade-lab — SANAL işlem denemesi
 
 > ⚠️ Bu tamamen **sanal (paper) trading**. Hiçbir borsaya emir gitmez, gerçek para yoktur.
-> Son güncelleme: 02.12.2026 11:18 (İstanbul)
+> Son güncelleme: 02.12.2026 11:21 (İstanbul)
 
 ## Bot A — Kripto 1 saatlik trend (x1)
 
@@ -34,7 +34,7 @@ Son işlemler:
 
 **Hesap değeri: 5,297.35 $** (başlangıç 5,000 $, +297.35 $ / %+5.95)
 
-Son haber analizi (02.12 11:09): Claude puan **-0.50**, güven 0.60 — Aralık'ta Fed faiz artırımı olasılığı artıyor, Ekim CPI verisi bunu destekliyor ve güçlü JOLTS ile dolar 21 aylık zirveye yakın seyrediyor; bu gelişmeler reel faizleri ve doları yükselterek altın için baskı yaratıyor. İran savaşına rağmen altının güvenli liman talebiyle yükselmemesi de bu baskıyı teyit ediyor. Buna karşılık savaş ve jeopolitik riskler kısa vadede bir destek sağlayabilir, bu yüzden etki tam olarak olumsuz değil ve güven orta düzeyde.
+Son haber analizi (02.12 11:21): Claude puan **-0.50**, güven 0.65 — Dolar 21 aylık zirvesine yakın seyrediyor ve Fed'de Aralık faiz artırımı beklentileri güçleniyor; güçlü JOLTS verisi de bu baskıyı destekliyor. Iran savaşı ve petrol kaynaklı jeopolitik risklere rağmen altın güvenli liman talebini yansıtamıyor, bu nedenle kısa vadeli görünüm negatif.
 
 Son işlemler:
 
@@ -103,8 +103,6 @@ Son işlemler:
 ## Son olaylar
 
 ```
-02.12 09:49 S3  KURUL WTI: işlem yok, üç üyeden biri cevap vermedi
-02.12 09:56 N  GPT news failed: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.
 02.12 09:56 N  NEWS (9 new) score -0.50 conf 0.60: Fed'in sıkılaşma beklentileri (faiz artırımı ve yarım puanlık hamle bahisleri) ile güçlenen doların altın üzerinde baskı oluşturması, kısa vadede negatif bir görünüm yaratıyor. İran savaşı ve jeopolitik risk primi ise sınırlı bir destek sağlasa da, bu etki ana faktör olan faiz ve dolar hareketinin gerisinde kalıyor.
 02.12 10:08 N  GPT news failed: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.
 02.12 10:08 N  NEWS (12 new) score -0.50 conf 0.60: Şahinleşen Fed beklentileri ve 21 aylık zirveye yakın seyreden dolar (DXY) altın için baskılayıcı; altın 3.600 dolar civarında zayıf görünüyor. Ukrayna ve İran savaşlarına dair haberler güvenli liman talebini destekleyebilir, ancak bunların çoğu zaten fiyatlanmış ve etkisi sınırlı kalabilir.
@@ -118,6 +116,8 @@ Son işlemler:
 02.12 10:57 N  NEWS (9 new) score -0.50 conf 0.60: Doların 21 aylık zirveye yakın seyretmesi, Fed'de sıkılaşma (faiz artırımı) beklentilerinin güçlenmesi ve güçlü JOLTS verisi altın için baskılayıcı. ETF çıkışları ve "Gold Eyes $3,571 Support" gibi teknik başlıklar da zayıflığa işaret ediyor. Savaş ve jeopolitik haberleri (İran, Ukrayna) güvenli liman talebini destekliyor olsa da bunlar büyük ölçüde fiyatlanmış ve yeni bir tırmanma sinyali zayıf, bu yüzden etkisi sınırlı.
 02.12 11:09 N  GPT news failed: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.
 02.12 11:09 N  NEWS (10 new) score -0.50 conf 0.60: Aralık'ta Fed faiz artırımı olasılığı artıyor, Ekim CPI verisi bunu destekliyor ve güçlü JOLTS ile dolar 21 aylık zirveye yakın seyrediyor; bu gelişmeler reel faizleri ve doları yükselterek altın için baskı yaratıyor. İran savaşına rağmen altının güvenli liman talebiyle yükselmemesi de bu baskıyı teyit ediyor. Buna karşılık savaş ve jeopolitik riskler kısa vadede bir destek sağlayabilir, bu yüzden etki tam olarak olumsuz değil ve güven orta düzeyde.
+02.12 11:21 N  GPT news failed: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.
+02.12 11:21 N  NEWS (14 new) score -0.50 conf 0.65: Dolar 21 aylık zirvesine yakın seyrediyor ve Fed'de Aralık faiz artırımı beklentileri güçleniyor; güçlü JOLTS verisi de bu baskıyı destekliyor. Iran savaşı ve petrol kaynaklı jeopolitik risklere rağmen altın güvenli liman talebini yansıtamıyor, bu nedenle kısa vadeli görünüm negatif.
 ```
 
 Günlük analiz raporları: `reports/` klasörü. Ayarlar: `config.yaml`.
