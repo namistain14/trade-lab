@@ -1,7 +1,7 @@
 # trade-lab — SANAL işlem denemesi
 
 > ⚠️ Bu tamamen **sanal (paper) trading**. Hiçbir borsaya emir gitmez, gerçek para yoktur.
-> Son güncelleme: 02.12.2026 15:40 (İstanbul)
+> Son güncelleme: 02.12.2026 15:43 (İstanbul)
 
 ## Bot A — Kripto 1 saatlik trend (x1)
 
@@ -57,7 +57,7 @@ Son işlemler:
 
 **Hesap değeri: 4,876.96 $** (başlangıç 5,000 $, -123.04 $ / %-2.46)
 
-Son haber analizi (01.12 07:59): Claude puan **+0.40**, güven 0.50 — Husi saldırıları Suudi rafineri ve tesislerini hedef alarak arz riskini artırıyor ve Hürmüz'deki tanker saldırıları jeopolitik primi destekliyor. Ancak piyasa bu riskleri fiyatlamakta zorlanıyor: küresel hisse senedi satışı, güçlü Orta Doğu ihracatı ve son bir ayda %21'lik düşüş Brent'i aşağı çekiyor, bu nedenle net etki hafif pozitif ama belirsiz.
+Son haber analizi (02.12 15:43): Claude puan **+0.60**, güven 0.60 — Hürmüz Boğazı'nda tanker yangını ve mayın çarpmaları haberleri (IRGC iddiası, bağımsız doğrulama yok) arz riskini artırıyor ve Brent'i 96 doları üzerine taşıyan yükselişi destekliyor. Bu haberler fiyatta kısmen yansımış olduğu ve kaynakların bir kısmı doğrulanmadığı için güven orta düzeyde tutuldu.
 
 Son işlemler:
 
@@ -103,8 +103,6 @@ Son işlemler:
 ## Son olaylar
 
 ```
-02.12 14:11 N  NEWS (12 new) score -0.35 conf 0.50: Faiz artırımı beklentileri ve doların 21 aylık zirvesine yakın seyretmesi altın üzerinde baskı oluşturuyor; altın 3.600 doların üzerinde tutunsa da yükselişleri sınırlı. Ukrayna'da savaşın yayılma riski ve Çin'in yeni uzay silahı testi gibi jeopolitik gelişmeler güvenli liman talebini bir miktar destekleyebilir, ancak bu etki sınırlı ve büyük ölçüde fiyatlanmış görünüyor.
-02.12 14:23 N  GPT news failed: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.
 02.12 14:23 N  NEWS (17 new) score -0.20 conf 0.40: 
 02.12 14:35 N  GPT news failed: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.
 02.12 14:35 N  NEWS (11 new) score -0.35 conf 0.50: Dolar endeksi 21 aylık zirvede ve piyasada Fed faiz artırımı beklentisi altında altın üzerindeki baskı sürüyor; ADP istihdam verisi öncesinde bu baskı kısa vadede sürebilir. Rubio'nun Ukrayna savaşının NATO topraklarına yayılma riski uyarısı jeopolitik talebi bir miktar destekleyebilir, ancak bu uyarılar büyük ölçüde fiyatlanmış ve somut bir yeni tırmanma yok, bu yüzden etkisi sınırlı kalır.
@@ -118,6 +116,8 @@ Son işlemler:
 02.12 15:27 N  NEWS (1 new) score +0.05 conf 0.20: Yeni başlıkların çoğu altın fiyatıyla doğrudan ilişkili değil (Buffett'ın ölümü, spor, kültür haberleri). Çin'in uzay tabanlı silah testi ve Kuzey Kore-Çin yakınlaşması gibi jeopolitik gelişmeler hafif bir güvenli liman talebi yaratabilir, ancak etkisi sınırlı ve ağırlıklı olarak zaten fiyatlanmış görünüyor; Fed, enflasyon, dolar veya merkez bankası altın alımlarına dair yeni bir sinyal yok.
 02.12 15:39 N  GPT news failed: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.
 02.12 15:39 N  NEWS (1 new) score +0.05 conf 0.15: Başlıkların büyük çoğunluğu altın fiyatını doğrudan etkilemeyen konular (Buffett'ın ölümü, MLB lokavtı, havalimanı adı vb.). Fed, reel faiz, dolar, enflasyon veya merkez bankası alımlarına dair yeni bir haber yok; yalnızca Çin'in uzay tabanlı silah testi ve İngiltere'nin yaptırım duyurusu gibi zayıf jeopolitik gerilim sinyalleri var, bunların güvenli liman talebini belirgin biçimde artırması beklenmez.
+02.12 15:43 N  GPT news failed: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.
+02.12 15:43 B5P  NEWS (45 new) score +0.60 conf 0.60: Hürmüz Boğazı'nda tanker yangını ve mayın çarpmaları haberleri (IRGC iddiası, bağımsız doğrulama yok) arz riskini artırıyor ve Brent'i 96 doları üzerine taşıyan yükselişi destekliyor. Bu haberler fiyatta kısmen yansımış olduğu ve kaynakların bir kısmı doğrulanmadığı için güven orta düzeyde tutuldu.
 ```
 
 Günlük analiz raporları: `reports/` klasörü. Ayarlar: `config.yaml`.
