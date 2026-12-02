@@ -96,10 +96,6 @@
   },
   "equity_curve": [
    [
-    1795707323,
-    5145.97
-   ],
-   [
     1795707504,
     5145.97
    ],
@@ -12093,6 +12089,10 @@
    ],
    [
     1796221788,
+    5145.97
+   ],
+   [
+    1796221971,
     5145.97
    ]
   ],
@@ -15168,10 +15168,6 @@
   },
   "equity_curve": [
    [
-    1795707323,
-    4868.5
-   ],
-   [
     1795707504,
     4868.5
    ],
@@ -27165,6 +27161,10 @@
    ],
    [
     1796221788,
+    4868.5
+   ],
+   [
+    1796221971,
     4868.5
    ]
   ],
@@ -29939,8 +29939,6 @@
   ]
  },
  "log": [
-  "01.12 15:50 N  NEWS (13 new) score +0.08 conf 0.30: Dolar endeksi 20 ayl\u0131k zirvesinden geri \u00e7ekiliyor ve zay\u0131flamaya ba\u015flam\u0131\u015f, bu alt\u0131n i\u00e7in hafif olumlu. Buna kar\u015f\u0131l\u0131k Wall Street'in 2027'de Fed faiz art\u0131r\u0131m\u0131 beklentisi ve Netanyahu'nun \u0130ran'a sald\u0131r\u0131dan vazge\u00e7mesi gibi haberler alt\u0131n i\u00e7in kar\u0131\u015f\u0131k sinyal veriyor. Rusya-Ukrayna ve \u0130srail-L\u00fcbnan geli\u015fmeleri b\u00fcy\u00fck \u00f6l\u00e7\u00fcde fiyatlanm\u0131\u015f durumda, bu y\u00fczden k\u0131sa vadede belirgin bir y\u00f6n \u00e7\u0131karm\u0131yor.",
-  "01.12 16:03 N  GPT news failed: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.",
   "01.12 16:03 N  NEWS (26 new) score -0.20 conf 0.40: Haberlerin \u00e7o\u011fu alt\u0131n i\u00e7in hafif negatif: Fed faiz art\u0131r\u0131m\u0131 beklentileri ve dolar\u0131n y\u0131ll\u0131k zirveye yak\u0131n seyri, Wall Street'in 2027'de faiz art\u0131r\u0131m\u0131 \u00f6ng\u00f6rmesi ve merkez bankalar\u0131n\u0131n s\u0131k\u0131la\u015ft\u0131r\u0131c\u0131 y\u0131l sonu kararlar\u0131 reel faiz bask\u0131s\u0131n\u0131 art\u0131r\u0131yor. UBS alt\u0131n hedeflerini d\u00fc\u015f\u00fcrd\u00fc. Buna kar\u015f\u0131l\u0131k dolar bir miktar geri \u00e7ekiliyor ve jeopolitik tarafta (Kore, Haiti, DR Kongo, Bat\u0131 \u015eeria) do\u011frudan bir g\u00fcvenli liman \u015foku yok; bu nedenle etki s\u0131n\u0131rl\u0131 ve g\u00fcven d\u00fc\u015f\u00fck.",
   "01.12 16:15 N  GPT news failed: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.",
   "01.12 16:15 N  NEWS (25 new) score -0.15 conf 0.35: Yeni ba\u015fl\u0131klarda jeopolitik risk (Kiev'e Rus sald\u0131r\u0131lar\u0131, BM'nin \u0130srail'e sava\u015f su\u00e7u su\u00e7lamas\u0131) alt\u0131n i\u00e7in hafif destekleyici olsa da, ING'nin \"Fed fiyatlamas\u0131 dolar\u0131 destekliyor\" yorumu ve Wall Street'in 2027'de faiz art\u0131\u015f\u0131 beklentisi (inflasyonun kal\u0131c\u0131l\u0131\u011f\u0131) alt\u0131n i\u00e7in bask\u0131lay\u0131c\u0131. Dolar ise bir miktar geri \u00e7ekiliyor ve haberler kar\u0131\u015f\u0131k oldu\u011fu i\u00e7in g\u00fcven d\u00fc\u015f\u00fck.",
@@ -30238,7 +30236,9 @@
   "02.12 17:17 N  GPT news failed: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.",
   "02.12 17:17 N  NEWS (12 new) score -0.20 conf 0.40: Haberlerin \u00e7o\u011fu gold i\u00e7in bask\u0131lay\u0131c\u0131: Citigroup Ocak faiz art\u0131r\u0131m\u0131 ekliyor, ING g\u00fc\u00e7l\u00fc faizlerin dolar\u0131 destekledi\u011fini s\u00f6yl\u00fcyor ve reel faiz y\u00fcksek kalmaya devam ediyor. Jeopolitik riskler (Kharkiv f\u00fcze sald\u0131r\u0131s\u0131, Rubio'nun sava\u015f\u0131n yay\u0131lma riski uyar\u0131s\u0131) g\u00fcvenli liman talebini bir miktar destekliyor, ancak bu etki fed beklentileri ve dolar bask\u0131s\u0131n\u0131n gerisinde kalabilir. Yeni ADP verisi ve NFP oda\u011f\u0131 k\u0131sa vadede oynakl\u0131k yaratabilir, y\u00f6n net de\u011fil.",
   "02.12 17:29 N  GPT news failed: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.",
-  "02.12 17:29 N  NEWS (10 new) score +0.10 conf 0.35: Haberler kar\u0131\u015f\u0131k: ABD \u00f6zel sekt\u00f6r istihdam\u0131n\u0131n zay\u0131f seyretmesi ve Kitco'nun alt\u0131n y\u00fckseli\u015fi bildirmesi k\u0131sa vadede destekleyici, Rubio'nun Rusya-Ukrayna sava\u015f\u0131n\u0131n yay\u0131lma uyar\u0131s\u0131 g\u00fcvenli liman talebini art\u0131rabilir. Buna kar\u015f\u0131l\u0131k Fed'in bu ay ve gelecek y\u0131l ba\u015f\u0131nda yeniden faiz art\u0131rabilece\u011fi, Citigroup'un Ocak art\u0131\u015f\u0131 eklemesi ve g\u00fc\u00e7l\u00fc dolar\u0131n bask\u0131s\u0131 alt\u0131n i\u00e7in olumsuz; bu \u00e7eli\u015fkiler g\u00fcveni d\u00fc\u015f\u00fcr\u00fcyor."
+  "02.12 17:29 N  NEWS (10 new) score +0.10 conf 0.35: Haberler kar\u0131\u015f\u0131k: ABD \u00f6zel sekt\u00f6r istihdam\u0131n\u0131n zay\u0131f seyretmesi ve Kitco'nun alt\u0131n y\u00fckseli\u015fi bildirmesi k\u0131sa vadede destekleyici, Rubio'nun Rusya-Ukrayna sava\u015f\u0131n\u0131n yay\u0131lma uyar\u0131s\u0131 g\u00fcvenli liman talebini art\u0131rabilir. Buna kar\u015f\u0131l\u0131k Fed'in bu ay ve gelecek y\u0131l ba\u015f\u0131nda yeniden faiz art\u0131rabilece\u011fi, Citigroup'un Ocak art\u0131\u015f\u0131 eklemesi ve g\u00fc\u00e7l\u00fc dolar\u0131n bask\u0131s\u0131 alt\u0131n i\u00e7in olumsuz; bu \u00e7eli\u015fkiler g\u00fcveni d\u00fc\u015f\u00fcr\u00fcyor.",
+  "02.12 17:32 B6  GPT cevap vermedi: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.",
+  "02.12 17:32 B6  karar turu: Claude \u00abSPY yatay seyrederken QQQ teknoloji a\u011f\u0131rl\u0131kl\u0131 sat\u0131\u015flarla hafif ekside; se\u00e7ici ve habere dayal\u0131 i\u015flemler \u00f6ne \u00e7\u0131k\u0131yor.\u00bb / GPT \u00ab-\u00bb"
  ],
  "gold_big": {
   "account": {
@@ -30425,10 +30425,6 @@
   },
   "equity_curve": [
    [
-    1795707323,
-    4963.78
-   ],
-   [
     1795707504,
     4963.78
    ],
@@ -42422,6 +42418,10 @@
    ],
    [
     1796221788,
+    4963.78
+   ],
+   [
+    1796221971,
     4963.78
    ]
   ],
@@ -42537,10 +42537,6 @@
   },
   "equity_curve": [
    [
-    1795707323,
-    4975.18
-   ],
-   [
     1795707504,
     4975.18
    ],
@@ -54534,6 +54530,10 @@
    ],
    [
     1796221788,
+    4975.18
+   ],
+   [
+    1796221971,
     4975.18
    ]
   ],
@@ -54619,10 +54619,6 @@
   },
   "equity_curve": [
    [
-    1795707323,
-    4993.28
-   ],
-   [
     1795707504,
     4993.28
    ],
@@ -66616,6 +66612,10 @@
    ],
    [
     1796221788,
+    4993.28
+   ],
+   [
+    1796221971,
     4993.28
    ]
   ]
@@ -66826,10 +66826,6 @@
   },
   "equity_curve": [
    [
-    1795707323,
-    4969.22
-   ],
-   [
     1795707504,
     4969.22
    ],
@@ -78823,6 +78819,10 @@
    ],
    [
     1796221788,
+    4969.22
+   ],
+   [
+    1796221971,
     4969.22
    ]
   ],
@@ -82901,10 +82901,6 @@
   },
   "equity_curve": [
    [
-    1795707323,
-    5297.35
-   ],
-   [
     1795707504,
     5297.35
    ],
@@ -94898,6 +94894,10 @@
    ],
    [
     1796221788,
+    5297.35
+   ],
+   [
+    1796221971,
     5297.35
    ]
   ],
@@ -96544,10 +96544,6 @@
   },
   "equity_curve": [
    [
-    1795707323,
-    128183.18
-   ],
-   [
     1795707504,
     128183.18
    ],
@@ -108542,21 +108538,77 @@
    [
     1796221788,
     128183.18
+   ],
+   [
+    1796221971,
+    128183.18
    ]
   ],
   "open": {},
   "started": "2026-10-23T14:50:15+00:00",
-  "market_open": false,
-  "last_decision_ms": 1796155733632,
+  "market_open": true,
+  "last_decision_ms": 1796221961821,
   "view": {
-   "ts": 1796218326674,
-   "claude": "Piyasa \u00f6ncesi risk i\u015ftah\u0131 g\u00fc\u00e7l\u00fc ve teknoloji \u00f6nc\u00fcl\u00fck ediyor, ancak hareketin b\u00fcy\u00fck k\u0131sm\u0131 fiyatlanm\u0131\u015f; \u015firkete \u00f6zg\u00fc haberlere odaklan\u0131lmal\u0131.",
-   "claude_model": "claude-opus-5-5",
+   "ts": 1796221961821,
+   "claude": "SPY yatay seyrederken QQQ teknoloji a\u011f\u0131rl\u0131kl\u0131 sat\u0131\u015flarla hafif ekside; se\u00e7ici ve habere dayal\u0131 i\u015flemler \u00f6ne \u00e7\u0131k\u0131yor.",
    "gpt": "",
-   "premarket": true
+   "gpt_model": null,
+   "claude_model": "claude-opus-5-5",
+   "picks": {
+    "SPY": {
+     "claude": [
+      null,
+      null
+     ],
+     "gpt": [
+      null,
+      null
+     ]
+    },
+    "QQQ": {
+     "claude": [
+      null,
+      null
+     ],
+     "gpt": [
+      null,
+      null
+     ]
+    },
+    "NVDA": {
+     "claude": [
+      "short",
+      0.55
+     ],
+     "gpt": [
+      null,
+      null
+     ]
+    },
+    "AAPL": {
+     "claude": [
+      "none",
+      0.4
+     ],
+     "gpt": [
+      null,
+      null
+     ]
+    },
+    "TSLA": {
+     "claude": [
+      "none",
+      0.3
+     ],
+     "gpt": [
+      null,
+      null
+     ]
+    }
+   }
   },
   "next_open": "2026-12-02T09:30:00-05:00",
-  "state": "haz\u0131rl\u0131k (seans \u00f6ncesi)",
+  "state": "aktif (seans a\u00e7\u0131k)",
   "premarket_day": "2026-12-02",
   "alpaca": {
    "multiplier": "4",
@@ -108673,10 +108725,6 @@
   },
   "equity_curve": [
    [
-    1795707323,
-    4876.96
-   ],
-   [
     1795707504,
     4876.96
    ],
@@ -120670,6 +120718,10 @@
    ],
    [
     1796221788,
+    4876.96
+   ],
+   [
+    1796221971,
     4876.96
    ]
   ],
@@ -120928,10 +120980,6 @@
   },
   "equity_curve": [
    [
-    1795707323,
-    100
-   ],
-   [
     1795707504,
     100
    ],
@@ -132926,6 +132974,10 @@
    [
     1796221788,
     100
+   ],
+   [
+    1796221971,
+    100
    ]
   ],
   "score": {
@@ -133142,11 +133194,11 @@
    "councils": 3
   },
   "seen": {
-   "NVDA": 1796220000000,
-   "AAPL": 1796220000000,
-   "TSLA": 1796220000000,
-   "BRENT": 1796220000000,
-   "WTI": 1796220000000
+   "NVDA": 1796220900000,
+   "AAPL": 1796220900000,
+   "TSLA": 1796220900000,
+   "BRENT": 1796220900000,
+   "WTI": 1796220900000
   },
   "cal": {
    "ts": 1796220116914,

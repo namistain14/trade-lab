@@ -1,7 +1,7 @@
 # trade-lab — SANAL işlem denemesi
 
 > ⚠️ Bu tamamen **sanal (paper) trading**. Hiçbir borsaya emir gitmez, gerçek para yoktur.
-> Son güncelleme: 02.12.2026 17:29 (İstanbul)
+> Son güncelleme: 02.12.2026 17:32 (İstanbul)
 
 ## Bot A — Kripto 1 saatlik trend (x1)
 
@@ -103,8 +103,6 @@ Son işlemler:
 ## Son olaylar
 
 ```
-02.12 16:32 B6  seans öncesi görüş: Piyasa öncesi risk iştahı güçlü ve teknoloji öncülük ediyor, ancak hareketin büyük kısmı fiyatlanmış; şirkete özgü haberlere odaklanılmalı.
-02.12 16:41 N  GPT news failed: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.
 02.12 16:41 N  NEWS (9 new) score -0.10 conf 0.35: Fed faiz artırımı beklentileri ve güçlenen dolar altın için baskı oluşturuyor, ancak ADP istihdam verisinin zayıf kalması ve Ukrayna'daki savaşın yayılma riskine dair Rubio uyarıları güvenli liman talebini bir miktar destekliyor. Bu çelişkili haberler nedeniyle etki hafif negatif ve güven düşük.
 02.12 16:41 N  GPT news failed: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.
 02.12 16:41 B5P  NEWS (23 new) score +0.50 conf 0.50: Hürmüz Boğazı'ndaki tanker saldırıları ve mayın iddiaları arz riskini artırdığı için Brent'i destekleyici yönde. Ancak Brent'teki yükselişin büyük kısmı zaten 96 dolar civarında fiyatlanmış durumda ve Ukrayna haberleri doğrudan petrol arzını etkilemiyor; bu nedenle güven orta düzeyde tutuldu.
@@ -118,6 +116,8 @@ Son işlemler:
 02.12 17:17 N  NEWS (12 new) score -0.20 conf 0.40: Haberlerin çoğu gold için baskılayıcı: Citigroup Ocak faiz artırımı ekliyor, ING güçlü faizlerin doları desteklediğini söylüyor ve reel faiz yüksek kalmaya devam ediyor. Jeopolitik riskler (Kharkiv füze saldırısı, Rubio'nun savaşın yayılma riski uyarısı) güvenli liman talebini bir miktar destekliyor, ancak bu etki fed beklentileri ve dolar baskısının gerisinde kalabilir. Yeni ADP verisi ve NFP odağı kısa vadede oynaklık yaratabilir, yön net değil.
 02.12 17:29 N  GPT news failed: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.
 02.12 17:29 N  NEWS (10 new) score +0.10 conf 0.35: Haberler karışık: ABD özel sektör istihdamının zayıf seyretmesi ve Kitco'nun altın yükselişi bildirmesi kısa vadede destekleyici, Rubio'nun Rusya-Ukrayna savaşının yayılma uyarısı güvenli liman talebini artırabilir. Buna karşılık Fed'in bu ay ve gelecek yıl başında yeniden faiz artırabileceği, Citigroup'un Ocak artışı eklemesi ve güçlü doların baskısı altın için olumsuz; bu çelişkiler güveni düşürüyor.
+02.12 17:32 B6  GPT cevap vermedi: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.
+02.12 17:32 B6  karar turu: Claude «SPY yatay seyrederken QQQ teknoloji ağırlıklı satışlarla hafif ekside; seçici ve habere dayalı işlemler öne çıkıyor.» / GPT «-»
 ```
 
 Günlük analiz raporları: `reports/` klasörü. Ayarlar: `config.yaml`.
