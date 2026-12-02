@@ -96,10 +96,6 @@
   },
   "equity_curve": [
    [
-    1795714292,
-    5145.97
-   ],
-   [
     1795714464,
     5145.97
    ],
@@ -12093,6 +12089,10 @@
    ],
    [
     1796228895,
+    5145.97
+   ],
+   [
+    1796229079,
     5145.97
    ]
   ],
@@ -15168,10 +15168,6 @@
   },
   "equity_curve": [
    [
-    1795714292,
-    4868.5
-   ],
-   [
     1795714464,
     4868.5
    ],
@@ -27166,34 +27162,29 @@
    [
     1796228895,
     4868.5
+   ],
+   [
+    1796229079,
+    4868.5
    ]
   ],
   "news": {
-   "score": -0.3,
-   "confidence": 0.4,
-   "reason": "Yeni ba\u015fl\u0131klarda en \u00f6nemli etken, Fed'in \u00fc\u00e7 faiz art\u0131r\u0131m\u0131 beklentisi (\u015fahin duru\u015f), alt\u0131n i\u00e7in bask\u0131 yarat\u0131r. Dolar g\u00fc\u00e7lenmesi ve EUR/USD'nin a\u015fa\u011f\u0131 y\u00f6nl\u00fc e\u011filimi de alt\u0131n\u0131 olumsuz etkiliyor. Rubio'nun Ukrayna sava\u015f\u0131n\u0131n yay\u0131lma riskine dair uyar\u0131lar\u0131 jeopolitik risk primi ekliyor ama etkisi s\u0131n\u0131rl\u0131 ve \u00e7o\u011fu \u00f6nceden fiyatlanm\u0131\u015f oldu\u011fu i\u00e7in zay\u0131f kal\u0131yor.",
+   "score": -0.45,
+   "confidence": 0.6,
+   "reason": "Fed faiz art\u0131r\u0131m\u0131 beklentileri, g\u00fc\u00e7lenen dolar (UUP y\u0131ll\u0131k zirvede) ve y\u00fcksek reel faizler alt\u0131n i\u00e7in bask\u0131 olu\u015fturuyor. Buna kar\u015f\u0131n zay\u0131f \u00f6zel sekt\u00f6r istihdam\u0131 ve jeopolitik risklerin s\u00fcrmesi k\u0131smi destek sa\u011flayabilir; bu nedenle sinyal orta d\u00fczeyde negatif ve g\u00fcven s\u0131n\u0131rl\u0131.",
    "n": 45,
-   "ts": 1796228357057,
-   "new_headlines": 14,
+   "ts": 1796229077352,
+   "new_headlines": 26,
    "key_events": [
-    "Fed'in \u00fc\u00e7 faiz art\u0131r\u0131m\u0131 beklentisi (\u015fahin, alt\u0131n i\u00e7in negatif)",
-    "G\u00fc\u00e7lenen ABD dolar\u0131 ve EUR/USD \u00fczerindeki bask\u0131",
-    "Rubio'nun Ukrayna sava\u015f\u0131n\u0131n yay\u0131lma riski uyar\u0131s\u0131 (s\u0131n\u0131rl\u0131 g\u00fcvenli liman talebi)"
+    "Fed'in bu ay ve gelecek y\u0131l ba\u015f\u0131nda faiz art\u0131rabilece\u011fi beklentisi (Reuters, TD Securities)",
+    "Dolar endeksi/UUP y\u0131ll\u0131k zirvede; dolar ham petrol ve faiz beklentileriyle y\u00fckseliyor",
+    "Yen 161 seviyesini a\u015farak m\u00fcdahale riskini art\u0131rd\u0131; ABD istihdam verisi \u00f6ncesi alt\u0131n s\u0131n\u0131rl\u0131 y\u00fckseldi"
    ],
    "gpt": null,
    "score_placeholder": "none",
    "score_note": "none"
   },
   "news_history": [
-   {
-    "ts": 1795785785065,
-    "score": 0.1,
-    "confidence": 0.3,
-    "reason": "Haberlerin \u00e7o\u011fu jeopolitik g\u00fcr\u00fclt\u00fc olup alt\u0131n i\u00e7in do\u011frudan yeni bir kataliz\u00f6r i\u00e7ermiyor. Fed faiz art\u0131r\u0131m\u0131 endi\u015feleri ve Rusya'n\u0131n rezerv sat\u0131\u015f\u0131 alt\u0131n \u00fczerinde bask\u0131 yarat\u0131rken, \u0130ran sava\u015f\u0131 ve Ukrayna \u00e7at\u0131\u015fmalar\u0131 g\u00fcvenli liman talebini destekliyor; y\u00fckseli\u015f haberleri (%3,13 art\u0131\u015f) ise belirsiz zamanl\u0131 oldu\u011fu i\u00e7in sinyal g\u00fcc\u00fc zay\u0131f.",
-    "new": 15,
-    "gpt_score": null,
-    "gpt_confidence": null
-   },
    {
     "ts": 1795786505686,
     "score": -0.15,
@@ -29884,63 +29875,70 @@
     "new": 14,
     "gpt_score": null,
     "gpt_confidence": null
+   },
+   {
+    "ts": 1796229077352,
+    "score": -0.45,
+    "confidence": 0.6,
+    "reason": "Fed faiz art\u0131r\u0131m\u0131 beklentileri, g\u00fc\u00e7lenen dolar (UUP y\u0131ll\u0131k zirvede) ve y\u00fcksek reel faizler alt\u0131n i\u00e7in bask\u0131 olu\u015fturuyor. Buna kar\u015f\u0131n zay\u0131f \u00f6zel sekt\u00f6r istihdam\u0131 ve jeopolitik risklerin s\u00fcrmesi k\u0131smi destek sa\u011flayabilir; bu nedenle sinyal orta d\u00fczeyde negatif ve g\u00fcven s\u0131n\u0131rl\u0131.",
+    "new": 26,
+    "gpt_score": null,
+    "gpt_confidence": null
    }
   ],
   "news_calls": {
    "date": "2026-12-02",
-   "n": 96
+   "n": 97
   },
   "news_seen": [
    "Republicans say Huang was evasive in testimony and had 'wilful blindness' in China spy scandal",
    "Two children and police officer killed by man in New Jersey",
-   "103-year-old returns to World War Two bunker - BBC",
-   "As US, China deploy weapons into orbit, Is a space war on the horizon? - Al Jazeera",
-   "Rubio warns of Ukraine war spillover - Taipei Times",
-   "UN report alleges war crimes in Lebanon - DW.com",
-   "Rubio warns against widening the Ukraine war as Poland seeks missile shootdowns at NATO - myMotherLode.com",
+   "Dollar edges up on Fed hike expectations, yen breach of 161 puts intervention in focus - Euronext Markets: Real-time Stock Market Data | live",
    "Rubio warns Ukraine war risks spreading into other countries",
    "Building, disrupting, defending: Corey Thomas on tech today - Federal Reserve Bank of Boston",
-   "Hundreds of World War II Explosives Unearthed in a Family\u2019s Backyard - Hungary Today",
+   "Dollar Gains on Crude Strength and Fed Rate Hike Expectations - Barchart.com",
    "Gold prices today, December 3, 2026, surpassed the $3,600/ounce mark, SJC gold prices remained in the red, and one bank reduced its holdings in its portfolio. - Vietnam.vn",
    "Fed: Three rate hikes expected as inflation stays in focus \u2013 TD Securities | FXStreet - \u0634\u0628\u0643\u0629 \u062a\u0648\u0627\u0635\u0644 \u0627\u0644\u0625\u062e\u0628\u0627\u0631\u064a\u0629",
-   "Senators Propose Amendment To Block Funding For Trump\u2019s Iran War - RiverBender.com",
-   "United Nations: Israel Committed War Crimes in Lebanon - Democracy Now!",
-   "Ukrainian Sapsan ballistic missile enters final stage of real-target testing - UkrMedia News",
-   "Security Council LIVE: Yemen\u2019s renewed war drives record hunger and mass displacement - UN News",
-   "Why China, Not America, Should Fear an Economic War - The National Interest",
+   "Gold Rate Today in Hyderabad (02 Dec 2026) - Kotak Neo",
    "Paraguay's ex-first lady arrested in wake of bank collapse",
    "Yen\u2019s Slide Past 160 Tests Tokyo as Traders Eye Fed Decision: JPY/INR - Bloomberg.com",
-   "Rubio warns of a growing risk of war in Ukraine spreading to other countries - The Washington Post",
-   "US urges Sudan ceasefire as UAE withdraws from Quad group set up to end war - Al Jazeera",
-   "APTOPIX Russia Ukraine War - Idaho State Journal",
    "Inside billionaire Buffett's frugal lifestyle - from McDonald's breakfasts to modest cars",
    "CoinShares Sees Bitcoin Stuck Between $60,000 and $90,000 Until Inflation Eases - Bitcoin Magazine",
-   "Russia would gain foothold in Estonia in military attack, war simulation finds - The Guardian",
-   "US-Iran War: Trump Rules Out Peace Deal, Raising Risks for Agriculture - AgroLatam",
-   "Senate Democrats Move to Defund the Iran War Until Congress Votes to Authorize It - Military.com",
+   "Gold Rate Today in Pune, 02 Dec 2026 - Live 18K, 22K & 24K Gold Prices - Kotak Neo",
    "Q&A: Northern Nevada bankers size up 2026 and look to 2027 - Northern Nevada Business Weekly",
-   "Shadow of US sanctions looms over new ICC judges - Courthouse News",
-   "US Secretary of State: Expansion of war in Ukraine could bring unimaginable consequences - Baltic News Network",
-   "The Visionaries: Bretton Woods, the Marshall Plan, and the Making of the Post\u2013World War II Order - The National WWII Museum | New Orleans",
-   "Rubio warns of \u2018unimaginable\u2019 dangers of Ukraine war spreading - CNN",
    "Japanese yen\u2019s slide against dollar reignites fresh intervention speculations - Anadolu Ajans\u0131",
-   "NATO Split on Countering Russian Hybrid Attacks as War Creeps Toward Its Borders - WSJ",
-   "EUR/USD outlook remains tilted lower amid strengthening US dollar, oil rebound - FOREX.com",
    "Canadian Dollar Holds Steady Against US Dollar as Markets Await Bank of Canada December Decision, UBS Says - marketscreener.com",
    "South Africa police investigate funeral parlour fraud after 122 bodies found in Cape Town",
-   "Russia \u2018Losing on the Front Lines,\u2019 Taking War Into Ukrainian Cities, NATO Says - Kyiv Post",
+   "Fed: TD Securities expects three rate hikes as inflation remains a key concern - www.tmgm.com",
    "Decision on Rosebank oil field likely to be pushed into next year, MPs believe",
-   "Our Future Is Not a Tug-of-War: Communities Demand Climate Justice and Accountability - Greenpeace",
    "Open second bank account in case of cyber shutdown, Britons told",
    "Gold price rises above Tk 200,000 per Bhori after evening hike - The Financial Express",
    "Anglo American, Desert Gold and Sierra Madre Gold & Silver: Opportunities after the crash - Stockhouse",
-   "Rubio flags danger of Ukraine war spreading to other countries - The National",
-   "Bringing Medical Relief to War-Torn Tigray - Samaritan's Purse"
+   "Gold Rate Today in India, 02 Dec 2026 - Live 18K, 22K & 24K Gold Prices - Kotak Neo",
+   "US Dollar ETF (UUP) Hits New 52-Week High - Yahoo Finance",
+   "Gold gains ground ahead of US jobs data, Fed rate hike bets limit upside - FXStreet",
+   "RSM\u2019s global central banking outlook for 2027 - RSM US",
+   "RSM\u2019s U.S. outlook for 2027: Growth amid rising risks - RSM US",
+   "Gold rallies toward $3,700, silver surges as U.S. private hiring remains subdued - Kitco AM Report - Kitco",
+   "AI Valuations, Inflation & NFPs: Markets at a Crossroad - FOREX.com",
+   "Gold Fields turns up heat on Northern Star with $28 billion bid - Mining.com",
+   "Current price of gold as of December 2, 2026 - Fortune",
+   "COMMENTARY: As Fed tightens, \"real\" rates are still zero - Reuters",
+   "US Dollar: Strong data sustain cyclical upswing \u2013 BBH - www.tmgm.com",
+   "India Gold price today: FXStreet data shows a decline - www.tmgm.com",
+   "Loonie Holds Near 70 U.S. Cents as Oil Rally Counters Firm Dollar - BigGo Finance",
+   "EUR/USD outlook remains tilted lower amid strengthening US dollar, oil rebound - FOREX.com",
+   "Gold: Looking Beyond The Election - Seeking Alpha",
+   "Gold Challenges Linger, But Compensation Is Available - ETF Database",
+   "Gold Price Forecast: High Real Yields Keep My Outlook Bearish - FXEmpire",
+   "FILE PHOTO: The Federal Reserve on Mayday in Washington - The Daily News | Texas' Oldest Newspaper",
+   "EU force boards suspected Russian 'shadow fleet' ship in Arabian Sea",
+   "Fed to raise interest rates this month and again early next year - Reuters",
+   "Tug-of-war between inflation and the AI boom intensifies divisions within the Federal Reserve - Moomoo",
+   "Gold rebounds as US payroll data draws market focus - Crypto Briefing"
   ]
  },
  "log": [
-  "01.12 18:29 B6  GPT cevap vermedi: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.",
-  "01.12 18:29 B6  karar turu: Claude \u00abPiyasa \u00f6\u011fleye do\u011fru hafif pozitif ama yatay seyrediyor; en belirgin avantaj taze haberlerle desteklenen NVDA'da.\u00bb / GPT \u00ab-\u00bb",
   "01.12 18:38 N  GPT news failed: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.",
   "01.12 18:38 N  NEWS (20 new) score -0.25 conf 0.50: K\u0131sa vadede alt\u0131n i\u00e7in kar\u0131\u015f\u0131k ama hafif negatif bir tablo var: g\u00fc\u00e7l\u00fc ISM imalat PMI (55.4) ve i\u015f a\u00e7\u0131l\u0131\u015flar\u0131ndaki art\u0131\u015f\u0131n faiz art\u0131r\u0131m\u0131 beklentilerini destekledi\u011fi haberleri alt\u0131n fiyat\u0131n\u0131 bask\u0131lam\u0131\u015f, dolar ise yeniden toparlanma e\u011filiminde. Buna kar\u015f\u0131l\u0131k Polonya'daki Rus f\u00fczesi olay\u0131 ve Ukrayna'daki sald\u0131r\u0131lar jeopolitik risk primini art\u0131rabilir, ayr\u0131ca tar\u0131m ve ABD istihdam verisi ile Fed karar\u0131 \u00f6ncesinde oynakl\u0131k y\u00fcksek; bu nedenle g\u00fcven s\u0131n\u0131rl\u0131.",
   "01.12 18:41 B6  GPT cevap vermedi: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.",
@@ -30238,7 +30236,9 @@
   "02.12 19:19 N  GPT news failed: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.",
   "02.12 19:19 N  NEWS (14 new) score -0.30 conf 0.40: Yeni ba\u015fl\u0131klarda en \u00f6nemli etken, Fed'in \u00fc\u00e7 faiz art\u0131r\u0131m\u0131 beklentisi (\u015fahin duru\u015f), alt\u0131n i\u00e7in bask\u0131 yarat\u0131r. Dolar g\u00fc\u00e7lenmesi ve EUR/USD'nin a\u015fa\u011f\u0131 y\u00f6nl\u00fc e\u011filimi de alt\u0131n\u0131 olumsuz etkiliyor. Rubio'nun Ukrayna sava\u015f\u0131n\u0131n yay\u0131lma riskine dair uyar\u0131lar\u0131 jeopolitik risk primi ekliyor ama etkisi s\u0131n\u0131rl\u0131 ve \u00e7o\u011fu \u00f6nceden fiyatlanm\u0131\u015f oldu\u011fu i\u00e7in zay\u0131f kal\u0131yor.",
   "02.12 19:22 B6  GPT cevap vermedi: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.",
-  "02.12 19:22 B6  karar turu: Claude \u00abPiyasa yatay ve teknoloji hafif zay\u0131f; \u015firkete \u00f6zel haberler \u00f6ne \u00e7\u0131k\u0131yor: NVDA'da tepki al\u0131m\u0131, TSLA'da negatif haber ak\u0131\u015f\u0131.\u00bb / GPT \u00ab-\u00bb"
+  "02.12 19:22 B6  karar turu: Claude \u00abPiyasa yatay ve teknoloji hafif zay\u0131f; \u015firkete \u00f6zel haberler \u00f6ne \u00e7\u0131k\u0131yor: NVDA'da tepki al\u0131m\u0131, TSLA'da negatif haber ak\u0131\u015f\u0131.\u00bb / GPT \u00ab-\u00bb",
+  "02.12 19:31 N  GPT news failed: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.",
+  "02.12 19:31 N  NEWS (26 new) score -0.45 conf 0.60: Fed faiz art\u0131r\u0131m\u0131 beklentileri, g\u00fc\u00e7lenen dolar (UUP y\u0131ll\u0131k zirvede) ve y\u00fcksek reel faizler alt\u0131n i\u00e7in bask\u0131 olu\u015fturuyor. Buna kar\u015f\u0131n zay\u0131f \u00f6zel sekt\u00f6r istihdam\u0131 ve jeopolitik risklerin s\u00fcrmesi k\u0131smi destek sa\u011flayabilir; bu nedenle sinyal orta d\u00fczeyde negatif ve g\u00fcven s\u0131n\u0131rl\u0131."
  ],
  "gold_big": {
   "account": {
@@ -30425,10 +30425,6 @@
   },
   "equity_curve": [
    [
-    1795714292,
-    4963.78
-   ],
-   [
     1795714464,
     4963.78
    ],
@@ -42422,6 +42418,10 @@
    ],
    [
     1796228895,
+    4963.78
+   ],
+   [
+    1796229079,
     4963.78
    ]
   ],
@@ -42537,10 +42537,6 @@
   },
   "equity_curve": [
    [
-    1795714292,
-    4975.18
-   ],
-   [
     1795714464,
     4975.18
    ],
@@ -54534,6 +54530,10 @@
    ],
    [
     1796228895,
+    4975.18
+   ],
+   [
+    1796229079,
     4975.18
    ]
   ],
@@ -54619,10 +54619,6 @@
   },
   "equity_curve": [
    [
-    1795714292,
-    4993.28
-   ],
-   [
     1795714464,
     4993.28
    ],
@@ -66616,6 +66612,10 @@
    ],
    [
     1796228895,
+    4993.28
+   ],
+   [
+    1796229079,
     4993.28
    ]
   ]
@@ -66826,10 +66826,6 @@
   },
   "equity_curve": [
    [
-    1795714292,
-    4969.22
-   ],
-   [
     1795714464,
     4969.22
    ],
@@ -78823,6 +78819,10 @@
    ],
    [
     1796228895,
+    4969.22
+   ],
+   [
+    1796229079,
     4969.22
    ]
   ],
@@ -82901,10 +82901,6 @@
   },
   "equity_curve": [
    [
-    1795714292,
-    5297.35
-   ],
-   [
     1795714464,
     5297.35
    ],
@@ -94898,6 +94894,10 @@
    ],
    [
     1796228895,
+    5297.35
+   ],
+   [
+    1796229079,
     5297.35
    ]
   ],
@@ -96544,10 +96544,6 @@
   },
   "equity_curve": [
    [
-    1795714292,
-    128183.18
-   ],
-   [
     1795714464,
     128183.18
    ],
@@ -108541,6 +108537,10 @@
    ],
    [
     1796228895,
+    128183.18
+   ],
+   [
+    1796229079,
     128183.18
    ]
   ],
@@ -108725,10 +108725,6 @@
   },
   "equity_curve": [
    [
-    1795714292,
-    4876.96
-   ],
-   [
     1795714464,
     4876.96
    ],
@@ -120722,6 +120718,10 @@
    ],
    [
     1796228895,
+    4876.96
+   ],
+   [
+    1796229079,
     4876.96
    ]
   ],
@@ -120980,10 +120980,6 @@
   },
   "equity_curve": [
    [
-    1795714292,
-    100
-   ],
-   [
     1795714464,
     100
    ],
@@ -132978,6 +132974,10 @@
    [
     1796228895,
     100
+   ],
+   [
+    1796229079,
+    100
    ]
   ],
   "score": {
@@ -133212,11 +133212,11 @@
    "councils": 5
   },
   "seen": {
-   "NVDA": 1796227200000,
-   "AAPL": 1796227200000,
-   "TSLA": 1796227200000,
-   "BRENT": 1796227200000,
-   "WTI": 1796227200000
+   "NVDA": 1796228100000,
+   "AAPL": 1796228100000,
+   "TSLA": 1796228100000,
+   "BRENT": 1796228100000,
+   "WTI": 1796228100000
   },
   "cal": {
    "ts": 1796220116914,
