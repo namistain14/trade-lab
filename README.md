@@ -1,7 +1,7 @@
 # trade-lab — SANAL işlem denemesi
 
 > ⚠️ Bu tamamen **sanal (paper) trading**. Hiçbir borsaya emir gitmez, gerçek para yoktur.
-> Son güncelleme: 02.12.2026 18:02 (İstanbul)
+> Son güncelleme: 02.12.2026 18:05 (İstanbul)
 
 ## Bot A — Kripto 1 saatlik trend (x1)
 
@@ -34,7 +34,7 @@ Son işlemler:
 
 **Hesap değeri: 5,297.35 $** (başlangıç 5,000 $, +297.35 $ / %+5.95)
 
-Son haber analizi (02.12 17:53): Claude puan **-0.20**, güven 0.40 — Fed'in bu ay ve gelecek yıl başında faiz artırabileceğine dair yeni beklentiler (Reuters, Citigroup, TD Securities) ile güçlenen dolar ve yüksek reel faizler altın için baskılayıcı. Hormuz Boğazı'ndaki mayın olayları, Ukrayna'da savaşın genişleme riski ve Orta Doğu gerginliği ise güvenli liman talebini destekliyor; bu nedenle etki karışık ve sinyaller birbiriyle çelişiyor.
+Son haber analizi (02.12 18:05): Claude puan **-0.15**, güven 0.40 — Ukrayna'da savaşın yayılma riski (Rubio uyarıları, Harkov saldırısı) jeopolitik talebi destekliyor, ancak Fed'in bu ay ve gelecek yıl başında faiz artırma beklentileri ile güçlenen dolar ve reel faiz baskısı altın için daha belirleyici görünüyor. Net etki hafif negatif; ABD istihdam verisi öncesi yukarı yönlü hareketin sınırlı kalması da bunu destekliyor. Haberlerin bir kısmı zaten fiyatlanmış olduğundan güven düşük.
 
 Son işlemler:
 
@@ -103,8 +103,6 @@ Son işlemler:
 ## Son olaylar
 
 ```
-02.12 17:17 N  NEWS (12 new) score -0.20 conf 0.40: Haberlerin çoğu gold için baskılayıcı: Citigroup Ocak faiz artırımı ekliyor, ING güçlü faizlerin doları desteklediğini söylüyor ve reel faiz yüksek kalmaya devam ediyor. Jeopolitik riskler (Kharkiv füze saldırısı, Rubio'nun savaşın yayılma riski uyarısı) güvenli liman talebini bir miktar destekliyor, ancak bu etki fed beklentileri ve dolar baskısının gerisinde kalabilir. Yeni ADP verisi ve NFP odağı kısa vadede oynaklık yaratabilir, yön net değil.
-02.12 17:29 N  GPT news failed: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.
 02.12 17:29 N  NEWS (10 new) score +0.10 conf 0.35: Haberler karışık: ABD özel sektör istihdamının zayıf seyretmesi ve Kitco'nun altın yükselişi bildirmesi kısa vadede destekleyici, Rubio'nun Rusya-Ukrayna savaşının yayılma uyarısı güvenli liman talebini artırabilir. Buna karşılık Fed'in bu ay ve gelecek yıl başında yeniden faiz artırabileceği, Citigroup'un Ocak artışı eklemesi ve güçlü doların baskısı altın için olumsuz; bu çelişkiler güveni düşürüyor.
 02.12 17:32 B6  GPT cevap vermedi: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.
 02.12 17:32 B6  karar turu: Claude «SPY yatay seyrederken QQQ teknoloji ağırlıklı satışlarla hafif ekside; seçici ve habere dayalı işlemler öne çıkıyor.» / GPT «-»
@@ -118,6 +116,8 @@ Son işlemler:
 02.12 17:53 N  NEWS (13 new) score -0.20 conf 0.40: Fed'in bu ay ve gelecek yıl başında faiz artırabileceğine dair yeni beklentiler (Reuters, Citigroup, TD Securities) ile güçlenen dolar ve yüksek reel faizler altın için baskılayıcı. Hormuz Boğazı'ndaki mayın olayları, Ukrayna'da savaşın genişleme riski ve Orta Doğu gerginliği ise güvenli liman talebini destekliyor; bu nedenle etki karışık ve sinyaller birbiriyle çelişiyor.
 02.12 17:56 B6  GPT cevap vermedi: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.
 02.12 17:56 B6  karar turu: Claude «Piyasa sabahki düşüşten hafifçe toparlanıyor; şirkete özel haberler yönü belirliyor.» / GPT «-»
+02.12 18:05 N  GPT news failed: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.
+02.12 18:05 N  NEWS (14 new) score -0.15 conf 0.40: Ukrayna'da savaşın yayılma riski (Rubio uyarıları, Harkov saldırısı) jeopolitik talebi destekliyor, ancak Fed'in bu ay ve gelecek yıl başında faiz artırma beklentileri ile güçlenen dolar ve reel faiz baskısı altın için daha belirleyici görünüyor. Net etki hafif negatif; ABD istihdam verisi öncesi yukarı yönlü hareketin sınırlı kalması da bunu destekliyor. Haberlerin bir kısmı zaten fiyatlanmış olduğundan güven düşük.
 ```
 
 Günlük analiz raporları: `reports/` klasörü. Ayarlar: `config.yaml`.
