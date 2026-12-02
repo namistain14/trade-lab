@@ -1,7 +1,7 @@
 # trade-lab — SANAL işlem denemesi
 
 > ⚠️ Bu tamamen **sanal (paper) trading**. Hiçbir borsaya emir gitmez, gerçek para yoktur.
-> Son güncelleme: 02.12.2026 03:24 (İstanbul)
+> Son güncelleme: 02.12.2026 03:27 (İstanbul)
 
 ## Bot A — Kripto 1 saatlik trend (x1)
 
@@ -34,7 +34,7 @@ Son işlemler:
 
 **Hesap değeri: 5,297.35 $** (başlangıç 5,000 $, +297.35 $ / %+5.95)
 
-Son haber analizi (02.12 03:15): Claude puan **-0.60**, güven 0.72 — Güçlü ABD istihdam ve JOLTS verileri faiz artırımı beklentilerini yükseltti, 10 yıllık tahvil getirisi %5'e yaklaştı ve dolar yeni zirvelere çıktı; bu üçlü altın için net olarak baskı oluşturuyor. İran savaşı ve Ukrayna görüşmeleri gibi jeopolitik haberler güvenli liman talebini destekleyebilir, ancak bu gelişmeler büyük ölçüde fiyatlanmış ve etkisi sınırlı görünüyor.
+Son haber analizi (02.12 03:27): Claude puan **-0.60**, güven 0.70 — Güçlü ABD istihdam ve JOLTS verileri faiz artırımı beklentilerini yükseltti, 10 yıllık tahvil getirisi %5'in üzerine çıktı ve dolar yeni zirvelere yaklaştı; bu üçlü altın için net baskı oluşturuyor. İran savaşı finansmanına ilişkin Senato girişimleri güvenli liman talebini sınırlı şekilde destekleyebilir, ancak bu haberler daha çok siyasi ve büyük ölçüde fiyatlanmış durumda.
 
 Son işlemler:
 
@@ -103,8 +103,6 @@ Son işlemler:
 ## Son olaylar
 
 ```
-02.12 01:50 N  NEWS (11 new) score +0.20 conf 0.35: 
-02.12 02:02 N  GPT news failed: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.
 02.12 02:02 N  NEWS (11 new) score -0.20 conf 0.40: Yeni haberlerde en net sinyal, getirilerin yükselmesi ve altının yaklaşık 3.600 dolara doğru geri çekilmesi, kısa vadede altın için baskılayıcı. Trump'ın İran savaşını "bekleyip görme" açıklaması jeopolitik riski sürdürüyor ve güvenli liman talebini destekleyebilir, ancak bu etki sınırlı kalıyor. Eski "Fed faiz artırımına dönüyor" başlığı ve dolar endeksindeki kırılma da bearish tarafı güçlendiriyor; sinyaller karışık olduğu için güven düşük tutuldu.
 02.12 02:14 N  GPT news failed: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.
 02.12 02:14 N  NEWS (8 new) score -0.40 conf 0.50: Yeni JOLTS verisinin beklentileri aşması doları yeni zirvelere taşıyor ve Fed'in sıkı kalacağı beklentisini güçlendiriyor; getiriler yükselirken altın 3.600 dolara doğru geriliyor. Bu tablo kısa vadede altın için baskılayıcı, ancak İran savaşı ve ABD'de fon/kapanma tartışmaları gibi jeopolitik risk başlıkları güvenli liman talebini kısmen destekleyebileceğinden etki sınırlı kalabilir.
@@ -118,6 +116,8 @@ Son işlemler:
 02.12 03:03 N  NEWS (5 new) score -0.40 conf 0.60: Güçlü ABD verileri (JOLTS ve istihdam), yükselen tahvil getirileri ve doların yeni zirvelere yakın işlem görmesi altın üzerinde baskı yaratıyor; altın 3.600 dolar civarına gerilemiş durumda. İran savaşı ve bütçe/kapanma riski güvenli liman talebini destekleyebilir, ancak bu haber akışı doların ve faizlerin etkisinin gerisinde kalıyor; bu nedenle net görünüm hafif negatif.
 02.12 03:15 N  GPT news failed: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.
 02.12 03:15 N  NEWS (17 new) score -0.60 conf 0.72: Güçlü ABD istihdam ve JOLTS verileri faiz artırımı beklentilerini yükseltti, 10 yıllık tahvil getirisi %5'e yaklaştı ve dolar yeni zirvelere çıktı; bu üçlü altın için net olarak baskı oluşturuyor. İran savaşı ve Ukrayna görüşmeleri gibi jeopolitik haberler güvenli liman talebini destekleyebilir, ancak bu gelişmeler büyük ölçüde fiyatlanmış ve etkisi sınırlı görünüyor.
+02.12 03:27 N  GPT news failed: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.
+02.12 03:27 N  NEWS (11 new) score -0.60 conf 0.70: Güçlü ABD istihdam ve JOLTS verileri faiz artırımı beklentilerini yükseltti, 10 yıllık tahvil getirisi %5'in üzerine çıktı ve dolar yeni zirvelere yaklaştı; bu üçlü altın için net baskı oluşturuyor. İran savaşı finansmanına ilişkin Senato girişimleri güvenli liman talebini sınırlı şekilde destekleyebilir, ancak bu haberler daha çok siyasi ve büyük ölçüde fiyatlanmış durumda.
 ```
 
 Günlük analiz raporları: `reports/` klasörü. Ayarlar: `config.yaml`.
