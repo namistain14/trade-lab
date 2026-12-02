@@ -1,7 +1,7 @@
 # trade-lab — SANAL işlem denemesi
 
 > ⚠️ Bu tamamen **sanal (paper) trading**. Hiçbir borsaya emir gitmez, gerçek para yoktur.
-> Son güncelleme: 02.12.2026 14:32 (İstanbul)
+> Son güncelleme: 02.12.2026 14:35 (İstanbul)
 
 ## Bot A — Kripto 1 saatlik trend (x1)
 
@@ -34,7 +34,7 @@ Son işlemler:
 
 **Hesap değeri: 5,297.35 $** (başlangıç 5,000 $, +297.35 $ / %+5.95)
 
-Son haber analizi (02.12 14:23): Claude puan **-0.20**, güven 0.40 — Faiz artırımı beklentileri ve doların 21 aylık zirvesine yakın seyretmesi altın üzerinde baskı oluşturuyor; altın 3.600 doların üzerinde tutunsa da yükselişleri sınırlı. Ukrayna'da savaşın yayılma riski ve Çin'in yeni uzay silahı testi gibi jeopolitik gelişmeler güvenli liman talebini bir miktar destekleyebilir, ancak bu etki sınırlı ve büyük ölçüde fiyatlanmış görünüyor.
+Son haber analizi (02.12 14:35): Claude puan **-0.35**, güven 0.50 — Dolar endeksi 21 aylık zirvede ve piyasada Fed faiz artırımı beklentisi altında altın üzerindeki baskı sürüyor; ADP istihdam verisi öncesinde bu baskı kısa vadede sürebilir. Rubio'nun Ukrayna savaşının NATO topraklarına yayılma riski uyarısı jeopolitik talebi bir miktar destekleyebilir, ancak bu uyarılar büyük ölçüde fiyatlanmış ve somut bir yeni tırmanma yok, bu yüzden etkisi sınırlı kalır.
 
 Son işlemler:
 
@@ -103,8 +103,6 @@ Son işlemler:
 ## Son olaylar
 
 ```
-02.12 12:58 N  NEWS (27 new) score -0.30 conf 0.50: Baskın sinyal, Fed'in sıkılaşma beklentisi ve güçlenen doları ile yükselen ABD tahvil getirilerinin altın üzerinde baskı yaratması yönünde. Ukrayna ve Orta Doğu'daki saldırılar güvenli liman talebini destekleyebilir, ancak bu haberler büyük ölçüde fiyatlanmış ve etkisi sınırlı görünüyor. ABD istihdam verisi öncesi belirsizlik olduğundan güven orta düzeyde.
-02.12 13:10 N  GPT news failed: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.
 02.12 13:10 N  NEWS (15 new) score +0.25 conf 0.40: Yeni haberlerde altın için hafif yukarı yönlü bir tablo var: dolar zayıflaması altını $3,600 üzerinde toparlatıyor ve Trump'ın İran ile anlaşmayı reddetmesi ile Rusya-Ukrayna savaşının genişleme riski güvenli liman talebini destekliyor. Buna karşın erken dönemdeki şahin Fed beklentileri, yükselen ABD tahvil faizleri ve bekleyen ABD istihdam verisi aşağı yönlü riskleri koruyor; bu çelişkiler güveni sınırlıyor.
 02.12 13:23 N  GPT news failed: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.
 02.12 13:23 N  NEWS (14 new) score -0.12 conf 0.35: Haberler karışık: güçlü ABD işgücü verisi ve şahin Fed beklentileri doları ve tahvil faizlerini destekleyerek altı baskılıyor, ancak Ukrayna'da yayılma riski ile İran savaşının uzaması jeopolitik talebi sınırlı da olsa destekliyor. Altın toparlanma sinyali veriyor, fakat bu toparlanma zayıf dolara bağlı ve kırılgan olarak tanımlanıyor; bu nedenle hafif negatif, düşük güvenli bir görünüm.
@@ -118,6 +116,8 @@ Son işlemler:
 02.12 14:11 N  NEWS (12 new) score -0.35 conf 0.50: Faiz artırımı beklentileri ve doların 21 aylık zirvesine yakın seyretmesi altın üzerinde baskı oluşturuyor; altın 3.600 doların üzerinde tutunsa da yükselişleri sınırlı. Ukrayna'da savaşın yayılma riski ve Çin'in yeni uzay silahı testi gibi jeopolitik gelişmeler güvenli liman talebini bir miktar destekleyebilir, ancak bu etki sınırlı ve büyük ölçüde fiyatlanmış görünüyor.
 02.12 14:23 N  GPT news failed: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.
 02.12 14:23 N  NEWS (17 new) score -0.20 conf 0.40: 
+02.12 14:35 N  GPT news failed: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.
+02.12 14:35 N  NEWS (11 new) score -0.35 conf 0.50: Dolar endeksi 21 aylık zirvede ve piyasada Fed faiz artırımı beklentisi altında altın üzerindeki baskı sürüyor; ADP istihdam verisi öncesinde bu baskı kısa vadede sürebilir. Rubio'nun Ukrayna savaşının NATO topraklarına yayılma riski uyarısı jeopolitik talebi bir miktar destekleyebilir, ancak bu uyarılar büyük ölçüde fiyatlanmış ve somut bir yeni tırmanma yok, bu yüzden etkisi sınırlı kalır.
 ```
 
 Günlük analiz raporları: `reports/` klasörü. Ayarlar: `config.yaml`.
