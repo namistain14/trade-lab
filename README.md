@@ -1,7 +1,7 @@
 # trade-lab — SANAL işlem denemesi
 
 > ⚠️ Bu tamamen **sanal (paper) trading**. Hiçbir borsaya emir gitmez, gerçek para yoktur.
-> Son güncelleme: 03.12.2026 00:59 (İstanbul)
+> Son güncelleme: 03.12.2026 01:02 (İstanbul)
 
 ## Bot A — Kripto 1 saatlik trend (x1)
 
@@ -34,7 +34,7 @@ Son işlemler:
 
 **Hesap değeri: 5,297.35 $** (başlangıç 5,000 $, +297.35 $ / %+5.95)
 
-Son haber analizi (03.12 00:50): Claude puan **-0.20**, güven 0.40 — Jeopolitik risk (Ukrayna'da yayılma uyarısı, Hormuz'da İran çatışmaları) güvenli liman talebiyle altı destekliyor; ancak Fed faiz artırımı beklentileri ve dolar'ın yeni zirvelere yakın seyri altı baskılıyor. Bu hawkish/dolar etkisi daha belirgin olduğu için net görünüm hafif negatif, birbiriyle çelişen haberler nedeniyle güven düşük.
+Son haber analizi (03.12 01:02): Claude puan **-0.20**, güven 0.40 — Jeopolitik gerilim (Hürmüz'de İran saldırıları, Ukrayna'nın yayılma riski) güvenli liman talebi yaratarak altı destekler; ancak en yeni ve en somut finansal başlıklar sıkılaşma beklentilerini ve güçlenen doları öne çıkarıyor (USD yeni zirvelerde, "Fed faiz artırımı" bahisleri). Bu faktörler altı baskılayabileceği için net etki hafif negatif, güven düşük çünkü sinyaller çelişkili ve bir kısmı zaten fiyatlanmış olabilir.
 
 Son işlemler:
 
@@ -103,8 +103,6 @@ Son işlemler:
 ## Son olaylar
 
 ```
-02.12 22:48 B6  karar turu: Claude «Kapanışa 12 dakika kala piyasa yatay ve teknoloji hafif zayıf; bracket hedefleri bu sürede ulaşılamaz olduğundan ve gece riski taşınmak istenmediğinden yeni pozisyon açılmıyor.» / GPT «-»
-02.12 23:01 B6  GPT cevap vermedi: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.
 02.12 23:01 B6  karar turu: Claude «Saat 16:01 itibarıyla normal seans kapandı; endeksler yatay kapanırken mesai sonrası düşük likidite ve geniş spreadler yeni pozisyon açmayı cazip kılmıyor.» / GPT «-»
 02.12 23:13 B6  GPT cevap vermedi: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.
 02.12 23:13 B6  karar turu: Claude «Saat 16:13 itibarıyla normal seans kapandı; seans sonrası düşük likidite ve sınırlı haber akışı nedeniyle yeni pozisyon açmak için yeterli avantaj görülmüyor.» / GPT «-»
@@ -118,6 +116,8 @@ Son işlemler:
 03.12 00:38 N  NEWS (10 new) score -0.40 conf 0.60: Dolar 21 aylık zirveye çıkarken Fed faiz artırımı beklentileri güçleniyor; bu, reel faiz ve dolar kanalıyla altı baskılıyor. Ukrayna ve Hürmüz'deki tırmanış güvenli liman talebini destekliyor, ancak etkisi daha az belirgin ve kısmen fiyatlanmış durumda. Net görünüm, kısa vadede hafif-orta düzeyde negatif.
 03.12 00:50 N  GPT news failed: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.
 03.12 00:50 N  NEWS (10 new) score -0.20 conf 0.40: Jeopolitik risk (Ukrayna'da yayılma uyarısı, Hormuz'da İran çatışmaları) güvenli liman talebiyle altı destekliyor; ancak Fed faiz artırımı beklentileri ve dolar'ın yeni zirvelere yakın seyri altı baskılıyor. Bu hawkish/dolar etkisi daha belirgin olduğu için net görünüm hafif negatif, birbiriyle çelişen haberler nedeniyle güven düşük.
+03.12 01:02 N  GPT news failed: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.
+03.12 01:02 N  NEWS (11 new) score -0.20 conf 0.40: Jeopolitik gerilim (Hürmüz'de İran saldırıları, Ukrayna'nın yayılma riski) güvenli liman talebi yaratarak altı destekler; ancak en yeni ve en somut finansal başlıklar sıkılaşma beklentilerini ve güçlenen doları öne çıkarıyor (USD yeni zirvelerde, "Fed faiz artırımı" bahisleri). Bu faktörler altı baskılayabileceği için net etki hafif negatif, güven düşük çünkü sinyaller çelişkili ve bir kısmı zaten fiyatlanmış olabilir.
 ```
 
 Günlük analiz raporları: `reports/` klasörü. Ayarlar: `config.yaml`.
