@@ -1,7 +1,7 @@
 # trade-lab — SANAL işlem denemesi
 
 > ⚠️ Bu tamamen **sanal (paper) trading**. Hiçbir borsaya emir gitmez, gerçek para yoktur.
-> Son güncelleme: 02.12.2026 18:06 (İstanbul)
+> Son güncelleme: 02.12.2026 18:09 (İstanbul)
 
 ## Bot A — Kripto 1 saatlik trend (x1)
 
@@ -103,8 +103,6 @@ Son işlemler:
 ## Son olaylar
 
 ```
-02.12 17:29 N  NEWS (10 new) score +0.10 conf 0.35: Haberler karışık: ABD özel sektör istihdamının zayıf seyretmesi ve Kitco'nun altın yükselişi bildirmesi kısa vadede destekleyici, Rubio'nun Rusya-Ukrayna savaşının yayılma uyarısı güvenli liman talebini artırabilir. Buna karşılık Fed'in bu ay ve gelecek yıl başında yeniden faiz artırabileceği, Citigroup'un Ocak artışı eklemesi ve güçlü doların baskısı altın için olumsuz; bu çelişkiler güveni düşürüyor.
-02.12 17:32 B6  GPT cevap vermedi: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.
 02.12 17:32 B6  karar turu: Claude «SPY yatay seyrederken QQQ teknoloji ağırlıklı satışlarla hafif ekside; seçici ve habere dayalı işlemler öne çıkıyor.» / GPT «-»
 02.12 17:41 N  GPT news failed: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.
 02.12 17:41 N  NEWS (11 new) score -0.20 conf 0.40: Fed'in bu ay ve gelecek yıl başında faiz artırabileceğine dair haberler (Reuters, Citigroup, Dudley) ve güçlü dolar reel faiz beklentilerini yükselterek altı baskılıyor. Buna karşılık Ukrayna/Hormuz kaynaklı jeopolitik gerilim ve zayıf ABD özel istihdamı (Kitco'da altının 3.700 dolara yükselişi) kısmen destekleyici; bu karışık sinyaller ve büyük bölümü zaten fiyatlanmış haberler güveni sınırlıyor.
@@ -118,6 +116,8 @@ Son işlemler:
 02.12 17:56 B6  karar turu: Claude «Piyasa sabahki düşüşten hafifçe toparlanıyor; şirkete özel haberler yönü belirliyor.» / GPT «-»
 02.12 18:05 N  GPT news failed: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.
 02.12 18:05 N  NEWS (14 new) score -0.15 conf 0.40: Ukrayna'da savaşın yayılma riski (Rubio uyarıları, Harkov saldırısı) jeopolitik talebi destekliyor, ancak Fed'in bu ay ve gelecek yıl başında faiz artırma beklentileri ile güçlenen dolar ve reel faiz baskısı altın için daha belirleyici görünüyor. Net etki hafif negatif; ABD istihdam verisi öncesi yukarı yönlü hareketin sınırlı kalması da bunu destekliyor. Haberlerin bir kısmı zaten fiyatlanmış olduğundan güven düşük.
+02.12 18:09 B6  GPT cevap vermedi: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.
+02.12 18:09 B6  karar turu: Claude «Piyasa genel olarak yatay; teknoloji tarafında NVDA'ya özgü negatif haber baskısı öne çıkıyor.» / GPT «-»
 ```
 
 Günlük analiz raporları: `reports/` klasörü. Ayarlar: `config.yaml`.
