@@ -1,7 +1,7 @@
 # trade-lab — SANAL işlem denemesi
 
 > ⚠️ Bu tamamen **sanal (paper) trading**. Hiçbir borsaya emir gitmez, gerçek para yoktur.
-> Son güncelleme: 02.12.2026 03:48 (İstanbul)
+> Son güncelleme: 02.12.2026 03:51 (İstanbul)
 
 ## Bot A — Kripto 1 saatlik trend (x1)
 
@@ -34,7 +34,7 @@ Son işlemler:
 
 **Hesap değeri: 5,297.35 $** (başlangıç 5,000 $, +297.35 $ / %+5.95)
 
-Son haber analizi (02.12 03:39): Claude puan **-0.50**, güven 0.60 — Güçlü ABD istihdam ve JOLTS verileri faiz artırımı beklentilerini yükseltiyor, 10 yıllık tahvil getirisi %5'e yaklaşırken dolar yeni zirvelere çıkıyor; bu, altın için belirgin bir baskı oluşturuyor. İran savaşıyla ilgili finansman tartışmaları ise jeopolitik korku alımını destekleyebilir, ancak haberler büyük ölçüde fiyatlanmış ve etkisi sınırlı görünüyor.
+Son haber analizi (02.12 03:51): Claude puan **-0.45**, güven 0.70 — Güçlü ABD işsizlik/JOLTS verileri faiz artırımı beklentilerini yükseltti, dolar yeni zirveler test ediyor ve tahvil getirileri yükseliyor; bu altın için net baskı oluşturuyor. Iran savaşı ve jeopolitik haberleri güvenli liman talebini destekleyebilir ancak fiyatlanmış ve etkisi sınırlı görünüyor.
 
 Son işlemler:
 
@@ -103,8 +103,6 @@ Son işlemler:
 ## Son olaylar
 
 ```
-02.12 02:14 N  NEWS (8 new) score -0.40 conf 0.50: Yeni JOLTS verisinin beklentileri aşması doları yeni zirvelere taşıyor ve Fed'in sıkı kalacağı beklentisini güçlendiriyor; getiriler yükselirken altın 3.600 dolara doğru geriliyor. Bu tablo kısa vadede altın için baskılayıcı, ancak İran savaşı ve ABD'de fon/kapanma tartışmaları gibi jeopolitik risk başlıkları güvenli liman talebini kısmen destekleyebileceğinden etki sınırlı kalabilir.
-02.12 02:26 N  GPT news failed: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.
 02.12 02:26 N  NEWS (12 new) score -0.60 conf 0.70: Güçlü ABD istihdam ve JOLTS verileri doları güçlendirdi, 10 yıllık tahvil getirisi %5'in üzerine çıktı ve bu da altını yaklaşık 3.600 dolara kadar geriletti; bu hawkish Fed beklentisi ve güçlü dolar kısa vadede altı baskılıyor. İran savaşıyla ilgili haberler güvenli liman talebini destekleyebilir ama bunların büyük çoğunluğu zaten fiyatlanmış ve etkisi sınırlı kalıyor.
 02.12 02:38 N  GPT news failed: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.
 02.12 02:38 N  NEWS (13 new) score -0.45 conf 0.60: Güçlü ABD iş verileri (JOLTS beklentiyi aştı), 10 yıllık tahvil faizinin %5'in üzerine çıkması ve dolarda yükseliş altını baskılıyor; altın yaklaşık 3.600 dolara geriledi. Jeopolitik risk (İran savaşı, Hormuz, petrol yükselişi) güvenli liman talebi yaratabilir, ancak bu etki mevcut düşüşü henüz tersine çevirmiyor; Fed indirimlerinin 2027'ye ertelenmesi de kısa vadede negatif.
@@ -118,6 +116,8 @@ Son işlemler:
 02.12 03:27 N  NEWS (11 new) score -0.60 conf 0.70: Güçlü ABD istihdam ve JOLTS verileri faiz artırımı beklentilerini yükseltti, 10 yıllık tahvil getirisi %5'in üzerine çıktı ve dolar yeni zirvelere yaklaştı; bu üçlü altın için net baskı oluşturuyor. İran savaşı finansmanına ilişkin Senato girişimleri güvenli liman talebini sınırlı şekilde destekleyebilir, ancak bu haberler daha çok siyasi ve büyük ölçüde fiyatlanmış durumda.
 02.12 03:39 N  GPT news failed: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.
 02.12 03:39 N  NEWS (4 new) score -0.50 conf 0.60: Güçlü ABD istihdam ve JOLTS verileri faiz artırımı beklentilerini yükseltiyor, 10 yıllık tahvil getirisi %5'e yaklaşırken dolar yeni zirvelere çıkıyor; bu, altın için belirgin bir baskı oluşturuyor. İran savaşıyla ilgili finansman tartışmaları ise jeopolitik korku alımını destekleyebilir, ancak haberler büyük ölçüde fiyatlanmış ve etkisi sınırlı görünüyor.
+02.12 03:51 N  GPT news failed: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.
+02.12 03:51 N  NEWS (15 new) score -0.45 conf 0.70: Güçlü ABD işsizlik/JOLTS verileri faiz artırımı beklentilerini yükseltti, dolar yeni zirveler test ediyor ve tahvil getirileri yükseliyor; bu altın için net baskı oluşturuyor. Iran savaşı ve jeopolitik haberleri güvenli liman talebini destekleyebilir ancak fiyatlanmış ve etkisi sınırlı görünüyor.
 ```
 
 Günlük analiz raporları: `reports/` klasörü. Ayarlar: `config.yaml`.
