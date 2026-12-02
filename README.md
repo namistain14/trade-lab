@@ -1,7 +1,7 @@
 # trade-lab — SANAL işlem denemesi
 
 > ⚠️ Bu tamamen **sanal (paper) trading**. Hiçbir borsaya emir gitmez, gerçek para yoktur.
-> Son güncelleme: 02.12.2026 18:18 (İstanbul)
+> Son güncelleme: 02.12.2026 18:21 (İstanbul)
 
 ## Bot A — Kripto 1 saatlik trend (x1)
 
@@ -103,8 +103,6 @@ Son işlemler:
 ## Son olaylar
 
 ```
-02.12 17:41 N  NEWS (11 new) score -0.20 conf 0.40: Fed'in bu ay ve gelecek yıl başında faiz artırabileceğine dair haberler (Reuters, Citigroup, Dudley) ve güçlü dolar reel faiz beklentilerini yükselterek altı baskılıyor. Buna karşılık Ukrayna/Hormuz kaynaklı jeopolitik gerilim ve zayıf ABD özel istihdamı (Kitco'da altının 3.700 dolara yükselişi) kısmen destekleyici; bu karışık sinyaller ve büyük bölümü zaten fiyatlanmış haberler güveni sınırlıyor.
-02.12 17:44 B6  GPT cevap vermedi: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.
 02.12 17:44 B6  karar turu: Claude «Geniş piyasa yatay seyrederken teknoloji, NVDA öncülüğünde zayıf; şirkete özel olumsuz haber taşıyan isimlerde aşağı yönlü momentum öne çıkıyor.» / GPT «-»
 02.12 17:48 S3  GPT: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.
 02.12 17:48 S3  KURUL NVDA: işlem yok, üç üyeden biri cevap vermedi
@@ -118,6 +116,8 @@ Son işlemler:
 02.12 18:09 B6  karar turu: Claude «Piyasa genel olarak yatay; teknoloji tarafında NVDA'ya özgü negatif haber baskısı öne çıkıyor.» / GPT «-»
 02.12 18:18 N  GPT news failed: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.
 02.12 18:18 N  NEWS (11 new) score -0.10 conf 0.40: 
+02.12 18:21 B6  GPT cevap vermedi: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.
+02.12 18:21 B6  karar turu: Claude «Piyasa genelde yatay, teknoloji NVDA'nın düzenleyici haberleriyle baskı altında; hisseye özgü haber akışı ön planda.» / GPT «-»
 ```
 
 Günlük analiz raporları: `reports/` klasörü. Ayarlar: `config.yaml`.
