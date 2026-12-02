@@ -1,7 +1,7 @@
 # trade-lab — SANAL işlem denemesi
 
 > ⚠️ Bu tamamen **sanal (paper) trading**. Hiçbir borsaya emir gitmez, gerçek para yoktur.
-> Son güncelleme: 02.12.2026 11:06 (İstanbul)
+> Son güncelleme: 02.12.2026 11:09 (İstanbul)
 
 ## Bot A — Kripto 1 saatlik trend (x1)
 
@@ -34,7 +34,7 @@ Son işlemler:
 
 **Hesap değeri: 5,297.35 $** (başlangıç 5,000 $, +297.35 $ / %+5.95)
 
-Son haber analizi (02.12 10:57): Claude puan **-0.50**, güven 0.60 — Doların 21 aylık zirveye yakın seyretmesi, Fed'de sıkılaşma (faiz artırımı) beklentilerinin güçlenmesi ve güçlü JOLTS verisi altın için baskılayıcı. ETF çıkışları ve "Gold Eyes $3,571 Support" gibi teknik başlıklar da zayıflığa işaret ediyor. Savaş ve jeopolitik haberleri (İran, Ukrayna) güvenli liman talebini destekliyor olsa da bunlar büyük ölçüde fiyatlanmış ve yeni bir tırmanma sinyali zayıf, bu yüzden etkisi sınırlı.
+Son haber analizi (02.12 11:09): Claude puan **-0.50**, güven 0.60 — Aralık'ta Fed faiz artırımı olasılığı artıyor, Ekim CPI verisi bunu destekliyor ve güçlü JOLTS ile dolar 21 aylık zirveye yakın seyrediyor; bu gelişmeler reel faizleri ve doları yükselterek altın için baskı yaratıyor. İran savaşına rağmen altının güvenli liman talebiyle yükselmemesi de bu baskıyı teyit ediyor. Buna karşılık savaş ve jeopolitik riskler kısa vadede bir destek sağlayabilir, bu yüzden etki tam olarak olumsuz değil ve güven orta düzeyde.
 
 Son işlemler:
 
@@ -103,8 +103,6 @@ Son işlemler:
 ## Son olaylar
 
 ```
-02.12 09:44 N  NEWS (11 new) score -0.50 conf 0.60: Haberlerin çoğu sıkılaşma beklentilerini ve güçlü doları öne çıkarıyor: Fed'in şahin duruşu, Ekim enflasyonunun Aralık faiz artırımını desteklemesi ve dolar/yen'in güçlenmesi altın için olumsuz. İran savaşı ve petrol risk primi kısmen destekleyici olsa da bu etki baskın değil; ayrıca altının $3.571 desteğine yaklaşması ve düşüş haberleri kısa vadeli baskıyı gösteriyor.
-02.12 09:49 S3  GPT: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.
 02.12 09:49 S3  KURUL WTI: işlem yok, üç üyeden biri cevap vermedi
 02.12 09:56 N  GPT news failed: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.
 02.12 09:56 N  NEWS (9 new) score -0.50 conf 0.60: Fed'in sıkılaşma beklentileri (faiz artırımı ve yarım puanlık hamle bahisleri) ile güçlenen doların altın üzerinde baskı oluşturması, kısa vadede negatif bir görünüm yaratıyor. İran savaşı ve jeopolitik risk primi ise sınırlı bir destek sağlasa da, bu etki ana faktör olan faiz ve dolar hareketinin gerisinde kalıyor.
@@ -118,6 +116,8 @@ Son işlemler:
 02.12 10:44 N  NEWS (14 new) score -0.60 conf 0.65: Dolar 21 aylık zirvesine yakın seyrediyor, Fed'de Aralık faiz artırımı beklentileri güçleniyor ve güçlü JOLTS verisi bu beklentiyi destekliyor; ayrıca altın ETF çıkışları sürüyor. Bu faktörler altın üzerinde baskı yaratıyor. İran ve Ukrayna savaşlarına bağlı jeopolitik risk primi bir miktar destek sağlayabilir, ancak bu etki faiz ve dolar baskısının gerisinde kalıyor. Güçlü ABD istihdam verisi (ADP ve NFP) gelirse düşüş hızlanabilir.
 02.12 10:57 N  GPT news failed: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.
 02.12 10:57 N  NEWS (9 new) score -0.50 conf 0.60: Doların 21 aylık zirveye yakın seyretmesi, Fed'de sıkılaşma (faiz artırımı) beklentilerinin güçlenmesi ve güçlü JOLTS verisi altın için baskılayıcı. ETF çıkışları ve "Gold Eyes $3,571 Support" gibi teknik başlıklar da zayıflığa işaret ediyor. Savaş ve jeopolitik haberleri (İran, Ukrayna) güvenli liman talebini destekliyor olsa da bunlar büyük ölçüde fiyatlanmış ve yeni bir tırmanma sinyali zayıf, bu yüzden etkisi sınırlı.
+02.12 11:09 N  GPT news failed: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.
+02.12 11:09 N  NEWS (10 new) score -0.50 conf 0.60: Aralık'ta Fed faiz artırımı olasılığı artıyor, Ekim CPI verisi bunu destekliyor ve güçlü JOLTS ile dolar 21 aylık zirveye yakın seyrediyor; bu gelişmeler reel faizleri ve doları yükselterek altın için baskı yaratıyor. İran savaşına rağmen altının güvenli liman talebiyle yükselmemesi de bu baskıyı teyit ediyor. Buna karşılık savaş ve jeopolitik riskler kısa vadede bir destek sağlayabilir, bu yüzden etki tam olarak olumsuz değil ve güven orta düzeyde.
 ```
 
 Günlük analiz raporları: `reports/` klasörü. Ayarlar: `config.yaml`.
