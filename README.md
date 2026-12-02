@@ -1,7 +1,7 @@
 # trade-lab — SANAL işlem denemesi
 
 > ⚠️ Bu tamamen **sanal (paper) trading**. Hiçbir borsaya emir gitmez, gerçek para yoktur.
-> Son güncelleme: 02.12.2026 10:17 (İstanbul)
+> Son güncelleme: 02.12.2026 10:20 (İstanbul)
 
 ## Bot A — Kripto 1 saatlik trend (x1)
 
@@ -34,7 +34,7 @@ Son işlemler:
 
 **Hesap değeri: 5,297.35 $** (başlangıç 5,000 $, +297.35 $ / %+5.95)
 
-Son haber analizi (02.12 10:08): Claude puan **-0.50**, güven 0.60 — Şahinleşen Fed beklentileri ve 21 aylık zirveye yakın seyreden dolar (DXY) altın için baskılayıcı; altın 3.600 dolar civarında zayıf görünüyor. Ukrayna ve İran savaşlarına dair haberler güvenli liman talebini destekleyebilir, ancak bunların çoğu zaten fiyatlanmış ve etkisi sınırlı kalabilir.
+Son haber analizi (02.12 10:20): Claude puan **-0.50**, güven 0.60 — Dolar endeksi 21 aylık zirveye yakın seyrediyor ve piyasalar Fed'in faiz artırımı ihtimallerini fiyatlıyor; Ekim enflasyonu da Aralık'ta faiz artışını destekliyor. Bu tablo altın için 1-4 saatlik vadede baskı oluşturur. Buna karşın jeopolitik haberler (Ukrayna, İran) büyük ölçüde bilinen ve fiyatlanmış konular olduğundan güvenli liman talebini belirgin biçimde artırmıyor, ayrıca ADP ve ABD tarım dışı istihdam verisi yön değişikliğine yol açabileceğinden güven orta düzeyde tutuldu.
 
 Son işlemler:
 
@@ -103,8 +103,6 @@ Son işlemler:
 ## Son olaylar
 
 ```
-02.12 08:55 N  NEWS (18 new) score -0.50 conf 0.60: Haberlerin çoğu altın için baskı yaratıyor: doların 21 aylık zirveye yakın seyretmesi, Fed'e yönelik şahin beklentiler ve getirilerin yükselmesi altın fiyatını aşağı çekiyor. İran'ın Körfez petrol ihracatını tehdit etmesi gibi jeopolitik riskler sınırlı bir güvenli liman desteği sağlasa da, kısa vadede ABD istihdam verisi öncesi dolar gücü baskın etken görünüyor.
-02.12 09:07 N  GPT news failed: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.
 02.12 09:07 N  NEWS (22 new) score -0.60 conf 0.60: Baskın etki negatif: Ekim enflasyonu (CPI) Aralık faiz artırımı olasılığını güçlendiriyor, Fed'in şahin beklentileri ve güçlü dolar (DXY 104.50 üzerinde) altın üzerinde baskı yaratıyor, birçok piyasada altın fiyatı düşüşte. Jeopolitik (İran-Körfez petrol riski, savaşlar) güvenli liman talebi destekleyici olsa da bu etki şahin Fed ve dolar etkisinin gerisinde kalıyor; bazı teknik "dip oluşumu" ve MCX'te yükseliş sinyalleri ise karışık olduğu için güven sınırlı.
 02.12 09:20 N  GPT news failed: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.
 02.12 09:20 N  NEWS (14 new) score -0.50 conf 0.60: Faiz artırımı beklentileri güçleniyor (CPI verisi Aralık artırımını destekliyor, JOLTS sonrası 0,5 puanlık artırım bahisleri canlandı) ve dolar güçleniyor; bu faktörler altını 3.600 dolar civarında baskılıyor. İran savaşı ve Hürmüz riski jeopolitik destek sağlasa da bu risk kısmen fiyatlanmış görünüyor ve ana etki hawkish Fed ile güçlü dolar olarak kalıyor.
@@ -118,6 +116,8 @@ Son işlemler:
 02.12 09:56 N  NEWS (9 new) score -0.50 conf 0.60: Fed'in sıkılaşma beklentileri (faiz artırımı ve yarım puanlık hamle bahisleri) ile güçlenen doların altın üzerinde baskı oluşturması, kısa vadede negatif bir görünüm yaratıyor. İran savaşı ve jeopolitik risk primi ise sınırlı bir destek sağlasa da, bu etki ana faktör olan faiz ve dolar hareketinin gerisinde kalıyor.
 02.12 10:08 N  GPT news failed: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.
 02.12 10:08 N  NEWS (12 new) score -0.50 conf 0.60: Şahinleşen Fed beklentileri ve 21 aylık zirveye yakın seyreden dolar (DXY) altın için baskılayıcı; altın 3.600 dolar civarında zayıf görünüyor. Ukrayna ve İran savaşlarına dair haberler güvenli liman talebini destekleyebilir, ancak bunların çoğu zaten fiyatlanmış ve etkisi sınırlı kalabilir.
+02.12 10:20 N  GPT news failed: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.
+02.12 10:20 N  NEWS (8 new) score -0.50 conf 0.60: Dolar endeksi 21 aylık zirveye yakın seyrediyor ve piyasalar Fed'in faiz artırımı ihtimallerini fiyatlıyor; Ekim enflasyonu da Aralık'ta faiz artışını destekliyor. Bu tablo altın için 1-4 saatlik vadede baskı oluşturur. Buna karşın jeopolitik haberler (Ukrayna, İran) büyük ölçüde bilinen ve fiyatlanmış konular olduğundan güvenli liman talebini belirgin biçimde artırmıyor, ayrıca ADP ve ABD tarım dışı istihdam verisi yön değişikliğine yol açabileceğinden güven orta düzeyde tutuldu.
 ```
 
 Günlük analiz raporları: `reports/` klasörü. Ayarlar: `config.yaml`.
