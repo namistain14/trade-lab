@@ -96,10 +96,6 @@
   },
   "equity_curve": [
    [
-    1795727043,
-    5145.97
-   ],
-   [
     1795727223,
     5145.97
    ],
@@ -12093,6 +12089,10 @@
    ],
    [
     1796241492,
+    5145.97
+   ],
+   [
+    1796241686,
     5145.97
    ]
   ],
@@ -13946,12 +13946,12 @@
    }
   ],
   "trend_seen": {
-   "BTCUSDT": 1796234400000,
-   "ETHUSDT": 1796234400000,
-   "SOLUSDT": 1796234400000,
-   "BNBUSDT": 1796234400000,
-   "XRPUSDT": 1796234400000,
-   "DOGEUSDT": 1796234400000
+   "BTCUSDT": 1796238000000,
+   "ETHUSDT": 1796238000000,
+   "SOLUSDT": 1796238000000,
+   "BNBUSDT": 1796238000000,
+   "XRPUSDT": 1796238000000,
+   "DOGEUSDT": 1796238000000
   }
  },
  "gold_news": {
@@ -15167,10 +15167,6 @@
    "last_check_ms": 0
   },
   "equity_curve": [
-   [
-    1795727043,
-    4868.5
-   ],
    [
     1795727223,
     4868.5
@@ -27165,6 +27161,10 @@
    ],
    [
     1796241492,
+    4868.5
+   ],
+   [
+    1796241686,
     4868.5
    ]
   ],
@@ -29939,8 +29939,6 @@
   ]
  },
  "log": [
-  "01.12 21:07 B6  GPT cevap vermedi: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.",
-  "01.12 21:07 B6  karar turu: Claude \u00abPiyasa teknoloji \u00f6nc\u00fcl\u00fc\u011f\u00fcnde pozitif seyrediyor ancak son saatte momentum yava\u015flad\u0131, endeks bazl\u0131 \u0131l\u0131ml\u0131 long tercih ediliyor.\u00bb / GPT \u00ab-\u00bb",
   "01.12 21:19 B6  GPT cevap vermedi: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.",
   "01.12 21:19 B6  karar turu: Claude \u00abPiyasa teknoloji \u00f6nc\u00fcl\u00fc\u011f\u00fcnde pozitif ancak \u00f6\u011fleden sonra yatay ve d\u00fc\u015f\u00fck volatiliteyle konsolide oluyor.\u00bb / GPT \u00ab-\u00bb",
   "01.12 21:31 B6  GPT cevap vermedi: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.",
@@ -30238,7 +30236,9 @@
   "02.12 22:36 B6  GPT cevap vermedi: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.",
   "02.12 22:36 B6  karar turu: Claude \u00abPiyasa kapan\u0131\u015fa yakla\u015f\u0131k 25 dakika kala yatay ve d\u00fc\u015f\u00fck volatilitede seyrediyor; 1-3 saatlik vade ve braket seviyeleri bu kalan s\u00fcreyle uyumsuz oldu\u011fu i\u00e7in yeni pozisyon a\u00e7mamak en disiplinli tercih.\u00bb / GPT \u00ab-\u00bb",
   "02.12 22:48 B6  GPT cevap vermedi: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.",
-  "02.12 22:48 B6  karar turu: Claude \u00abKapan\u0131\u015fa 12 dakika kala piyasa yatay ve teknoloji hafif zay\u0131f; bracket hedefleri bu s\u00fcrede ula\u015f\u0131lamaz oldu\u011fundan ve gece riski ta\u015f\u0131nmak istenmedi\u011finden yeni pozisyon a\u00e7\u0131lm\u0131yor.\u00bb / GPT \u00ab-\u00bb"
+  "02.12 22:48 B6  karar turu: Claude \u00abKapan\u0131\u015fa 12 dakika kala piyasa yatay ve teknoloji hafif zay\u0131f; bracket hedefleri bu s\u00fcrede ula\u015f\u0131lamaz oldu\u011fundan ve gece riski ta\u015f\u0131nmak istenmedi\u011finden yeni pozisyon a\u00e7\u0131lm\u0131yor.\u00bb / GPT \u00ab-\u00bb",
+  "02.12 23:01 B6  GPT cevap vermedi: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.",
+  "02.12 23:01 B6  karar turu: Claude \u00abSaat 16:01 itibar\u0131yla normal seans kapand\u0131; endeksler yatay kapan\u0131rken mesai sonras\u0131 d\u00fc\u015f\u00fck likidite ve geni\u015f spreadler yeni pozisyon a\u00e7may\u0131 cazip k\u0131lm\u0131yor.\u00bb / GPT \u00ab-\u00bb"
  ],
  "gold_big": {
   "account": {
@@ -30425,10 +30425,6 @@
   },
   "equity_curve": [
    [
-    1795727043,
-    4963.78
-   ],
-   [
     1795727223,
     4963.78
    ],
@@ -42422,6 +42418,10 @@
    ],
    [
     1796241492,
+    4963.78
+   ],
+   [
+    1796241686,
     4963.78
    ]
   ],
@@ -42537,10 +42537,6 @@
   },
   "equity_curve": [
    [
-    1795727043,
-    4975.18
-   ],
-   [
     1795727223,
     4975.18
    ],
@@ -54534,6 +54530,10 @@
    ],
    [
     1796241492,
+    4975.18
+   ],
+   [
+    1796241686,
     4975.18
    ]
   ],
@@ -54619,10 +54619,6 @@
   },
   "equity_curve": [
    [
-    1795727043,
-    4993.28
-   ],
-   [
     1795727223,
     4993.28
    ],
@@ -66616,6 +66612,10 @@
    ],
    [
     1796241492,
+    4993.28
+   ],
+   [
+    1796241686,
     4993.28
    ]
   ]
@@ -66826,10 +66826,6 @@
   },
   "equity_curve": [
    [
-    1795727043,
-    4969.22
-   ],
-   [
     1795727223,
     4969.22
    ],
@@ -78823,6 +78819,10 @@
    ],
    [
     1796241492,
+    4969.22
+   ],
+   [
+    1796241686,
     4969.22
    ]
   ],
@@ -82901,10 +82901,6 @@
   },
   "equity_curve": [
    [
-    1795727043,
-    5297.35
-   ],
-   [
     1795727223,
     5297.35
    ],
@@ -94898,6 +94894,10 @@
    ],
    [
     1796241492,
+    5297.35
+   ],
+   [
+    1796241686,
     5297.35
    ]
   ],
@@ -96544,10 +96544,6 @@
   },
   "equity_curve": [
    [
-    1795727043,
-    128183.18
-   ],
-   [
     1795727223,
     128183.18
    ],
@@ -108542,15 +108538,19 @@
    [
     1796241492,
     128183.18
+   ],
+   [
+    1796241686,
+    128183.18
    ]
   ],
   "open": {},
   "started": "2026-10-23T14:50:15+00:00",
   "market_open": true,
-  "last_decision_ms": 1796240916591,
+  "last_decision_ms": 1796241670892,
   "view": {
-   "ts": 1796240916591,
-   "claude": "Kapan\u0131\u015fa 12 dakika kala piyasa yatay ve teknoloji hafif zay\u0131f; bracket hedefleri bu s\u00fcrede ula\u015f\u0131lamaz oldu\u011fundan ve gece riski ta\u015f\u0131nmak istenmedi\u011finden yeni pozisyon a\u00e7\u0131lm\u0131yor.",
+   "ts": 1796241670892,
+   "claude": "Saat 16:01 itibar\u0131yla normal seans kapand\u0131; endeksler yatay kapan\u0131rken mesai sonras\u0131 d\u00fc\u015f\u00fck likidite ve geni\u015f spreadler yeni pozisyon a\u00e7may\u0131 cazip k\u0131lm\u0131yor.",
    "gpt": "",
    "gpt_model": null,
    "claude_model": "claude-opus-5-5",
@@ -108558,7 +108558,7 @@
     "SPY": {
      "claude": [
       "none",
-      0.2
+      0.85
      ],
      "gpt": [
       null,
@@ -108568,7 +108568,7 @@
     "QQQ": {
      "claude": [
       "none",
-      0.2
+      0.8
      ],
      "gpt": [
       null,
@@ -108578,7 +108578,7 @@
     "NVDA": {
      "claude": [
       "none",
-      0.3
+      0.75
      ],
      "gpt": [
       null,
@@ -108588,7 +108588,7 @@
     "AAPL": {
      "claude": [
       "none",
-      0.2
+      0.85
      ],
      "gpt": [
       null,
@@ -108598,7 +108598,7 @@
     "TSLA": {
      "claude": [
       "none",
-      0.3
+      0.7
      ],
      "gpt": [
       null,
@@ -108725,10 +108725,6 @@
   },
   "equity_curve": [
    [
-    1795727043,
-    4876.96
-   ],
-   [
     1795727223,
     4876.96
    ],
@@ -120722,6 +120718,10 @@
    ],
    [
     1796241492,
+    4876.96
+   ],
+   [
+    1796241686,
     4876.96
    ]
   ],
@@ -120980,10 +120980,6 @@
   },
   "equity_curve": [
    [
-    1795727043,
-    100
-   ],
-   [
     1795727223,
     100
    ],
@@ -132978,6 +132974,10 @@
    [
     1796241492,
     100
+   ],
+   [
+    1796241686,
+    100
    ]
   ],
   "score": {
@@ -133227,11 +133227,11 @@
    "councils": 6
   },
   "seen": {
-   "NVDA": 1796239800000,
-   "AAPL": 1796239800000,
-   "TSLA": 1796239800000,
-   "BRENT": 1796239800000,
-   "WTI": 1796239800000
+   "NVDA": 1796240700000,
+   "AAPL": 1796240700000,
+   "TSLA": 1796240700000,
+   "BRENT": 1796240700000,
+   "WTI": 1796240700000
   },
   "cal": {
    "ts": 1796220116914,

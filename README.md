@@ -1,7 +1,7 @@
 # trade-lab — SANAL işlem denemesi
 
 > ⚠️ Bu tamamen **sanal (paper) trading**. Hiçbir borsaya emir gitmez, gerçek para yoktur.
-> Son güncelleme: 02.12.2026 22:58 (İstanbul)
+> Son güncelleme: 02.12.2026 23:01 (İstanbul)
 
 ## Bot A — Kripto 1 saatlik trend (x1)
 
@@ -103,8 +103,6 @@ Son işlemler:
 ## Son olaylar
 
 ```
-02.12 21:24 B6  karar turu: Claude «Piyasa öğleden sonra sakin ve hafif pozitif seyrediyor; teknoloji hisselerinde sabahki satıştan sonra temkinli bir toparlanma görülüyor.» / GPT «-»
-02.12 21:36 B6  GPT cevap vermedi: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.
 02.12 21:36 B6  karar turu: Claude «Piyasa yatay ile hafif negatif seyrediyor; teknoloji hisselerinde gün sonuna doğru hafif satış baskısı görülüyor.» / GPT «-»
 02.12 21:48 B6  GPT cevap vermedi: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.
 02.12 21:48 B6  karar turu: Claude «Piyasa kapanışa doğru yatay ve hafif zayıf seyrediyor; yalnızca NVDA'da sınırlı bir tepki alımı fırsatı öne çıkıyor.» / GPT «-»
@@ -118,6 +116,8 @@ Son işlemler:
 02.12 22:36 B6  karar turu: Claude «Piyasa kapanışa yaklaşık 25 dakika kala yatay ve düşük volatilitede seyrediyor; 1-3 saatlik vade ve braket seviyeleri bu kalan süreyle uyumsuz olduğu için yeni pozisyon açmamak en disiplinli tercih.» / GPT «-»
 02.12 22:48 B6  GPT cevap vermedi: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.
 02.12 22:48 B6  karar turu: Claude «Kapanışa 12 dakika kala piyasa yatay ve teknoloji hafif zayıf; bracket hedefleri bu sürede ulaşılamaz olduğundan ve gece riski taşınmak istenmediğinden yeni pozisyon açılmıyor.» / GPT «-»
+02.12 23:01 B6  GPT cevap vermedi: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.
+02.12 23:01 B6  karar turu: Claude «Saat 16:01 itibarıyla normal seans kapandı; endeksler yatay kapanırken mesai sonrası düşük likidite ve geniş spreadler yeni pozisyon açmayı cazip kılmıyor.» / GPT «-»
 ```
 
 Günlük analiz raporları: `reports/` klasörü. Ayarlar: `config.yaml`.
