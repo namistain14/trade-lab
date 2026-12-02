@@ -1,7 +1,7 @@
 # trade-lab — SANAL işlem denemesi
 
 > ⚠️ Bu tamamen **sanal (paper) trading**. Hiçbir borsaya emir gitmez, gerçek para yoktur.
-> Son güncelleme: 02.12.2026 22:21 (İstanbul)
+> Son güncelleme: 02.12.2026 22:24 (İstanbul)
 
 ## Bot A — Kripto 1 saatlik trend (x1)
 
@@ -103,8 +103,6 @@ Son işlemler:
 ## Son olaylar
 
 ```
-02.12 20:47 B6  karar turu: Claude «Piyasa öğleden sonra hafif yukarı eğilimli. Teknoloji gün içi zayıf ancak son saatte toparlanıyor; seçici ve temkinli işlem uygun.» / GPT «-»
-02.12 20:59 B6  GPT cevap vermedi: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.
 02.12 20:59 B6  karar turu: Claude «Piyasa öğleden sonra hafif pozitif bir toparlanma içinde, teknoloji hisseleri günün kayıplarını geri almaya çalışıyor.» / GPT «-»
 02.12 21:11 B6  GPT cevap vermedi: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.
 02.12 21:11 B6  karar turu: Claude «Piyasa hafif pozitif ve yatay seyrediyor; teknoloji tarafında gün içi düşüşten sınırlı bir toparlanma var.» / GPT «-»
@@ -118,6 +116,8 @@ Son işlemler:
 02.12 22:00 B6  karar turu: Claude «Piyasa yatay ve hafif zayıf bir seyirde; teknoloji hisselerinde baskı sürüyor ancak kapanışa doğru güçlü bir yön sinyali yok.» / GPT «-»
 02.12 22:12 B6  GPT cevap vermedi: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.
 02.12 22:12 B6  karar turu: Claude «Piyasa kapanışa doğru yatay seyrediyor; seçici olarak güçlü momentumlu hisselerde sınırlı alım avantajı var.» / GPT «-»
+02.12 22:24 B6  GPT cevap vermedi: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.
+02.12 22:24 B6  karar turu: Claude «Piyasa kapanışa yakın yatay seyrediyor ve kalan süre bracket hedefleri için yetersiz olduğundan yeni pozisyon açmamak en mantıklısı.» / GPT «-»
 ```
 
 Günlük analiz raporları: `reports/` klasörü. Ayarlar: `config.yaml`.
