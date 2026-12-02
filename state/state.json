@@ -96,10 +96,6 @@
   },
   "equity_curve": [
    [
-    1795708085,
-    5145.97
-   ],
-   [
     1795708263,
     5145.97
    ],
@@ -12093,6 +12089,10 @@
    ],
    [
     1796222694,
+    5145.97
+   ],
+   [
+    1796222907,
     5145.97
    ]
   ],
@@ -15168,10 +15168,6 @@
   },
   "equity_curve": [
    [
-    1795708085,
-    4868.5
-   ],
-   [
     1795708263,
     4868.5
    ],
@@ -27165,6 +27161,10 @@
    ],
    [
     1796222694,
+    4868.5
+   ],
+   [
+    1796222907,
     4868.5
    ]
   ],
@@ -29939,8 +29939,6 @@
   ]
  },
  "log": [
-  "01.12 16:27 N  NEWS (10 new) score -0.10 conf 0.35: ",
-  "01.12 16:30 B6  seans \u00f6ncesi g\u00f6r\u00fc\u015f: Endeksler a\u00e7\u0131l\u0131\u015f \u00f6ncesi pozitif ve NVDA haberleri teknoloji i\u015ftah\u0131n\u0131 destekliyor, ancak son saatte momentum yatay seyrediyor.",
   "01.12 16:39 N  GPT news failed: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.",
   "01.12 16:39 N  NEWS (12 new) score -0.12 conf 0.30: Yeni ba\u015fl\u0131klar\u0131n \u00e7o\u011fu Ukrayna, Yemen ve Orta Do\u011fu'daki sava\u015flara ili\u015fkin olup b\u00fcy\u00fck \u00f6l\u00e7\u00fcde fiyatlanm\u0131\u015f durumda; bu nedenle g\u00fcvenli liman talebini art\u0131racak yeni bir \u015fok g\u00f6r\u00fcnm\u00fcyor. ING'nin Fed beklentilerinin dolar\u0131 destekledi\u011fi yorumu ve ABD tahvil getirilerindeki y\u00fckseli\u015f alt\u0131n i\u00e7in hafif bask\u0131lay\u0131c\u0131, ancak dolar\u0131n ayn\u0131 ba\u015fl\u0131kta zay\u0131flad\u0131\u011f\u0131 bilgisi ve sinyallerin \u00e7eli\u015fkili olmas\u0131 g\u00fcveni d\u00fc\u015f\u00fcr\u00fcyor.",
   "01.12 16:51 N  GPT news failed: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.",
@@ -30238,7 +30236,9 @@
   "02.12 17:41 N  GPT news failed: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.",
   "02.12 17:41 N  NEWS (11 new) score -0.20 conf 0.40: Fed'in bu ay ve gelecek y\u0131l ba\u015f\u0131nda faiz art\u0131rabilece\u011fine dair haberler (Reuters, Citigroup, Dudley) ve g\u00fc\u00e7l\u00fc dolar reel faiz beklentilerini y\u00fckselterek alt\u0131 bask\u0131l\u0131yor. Buna kar\u015f\u0131l\u0131k Ukrayna/Hormuz kaynakl\u0131 jeopolitik gerilim ve zay\u0131f ABD \u00f6zel istihdam\u0131 (Kitco'da alt\u0131n\u0131n 3.700 dolara y\u00fckseli\u015fi) k\u0131smen destekleyici; bu kar\u0131\u015f\u0131k sinyaller ve b\u00fcy\u00fck b\u00f6l\u00fcm\u00fc zaten fiyatlanm\u0131\u015f haberler g\u00fcveni s\u0131n\u0131rl\u0131yor.",
   "02.12 17:44 B6  GPT cevap vermedi: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.",
-  "02.12 17:44 B6  karar turu: Claude \u00abGeni\u015f piyasa yatay seyrederken teknoloji, NVDA \u00f6nc\u00fcl\u00fc\u011f\u00fcnde zay\u0131f; \u015firkete \u00f6zel olumsuz haber ta\u015f\u0131yan isimlerde a\u015fa\u011f\u0131 y\u00f6nl\u00fc momentum \u00f6ne \u00e7\u0131k\u0131yor.\u00bb / GPT \u00ab-\u00bb"
+  "02.12 17:44 B6  karar turu: Claude \u00abGeni\u015f piyasa yatay seyrederken teknoloji, NVDA \u00f6nc\u00fcl\u00fc\u011f\u00fcnde zay\u0131f; \u015firkete \u00f6zel olumsuz haber ta\u015f\u0131yan isimlerde a\u015fa\u011f\u0131 y\u00f6nl\u00fc momentum \u00f6ne \u00e7\u0131k\u0131yor.\u00bb / GPT \u00ab-\u00bb",
+  "02.12 17:48 S3  GPT: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.",
+  "02.12 17:48 S3  KURUL NVDA: i\u015flem yok, \u00fc\u00e7 \u00fcyeden biri cevap vermedi"
  ],
  "gold_big": {
   "account": {
@@ -30425,10 +30425,6 @@
   },
   "equity_curve": [
    [
-    1795708085,
-    4963.78
-   ],
-   [
     1795708263,
     4963.78
    ],
@@ -42422,6 +42418,10 @@
    ],
    [
     1796222694,
+    4963.78
+   ],
+   [
+    1796222907,
     4963.78
    ]
   ],
@@ -42537,10 +42537,6 @@
   },
   "equity_curve": [
    [
-    1795708085,
-    4975.18
-   ],
-   [
     1795708263,
     4975.18
    ],
@@ -54534,6 +54530,10 @@
    ],
    [
     1796222694,
+    4975.18
+   ],
+   [
+    1796222907,
     4975.18
    ]
   ],
@@ -54619,10 +54619,6 @@
   },
   "equity_curve": [
    [
-    1795708085,
-    4993.28
-   ],
-   [
     1795708263,
     4993.28
    ],
@@ -66616,6 +66612,10 @@
    ],
    [
     1796222694,
+    4993.28
+   ],
+   [
+    1796222907,
     4993.28
    ]
   ]
@@ -66826,10 +66826,6 @@
   },
   "equity_curve": [
    [
-    1795708085,
-    4969.22
-   ],
-   [
     1795708263,
     4969.22
    ],
@@ -78823,6 +78819,10 @@
    ],
    [
     1796222694,
+    4969.22
+   ],
+   [
+    1796222907,
     4969.22
    ]
   ],
@@ -82901,10 +82901,6 @@
   },
   "equity_curve": [
    [
-    1795708085,
-    5297.35
-   ],
-   [
     1795708263,
     5297.35
    ],
@@ -94898,6 +94894,10 @@
    ],
    [
     1796222694,
+    5297.35
+   ],
+   [
+    1796222907,
     5297.35
    ]
   ],
@@ -96544,10 +96544,6 @@
   },
   "equity_curve": [
    [
-    1795708085,
-    128183.18
-   ],
-   [
     1795708263,
     128183.18
    ],
@@ -108541,6 +108537,10 @@
    ],
    [
     1796222694,
+    128183.18
+   ],
+   [
+    1796222907,
     128183.18
    ]
   ],
@@ -108725,10 +108725,6 @@
   },
   "equity_curve": [
    [
-    1795708085,
-    4876.96
-   ],
-   [
     1795708263,
     4876.96
    ],
@@ -120722,6 +120718,10 @@
    ],
    [
     1796222694,
+    4876.96
+   ],
+   [
+    1796222907,
     4876.96
    ]
   ],
@@ -120980,10 +120980,6 @@
   },
   "equity_curve": [
    [
-    1795708085,
-    100
-   ],
-   [
     1795708263,
     100
    ],
@@ -132978,6 +132974,10 @@
    [
     1796222694,
     100
+   ],
+   [
+    1796222907,
+    100
    ]
   ],
   "score": {
@@ -133186,19 +133186,28 @@
      "fable": "wait",
      "deepseek": "wait"
     }
+   },
+   {
+    "t": 1796222907072,
+    "sym": "NVDA",
+    "ref": 150.75999450683594,
+    "votes": {
+     "fable": "wait",
+     "deepseek": "wait"
+    }
    }
   ],
   "block_note": null,
   "day": {
    "date": "2026-12-02",
-   "councils": 3
+   "councils": 4
   },
   "seen": {
-   "NVDA": 1796220900000,
-   "AAPL": 1796220900000,
-   "TSLA": 1796220900000,
-   "BRENT": 1796220900000,
-   "WTI": 1796220900000
+   "NVDA": 1796221800000,
+   "AAPL": 1796221800000,
+   "TSLA": 1796221800000,
+   "BRENT": 1796221800000,
+   "WTI": 1796221800000
   },
   "cal": {
    "ts": 1796220116914,
@@ -133218,18 +133227,18 @@
    ],
    "ok": true
   },
-  "last_council": 1796220117959,
+  "last_council": 1796222864278,
   "last_sym": {
    "AAPL": 1796136359253,
    "TSLA": 1796141874926,
    "WTI": 1796194022830,
    "BRENT": 1796220117959,
-   "NVDA": 1796138232390
+   "NVDA": 1796222864278
   },
   "view": {
-   "ts": 1796220147054,
-   "claude": "Brent crude oil \u2014 wait (0.80): Fiyat 15 dakikada yakla\u015f\u0131k %3 \u00e7\u00f6kt\u00fc ve sabah y\u00fckseli\u015finin tamam\u0131n\u0131 geri verdi; bunu a\u00e7\u0131klayan bir haber yok, yani nedeni bilinmiyor. D\u00fc\u015fen b\u0131\u00e7a\u011f\u0131 yakalamak yerine yap\u0131n\u0131n netle\u015fmesini beklemek daha g\u00fcvenli.",
-   "gpt": "DeepSeek: wait (0.70) 4 saatlik trend belirsiz, 1 saatlik y\u00fckseli\u015fe ra\u011fmen son sert d\u00fc\u015f\u00fc\u015f yap\u0131y\u0131 bozdu; haber ak\u0131\u015f\u0131 kar\u0131\u015f\u0131k, bekle."
+   "ts": 1796222907072,
+   "claude": "Nvidia shares \u2014 wait (0.70): K\u0131r\u0131l\u0131m tek bir 15 dakikal\u0131k sert mumla geldi, 15m RSI 27 ile a\u015f\u0131r\u0131 sat\u0131mda ve fiyat 12 saatlik dibin (150.31) hemen \u00fcst\u00fcnde; 4 saatlik trend belirsiz, haber ak\u0131\u015f\u0131 \u00e7ok oynak (DOJ celbi, yar\u0131n Senato duru\u015fmas\u0131). A\u00e7\u0131l\u0131\u015f volatilitesinde dipten",
+   "gpt": "DeepSeek: wait (0.80) 4 saatlik trend belirsiz, 15 dakikal\u0131k RSI a\u015f\u0131r\u0131 sat\u0131mda ve haber ak\u0131\u015f\u0131 net y\u00f6n vermiyor; y\u00fcksek zaman dilimi, fiyat yap\u0131s\u0131 ve haberler uyumlu de\u011fil. Beklemek en do\u011frusu."
   }
  }
 }
