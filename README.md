@@ -1,7 +1,7 @@
 # trade-lab — SANAL işlem denemesi
 
 > ⚠️ Bu tamamen **sanal (paper) trading**. Hiçbir borsaya emir gitmez, gerçek para yoktur.
-> Son güncelleme: 02.12.2026 13:32 (İstanbul)
+> Son güncelleme: 02.12.2026 13:35 (İstanbul)
 
 ## Bot A — Kripto 1 saatlik trend (x1)
 
@@ -34,7 +34,7 @@ Son işlemler:
 
 **Hesap değeri: 5,297.35 $** (başlangıç 5,000 $, +297.35 $ / %+5.95)
 
-Son haber analizi (02.12 13:23): Claude puan **-0.12**, güven 0.35 — Haberler karışık: güçlü ABD işgücü verisi ve şahin Fed beklentileri doları ve tahvil faizlerini destekleyerek altı baskılıyor, ancak Ukrayna'da yayılma riski ile İran savaşının uzaması jeopolitik talebi sınırlı da olsa destekliyor. Altın toparlanma sinyali veriyor, fakat bu toparlanma zayıf dolara bağlı ve kırılgan olarak tanımlanıyor; bu nedenle hafif negatif, düşük güvenli bir görünüm.
+Son haber analizi (02.12 13:35): Claude puan **+0.15**, güven 0.35 — Ukrayna'daki çatışma tırmanışı ve Rubio'nun yayılma uyarıları hafif güvenli liman talebini destekliyor, ancak bunların çoğu tekrarlayan ve büyük ölçüde fiyatlanmış haberler. Öte yandan güçlü ABD işgücü verisi ve sert ABD faiz beklentileri doları destekleyerek altı baskılıyor; altın ise yumuşak doların etkisiyle 3.600 doların üzerinde kırılgan bir toparlanma gösteriyor. Net etki hafif pozitif ama düşük güvenle.
 
 Son işlemler:
 
@@ -103,8 +103,6 @@ Son işlemler:
 ## Son olaylar
 
 ```
-02.12 11:57 N  NEWS (16 new) score -0.40 conf 0.50: Dolar 21 aylık zirvesine yakın ve yen 160'ı aştı; güçlü JOLTS verisi ve Aralık'ta Fed faiz artırımı beklentisi reel faizleri yükselterek altın üzerinde baskı yaratıyor. ABD-İran savaşı ve jeopolitik gerilim güvenli liman talebini destekleyebilir, ancak haberlerde altının bu riske rağmen düştüğü belirtiliyor, bu da jeopolitik etkinin sınırlı kaldığını gösteriyor.
-02.12 12:09 N  GPT news failed: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.
 02.12 12:09 N  NEWS (15 new) score -0.30 conf 0.50: Dolar 21 aylık zirveye yakın seyrediyor ve güçlü JOLTS verisi doları desteklediği için altın üzerinde baskı var. Jeopolitik riskler (Rusya saldırıları, ABD-İran savaşı) güvenli liman talebi yaratmadığından, haberlerde altın düşüşü sürüyor; ayrıca ABD istihdam verisi beklentisi kısa vadede oynaklık yaratabilir.
 02.12 12:21 N  GPT news failed: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.
 02.12 12:21 N  NEWS (15 new) score -0.40 conf 0.55: Dolar, Fed'in faiz artırabileceği beklentileriyle 21 aylık zirvenin yakınında tutunuyor ve enflasyonun inatçı kalması reel faizleri destekleyerek altın için baskı yaratıyor. Savaş haberleri (Rusya-Ukrayna, ABD-İran) güvenli liman talebini artırabilse de bunların çoğu zaten fiyatlanmış ve altın son günlerde savaşa rağmen düşüyor; bu nedenle net etki hafif-orta düzeyde negatif.
@@ -118,6 +116,8 @@ Son işlemler:
 02.12 13:10 N  NEWS (15 new) score +0.25 conf 0.40: Yeni haberlerde altın için hafif yukarı yönlü bir tablo var: dolar zayıflaması altını $3,600 üzerinde toparlatıyor ve Trump'ın İran ile anlaşmayı reddetmesi ile Rusya-Ukrayna savaşının genişleme riski güvenli liman talebini destekliyor. Buna karşın erken dönemdeki şahin Fed beklentileri, yükselen ABD tahvil faizleri ve bekleyen ABD istihdam verisi aşağı yönlü riskleri koruyor; bu çelişkiler güveni sınırlıyor.
 02.12 13:23 N  GPT news failed: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.
 02.12 13:23 N  NEWS (14 new) score -0.12 conf 0.35: Haberler karışık: güçlü ABD işgücü verisi ve şahin Fed beklentileri doları ve tahvil faizlerini destekleyerek altı baskılıyor, ancak Ukrayna'da yayılma riski ile İran savaşının uzaması jeopolitik talebi sınırlı da olsa destekliyor. Altın toparlanma sinyali veriyor, fakat bu toparlanma zayıf dolara bağlı ve kırılgan olarak tanımlanıyor; bu nedenle hafif negatif, düşük güvenli bir görünüm.
+02.12 13:35 N  GPT news failed: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.
+02.12 13:35 N  NEWS (12 new) score +0.15 conf 0.35: Ukrayna'daki çatışma tırmanışı ve Rubio'nun yayılma uyarıları hafif güvenli liman talebini destekliyor, ancak bunların çoğu tekrarlayan ve büyük ölçüde fiyatlanmış haberler. Öte yandan güçlü ABD işgücü verisi ve sert ABD faiz beklentileri doları destekleyerek altı baskılıyor; altın ise yumuşak doların etkisiyle 3.600 doların üzerinde kırılgan bir toparlanma gösteriyor. Net etki hafif pozitif ama düşük güvenle.
 ```
 
 Günlük analiz raporları: `reports/` klasörü. Ayarlar: `config.yaml`.
