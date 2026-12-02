@@ -1,7 +1,7 @@
 # trade-lab — SANAL işlem denemesi
 
 > ⚠️ Bu tamamen **sanal (paper) trading**. Hiçbir borsaya emir gitmez, gerçek para yoktur.
-> Son güncelleme: 02.12.2026 11:54 (İstanbul)
+> Son güncelleme: 02.12.2026 11:57 (İstanbul)
 
 ## Bot A — Kripto 1 saatlik trend (x1)
 
@@ -34,7 +34,7 @@ Son işlemler:
 
 **Hesap değeri: 5,297.35 $** (başlangıç 5,000 $, +297.35 $ / %+5.95)
 
-Son haber analizi (02.12 11:45): Claude puan **-0.50**, güven 0.60 — Dolar 21 aylık zirvesine yakın seyrediyor ve piyasalar Aralık'ta Fed faiz artırımı ihtimalini fiyatlıyor; güçlü JOLTS verisi ve şahin Fed beklentileri altını baskılıyor. ABD-İran savaşına rağmen güvenli liman talebi altını destekleyemiyor, bu nedenle kısa vadeli baskı devam edebilir; ancak haberlerin bir kısmı zaten fiyatlanmış olduğu için güveni sınırlı tutuyorum.
+Son haber analizi (02.12 11:57): Claude puan **-0.40**, güven 0.50 — Dolar 21 aylık zirvesine yakın ve yen 160'ı aştı; güçlü JOLTS verisi ve Aralık'ta Fed faiz artırımı beklentisi reel faizleri yükselterek altın üzerinde baskı yaratıyor. ABD-İran savaşı ve jeopolitik gerilim güvenli liman talebini destekleyebilir, ancak haberlerde altının bu riske rağmen düştüğü belirtiliyor, bu da jeopolitik etkinin sınırlı kaldığını gösteriyor.
 
 Son işlemler:
 
@@ -103,8 +103,6 @@ Son işlemler:
 ## Son olaylar
 
 ```
-02.12 10:20 N  NEWS (8 new) score -0.50 conf 0.60: Dolar endeksi 21 aylık zirveye yakın seyrediyor ve piyasalar Fed'in faiz artırımı ihtimallerini fiyatlıyor; Ekim enflasyonu da Aralık'ta faiz artışını destekliyor. Bu tablo altın için 1-4 saatlik vadede baskı oluşturur. Buna karşın jeopolitik haberler (Ukrayna, İran) büyük ölçüde bilinen ve fiyatlanmış konular olduğundan güvenli liman talebini belirgin biçimde artırmıyor, ayrıca ADP ve ABD tarım dışı istihdam verisi yön değişikliğine yol açabileceğinden güven orta düzeyde tutuldu.
-02.12 10:32 N  GPT news failed: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.
 02.12 10:32 N  NEWS (11 new) score -0.50 conf 0.60: Dolar endeksi 21 aylık zirveye yakın seyrediyor ve piyasalar Fed'in faiz artırımı ihtimalini fiyatlıyor; bu, reel faiz ve dolar kanalından altı baskılıyor. Savaş kaynaklı güvenli liman talebi (İran, Ukrayna) bu baskıyı kısmen dengeliyor, ancak haberlerin çoğu altın için olumsuz yönde.
 02.12 10:44 N  GPT news failed: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.
 02.12 10:44 N  NEWS (14 new) score -0.60 conf 0.65: Dolar 21 aylık zirvesine yakın seyrediyor, Fed'de Aralık faiz artırımı beklentileri güçleniyor ve güçlü JOLTS verisi bu beklentiyi destekliyor; ayrıca altın ETF çıkışları sürüyor. Bu faktörler altın üzerinde baskı yaratıyor. İran ve Ukrayna savaşlarına bağlı jeopolitik risk primi bir miktar destek sağlayabilir, ancak bu etki faiz ve dolar baskısının gerisinde kalıyor. Güçlü ABD istihdam verisi (ADP ve NFP) gelirse düşüş hızlanabilir.
@@ -118,6 +116,8 @@ Son işlemler:
 02.12 11:33 N  NEWS (13 new) score -0.50 conf 0.60: Dolar 21 aylık zirveye yakın seyrediyor ve Fed'de Aralık'ta faiz artırımı beklentileri güçleniyor; güçlü JOLTS verisi de bunu destekliyor. Bu koşullarda İran savaşı gibi jeopolitik risklere rağmen altın güvenli liman talebini yansıtamayıp düşüş eğiliminde kalıyor; yine de ADP ve tarım dışı istihdam verileri öncesinde oynaklık ve ani tersine dönüş riski var.
 02.12 11:45 N  GPT news failed: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.
 02.12 11:45 N  NEWS (13 new) score -0.50 conf 0.60: Dolar 21 aylık zirvesine yakın seyrediyor ve piyasalar Aralık'ta Fed faiz artırımı ihtimalini fiyatlıyor; güçlü JOLTS verisi ve şahin Fed beklentileri altını baskılıyor. ABD-İran savaşına rağmen güvenli liman talebi altını destekleyemiyor, bu nedenle kısa vadeli baskı devam edebilir; ancak haberlerin bir kısmı zaten fiyatlanmış olduğu için güveni sınırlı tutuyorum.
+02.12 11:57 N  GPT news failed: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.
+02.12 11:57 N  NEWS (16 new) score -0.40 conf 0.50: Dolar 21 aylık zirvesine yakın ve yen 160'ı aştı; güçlü JOLTS verisi ve Aralık'ta Fed faiz artırımı beklentisi reel faizleri yükselterek altın üzerinde baskı yaratıyor. ABD-İran savaşı ve jeopolitik gerilim güvenli liman talebini destekleyebilir, ancak haberlerde altının bu riske rağmen düştüğü belirtiliyor, bu da jeopolitik etkinin sınırlı kaldığını gösteriyor.
 ```
 
 Günlük analiz raporları: `reports/` klasörü. Ayarlar: `config.yaml`.
