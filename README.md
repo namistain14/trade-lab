@@ -1,7 +1,7 @@
 # trade-lab — SANAL işlem denemesi
 
 > ⚠️ Bu tamamen **sanal (paper) trading**. Hiçbir borsaya emir gitmez, gerçek para yoktur.
-> Son güncelleme: 02.12.2026 11:30 (İstanbul)
+> Son güncelleme: 02.12.2026 11:33 (İstanbul)
 
 ## Bot A — Kripto 1 saatlik trend (x1)
 
@@ -34,7 +34,7 @@ Son işlemler:
 
 **Hesap değeri: 5,297.35 $** (başlangıç 5,000 $, +297.35 $ / %+5.95)
 
-Son haber analizi (02.12 11:21): Claude puan **-0.50**, güven 0.65 — Dolar 21 aylık zirvesine yakın seyrediyor ve Fed'de Aralık faiz artırımı beklentileri güçleniyor; güçlü JOLTS verisi de bu baskıyı destekliyor. Iran savaşı ve petrol kaynaklı jeopolitik risklere rağmen altın güvenli liman talebini yansıtamıyor, bu nedenle kısa vadeli görünüm negatif.
+Son haber analizi (02.12 11:33): Claude puan **-0.50**, güven 0.60 — Dolar 21 aylık zirveye yakın seyrediyor ve Fed'de Aralık'ta faiz artırımı beklentileri güçleniyor; güçlü JOLTS verisi de bunu destekliyor. Bu koşullarda İran savaşı gibi jeopolitik risklere rağmen altın güvenli liman talebini yansıtamayıp düşüş eğiliminde kalıyor; yine de ADP ve tarım dışı istihdam verileri öncesinde oynaklık ve ani tersine dönüş riski var.
 
 Son işlemler:
 
@@ -103,8 +103,6 @@ Son işlemler:
 ## Son olaylar
 
 ```
-02.12 09:56 N  NEWS (9 new) score -0.50 conf 0.60: Fed'in sıkılaşma beklentileri (faiz artırımı ve yarım puanlık hamle bahisleri) ile güçlenen doların altın üzerinde baskı oluşturması, kısa vadede negatif bir görünüm yaratıyor. İran savaşı ve jeopolitik risk primi ise sınırlı bir destek sağlasa da, bu etki ana faktör olan faiz ve dolar hareketinin gerisinde kalıyor.
-02.12 10:08 N  GPT news failed: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.
 02.12 10:08 N  NEWS (12 new) score -0.50 conf 0.60: Şahinleşen Fed beklentileri ve 21 aylık zirveye yakın seyreden dolar (DXY) altın için baskılayıcı; altın 3.600 dolar civarında zayıf görünüyor. Ukrayna ve İran savaşlarına dair haberler güvenli liman talebini destekleyebilir, ancak bunların çoğu zaten fiyatlanmış ve etkisi sınırlı kalabilir.
 02.12 10:20 N  GPT news failed: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.
 02.12 10:20 N  NEWS (8 new) score -0.50 conf 0.60: Dolar endeksi 21 aylık zirveye yakın seyrediyor ve piyasalar Fed'in faiz artırımı ihtimallerini fiyatlıyor; Ekim enflasyonu da Aralık'ta faiz artışını destekliyor. Bu tablo altın için 1-4 saatlik vadede baskı oluşturur. Buna karşın jeopolitik haberler (Ukrayna, İran) büyük ölçüde bilinen ve fiyatlanmış konular olduğundan güvenli liman talebini belirgin biçimde artırmıyor, ayrıca ADP ve ABD tarım dışı istihdam verisi yön değişikliğine yol açabileceğinden güven orta düzeyde tutuldu.
@@ -118,6 +116,8 @@ Son işlemler:
 02.12 11:09 N  NEWS (10 new) score -0.50 conf 0.60: Aralık'ta Fed faiz artırımı olasılığı artıyor, Ekim CPI verisi bunu destekliyor ve güçlü JOLTS ile dolar 21 aylık zirveye yakın seyrediyor; bu gelişmeler reel faizleri ve doları yükselterek altın için baskı yaratıyor. İran savaşına rağmen altının güvenli liman talebiyle yükselmemesi de bu baskıyı teyit ediyor. Buna karşılık savaş ve jeopolitik riskler kısa vadede bir destek sağlayabilir, bu yüzden etki tam olarak olumsuz değil ve güven orta düzeyde.
 02.12 11:21 N  GPT news failed: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.
 02.12 11:21 N  NEWS (14 new) score -0.50 conf 0.65: Dolar 21 aylık zirvesine yakın seyrediyor ve Fed'de Aralık faiz artırımı beklentileri güçleniyor; güçlü JOLTS verisi de bu baskıyı destekliyor. Iran savaşı ve petrol kaynaklı jeopolitik risklere rağmen altın güvenli liman talebini yansıtamıyor, bu nedenle kısa vadeli görünüm negatif.
+02.12 11:33 N  GPT news failed: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.
+02.12 11:33 N  NEWS (13 new) score -0.50 conf 0.60: Dolar 21 aylık zirveye yakın seyrediyor ve Fed'de Aralık'ta faiz artırımı beklentileri güçleniyor; güçlü JOLTS verisi de bunu destekliyor. Bu koşullarda İran savaşı gibi jeopolitik risklere rağmen altın güvenli liman talebini yansıtamayıp düşüş eğiliminde kalıyor; yine de ADP ve tarım dışı istihdam verileri öncesinde oynaklık ve ani tersine dönüş riski var.
 ```
 
 Günlük analiz raporları: `reports/` klasörü. Ayarlar: `config.yaml`.
