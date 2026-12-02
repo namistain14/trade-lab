@@ -1,7 +1,7 @@
 # trade-lab — SANAL işlem denemesi
 
 > ⚠️ Bu tamamen **sanal (paper) trading**. Hiçbir borsaya emir gitmez, gerçek para yoktur.
-> Son güncelleme: 02.12.2026 08:43 (İstanbul)
+> Son güncelleme: 02.12.2026 08:47 (İstanbul)
 
 ## Bot A — Kripto 1 saatlik trend (x1)
 
@@ -103,8 +103,6 @@ Son işlemler:
 ## Son olaylar
 
 ```
-02.12 08:00 ERROR B5P: No market data for BZ=F: https://query2.finance.yahoo.com: HTTP 200 {"chart":{"result":[{"meta":{"currency":"USD","symbol":"BZ=F","exchangeName":"NYM","fullExchangeName":"NY Mercantile","i
-02.12 08:03 ERROR B5P: No market data for BZ=F: https://query2.finance.yahoo.com: HTTP 200 {"chart":{"result":[{"meta":{"currency":"USD","symbol":"BZ=F","exchangeName":"NYM","fullExchangeName":"NY Mercantile","i
 02.12 08:07 N  GPT news failed: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.
 02.12 08:07 N  NEWS (11 new) score -0.50 conf 0.60: Faiz artırımı beklentileri (hatta 50 baz puanlık artış ihtimali) ve 21 aylık zirveye yakın dolar, altın üzerinde baskı yaratıyor; FXStreet de altının 3.600 doların altında kırılgan olduğunu belirtiyor. Ortadaki Orta Doğu gerilimi ve İran'ın Körfez petrol ihracatını tehdit etmesi güvenli liman talebi yaratabilir, ancak bu etkiler petrol kaynaklı enflasyon ve sertleşen Fed beklentileri yoluyla altını yine aşağı çekebilir; ABD işsizlik verisi öncesi belirsizlik nedeniyle güven sınırlı.
 02.12 08:07 ERROR B5P: No market data for BZ=F: https://query2.finance.yahoo.com: HTTP 200 {"chart":{"result":[{"meta":{"currency":"USD","symbol":"BZ=F","exchangeName":"NYM","fullExchangeName":"NY Mercantile","i
@@ -118,6 +116,8 @@ Son işlemler:
 02.12 08:31 N  NEWS (9 new) score -0.30 conf 0.50: 
 02.12 08:43 N  GPT news failed: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.
 02.12 08:43 N  NEWS (7 new) score -0.45 conf 0.55: Sıkılaşma beklentileri (Fed'in 50 baz puanlık faiz artırımı olasılığı), güçlü dolar ve 160'ı aşan yen, altın üzerinde baskı oluşturuyor; altının 3.600 doların altında kırılgan olduğu yorumları da bunu destekliyor. Orta Doğu'daki gerilim ve Hürmüz/Körfez petrol akışına yönelik tehditler güvenli liman talebini artırabilir, ancak bu etki sınırlı kalıyor. Başlıklardaki çelişkiler (UBS'in 4.250 dolarlık hedefi, düşüş haberleri) ve ABD işsizlik verisinin beklenmesi güveni düşürüyor.
+02.12 08:47 S3  GPT: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.
+02.12 08:47 S3  KURUL BRENT: işlem yok, üç üyeden biri cevap vermedi
 ```
 
 Günlük analiz raporları: `reports/` klasörü. Ayarlar: `config.yaml`.
