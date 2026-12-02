@@ -1,7 +1,7 @@
 # trade-lab — SANAL işlem denemesi
 
 > ⚠️ Bu tamamen **sanal (paper) trading**. Hiçbir borsaya emir gitmez, gerçek para yoktur.
-> Son güncelleme: 02.12.2026 06:02 (İstanbul)
+> Son güncelleme: 02.12.2026 06:05 (İstanbul)
 
 ## Bot A — Kripto 1 saatlik trend (x1)
 
@@ -34,7 +34,7 @@ Son işlemler:
 
 **Hesap değeri: 5,297.35 $** (başlangıç 5,000 $, +297.35 $ / %+5.95)
 
-Son haber analizi (02.12 05:53): Claude puan **-0.60**, güven 0.70 — Güçlü ABD istihdam verisi, Fed faiz artırımı beklentilerini canlandırıyor ve dolar 21 aylık zirveye yakın seyrediyor; tahvil getirileri yükselirken altın 3.600 dolar seviyesine geriledi. Savaş haberleri (Ukrayna, Lübnan, İran) güvenli liman talebini destekleyebilir, ancak bu gelişmeler büyük ölçüde fiyatlanmış durumda, bu nedenle kısa vadede baskı sürmesi bekleniyor.
+Son haber analizi (02.12 06:05): Claude puan **-0.60**, güven 0.60 — Dolar 21 aylık zirve yakınında ve Fed'de sıkılaşma beklentileri güçleniyor; 10 yıllık tahvil getirisi %5 civarında, altın 3.600 doların altına indi. Jeopolitik riskler (Ukrayna, Orta Doğu, Meksika) güvenli liman talebini sınırlı destekliyor, ancak baskın etki dolar ve faiz kaynaklı düşüş yönünde; güven orta düzeyde çünkü bazı haberler zaten fiyatlanmış.
 
 Son işlemler:
 
@@ -103,8 +103,6 @@ Son işlemler:
 ## Son olaylar
 
 ```
-02.12 04:28 N  NEWS (10 new) score -0.50 conf 0.60: Güçlü ABD istihdam/JOLTS verileri faiz artırımı beklentilerini yükseltti, 10 yıllık tahvil getirisi %5'in üzerine çıktı ve dolar yeni zirvelere yaklaştı; bu üçlü altın için net baskı yaratıyor. İran ve Ukrayna savaşına dair haberler ise büyük ölçüde eski/fiyatlanmış olduğu için güvenli liman talebini belirgin biçimde artırmıyor.
-02.12 04:40 N  GPT news failed: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.
 02.12 04:40 N  NEWS (6 new) score -0.50 conf 0.60: Güçlü ABD istihdam ve JOLTS verileri faiz artırımı beklentilerini yükseltti, 10 yıllık tahvil getirisi %5'in üzerine çıktı ve dolar yeni zirvelere yaklaşıyor; bu da altın üzerinde belirgin baskı yaratıyor. İran savaşı ve bütçe tartışmaları güvenli liman talebini destekliyor olsa da bu etki dolar ve reel faiz baskısının gerisinde kalıyor.
 02.12 04:52 N  GPT news failed: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.
 02.12 04:52 N  NEWS (13 new) score -0.40 conf 0.60: Güçlü ABD istihdam verisi faiz artırımı beklentilerini yükseltiyor ve dolar yeniden güçleniyor; bu da altın üzerinde baskı yaratıyor. İran savaşıyla ilgili haberler jeopolitik güvenli liman talebi oluşturmadığı için bu baskıyı dengeleyemiyor.
@@ -118,6 +116,8 @@ Son işlemler:
 02.12 05:41 N  NEWS (5 new) score -0.60 conf 0.70: Dolar 21 aylık zirveye yakın, tahvil getirileri yükseliyor ve faiz artırımı beklentileri güçleniyor; bu ortam altın için net olarak baskılayıcı. Meksika ve Ukrayna kaynaklı jeopolitik haberler sınırlı bir güvenli liman talebi yaratabilir, ancak mevcut fiyatlamada etkileri zayıf kalıyor.
 02.12 05:53 N  GPT news failed: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.
 02.12 05:53 N  NEWS (18 new) score -0.60 conf 0.70: Güçlü ABD istihdam verisi, Fed faiz artırımı beklentilerini canlandırıyor ve dolar 21 aylık zirveye yakın seyrediyor; tahvil getirileri yükselirken altın 3.600 dolar seviyesine geriledi. Savaş haberleri (Ukrayna, Lübnan, İran) güvenli liman talebini destekleyebilir, ancak bu gelişmeler büyük ölçüde fiyatlanmış durumda, bu nedenle kısa vadede baskı sürmesi bekleniyor.
+02.12 06:05 N  GPT news failed: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.
+02.12 06:05 N  NEWS (11 new) score -0.60 conf 0.60: Dolar 21 aylık zirve yakınında ve Fed'de sıkılaşma beklentileri güçleniyor; 10 yıllık tahvil getirisi %5 civarında, altın 3.600 doların altına indi. Jeopolitik riskler (Ukrayna, Orta Doğu, Meksika) güvenli liman talebini sınırlı destekliyor, ancak baskın etki dolar ve faiz kaynaklı düşüş yönünde; güven orta düzeyde çünkü bazı haberler zaten fiyatlanmış.
 ```
 
 Günlük analiz raporları: `reports/` klasörü. Ayarlar: `config.yaml`.
