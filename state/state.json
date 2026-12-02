@@ -96,10 +96,6 @@
   },
   "equity_curve": [
    [
-    1795592933,
-    5145.97
-   ],
-   [
     1795593114,
     5145.97
    ],
@@ -12093,6 +12089,10 @@
    ],
    [
     1796179081,
+    5145.97
+   ],
+   [
+    1796179265,
     5145.97
    ]
   ],
@@ -15168,10 +15168,6 @@
   },
   "equity_curve": [
    [
-    1795592933,
-    4868.5
-   ],
-   [
     1795593114,
     4868.5
    ],
@@ -27166,34 +27162,29 @@
    [
     1796179081,
     4868.5
+   ],
+   [
+    1796179265,
+    4868.5
    ]
   ],
   "news": {
-   "score": -0.5,
-   "confidence": 0.6,
-   "reason": "G\u00fc\u00e7l\u00fc ABD dolar\u0131, y\u00fckselen tahvil getirileri ve g\u00fc\u00e7l\u00fc ABD istihdam verisiyle artan faiz art\u0131r\u0131m\u0131 beklentileri alt\u0131n i\u00e7in bask\u0131lay\u0131c\u0131; alt\u0131n k\u0131sa vadede d\u00fc\u015f\u00fc\u015f e\u011filiminde. \u0130ran sava\u015f\u0131 ve jeopolitik gerilim g\u00fcvenli liman talebini destekliyor olsa da bu etki fiyatlanm\u0131\u015f g\u00f6r\u00fcn\u00fcyor ve dolar g\u00fcc\u00fc bask\u0131n. Ba\u015fl\u0131klar aras\u0131nda baz\u0131 \u00e7eli\u015fkiler (baz\u0131 kaynaklar fiyat\u0131n y\u00fckseldi\u011fini yaz\u0131yor) oldu\u011fu i\u00e7in g\u00fcven orta seviyede tutuldu.",
+   "score": -0.6,
+   "confidence": 0.7,
+   "reason": "Dolar 21 ayl\u0131k zirveye yak\u0131n, tahvil getirileri y\u00fckseliyor ve faiz art\u0131r\u0131m\u0131 beklentileri g\u00fc\u00e7leniyor; bu ortam alt\u0131n i\u00e7in net olarak bask\u0131lay\u0131c\u0131. Meksika ve Ukrayna kaynakl\u0131 jeopolitik haberler s\u0131n\u0131rl\u0131 bir g\u00fcvenli liman talebi yaratabilir, ancak mevcut fiyatlamada etkileri zay\u0131f kal\u0131yor.",
    "n": 45,
-   "ts": 1796178545562,
-   "new_headlines": 3,
+   "ts": 1796179263869,
+   "new_headlines": 5,
    "key_events": [
-    "ABD istihdam verisi g\u00fc\u00e7l\u00fc, faiz art\u0131r\u0131m\u0131 beklentileri y\u00fckseldi (bearish)",
-    "Dolar yeniden g\u00fc\u00e7lendi, alt\u0131n %0,4 d\u00fc\u015ft\u00fc (bearish)",
-    "UBS alt\u0131n hedef fiyat\u0131n\u0131 yine d\u00fc\u015f\u00fcrd\u00fc; \u0130ran sava\u015f\u0131 g\u00fcvenli liman deste\u011fi sa\u011fl\u0131yor (bullish, s\u0131n\u0131rl\u0131)"
+    "Dolar 21 ay\u0131n en y\u00fcksek seviyesine yakla\u015ft\u0131; yen m\u00fcdahale riski ta\u015f\u0131yor",
+    "ABD tahvil getirileri y\u00fckseldi, 10 y\u0131ll\u0131k %5 \u00fczerinde; faiz art\u0131r\u0131m\u0131 beklentileri g\u00fc\u00e7l\u00fc",
+    "Alt\u0131n 3.600 dolar\u0131n alt\u0131na geriledi; g\u00fc\u00e7l\u00fc ABD istihdam verisi sonras\u0131 d\u00fc\u015f\u00fc\u015f"
    ],
    "gpt": null,
    "score_placeholder": "none",
    "score_note": "none"
   },
   "news_history": [
-   {
-    "ts": 1795736163695,
-    "score": -0.35,
-    "confidence": 0.5,
-    "reason": "Haberlerin a\u011f\u0131rl\u0131\u011f\u0131 alt\u0131n i\u00e7in bask\u0131lay\u0131c\u0131: Fed faiz art\u0131r\u0131m\u0131 beklentileri g\u00fc\u00e7leniyor, dolar tatil seyrek i\u015flemlerinde toparlan\u0131yor ve alt\u0131n k\u00e2r realizasyonu nedeniyle geri \u00e7ekiliyor. \u0130ran sava\u015f\u0131 finansman\u0131 ve Ukrayna'daki f\u00fcze sald\u0131r\u0131lar\u0131 gibi jeopolitik haberler g\u00fcvenli liman talebini art\u0131rabilir, ancak bunlar\u0131n \u00e7o\u011fu eski veya fiyatlanm\u0131\u015f ve yeni bir t\u0131rman\u0131\u015f sinyali g\u00f6r\u00fcnm\u00fcyor; bu nedenle etkileri s\u0131n\u0131rl\u0131 kal\u0131yor.",
-    "new": 11,
-    "gpt_score": null,
-    "gpt_confidence": null
-   },
    {
     "ts": 1795736882581,
     "score": -0.45,
@@ -29884,14 +29875,27 @@
     "new": 3,
     "gpt_score": null,
     "gpt_confidence": null
+   },
+   {
+    "ts": 1796179263869,
+    "score": -0.6,
+    "confidence": 0.7,
+    "reason": "Dolar 21 ayl\u0131k zirveye yak\u0131n, tahvil getirileri y\u00fckseliyor ve faiz art\u0131r\u0131m\u0131 beklentileri g\u00fc\u00e7leniyor; bu ortam alt\u0131n i\u00e7in net olarak bask\u0131lay\u0131c\u0131. Meksika ve Ukrayna kaynakl\u0131 jeopolitik haberler s\u0131n\u0131rl\u0131 bir g\u00fcvenli liman talebi yaratabilir, ancak mevcut fiyatlamada etkileri zay\u0131f kal\u0131yor.",
+    "new": 5,
+    "gpt_score": null,
+    "gpt_confidence": null
    }
   ],
   "news_calls": {
    "date": "2026-12-02",
-   "n": 28
+   "n": 29
   },
   "news_seen": [
+   "Dollar Nears 21-Month High as Yen Faces Intervention Risk - Global Banking & Finance Review",
+   "Two car bombs shake north-central Mexico as drug cartel turf war rages - Los Angeles Times",
+   "Letter: Civil War Roundtable this week - Albert Lea Tribune",
    "Gold Price Forecast: Dollar Breakout Tests Recovery as Yields Climb - FXEmpire",
+   "Gold price loses 3,600 USD/ounce mark, silver falls more than 1% - Laodong.vn",
    "Mexican Peso defies US Dollar strength as shrinking rate gap looms | FXStreet - \u0634\u0628\u0643\u0629 \u062a\u0648\u0627\u0635\u0644 \u0627\u0644\u0625\u062e\u0628\u0627\u0631\u064a\u0629",
    "Nvidia\u2019s Jensen Huang warns US lawmakers chip curbs could help Huawei - South China Morning Post",
    "26 Photos That Reveal How The Controversial War On Drugs Has Transformed America - All That's Interesting",
@@ -29931,16 +29935,10 @@
    "Dems Prepare Government Funding Plan That Restricts Iran War - The Fiscal Times",
    "Warren Buffett: 'The world's greatest investor' who pledged to give his fortune away",
    "Senate Democrats propose adding Iran War funding restrictions to CR - Breaking Defense",
-   "Kushner strikes an upbeat tone on Russia-Ukraine talks after rare Senate briefing - AP News",
-   "Resurgent US dollar pushes FX forecasters' weakness calls further into 2027 - The Lufkin Daily News",
-   "US Dollar in Beast Mode as Kiwi Cracks Historical Support - FOREX.com",
-   "Gold price rebound: margin, capex and project timing signals for mine planners - Geomechanics.io",
-   "Gold price today (December 2nd): Rising again, heading towards the $3,700/ounce mark. - Vietnam.vn"
+   "Resurgent US dollar pushes FX forecasters' weakness calls further into 2027 - TradingView"
   ]
  },
  "log": [
-  "01.12 03:17 N  NEWS (6 new) score -0.50 conf 0.60: Fed faiz art\u0131r\u0131m\u0131 beklentileri yakla\u015f\u0131k %95 seviyesine \u00e7\u0131kt\u0131, PCE enflasyonu 3 y\u0131l\u0131n zirvesinde ve dolar y\u0131ll\u0131k zirveleri test ediyor; bu tablo alt\u0131n i\u00e7in 1-4 saatlik d\u00f6nemde bask\u0131lay\u0131c\u0131. \u0130ran sava\u015f\u0131 ve Kuzey Kore haberleri g\u00fcvenli liman talebini destekleyebilir, ancak bunlar\u0131n \u00e7o\u011fu zaten fiyatlanm\u0131\u015f ve eski niteli\u011finde oldu\u011fundan etkisi s\u0131n\u0131rl\u0131 kal\u0131yor.",
-  "01.12 03:29 N  GPT news failed: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.",
   "01.12 03:29 N  NEWS (10 new) score -0.60 conf 0.60: Faiz art\u0131r\u0131m\u0131 beklentisi (%95 olas\u0131l\u0131k), h\u0131zlanan PCE enflasyonu ve y\u0131ll\u0131k zirvelere yakla\u015fan dolar\u0131n bask\u0131s\u0131 alts\u0131n\u0131r\u0131 zay\u0131flatarak alt\u0131n\u0131 3.650 dolar\u0131n alt\u0131na itiyor. \u0130ran sava\u015f\u0131na ili\u015fkin jeopolitik risk safe-haven talebi yaratabilir, ancak bu etki haberlerde s\u0131n\u0131rl\u0131 kal\u0131yor; baz\u0131 ba\u015fl\u0131klar eski veya \u00e7eli\u015fkili oldu\u011fundan g\u00fcven orta d\u00fczeyde.",
   "01.12 03:41 N  GPT news failed: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.",
   "01.12 03:41 N  NEWS (4 new) score -0.50 conf 0.60: Dolar y\u0131ll\u0131k zirvelere yakla\u015f\u0131yor ve piyasada Fed faiz art\u0131r\u0131m\u0131 beklentisi (yakla\u015f\u0131k %95) y\u00fckseliyor; \u00e7ekirdek enflasyon g\u00f6stergesi 3 y\u0131l\u0131n zirvesinde. Bu makro tablo alt\u0131n i\u00e7in 1-4 saatlik vadede bask\u0131lay\u0131c\u0131. \u0130ran sava\u015f\u0131na ili\u015fkin yeni haberler (ekonomik felaket tehdidi, Starlink iddialar\u0131) g\u00fcvenli liman talebini bir miktar destekleyebilir, ancak bu geli\u015fmeler b\u00fcy\u00fck \u00f6l\u00e7\u00fcde fiyatlanm\u0131\u015f ve etkisi s\u0131n\u0131rl\u0131 kal\u0131yor.",
@@ -30238,7 +30236,9 @@
   "02.12 05:17 N  GPT news failed: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.",
   "02.12 05:17 N  NEWS (10 new) score -0.45 conf 0.60: G\u00fc\u00e7l\u00fc ABD dolar\u0131, g\u00fc\u00e7l\u00fc ABD istihdam verisi ve faiz art\u0131r\u0131m\u0131 beklentilerinin y\u00fckselmesi alt\u0131n i\u00e7in bask\u0131 olu\u015fturuyor; 10 y\u0131ll\u0131k tahvil getirisinin %5 civar\u0131nda olmas\u0131 da reel faiz taraf\u0131ndan bearish bir sinyal. Sava\u015f haberleri (\u0130ran, Ukrayna) g\u00fcvenli liman talebini destekleyebilir, ancak bu etki mevcut dolar ve faiz bask\u0131s\u0131n\u0131n gerisinde kal\u0131yor; baz\u0131 haberlerin eski ya da \u00e7eli\u015fkili olmas\u0131 g\u00fcveni s\u0131n\u0131rl\u0131yor.",
   "02.12 05:29 N  GPT news failed: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.",
-  "02.12 05:29 N  NEWS (3 new) score -0.50 conf 0.60: G\u00fc\u00e7l\u00fc ABD dolar\u0131, y\u00fckselen tahvil getirileri ve g\u00fc\u00e7l\u00fc ABD istihdam verisiyle artan faiz art\u0131r\u0131m\u0131 beklentileri alt\u0131n i\u00e7in bask\u0131lay\u0131c\u0131; alt\u0131n k\u0131sa vadede d\u00fc\u015f\u00fc\u015f e\u011filiminde. \u0130ran sava\u015f\u0131 ve jeopolitik gerilim g\u00fcvenli liman talebini destekliyor olsa da bu etki fiyatlanm\u0131\u015f g\u00f6r\u00fcn\u00fcyor ve dolar g\u00fcc\u00fc bask\u0131n. Ba\u015fl\u0131klar aras\u0131nda baz\u0131 \u00e7eli\u015fkiler (baz\u0131 kaynaklar fiyat\u0131n y\u00fckseldi\u011fini yaz\u0131yor) oldu\u011fu i\u00e7in g\u00fcven orta seviyede tutuldu."
+  "02.12 05:29 N  NEWS (3 new) score -0.50 conf 0.60: G\u00fc\u00e7l\u00fc ABD dolar\u0131, y\u00fckselen tahvil getirileri ve g\u00fc\u00e7l\u00fc ABD istihdam verisiyle artan faiz art\u0131r\u0131m\u0131 beklentileri alt\u0131n i\u00e7in bask\u0131lay\u0131c\u0131; alt\u0131n k\u0131sa vadede d\u00fc\u015f\u00fc\u015f e\u011filiminde. \u0130ran sava\u015f\u0131 ve jeopolitik gerilim g\u00fcvenli liman talebini destekliyor olsa da bu etki fiyatlanm\u0131\u015f g\u00f6r\u00fcn\u00fcyor ve dolar g\u00fcc\u00fc bask\u0131n. Ba\u015fl\u0131klar aras\u0131nda baz\u0131 \u00e7eli\u015fkiler (baz\u0131 kaynaklar fiyat\u0131n y\u00fckseldi\u011fini yaz\u0131yor) oldu\u011fu i\u00e7in g\u00fcven orta seviyede tutuldu.",
+  "02.12 05:41 N  GPT news failed: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.",
+  "02.12 05:41 N  NEWS (5 new) score -0.60 conf 0.70: Dolar 21 ayl\u0131k zirveye yak\u0131n, tahvil getirileri y\u00fckseliyor ve faiz art\u0131r\u0131m\u0131 beklentileri g\u00fc\u00e7leniyor; bu ortam alt\u0131n i\u00e7in net olarak bask\u0131lay\u0131c\u0131. Meksika ve Ukrayna kaynakl\u0131 jeopolitik haberler s\u0131n\u0131rl\u0131 bir g\u00fcvenli liman talebi yaratabilir, ancak mevcut fiyatlamada etkileri zay\u0131f kal\u0131yor."
  ],
  "gold_big": {
   "account": {
@@ -30425,10 +30425,6 @@
   },
   "equity_curve": [
    [
-    1795592933,
-    4963.78
-   ],
-   [
     1795593114,
     4963.78
    ],
@@ -42422,6 +42418,10 @@
    ],
    [
     1796179081,
+    4963.78
+   ],
+   [
+    1796179265,
     4963.78
    ]
   ],
@@ -42537,10 +42537,6 @@
   },
   "equity_curve": [
    [
-    1795592933,
-    4975.18
-   ],
-   [
     1795593114,
     4975.18
    ],
@@ -54534,6 +54530,10 @@
    ],
    [
     1796179081,
+    4975.18
+   ],
+   [
+    1796179265,
     4975.18
    ]
   ],
@@ -54619,10 +54619,6 @@
   },
   "equity_curve": [
    [
-    1795592933,
-    4993.28
-   ],
-   [
     1795593114,
     4993.28
    ],
@@ -66616,6 +66612,10 @@
    ],
    [
     1796179081,
+    4993.28
+   ],
+   [
+    1796179265,
     4993.28
    ]
   ]
@@ -66826,10 +66826,6 @@
   },
   "equity_curve": [
    [
-    1795592933,
-    4969.22
-   ],
-   [
     1795593114,
     4969.22
    ],
@@ -78823,6 +78819,10 @@
    ],
    [
     1796179081,
+    4969.22
+   ],
+   [
+    1796179265,
     4969.22
    ]
   ],
@@ -82901,10 +82901,6 @@
   },
   "equity_curve": [
    [
-    1795592933,
-    5297.35
-   ],
-   [
     1795593114,
     5297.35
    ],
@@ -94898,6 +94894,10 @@
    ],
    [
     1796179081,
+    5297.35
+   ],
+   [
+    1796179265,
     5297.35
    ]
   ],
@@ -96544,10 +96544,6 @@
   },
   "equity_curve": [
    [
-    1795592933,
-    128183.18
-   ],
-   [
     1795593114,
     128183.18
    ],
@@ -108541,6 +108537,10 @@
    ],
    [
     1796179081,
+    128183.18
+   ],
+   [
+    1796179265,
     128183.18
    ]
   ],
@@ -108725,10 +108725,6 @@
   },
   "equity_curve": [
    [
-    1795592933,
-    4876.96
-   ],
-   [
     1795593114,
     4876.96
    ],
@@ -120722,6 +120718,10 @@
    ],
    [
     1796179081,
+    4876.96
+   ],
+   [
+    1796179265,
     4876.96
    ]
   ],
@@ -132218,6 +132218,10 @@
    ],
    [
     1796179081,
+    100
+   ],
+   [
+    1796179265,
     100
    ]
   ],
