@@ -96,10 +96,6 @@
   },
   "equity_curve": [
    [
-    1795733598,
-    5145.97
-   ],
-   [
     1795733779,
     5145.97
    ],
@@ -12093,6 +12089,10 @@
    ],
    [
     1796248037,
+    5145.97
+   ],
+   [
+    1796248223,
     5145.97
    ]
   ],
@@ -15168,10 +15168,6 @@
   },
   "equity_curve": [
    [
-    1795733598,
-    4868.5
-   ],
-   [
     1795733779,
     4868.5
    ],
@@ -27166,14 +27162,18 @@
    [
     1796248037,
     4868.5
+   ],
+   [
+    1796248223,
+    4868.5
    ]
   ],
   "news": {
-   "score": -0.4,
-   "confidence": 0.6,
-   "reason": "Dolar 21 ayl\u0131k zirveye \u00e7\u0131karken Fed faiz art\u0131r\u0131m\u0131 beklentileri g\u00fc\u00e7leniyor; bu, reel faiz ve dolar kanal\u0131yla alt\u0131 bask\u0131l\u0131yor. Ukrayna ve H\u00fcrm\u00fcz'deki t\u0131rman\u0131\u015f g\u00fcvenli liman talebini destekliyor, ancak etkisi daha az belirgin ve k\u0131smen fiyatlanm\u0131\u015f durumda. Net g\u00f6r\u00fcn\u00fcm, k\u0131sa vadede hafif-orta d\u00fczeyde negatif.",
+   "score": -0.2,
+   "confidence": 0.4,
+   "reason": "Jeopolitik risk (Ukrayna'da yay\u0131lma uyar\u0131s\u0131, Hormuz'da \u0130ran \u00e7at\u0131\u015fmalar\u0131) g\u00fcvenli liman talebiyle alt\u0131 destekliyor; ancak Fed faiz art\u0131r\u0131m\u0131 beklentileri ve dolar'\u0131n yeni zirvelere yak\u0131n seyri alt\u0131 bask\u0131l\u0131yor. Bu hawkish/dolar etkisi daha belirgin oldu\u011fu i\u00e7in net g\u00f6r\u00fcn\u00fcm hafif negatif, birbiriyle \u00e7eli\u015fen haberler nedeniyle g\u00fcven d\u00fc\u015f\u00fck.",
    "n": 45,
-   "ts": 1796247500847,
+   "ts": 1796248221285,
    "new_headlines": 10,
    "key_events": [
     "Fed'in \u00fc\u00e7 faiz art\u0131r\u0131m\u0131 beklentisi ve dolar y\u00fckseli\u015fi (bask\u0131)",
@@ -27185,15 +27185,6 @@
    "score_note": "none"
   },
   "news_history": [
-   {
-    "ts": 1795791625485,
-    "score": -0.3,
-    "confidence": 0.5,
-    "reason": "Yeni gelen ba\u015fl\u0131klar a\u011f\u0131rl\u0131kl\u0131 olarak s\u0131k\u0131la\u015fma beklentilerini ve g\u00fc\u00e7lenen dolar\u0131 \u00f6ne \u00e7\u0131kar\u0131yor; Fed faiz art\u0131r\u0131m\u0131 bahisleri ve dolar\u0131n uzun s\u00fcreli y\u00fckseli\u015f serisi alt\u0131n i\u00e7in bask\u0131 yarat\u0131r. Jeopolitik haberler (\u0130ran sava\u015f\u0131, Ukrayna, NATO) g\u00fcvenli liman talebini destekliyor olsa da bu etki yeni ve somut bir t\u0131rman\u0131\u015fa dair sinyal i\u00e7ermedi\u011fi i\u00e7in s\u0131n\u0131rl\u0131 kal\u0131yor.",
-    "new": 4,
-    "gpt_score": null,
-    "gpt_confidence": null
-   },
    {
     "ts": 1795792345338,
     "score": -0.3,
@@ -29884,63 +29875,70 @@
     "new": 10,
     "gpt_score": null,
     "gpt_confidence": null
+   },
+   {
+    "ts": 1796248221285,
+    "score": -0.2,
+    "confidence": 0.4,
+    "reason": "Jeopolitik risk (Ukrayna'da yay\u0131lma uyar\u0131s\u0131, Hormuz'da \u0130ran \u00e7at\u0131\u015fmalar\u0131) g\u00fcvenli liman talebiyle alt\u0131 destekliyor; ancak Fed faiz art\u0131r\u0131m\u0131 beklentileri ve dolar'\u0131n yeni zirvelere yak\u0131n seyri alt\u0131 bask\u0131l\u0131yor. Bu hawkish/dolar etkisi daha belirgin oldu\u011fu i\u00e7in net g\u00f6r\u00fcn\u00fcm hafif negatif, birbiriyle \u00e7eli\u015fen haberler nedeniyle g\u00fcven d\u00fc\u015f\u00fck.",
+    "new": 10,
+    "gpt_score": null,
+    "gpt_confidence": null
    }
   ],
   "news_calls": {
    "date": "2026-12-03",
-   "n": 4
+   "n": 5
   },
   "news_seen": [
+   "Why Did the US Stop Tracking Its Trillion-Dollar Creative Economy? - Hyperallergic",
+   "German embassy in Kyiv damaged as 25 killed in Russian attacks across Ukraine, officials say",
+   "Rubio warns Ukraine war could metastasize, presses China and Iran at NATO meeting - Florida\u2019s Voice",
    "Silver Price Forecast: $45.00 Comes Into View After Trendline Break - www.tmgm.com",
+   "Singapore Dollar could extend its decline against US Dollar \u2013 UOB - www.tmgm.com",
    "Ford recalls more than 700,000 cars due to potential carbon monoxide leaks",
+   "Asia FX: Regional currencies face risks from US Dollar strength - MUFG - www.tmgm.com",
    "Lebanon extradites Syrian general to France over 2013 chemical attacks - Al Jazeera",
    "Japanese copper smelters eyeing 2027 TC/RCs without being tied to China\u2019s benchmark - Mining.com",
-   "German embassy in Kyiv damaged as 24 killed in Russian attacks across Ukraine, officials say",
-   "Democrats Cool to Shutdown Fight Over Defunding the Iran War - The New York Times",
    "Departments of War and Veterans Affairs strategic partnerships support beneficiaries \u2014 past, present, and future - DVIDS",
+   "Rubio warns of growing threat of Ukraine war spilling over - Canadian Affairs",
+   "Arrow 4: Inside Israel's Next-generation Missile Defense System - i24NEWS",
+   "Democrats Cool to Shutdown Fight Over Defunding the Iran War - The New York Times",
    "US Stablecoin Regulation: The Race to Meet the GENIUS Act 2027 Deadline - FF News",
    "Shutdown Talks Pick Up as Democrats Press to Limit Iran War - Bloomberg.com",
    "Van Hollen lost the Democratic leadership battle. Will progressives win the war? - WPEC",
    "The U.A.E. Quits Group Aiming to End Sudan\u2019s War - The New York Times",
    "Secretary of War General Officer Announcements for December 2, 2026 - U.S. Department of War (.gov)",
-   "Rubio worried Ukraine war could spread to NATO allies - Washington Times",
-   "Gold Price Forecast: XAU/USD Rebounds Off Support, While Goldman Sachs Cutting Gold Targets - FXLeaders",
    "Russia would gain foothold in Estonia in military attack, war simulation finds - The Guardian",
    "The S&P 500 Lose Momentum as Rates and the Dollar Approach Breakouts - Mott Capital Management",
    "Trump tariffs may complicate Fed policy, pressure S&P 500: report - Crypto Briefing",
    "\u201cOur Country Is at War With Our People\u201d - Word on the Street | Jeremy Ben-Ami",
+   "Gold Rate Today in Rajkot, 02 Dec 2026 - Live 18K, 22K & 24K Gold Prices - Kotak Neo",
    "U.S. Dollar Tests New Highs As Traders Bet On Hawkish Fed: Analysis For EUR/USD, GBP/USD, USD/CAD, USD/JPY - FXEmpire",
    "War update: 93 combat engagements on front line in past day, Kostiantynivka axis most active - Ukrinform",
    "XRP Price Falls To $0.94 On Federal Reserve Rate Hike Bets - MarketForces Africa",
    "Russia Ukraine War - TelegraphHerald.com",
    "CORRECTION Russia Ukraine War - TelegraphHerald.com",
    "Gold slides as market liquidity evaporates, but U.S. and China currency debasement will supercharge it \u2013 Sprott\u2019s Paul Wong - Kitco",
-   "Wakulla businesses paint Highway 319 red and blue to send War Eagles off to state semifinals - WTXL ABC 27 Tallahassee News",
    "Rubio warns of a growing risk of Ukraine war spreading to other countries - The Washington Post",
    "Rubio: Russia-Ukraine war could spread across the globe - Al Jazeera",
-   "Dollar Rises to 21-Month High as Fed Rate-Rise Bets Ramp Up -2nd Update - Moomoo",
    "Saudi-led coalition says it destroyed Houthi cruise missile, ballistic missile launch platform - Anadolu Ajans\u0131",
-   "UAE Withdraws From Group Established to End the War in Sudan - \u0627\u0644\u062d\u0631\u0629",
    "Confusion as hundreds feared dead in boat incident off Mauritania",
    "Iran Is Hitting Ships and U.S. Drones as Hormuz Fighting Escalates - The New York Times",
    "Trump administration clears Syria to receive military assistance - Al Jazeera",
    "First Mining Gold at precious metals conference: permits, plans and upside - Investing.com",
-   "Germany embassy damaged as Russia pounds Ukraine, killing 19 - Reuters",
    "\u2018The Hour Strikes\u2019 Review: World War II\u2019s Turning Point - WSJ",
-   "UN report alleges war crimes in Lebanon - DW.com",
    "Syrian general, Assad adviser Bassam Hassan extradited to France on war crimes charges - DW.com",
    "Dollar Edges Higher on Fed Rate Hike Expectations - Barchart.com",
    "Israel likely committed war crimes and crimes against humanity in Lebanon, UN finds - Middle East Eye",
    "The Risks of \u201cNo War, No Peace\u201d between Washington and Tehran - Arab Center Washington DC",
-   "Drone wingman fires missile from internal weapons bay for first time - themercury.com",
-   "Drone wingman fires missile from internal weapons bay for first time - Griffin Daily News",
    "Gold price jumps as soft US payrolls data tempers rate hike bets - Mining.com.au",
-   "Silver Price Forecast: Trendline break puts $45.00 within reach - www.tmgm.com"
+   "Silver Price Forecast: Trendline break puts $45.00 within reach - www.tmgm.com",
+   "Forex Today: US \u201cexceptionalism\u201d faces a test - www.tmgm.com",
+   "Asia FX: Can regional currencies withstand US Dollar strength? - MUFG - www.tmgm.com"
   ]
  },
  "log": [
-  "01.12 22:20 B6  GPT cevap vermedi: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.",
-  "01.12 22:20 B6  karar turu: Claude \u00abPiyasa g\u00fc\u00e7l\u00fc ve teknoloji \u00f6nc\u00fcl\u00fc\u011f\u00fcnde y\u00fckseli\u015fte, ancak kapan\u0131\u015fa yakla\u015f\u0131k 40 dakika kald\u0131\u011f\u0131 i\u00e7in %1.5 hedefe ula\u015fma ihtimali s\u0131n\u0131rl\u0131.\u00bb / GPT \u00ab-\u00bb",
   "01.12 22:32 B6  GPT cevap vermedi: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.",
   "01.12 22:32 B6  karar turu: Claude \u00abTeknoloji \u00f6nc\u00fcl\u00fc\u011f\u00fcnde g\u00fc\u00e7l\u00fc bir g\u00fcn ya\u015fan\u0131yor ancak kapan\u0131\u015fa az zaman kald\u0131\u011f\u0131ndan yaln\u0131zca en net momentumu (NVDA) d\u00fc\u015f\u00fck g\u00fcvenle de\u011ferlendiriyorum; pozisyon kapan\u0131\u015f \u00f6ncesi kapat\u0131lmal\u0131.\u00bb / GPT \u00ab-\u00bb",
   "01.12 22:45 B6  GPT cevap vermedi: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.",
@@ -30238,7 +30236,9 @@
   "03.12 00:25 N  GPT news failed: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.",
   "03.12 00:25 N  NEWS (16 new) score -0.15 conf 0.40: Fed faiz art\u0131r\u0131m\u0131 beklentisi (Aral\u0131k toplant\u0131s\u0131 i\u00e7in %100 olas\u0131l\u0131k) ve g\u00fc\u00e7lenen dolar/y\u00fcksek Treasury getirileri alt\u0131n i\u00e7in bask\u0131lay\u0131c\u0131; buna kar\u015f\u0131l\u0131k \u0130ran-H\u00fcrm\u00fcz \u00e7at\u0131\u015fmalar\u0131n\u0131n t\u0131rmanmas\u0131 ve Ukrayna'daki sava\u015f haberleri g\u00fcvenli liman talebini destekliyor. Zay\u0131f ADP/tar\u0131m d\u0131\u015f\u0131 verisinin yaratt\u0131\u011f\u0131 k\u0131sa vadeli y\u00fckseli\u015f ve Goldman'\u0131n hedef d\u00fc\u015f\u00fcrmesi kar\u0131\u015f\u0131k sinyal veriyor, bu y\u00fczden g\u00fcven d\u00fc\u015f\u00fck tutuldu.",
   "03.12 00:38 N  GPT news failed: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.",
-  "03.12 00:38 N  NEWS (10 new) score -0.40 conf 0.60: Dolar 21 ayl\u0131k zirveye \u00e7\u0131karken Fed faiz art\u0131r\u0131m\u0131 beklentileri g\u00fc\u00e7leniyor; bu, reel faiz ve dolar kanal\u0131yla alt\u0131 bask\u0131l\u0131yor. Ukrayna ve H\u00fcrm\u00fcz'deki t\u0131rman\u0131\u015f g\u00fcvenli liman talebini destekliyor, ancak etkisi daha az belirgin ve k\u0131smen fiyatlanm\u0131\u015f durumda. Net g\u00f6r\u00fcn\u00fcm, k\u0131sa vadede hafif-orta d\u00fczeyde negatif."
+  "03.12 00:38 N  NEWS (10 new) score -0.40 conf 0.60: Dolar 21 ayl\u0131k zirveye \u00e7\u0131karken Fed faiz art\u0131r\u0131m\u0131 beklentileri g\u00fc\u00e7leniyor; bu, reel faiz ve dolar kanal\u0131yla alt\u0131 bask\u0131l\u0131yor. Ukrayna ve H\u00fcrm\u00fcz'deki t\u0131rman\u0131\u015f g\u00fcvenli liman talebini destekliyor, ancak etkisi daha az belirgin ve k\u0131smen fiyatlanm\u0131\u015f durumda. Net g\u00f6r\u00fcn\u00fcm, k\u0131sa vadede hafif-orta d\u00fczeyde negatif.",
+  "03.12 00:50 N  GPT news failed: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.",
+  "03.12 00:50 N  NEWS (10 new) score -0.20 conf 0.40: Jeopolitik risk (Ukrayna'da yay\u0131lma uyar\u0131s\u0131, Hormuz'da \u0130ran \u00e7at\u0131\u015fmalar\u0131) g\u00fcvenli liman talebiyle alt\u0131 destekliyor; ancak Fed faiz art\u0131r\u0131m\u0131 beklentileri ve dolar'\u0131n yeni zirvelere yak\u0131n seyri alt\u0131 bask\u0131l\u0131yor. Bu hawkish/dolar etkisi daha belirgin oldu\u011fu i\u00e7in net g\u00f6r\u00fcn\u00fcm hafif negatif, birbiriyle \u00e7eli\u015fen haberler nedeniyle g\u00fcven d\u00fc\u015f\u00fck."
  ],
  "gold_big": {
   "account": {
@@ -30425,10 +30425,6 @@
   },
   "equity_curve": [
    [
-    1795733598,
-    4963.78
-   ],
-   [
     1795733779,
     4963.78
    ],
@@ -42422,6 +42418,10 @@
    ],
    [
     1796248037,
+    4963.78
+   ],
+   [
+    1796248223,
     4963.78
    ]
   ],
@@ -42537,10 +42537,6 @@
   },
   "equity_curve": [
    [
-    1795733598,
-    4975.18
-   ],
-   [
     1795733779,
     4975.18
    ],
@@ -54534,6 +54530,10 @@
    ],
    [
     1796248037,
+    4975.18
+   ],
+   [
+    1796248223,
     4975.18
    ]
   ],
@@ -54619,10 +54619,6 @@
   },
   "equity_curve": [
    [
-    1795733598,
-    4993.28
-   ],
-   [
     1795733779,
     4993.28
    ],
@@ -66616,6 +66612,10 @@
    ],
    [
     1796248037,
+    4993.28
+   ],
+   [
+    1796248223,
     4993.28
    ]
   ]
@@ -66826,10 +66826,6 @@
   },
   "equity_curve": [
    [
-    1795733598,
-    4969.22
-   ],
-   [
     1795733779,
     4969.22
    ],
@@ -78823,6 +78819,10 @@
    ],
    [
     1796248037,
+    4969.22
+   ],
+   [
+    1796248223,
     4969.22
    ]
   ],
@@ -82901,10 +82901,6 @@
   },
   "equity_curve": [
    [
-    1795733598,
-    5297.35
-   ],
-   [
     1795733779,
     5297.35
    ],
@@ -94898,6 +94894,10 @@
    ],
    [
     1796248037,
+    5297.35
+   ],
+   [
+    1796248223,
     5297.35
    ]
   ],
@@ -96544,10 +96544,6 @@
   },
   "equity_curve": [
    [
-    1795733598,
-    128183.18
-   ],
-   [
     1795733779,
     128183.18
    ],
@@ -108541,6 +108537,10 @@
    ],
    [
     1796248037,
+    128183.18
+   ],
+   [
+    1796248223,
     128183.18
    ]
   ],
@@ -108725,10 +108725,6 @@
   },
   "equity_curve": [
    [
-    1795733598,
-    4876.96
-   ],
-   [
     1795733779,
     4876.96
    ],
@@ -120722,6 +120718,10 @@
    ],
    [
     1796248037,
+    4876.96
+   ],
+   [
+    1796248223,
     4876.96
    ]
   ],
@@ -120980,10 +120980,6 @@
   },
   "equity_curve": [
    [
-    1795733598,
-    100
-   ],
-   [
     1795733779,
     100
    ],
@@ -132978,6 +132974,10 @@
    [
     1796248037,
     100
+   ],
+   [
+    1796248223,
+    100
    ]
   ],
   "score": {
@@ -133232,7 +133232,7 @@
    "NVDA": 1796247000000,
    "AAPL": 1796247000000,
    "TSLA": 1796247000000,
-   "BRENT": 1796247128000,
+   "BRENT": 1796247000000,
    "WTI": 1796247000000
   },
   "cal": {
