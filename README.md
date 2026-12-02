@@ -1,7 +1,7 @@
 # trade-lab — SANAL işlem denemesi
 
 > ⚠️ Bu tamamen **sanal (paper) trading**. Hiçbir borsaya emir gitmez, gerçek para yoktur.
-> Son güncelleme: 02.12.2026 18:39 (İstanbul)
+> Son güncelleme: 02.12.2026 18:42 (İstanbul)
 
 ## Bot A — Kripto 1 saatlik trend (x1)
 
@@ -34,7 +34,7 @@ Son işlemler:
 
 **Hesap değeri: 5,297.35 $** (başlangıç 5,000 $, +297.35 $ / %+5.95)
 
-Son haber analizi (02.12 18:30): Claude puan **+0.30**, güven 0.45 — Yeni haberlerde zayıf istihdam verisinin faiz artırımı beklentilerini yumuşatması altın için olumlu; ABD-İran savaşında barış anlaşmasının reddedilmesi ve Ukrayna savaşının yayılma riski de güvenli liman talebini destekliyor. Buna karşın Fed'in faiz artırımı tartışmaları ve dolar/petrol kaynaklı baskı gibi eski haberler altını sınırlayabilir, bu nedenle güven orta düzeyde tutuldu.
+Son haber analizi (02.12 18:42): Claude puan **-0.10**, güven 0.40 — Jeopolitik riskler (Ukrayna'da savaşın yayılma uyarısı, İran savaşı ve barış anlaşmasının reddi) altın için güvenli liman talebini destekliyor. Ancak "Fed üç faiz artırımı bekliyor" başlığı faiz ve reel getiri beklentilerini sertleştirerek altın üzerinde baskı yaratıyor; yen'in 160'ı aşması ise dolar gücünü artırabilir. Haberler karışık ve bir kısmı zaten fiyatlanmış olduğu için net etki hafif negatif.
 
 Son işlemler:
 
@@ -103,8 +103,6 @@ Son işlemler:
 ## Son olaylar
 
 ```
-02.12 17:53 N  NEWS (13 new) score -0.20 conf 0.40: Fed'in bu ay ve gelecek yıl başında faiz artırabileceğine dair yeni beklentiler (Reuters, Citigroup, TD Securities) ile güçlenen dolar ve yüksek reel faizler altın için baskılayıcı. Hormuz Boğazı'ndaki mayın olayları, Ukrayna'da savaşın genişleme riski ve Orta Doğu gerginliği ise güvenli liman talebini destekliyor; bu nedenle etki karışık ve sinyaller birbiriyle çelişiyor.
-02.12 17:56 B6  GPT cevap vermedi: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.
 02.12 17:56 B6  karar turu: Claude «Piyasa sabahki düşüşten hafifçe toparlanıyor; şirkete özel haberler yönü belirliyor.» / GPT «-»
 02.12 18:05 N  GPT news failed: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.
 02.12 18:05 N  NEWS (14 new) score -0.15 conf 0.40: Ukrayna'da savaşın yayılma riski (Rubio uyarıları, Harkov saldırısı) jeopolitik talebi destekliyor, ancak Fed'in bu ay ve gelecek yıl başında faiz artırma beklentileri ile güçlenen dolar ve reel faiz baskısı altın için daha belirleyici görünüyor. Net etki hafif negatif; ABD istihdam verisi öncesi yukarı yönlü hareketin sınırlı kalması da bunu destekliyor. Haberlerin bir kısmı zaten fiyatlanmış olduğundan güven düşük.
@@ -118,6 +116,8 @@ Son işlemler:
 02.12 18:30 N  NEWS (10 new) score +0.30 conf 0.45: Yeni haberlerde zayıf istihdam verisinin faiz artırımı beklentilerini yumuşatması altın için olumlu; ABD-İran savaşında barış anlaşmasının reddedilmesi ve Ukrayna savaşının yayılma riski de güvenli liman talebini destekliyor. Buna karşın Fed'in faiz artırımı tartışmaları ve dolar/petrol kaynaklı baskı gibi eski haberler altını sınırlayabilir, bu nedenle güven orta düzeyde tutuldu.
 02.12 18:33 B6  GPT cevap vermedi: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.
 02.12 18:33 B6  karar turu: Claude «Piyasa hafif negatif ve yönsüz; teknoloji NVDA haberiyle baskı altında, Tesla ise göreceli güç gösteriyor.» / GPT «-»
+02.12 18:42 N  GPT news failed: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.
+02.12 18:42 N  NEWS (18 new) score -0.10 conf 0.40: Jeopolitik riskler (Ukrayna'da savaşın yayılma uyarısı, İran savaşı ve barış anlaşmasının reddi) altın için güvenli liman talebini destekliyor. Ancak "Fed üç faiz artırımı bekliyor" başlığı faiz ve reel getiri beklentilerini sertleştirerek altın üzerinde baskı yaratıyor; yen'in 160'ı aşması ise dolar gücünü artırabilir. Haberler karışık ve bir kısmı zaten fiyatlanmış olduğu için net etki hafif negatif.
 ```
 
 Günlük analiz raporları: `reports/` klasörü. Ayarlar: `config.yaml`.
