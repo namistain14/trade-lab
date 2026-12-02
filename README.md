@@ -1,7 +1,7 @@
 # trade-lab — SANAL işlem denemesi
 
 > ⚠️ Bu tamamen **sanal (paper) trading**. Hiçbir borsaya emir gitmez, gerçek para yoktur.
-> Son güncelleme: 02.12.2026 07:39 (İstanbul)
+> Son güncelleme: 02.12.2026 07:42 (İstanbul)
 
 ## Bot A — Kripto 1 saatlik trend (x1)
 
@@ -34,7 +34,7 @@ Son işlemler:
 
 **Hesap değeri: 5,297.35 $** (başlangıç 5,000 $, +297.35 $ / %+5.95)
 
-Son haber analizi (02.12 07:30): Claude puan **-0.50**, güven 0.60 — Yeni başlıklarda dolar endeksi 104.50 üzerinde seyrediyor, Fed'de faiz artırımı beklentileri güçleniyor ve getiriler %5'in üzerinde; bu, altın için 1-4 saatlik dönemde baskı oluşturan bir tablo. Jeopolitik gerilim (İsrail-Lübnan, İran savaşı) haberleri risk primi destekleyebilir, ancak bunlar büyük ölçüde fiyatlanmış ve güçlü ABD iş verisi bu etkiyi geride bırakıyor; ADP verisi kısa vadede yeni bir oynaklık kaynağı olabilir.
+Son haber analizi (02.12 07:42): Claude puan **-0.60**, güven 0.70 — Güçlü ABD işgücü verisi ve Fed'in faiz artırımı beklentileri (50 baz puanlık artış olasılığı) doları 21 aylık zirvelere taşıdı ve tahvil getirilerini yükseltti; bu da altını baskılıyor. Jeopolitik haberler (İran savaşı, İsrail-Lübnan) güvenli liman talebini sınırlı destekliyor, ancak dolar ve faiz etkisi baskın görünüyor.
 
 Son işlemler:
 
@@ -103,8 +103,6 @@ Son işlemler:
 ## Son olaylar
 
 ```
-02.12 06:05 N  NEWS (11 new) score -0.60 conf 0.60: Dolar 21 aylık zirve yakınında ve Fed'de sıkılaşma beklentileri güçleniyor; 10 yıllık tahvil getirisi %5 civarında, altın 3.600 doların altına indi. Jeopolitik riskler (Ukrayna, Orta Doğu, Meksika) güvenli liman talebini sınırlı destekliyor, ancak baskın etki dolar ve faiz kaynaklı düşüş yönünde; güven orta düzeyde çünkü bazı haberler zaten fiyatlanmış.
-02.12 06:17 N  GPT news failed: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.
 02.12 06:17 N  NEWS (10 new) score -0.60 conf 0.70: Başlıklar ağırlıklı olarak altın için olumsuz: dolar 21 aylık zirveye yakın, faiz artırımı beklentileri ve güçlü ABD istihdam verisi getirileri yükseltiyor, 10 yıllık tahvil getirisi %5 civarında ve UBS altın hedefini düşürdü. Jeopolitik gerilim (Ukrayna, İran savaşı, Meksika) var ama güvenli liman talebini tetikleyen yeni bir eskalasyon görünmüyor; bu nedenle etki sınırlı kalır. Fed beklentilerinin dolar üzerinden etkisi güçlü olduğu için güven orta-yüksek.
 02.12 06:29 N  GPT news failed: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.
 02.12 06:29 N  NEWS (14 new) score -0.60 conf 0.70: Dolar 21 aylık zirvesine yakın seyrediyor, tahvil getirileri %5'in üzerinde ve piyasa Fed'de sıkılaşma (faiz artırımı) beklentisini fiyatlıyor; bu ortam altın için baskılayıcı. Altın 3.600 doların altına sarkmış durumda. Jeopolitik haberler (Ukrayna, Orta Doğu) güvenli liman talebini sınırlı destekliyor, ancak ana etki dolar ve faiz kanalından geliyor.
@@ -118,6 +116,8 @@ Son işlemler:
 02.12 07:18 N  NEWS (15 new) score -0.60 conf 0.70: Güçlü ABD istihdam verisi ve Fed'de faiz artırımı beklentilerinin yükselmesi, doları 21 aylık zirveye yakın tutarak altın üzerinde ciddi baskı yaratıyor. Orta Doğu ve Lübnan kaynaklı jeopolitik haberler jeopolitik talebi destekleyebilir, ancak bunlar büyük ölçüde fiyatlanmış durumda olduğundan etkisi sınırlı kalmalı.
 02.12 07:30 N  GPT news failed: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.
 02.12 07:30 N  NEWS (14 new) score -0.50 conf 0.60: Yeni başlıklarda dolar endeksi 104.50 üzerinde seyrediyor, Fed'de faiz artırımı beklentileri güçleniyor ve getiriler %5'in üzerinde; bu, altın için 1-4 saatlik dönemde baskı oluşturan bir tablo. Jeopolitik gerilim (İsrail-Lübnan, İran savaşı) haberleri risk primi destekleyebilir, ancak bunlar büyük ölçüde fiyatlanmış ve güçlü ABD iş verisi bu etkiyi geride bırakıyor; ADP verisi kısa vadede yeni bir oynaklık kaynağı olabilir.
+02.12 07:42 N  GPT news failed: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.
+02.12 07:42 N  NEWS (10 new) score -0.60 conf 0.70: Güçlü ABD işgücü verisi ve Fed'in faiz artırımı beklentileri (50 baz puanlık artış olasılığı) doları 21 aylık zirvelere taşıdı ve tahvil getirilerini yükseltti; bu da altını baskılıyor. Jeopolitik haberler (İran savaşı, İsrail-Lübnan) güvenli liman talebini sınırlı destekliyor, ancak dolar ve faiz etkisi baskın görünüyor.
 ```
 
 Günlük analiz raporları: `reports/` klasörü. Ayarlar: `config.yaml`.
