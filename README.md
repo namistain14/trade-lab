@@ -1,7 +1,7 @@
 # trade-lab — SANAL işlem denemesi
 
 > ⚠️ Bu tamamen **sanal (paper) trading**. Hiçbir borsaya emir gitmez, gerçek para yoktur.
-> Son güncelleme: 02.12.2026 19:19 (İstanbul)
+> Son güncelleme: 02.12.2026 19:22 (İstanbul)
 
 ## Bot A — Kripto 1 saatlik trend (x1)
 
@@ -103,8 +103,6 @@ Son işlemler:
 ## Son olaylar
 
 ```
-02.12 18:42 N  NEWS (18 new) score -0.10 conf 0.40: Jeopolitik riskler (Ukrayna'da savaşın yayılma uyarısı, İran savaşı ve barış anlaşmasının reddi) altın için güvenli liman talebini destekliyor. Ancak "Fed üç faiz artırımı bekliyor" başlığı faiz ve reel getiri beklentilerini sertleştirerek altın üzerinde baskı yaratıyor; yen'in 160'ı aşması ise dolar gücünü artırabilir. Haberler karışık ve bir kısmı zaten fiyatlanmış olduğu için net etki hafif negatif.
-02.12 18:46 B6  GPT cevap vermedi: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.
 02.12 18:46 B6  karar turu: Claude «Piyasa NVDA kaynaklı teknoloji baskısıyla hafif negatif seyrediyor; seçici, hisse bazlı göreli güç fırsatları öne çıkıyor.» / GPT «-»
 02.12 18:46 S3  GPT: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.
 02.12 18:46 S3  KURUL BRENT: işlem yok, üç üyeden biri cevap vermedi
@@ -118,6 +116,8 @@ Son işlemler:
 02.12 19:10 B6  karar turu: Claude «Piyasa öğle saatlerinde yatay ve hafif toparlanma eğiliminde; işlemler şirkete özgü haber akışına göre seçici açılıyor.» / GPT «-»
 02.12 19:19 N  GPT news failed: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.
 02.12 19:19 N  NEWS (14 new) score -0.30 conf 0.40: Yeni başlıklarda en önemli etken, Fed'in üç faiz artırımı beklentisi (şahin duruş), altın için baskı yaratır. Dolar güçlenmesi ve EUR/USD'nin aşağı yönlü eğilimi de altını olumsuz etkiliyor. Rubio'nun Ukrayna savaşının yayılma riskine dair uyarıları jeopolitik risk primi ekliyor ama etkisi sınırlı ve çoğu önceden fiyatlanmış olduğu için zayıf kalıyor.
+02.12 19:22 B6  GPT cevap vermedi: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.
+02.12 19:22 B6  karar turu: Claude «Piyasa yatay ve teknoloji hafif zayıf; şirkete özel haberler öne çıkıyor: NVDA'da tepki alımı, TSLA'da negatif haber akışı.» / GPT «-»
 ```
 
 Günlük analiz raporları: `reports/` klasörü. Ayarlar: `config.yaml`.

@@ -96,10 +96,6 @@
   },
   "equity_curve": [
    [
-    1795713744,
-    5145.97
-   ],
-   [
     1795713924,
     5145.97
    ],
@@ -12093,6 +12089,10 @@
    ],
    [
     1796228358,
+    5145.97
+   ],
+   [
+    1796228543,
     5145.97
    ]
   ],
@@ -15168,10 +15168,6 @@
   },
   "equity_curve": [
    [
-    1795713744,
-    4868.5
-   ],
-   [
     1795713924,
     4868.5
    ],
@@ -27165,6 +27161,10 @@
    ],
    [
     1796228358,
+    4868.5
+   ],
+   [
+    1796228543,
     4868.5
    ]
   ],
@@ -29939,8 +29939,6 @@
   ]
  },
  "log": [
-  "01.12 18:26 N  GPT news failed: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.",
-  "01.12 18:26 N  NEWS (10 new) score +0.10 conf 0.30: Ba\u015fl\u0131klar\u0131n \u00e7o\u011fu (BM sava\u015f su\u00e7u raporlar\u0131, Ukrayna sald\u0131r\u0131lar\u0131, sigorta/\u00fcr\u00fcn haberleri) alt\u0131n fiyat\u0131 i\u00e7in do\u011frudan etkisi k\u00fc\u00e7\u00fck g\u00fcr\u00fclt\u00fc. Hafif olumlu y\u00f6nde: HSBC'nin Fed s\u0131k\u0131la\u015ft\u0131rmas\u0131n\u0131n fazla fiyatland\u0131\u011f\u0131 g\u00f6r\u00fc\u015f\u00fc ve BBH'nin b\u00fcy\u00fcme riskleri notu, faiz beklentilerini yumu\u015fatarak alt\u0131 destekleyebilir; ancak ABD dolar\u0131n\u0131n toparlanmas\u0131 ve Fed'in faiz art\u0131r\u0131m\u0131 ihtimaline dair a\u00e7\u0131klamalar bunu dengeliyor, g\u00fcvenli liman talebi ise s\u0131n\u0131rl\u0131 kal\u0131yor.",
   "01.12 18:29 B6  GPT cevap vermedi: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.",
   "01.12 18:29 B6  karar turu: Claude \u00abPiyasa \u00f6\u011fleye do\u011fru hafif pozitif ama yatay seyrediyor; en belirgin avantaj taze haberlerle desteklenen NVDA'da.\u00bb / GPT \u00ab-\u00bb",
   "01.12 18:38 N  GPT news failed: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.",
@@ -30238,7 +30236,9 @@
   "02.12 19:10 B6  GPT cevap vermedi: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.",
   "02.12 19:10 B6  karar turu: Claude \u00abPiyasa \u00f6\u011fle saatlerinde yatay ve hafif toparlanma e\u011filiminde; i\u015flemler \u015firkete \u00f6zg\u00fc haber ak\u0131\u015f\u0131na g\u00f6re se\u00e7ici a\u00e7\u0131l\u0131yor.\u00bb / GPT \u00ab-\u00bb",
   "02.12 19:19 N  GPT news failed: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.",
-  "02.12 19:19 N  NEWS (14 new) score -0.30 conf 0.40: Yeni ba\u015fl\u0131klarda en \u00f6nemli etken, Fed'in \u00fc\u00e7 faiz art\u0131r\u0131m\u0131 beklentisi (\u015fahin duru\u015f), alt\u0131n i\u00e7in bask\u0131 yarat\u0131r. Dolar g\u00fc\u00e7lenmesi ve EUR/USD'nin a\u015fa\u011f\u0131 y\u00f6nl\u00fc e\u011filimi de alt\u0131n\u0131 olumsuz etkiliyor. Rubio'nun Ukrayna sava\u015f\u0131n\u0131n yay\u0131lma riskine dair uyar\u0131lar\u0131 jeopolitik risk primi ekliyor ama etkisi s\u0131n\u0131rl\u0131 ve \u00e7o\u011fu \u00f6nceden fiyatlanm\u0131\u015f oldu\u011fu i\u00e7in zay\u0131f kal\u0131yor."
+  "02.12 19:19 N  NEWS (14 new) score -0.30 conf 0.40: Yeni ba\u015fl\u0131klarda en \u00f6nemli etken, Fed'in \u00fc\u00e7 faiz art\u0131r\u0131m\u0131 beklentisi (\u015fahin duru\u015f), alt\u0131n i\u00e7in bask\u0131 yarat\u0131r. Dolar g\u00fc\u00e7lenmesi ve EUR/USD'nin a\u015fa\u011f\u0131 y\u00f6nl\u00fc e\u011filimi de alt\u0131n\u0131 olumsuz etkiliyor. Rubio'nun Ukrayna sava\u015f\u0131n\u0131n yay\u0131lma riskine dair uyar\u0131lar\u0131 jeopolitik risk primi ekliyor ama etkisi s\u0131n\u0131rl\u0131 ve \u00e7o\u011fu \u00f6nceden fiyatlanm\u0131\u015f oldu\u011fu i\u00e7in zay\u0131f kal\u0131yor.",
+  "02.12 19:22 B6  GPT cevap vermedi: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.",
+  "02.12 19:22 B6  karar turu: Claude \u00abPiyasa yatay ve teknoloji hafif zay\u0131f; \u015firkete \u00f6zel haberler \u00f6ne \u00e7\u0131k\u0131yor: NVDA'da tepki al\u0131m\u0131, TSLA'da negatif haber ak\u0131\u015f\u0131.\u00bb / GPT \u00ab-\u00bb"
  ],
  "gold_big": {
   "account": {
@@ -30425,10 +30425,6 @@
   },
   "equity_curve": [
    [
-    1795713744,
-    4963.78
-   ],
-   [
     1795713924,
     4963.78
    ],
@@ -42422,6 +42418,10 @@
    ],
    [
     1796228358,
+    4963.78
+   ],
+   [
+    1796228543,
     4963.78
    ]
   ],
@@ -42537,10 +42537,6 @@
   },
   "equity_curve": [
    [
-    1795713744,
-    4975.18
-   ],
-   [
     1795713924,
     4975.18
    ],
@@ -54534,6 +54530,10 @@
    ],
    [
     1796228358,
+    4975.18
+   ],
+   [
+    1796228543,
     4975.18
    ]
   ],
@@ -54619,10 +54619,6 @@
   },
   "equity_curve": [
    [
-    1795713744,
-    4993.28
-   ],
-   [
     1795713924,
     4993.28
    ],
@@ -66616,6 +66612,10 @@
    ],
    [
     1796228358,
+    4993.28
+   ],
+   [
+    1796228543,
     4993.28
    ]
   ]
@@ -66826,10 +66826,6 @@
   },
   "equity_curve": [
    [
-    1795713744,
-    4969.22
-   ],
-   [
     1795713924,
     4969.22
    ],
@@ -78823,6 +78819,10 @@
    ],
    [
     1796228358,
+    4969.22
+   ],
+   [
+    1796228543,
     4969.22
    ]
   ],
@@ -82901,10 +82901,6 @@
   },
   "equity_curve": [
    [
-    1795713744,
-    5297.35
-   ],
-   [
     1795713924,
     5297.35
    ],
@@ -94898,6 +94894,10 @@
    ],
    [
     1796228358,
+    5297.35
+   ],
+   [
+    1796228543,
     5297.35
    ]
   ],
@@ -96544,10 +96544,6 @@
   },
   "equity_curve": [
    [
-    1795713744,
-    128183.18
-   ],
-   [
     1795713924,
     128183.18
    ],
@@ -108542,15 +108538,19 @@
    [
     1796228358,
     128183.18
+   ],
+   [
+    1796228543,
+    128183.18
    ]
   ],
   "open": {},
   "started": "2026-10-23T14:50:15+00:00",
   "market_open": true,
-  "last_decision_ms": 1796227812064,
+  "last_decision_ms": 1796228533207,
   "view": {
-   "ts": 1796227812064,
-   "claude": "Piyasa \u00f6\u011fle saatlerinde yatay ve hafif toparlanma e\u011filiminde; i\u015flemler \u015firkete \u00f6zg\u00fc haber ak\u0131\u015f\u0131na g\u00f6re se\u00e7ici a\u00e7\u0131l\u0131yor.",
+   "ts": 1796228533207,
+   "claude": "Piyasa yatay ve teknoloji hafif zay\u0131f; \u015firkete \u00f6zel haberler \u00f6ne \u00e7\u0131k\u0131yor: NVDA'da tepki al\u0131m\u0131, TSLA'da negatif haber ak\u0131\u015f\u0131.",
    "gpt": "",
    "gpt_model": null,
    "claude_model": "claude-opus-5-5",
@@ -108558,7 +108558,7 @@
     "SPY": {
      "claude": [
       "none",
-      0.2
+      0.3
      ],
      "gpt": [
       null,
@@ -108568,7 +108568,7 @@
     "QQQ": {
      "claude": [
       "none",
-      0.25
+      0.3
      ],
      "gpt": [
       null,
@@ -108578,7 +108578,7 @@
     "NVDA": {
      "claude": [
       "long",
-      0.45
+      0.5
      ],
      "gpt": [
       null,
@@ -108588,7 +108588,7 @@
     "AAPL": {
      "claude": [
       "none",
-      0.2
+      0.35
      ],
      "gpt": [
       null,
@@ -108598,7 +108598,7 @@
     "TSLA": {
      "claude": [
       "short",
-      0.5
+      0.55
      ],
      "gpt": [
       null,
@@ -108725,10 +108725,6 @@
   },
   "equity_curve": [
    [
-    1795713744,
-    4876.96
-   ],
-   [
     1795713924,
     4876.96
    ],
@@ -120722,6 +120718,10 @@
    ],
    [
     1796228358,
+    4876.96
+   ],
+   [
+    1796228543,
     4876.96
    ]
   ],
@@ -120980,10 +120980,6 @@
   },
   "equity_curve": [
    [
-    1795713744,
-    100
-   ],
-   [
     1795713924,
     100
    ],
@@ -132977,6 +132973,10 @@
    ],
    [
     1796228358,
+    100
+   ],
+   [
+    1796228543,
     100
    ]
   ],
