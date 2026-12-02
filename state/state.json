@@ -96,10 +96,6 @@
   },
   "equity_curve": [
    [
-    1795715365,
-    5145.97
-   ],
-   [
     1795715544,
     5145.97
    ],
@@ -12093,6 +12089,10 @@
    ],
    [
     1796229832,
+    5145.97
+   ],
+   [
+    1796230077,
     5145.97
    ]
   ],
@@ -15168,10 +15168,6 @@
   },
   "equity_curve": [
    [
-    1795715365,
-    4868.5
-   ],
-   [
     1795715544,
     4868.5
    ],
@@ -27165,6 +27161,10 @@
    ],
    [
     1796229832,
+    4868.5
+   ],
+   [
+    1796230077,
     4868.5
    ]
   ],
@@ -29939,10 +29939,6 @@
   ]
  },
  "log": [
-  "01.12 18:50 N  GPT news failed: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.",
-  "01.12 18:50 N  NEWS (9 new) score -0.20 conf 0.40: Haberler kar\u0131\u015f\u0131k: JOLTS i\u015f a\u00e7\u0131l\u0131\u015flar\u0131n\u0131n art\u0131\u015f\u0131 ve g\u00fc\u00e7l\u00fc ISM imalat PMI'\u0131 Fed'in s\u0131k\u0131la\u015fma beklentisini destekleyip alt\u0131n \u00fczerinde bask\u0131 yarat\u0131yor, dolar ise g\u00fc\u00e7l\u00fc kalmaya devam ediyor. \u00d6te yandan dolar momentumunun zay\u0131flamas\u0131 ve alt\u0131n\u0131n toparlanma haberleri k\u0131sa vadeli destek sa\u011fl\u0131yor. Ayr\u0131ca Kiev'e y\u00f6nelik sald\u0131r\u0131lar ve \u0130ran sava\u015f\u0131 gibi jeopolitik geli\u015fmeler g\u00fcvenli liman talebini art\u0131rabilir, fakat etkisi s\u0131n\u0131rl\u0131 kal\u0131yor. Yakla\u015fan tar\u0131m d\u0131\u015f\u0131 istihdam verisi ve Fed karar\u0131 y\u00fcksek volatilite yarataca\u011f\u0131 i\u00e7in g\u00fcven d\u00fczeyi orta-d\u00fc\u015f\u00fck tutuldu.",
-  "01.12 18:53 B6  GPT cevap vermedi: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.",
-  "01.12 18:53 B6  karar turu: Claude \u00abPiyasa g\u00fcn i\u00e7i d\u00fc\u015f\u00fc\u015f\u00fc al\u0131mla kar\u015f\u0131lad\u0131; NVDA haberleri teknoloji taraf\u0131nda hafif bir y\u00fckseli\u015f e\u011filimi yarat\u0131yor.\u00bb / GPT \u00ab-\u00bb",
   "01.12 19:02 N  GPT news failed: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.",
   "01.12 19:02 N  NEWS (10 new) score -0.30 conf 0.50: Haberlerin a\u011f\u0131rl\u0131\u011f\u0131 alt\u0131n i\u00e7in bask\u0131lay\u0131c\u0131: ISM imalat PMI'\u0131n\u0131n 55.4'e y\u00fckselmesi ve i\u015f a\u00e7\u0131l\u0131\u015flar\u0131ndaki art\u0131\u015f\u0131n faiz art\u0131r\u0131m beklentilerini desteklemesi alt\u0131nda sat\u0131\u015f bask\u0131s\u0131 yarat\u0131yor, dolar yeniden g\u00fc\u00e7leniyor. Ukrayna, Sudan ve \u0130ran sava\u015f\u0131 haberleri ise b\u00fcy\u00fck \u00f6l\u00e7\u00fcde fiyatlanm\u0131\u015f ve yeni bir g\u00fcvenli liman talebi sinyali vermiyor. Yakla\u015fan tar\u0131m d\u0131\u015f\u0131 istihdam verisi ve Fed karar\u0131 \u00f6nemli bir oynakl\u0131k riski ta\u015f\u0131d\u0131\u011f\u0131 i\u00e7in g\u00fcven orta d\u00fczeyde.",
   "01.12 19:05 B6  GPT cevap vermedi: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.",
@@ -30238,7 +30234,11 @@
   "02.12 19:34 B6  GPT cevap vermedi: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.",
   "02.12 19:34 B6  karar turu: Claude \u00abSPY yatay seyrederken teknoloji hisselerinden rotasyon var; hisse bazl\u0131 haberler \u00f6n planda.\u00bb / GPT \u00ab-\u00bb",
   "02.12 19:43 N  GPT news failed: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.",
-  "02.12 19:43 N  NEWS (32 new) score +0.10 conf 0.35: Jeopolitik gerilim (\u0130ran sava\u015f\u0131nda bar\u0131\u015f anla\u015fmas\u0131n\u0131n reddi, Ukrayna'da yay\u0131lma riski, L\u00fcbnan'a ili\u015fkin BM raporu) alt\u0131na g\u00fcvenli liman talebi a\u00e7\u0131s\u0131ndan hafif pozitif. Ancak Fed'in faiz art\u0131r\u0131m\u0131 beklentileri ve dolar/yen'deki g\u00fc\u00e7, ger\u00e7ek faiz bask\u0131s\u0131 yaratarak alt\u0131 a\u015fa\u011f\u0131 \u00e7ekebilir; haberlerin \u00e7o\u011fu tekrar ve zaten fiyatlanm\u0131\u015f niteli\u011finde oldu\u011fu i\u00e7in net etki s\u0131n\u0131rl\u0131."
+  "02.12 19:43 N  NEWS (32 new) score +0.10 conf 0.35: Jeopolitik gerilim (\u0130ran sava\u015f\u0131nda bar\u0131\u015f anla\u015fmas\u0131n\u0131n reddi, Ukrayna'da yay\u0131lma riski, L\u00fcbnan'a ili\u015fkin BM raporu) alt\u0131na g\u00fcvenli liman talebi a\u00e7\u0131s\u0131ndan hafif pozitif. Ancak Fed'in faiz art\u0131r\u0131m\u0131 beklentileri ve dolar/yen'deki g\u00fc\u00e7, ger\u00e7ek faiz bask\u0131s\u0131 yaratarak alt\u0131 a\u015fa\u011f\u0131 \u00e7ekebilir; haberlerin \u00e7o\u011fu tekrar ve zaten fiyatlanm\u0131\u015f niteli\u011finde oldu\u011fu i\u00e7in net etki s\u0131n\u0131rl\u0131.",
+  "02.12 19:47 B6  GPT cevap vermedi: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.",
+  "02.12 19:47 B6  karar turu: Claude \u00abPiyasa \u00f6\u011fleden sonra yatay ve karars\u0131z; teknoloji NVDA nedeniyle hafif zay\u0131f, en net f\u0131rsat taze olumsuz haberlerle TSLA'da.\u00bb / GPT \u00ab-\u00bb",
+  "02.12 19:47 S3  GPT: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.",
+  "02.12 19:47 S3  KURUL WTI: i\u015flem yok, \u00fc\u00e7 \u00fcyeden biri cevap vermedi"
  ],
  "gold_big": {
   "account": {
@@ -30425,10 +30425,6 @@
   },
   "equity_curve": [
    [
-    1795715365,
-    4963.78
-   ],
-   [
     1795715544,
     4963.78
    ],
@@ -42422,6 +42418,10 @@
    ],
    [
     1796229832,
+    4963.78
+   ],
+   [
+    1796230077,
     4963.78
    ]
   ],
@@ -42537,10 +42537,6 @@
   },
   "equity_curve": [
    [
-    1795715365,
-    4975.18
-   ],
-   [
     1795715544,
     4975.18
    ],
@@ -54534,6 +54530,10 @@
    ],
    [
     1796229832,
+    4975.18
+   ],
+   [
+    1796230077,
     4975.18
    ]
   ],
@@ -54619,10 +54619,6 @@
   },
   "equity_curve": [
    [
-    1795715365,
-    4993.28
-   ],
-   [
     1795715544,
     4993.28
    ],
@@ -66616,6 +66612,10 @@
    ],
    [
     1796229832,
+    4993.28
+   ],
+   [
+    1796230077,
     4993.28
    ]
   ]
@@ -66826,10 +66826,6 @@
   },
   "equity_curve": [
    [
-    1795715365,
-    4969.22
-   ],
-   [
     1795715544,
     4969.22
    ],
@@ -78823,6 +78819,10 @@
    ],
    [
     1796229832,
+    4969.22
+   ],
+   [
+    1796230077,
     4969.22
    ]
   ],
@@ -82901,10 +82901,6 @@
   },
   "equity_curve": [
    [
-    1795715365,
-    5297.35
-   ],
-   [
     1795715544,
     5297.35
    ],
@@ -94898,6 +94894,10 @@
    ],
    [
     1796229832,
+    5297.35
+   ],
+   [
+    1796230077,
     5297.35
    ]
   ],
@@ -96544,10 +96544,6 @@
   },
   "equity_curve": [
    [
-    1795715365,
-    128183.18
-   ],
-   [
     1795715544,
     128183.18
    ],
@@ -108542,15 +108538,19 @@
    [
     1796229832,
     128183.18
+   ],
+   [
+    1796230077,
+    128183.18
    ]
   ],
   "open": {},
   "started": "2026-10-23T14:50:15+00:00",
   "market_open": true,
-  "last_decision_ms": 1796229252205,
+  "last_decision_ms": 1796230010477,
   "view": {
-   "ts": 1796229252205,
-   "claude": "SPY yatay seyrederken teknoloji hisselerinden rotasyon var; hisse bazl\u0131 haberler \u00f6n planda.",
+   "ts": 1796230010477,
+   "claude": "Piyasa \u00f6\u011fleden sonra yatay ve karars\u0131z; teknoloji NVDA nedeniyle hafif zay\u0131f, en net f\u0131rsat taze olumsuz haberlerle TSLA'da.",
    "gpt": "",
    "gpt_model": null,
    "claude_model": "claude-opus-5-5",
@@ -108558,7 +108558,7 @@
     "SPY": {
      "claude": [
       "none",
-      0.3
+      0.25
      ],
      "gpt": [
       null,
@@ -108587,8 +108587,8 @@
     },
     "AAPL": {
      "claude": [
-      "long",
-      0.6
+      "none",
+      0.3
      ],
      "gpt": [
       null,
@@ -108725,10 +108725,6 @@
   },
   "equity_curve": [
    [
-    1795715365,
-    4876.96
-   ],
-   [
     1795715544,
     4876.96
    ],
@@ -120722,6 +120718,10 @@
    ],
    [
     1796229832,
+    4876.96
+   ],
+   [
+    1796230077,
     4876.96
    ]
   ],
@@ -120980,10 +120980,6 @@
   },
   "equity_curve": [
    [
-    1795715365,
-    100
-   ],
-   [
     1795715544,
     100
    ],
@@ -132978,6 +132974,10 @@
    [
     1796229832,
     100
+   ],
+   [
+    1796230077,
+    100
    ]
   ],
   "score": {
@@ -133204,19 +133204,28 @@
      "fable": "wait",
      "deepseek": "wait"
     }
+   },
+   {
+    "t": 1796230077994,
+    "sym": "WTI",
+    "ref": 86.51000213623047,
+    "votes": {
+     "fable": "wait",
+     "deepseek": "wait"
+    }
    }
   ],
   "block_note": null,
   "day": {
    "date": "2026-12-02",
-   "councils": 5
+   "councils": 6
   },
   "seen": {
-   "NVDA": 1796228100000,
-   "AAPL": 1796228100000,
-   "TSLA": 1796228100000,
-   "BRENT": 1796228100000,
-   "WTI": 1796228100000
+   "NVDA": 1796229000000,
+   "AAPL": 1796229000000,
+   "TSLA": 1796229000000,
+   "BRENT": 1796229000000,
+   "WTI": 1796229000000
   },
   "cal": {
    "ts": 1796220116914,
@@ -133236,18 +133245,18 @@
    ],
    "ok": true
   },
-  "last_council": 1796226343896,
+  "last_council": 1796230022322,
   "last_sym": {
    "AAPL": 1796136359253,
    "TSLA": 1796141874926,
-   "WTI": 1796194022830,
+   "WTI": 1796230022322,
    "BRENT": 1796226343896,
    "NVDA": 1796222864278
   },
   "view": {
-   "ts": 1796226378284,
-   "claude": "Brent crude oil \u2014 wait (0.72): Fiyat 96'dan 92.7'ye tek mumda sert d\u00fc\u015ft\u00fc ve s\u0131\u00e7raman\u0131n tamam\u0131n\u0131 geri verdi; nedeni belirsiz bu \u015fok sonras\u0131 yap\u0131 bozuk, haber yukar\u0131 dese de fiyat teyit etmiyor. Hormuz man\u015fetleriyle oynakl\u0131k \u00e7ok y\u00fcksek, net bir dip ve yeniden y\u00fckseli\u015f yap\u0131",
-   "gpt": "DeepSeek: wait (0.80) 4 saatlik trend belirsiz, fiyat 15 dakikal\u0131k EMA50'nin alt\u0131nda ve son 4 saatte sert d\u00fc\u015f\u00fc\u015f var. Haber ak\u0131\u015f\u0131 y\u00fckseli\u015fi desteklese de risk/\u00f6d\u00fcl uygun de\u011fil; beklemede kalmak daha g\u00fcvenli."
+   "ts": 1796230077994,
+   "claude": "WTI crude oil \u2014 wait (0.62): Saatlik trend yukar\u0131 ve H\u00fcrm\u00fcz haberleri destekliyor, ancak son 15 dakikada 87.28'den 86.42'ye sert d\u00fc\u015f\u00fc\u015f geldi ve fiyat 15dk EMA50'nin alt\u0131nda; d\u00f6n\u00fc\u015f hen\u00fcz teyit edilmedi. Stok art\u0131\u015f\u0131 ve zirveye yak\u0131n konum nedeniyle 86.25 dibinin tutundu\u011f",
+   "gpt": "DeepSeek: wait (0.25) 4 saatlik trend belirsiz, 15 dakikal\u0131k d\u00f6n\u00fc\u015f hen\u00fcz zay\u0131f ve haberler kar\u0131\u015f\u0131k (EIA stok art\u0131\u015f\u0131 ay\u0131, tanker sald\u0131r\u0131lar\u0131 bo\u011fa). Teyit bekliyorum."
   }
  }
 }
