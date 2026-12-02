@@ -1,7 +1,7 @@
 # trade-lab — SANAL işlem denemesi
 
 > ⚠️ Bu tamamen **sanal (paper) trading**. Hiçbir borsaya emir gitmez, gerçek para yoktur.
-> Son güncelleme: 02.12.2026 19:52 (İstanbul)
+> Son güncelleme: 02.12.2026 19:55 (İstanbul)
 
 ## Bot A — Kripto 1 saatlik trend (x1)
 
@@ -34,7 +34,7 @@ Son işlemler:
 
 **Hesap değeri: 5,297.35 $** (başlangıç 5,000 $, +297.35 $ / %+5.95)
 
-Son haber analizi (02.12 19:43): Claude puan **+0.10**, güven 0.35 — Jeopolitik gerilim (İran savaşında barış anlaşmasının reddi, Ukrayna'da yayılma riski, Lübnan'a ilişkin BM raporu) altına güvenli liman talebi açısından hafif pozitif. Ancak Fed'in faiz artırımı beklentileri ve dolar/yen'deki güç, gerçek faiz baskısı yaratarak altı aşağı çekebilir; haberlerin çoğu tekrar ve zaten fiyatlanmış niteliğinde olduğu için net etki sınırlı.
+Son haber analizi (02.12 19:55): Claude puan **-0.30**, güven 0.50 — Fed faiz artırımı beklentileri ve dolardaki yükseliş altın için baskı oluşturuyor; Rubio'nun Ukrayna savaşının yayılma riski uyarısı ise büyük ölçüde söylem düzeyinde ve kısmen fiyatlanmış olduğu için güvenli liman talebini sınırlı artırıyor. Bu nedenle kısa vadede hafif negatif bir görünüm var.
 
 Son işlemler:
 
@@ -103,8 +103,6 @@ Son işlemler:
 ## Son olaylar
 
 ```
-02.12 19:10 B6  karar turu: Claude «Piyasa öğle saatlerinde yatay ve hafif toparlanma eğiliminde; işlemler şirkete özgü haber akışına göre seçici açılıyor.» / GPT «-»
-02.12 19:19 N  GPT news failed: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.
 02.12 19:19 N  NEWS (14 new) score -0.30 conf 0.40: Yeni başlıklarda en önemli etken, Fed'in üç faiz artırımı beklentisi (şahin duruş), altın için baskı yaratır. Dolar güçlenmesi ve EUR/USD'nin aşağı yönlü eğilimi de altını olumsuz etkiliyor. Rubio'nun Ukrayna savaşının yayılma riskine dair uyarıları jeopolitik risk primi ekliyor ama etkisi sınırlı ve çoğu önceden fiyatlanmış olduğu için zayıf kalıyor.
 02.12 19:22 B6  GPT cevap vermedi: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.
 02.12 19:22 B6  karar turu: Claude «Piyasa yatay ve teknoloji hafif zayıf; şirkete özel haberler öne çıkıyor: NVDA'da tepki alımı, TSLA'da negatif haber akışı.» / GPT «-»
@@ -118,6 +116,8 @@ Son işlemler:
 02.12 19:47 B6  karar turu: Claude «Piyasa öğleden sonra yatay ve kararsız; teknoloji NVDA nedeniyle hafif zayıf, en net fırsat taze olumsuz haberlerle TSLA'da.» / GPT «-»
 02.12 19:47 S3  GPT: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.
 02.12 19:47 S3  KURUL WTI: işlem yok, üç üyeden biri cevap vermedi
+02.12 19:55 N  GPT news failed: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.
+02.12 19:55 N  NEWS (10 new) score -0.30 conf 0.50: Fed faiz artırımı beklentileri ve dolardaki yükseliş altın için baskı oluşturuyor; Rubio'nun Ukrayna savaşının yayılma riski uyarısı ise büyük ölçüde söylem düzeyinde ve kısmen fiyatlanmış olduğu için güvenli liman talebini sınırlı artırıyor. Bu nedenle kısa vadede hafif negatif bir görünüm var.
 ```
 
 Günlük analiz raporları: `reports/` klasörü. Ayarlar: `config.yaml`.
