@@ -1,7 +1,7 @@
 # trade-lab — SANAL işlem denemesi
 
 > ⚠️ Bu tamamen **sanal (paper) trading**. Hiçbir borsaya emir gitmez, gerçek para yoktur.
-> Son güncelleme: 02.12.2026 08:28 (İstanbul)
+> Son güncelleme: 02.12.2026 08:31 (İstanbul)
 
 ## Bot A — Kripto 1 saatlik trend (x1)
 
@@ -34,7 +34,7 @@ Son işlemler:
 
 **Hesap değeri: 5,297.35 $** (başlangıç 5,000 $, +297.35 $ / %+5.95)
 
-Son haber analizi (02.12 08:18): Claude puan **-0.40**, güven 0.55 — Altın üzerindeki baskı ağırlıklı olarak şahin Fed beklentilerinden ve güçlenen dolardan geliyor: DXY 104.50 üzerinde seyrediyor, piyasa faiz artırımı ihtimallerini fiyatlıyor ve ABD istihdam verisi (ADP/NFP) öncesinde altın düşüyor. Orta Doğu'daki gerilim ve İran'ın Körfez petrol ihracatını tehdit etmesi sınırlı bir güvenli liman desteği sağlasa da, bu etki hem daha eski hem de ana baskıyı dengeleyecek kadar güçlü değil. Güven orta düzeyde, çünkü veri sonucu (ADP/NFP) yönü hızla değiştirebilir.
+Son haber analizi (02.12 08:31): Claude puan **-0.30**, güven 0.50 — Altın üzerindeki baskı ağırlıklı olarak şahin Fed beklentilerinden ve güçlenen dolardan geliyor: DXY 104.50 üzerinde seyrediyor, piyasa faiz artırımı ihtimallerini fiyatlıyor ve ABD istihdam verisi (ADP/NFP) öncesinde altın düşüyor. Orta Doğu'daki gerilim ve İran'ın Körfez petrol ihracatını tehdit etmesi sınırlı bir güvenli liman desteği sağlasa da, bu etki hem daha eski hem de ana baskıyı dengeleyecek kadar güçlü değil. Güven orta düzeyde, çünkü veri sonucu (ADP/NFP) yönü hızla değiştirebilir.
 
 Son işlemler:
 
@@ -103,8 +103,6 @@ Son işlemler:
 ## Son olaylar
 
 ```
-02.12 07:42 N  GPT news failed: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.
-02.12 07:42 N  NEWS (10 new) score -0.60 conf 0.70: Güçlü ABD işgücü verisi ve Fed'in faiz artırımı beklentileri (50 baz puanlık artış olasılığı) doları 21 aylık zirvelere taşıdı ve tahvil getirilerini yükseltti; bu da altını baskılıyor. Jeopolitik haberler (İran savaşı, İsrail-Lübnan) güvenli liman talebini sınırlı destekliyor, ancak dolar ve faiz etkisi baskın görünüyor.
 02.12 07:54 N  GPT news failed: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.
 02.12 07:54 N  NEWS (12 new) score -0.60 conf 0.60: Dolar yaklaşık 21 aylık zirvede ve Fed'de sıkılaşma (faiz artırımı) beklentileri güçleniyor; getiriler %5'in üzerinde seyrediyor. Bu tablo altın üzerinde 1-4 saat içinde baskı yaratıyor. İran'ın Körfez petrol ihracatını tehdit etmesi jeopolitik risk prim desteği sağlasa da, bu etki dolar ve faiz baskısının gerisinde kalıyor; ayrıca ABD istihdam verisi öncesi belirsizlik var.
 02.12 08:00 ERROR B5P: No market data for BZ=F: https://query2.finance.yahoo.com: HTTP 200 {"chart":{"result":[{"meta":{"currency":"USD","symbol":"BZ=F","exchangeName":"NYM","fullExchangeName":"NY Mercantile","i
@@ -118,6 +116,8 @@ Son işlemler:
 02.12 08:19 N  GPT news failed: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.
 02.12 08:19 N  NEWS (13 new) score -0.40 conf 0.55: Altın üzerindeki baskı ağırlıklı olarak şahin Fed beklentilerinden ve güçlenen dolardan geliyor: DXY 104.50 üzerinde seyrediyor, piyasa faiz artırımı ihtimallerini fiyatlıyor ve ABD istihdam verisi (ADP/NFP) öncesinde altın düşüyor. Orta Doğu'daki gerilim ve İran'ın Körfez petrol ihracatını tehdit etmesi sınırlı bir güvenli liman desteği sağlasa da, bu etki hem daha eski hem de ana baskıyı dengeleyecek kadar güçlü değil. Güven orta düzeyde, çünkü veri sonucu (ADP/NFP) yönü hızla değiştirebilir.
 02.12 08:19 ERROR B5P: No market data for BZ=F: https://query2.finance.yahoo.com: HTTP 200 {"chart":{"result":[{"meta":{"currency":"USD","symbol":"BZ=F","exchangeName":"NYM","fullExchangeName":"NY Mercantile","i
+02.12 08:31 N  GPT news failed: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.
+02.12 08:31 N  NEWS (9 new) score -0.30 conf 0.50: 
 ```
 
 Günlük analiz raporları: `reports/` klasörü. Ayarlar: `config.yaml`.
