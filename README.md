@@ -1,7 +1,7 @@
 # trade-lab — SANAL işlem denemesi
 
 > ⚠️ Bu tamamen **sanal (paper) trading**. Hiçbir borsaya emir gitmez, gerçek para yoktur.
-> Son güncelleme: 02.12.2026 04:25 (İstanbul)
+> Son güncelleme: 02.12.2026 04:28 (İstanbul)
 
 ## Bot A — Kripto 1 saatlik trend (x1)
 
@@ -34,7 +34,7 @@ Son işlemler:
 
 **Hesap değeri: 5,297.35 $** (başlangıç 5,000 $, +297.35 $ / %+5.95)
 
-Son haber analizi (02.12 04:15): Claude puan **-0.50**, güven 0.60 — Güçlü ABD istihdam ve JOLTS verileri faiz artırımı beklentilerini yükseltti, 10 yıllık tahvil getirisi %5'in üzerine çıktı ve dolar yeni zirvelere yaklaştı; bu üçlü altın için net bir baskı oluşturuyor. İran savaşına ilişkin haberler güvenli liman talebini destekleyebilir, ancak bu etki zaten fiyatlanmış görünüyor ve tek başına dolar/faiz etkisini dengelemiyor.
+Son haber analizi (02.12 04:28): Claude puan **-0.50**, güven 0.60 — Güçlü ABD istihdam/JOLTS verileri faiz artırımı beklentilerini yükseltti, 10 yıllık tahvil getirisi %5'in üzerine çıktı ve dolar yeni zirvelere yaklaştı; bu üçlü altın için net baskı yaratıyor. İran ve Ukrayna savaşına dair haberler ise büyük ölçüde eski/fiyatlanmış olduğu için güvenli liman talebini belirgin biçimde artırmıyor.
 
 Son işlemler:
 
@@ -103,8 +103,6 @@ Son işlemler:
 ## Son olaylar
 
 ```
-02.12 02:51 N  NEWS (11 new) score -0.60 conf 0.70: Yeni başlıklar net biçimde altın için baskılayıcı: güçlü JOLTS ve istihdam verileri, 10 yıllık tahvil getirisinin %5'e yaklaşması ve doların yeni zirvelere yakın işlem görmesi, faiz beklentilerini sıkılaştırarak altını geriletiyor. Jeopolitik başlıklar (İran savaşı, Senato'daki savaş fonu tartışmaları) güvenli liman talebini destekleyebilir, ancak bu etki şu an dolar ve getiri kaynaklı baskının gerisinde kalıyor. Güven, haberlerin büyük ölçüde zaten fiyatlanmış olabileceği ve kısa vadede tepki alımlarının gelebileceği riski nedeniyle sınırlı tutuldu.
-02.12 03:03 N  GPT news failed: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.
 02.12 03:03 N  NEWS (5 new) score -0.40 conf 0.60: Güçlü ABD verileri (JOLTS ve istihdam), yükselen tahvil getirileri ve doların yeni zirvelere yakın işlem görmesi altın üzerinde baskı yaratıyor; altın 3.600 dolar civarına gerilemiş durumda. İran savaşı ve bütçe/kapanma riski güvenli liman talebini destekleyebilir, ancak bu haber akışı doların ve faizlerin etkisinin gerisinde kalıyor; bu nedenle net görünüm hafif negatif.
 02.12 03:15 N  GPT news failed: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.
 02.12 03:15 N  NEWS (17 new) score -0.60 conf 0.72: Güçlü ABD istihdam ve JOLTS verileri faiz artırımı beklentilerini yükseltti, 10 yıllık tahvil getirisi %5'e yaklaştı ve dolar yeni zirvelere çıktı; bu üçlü altın için net olarak baskı oluşturuyor. İran savaşı ve Ukrayna görüşmeleri gibi jeopolitik haberler güvenli liman talebini destekleyebilir, ancak bu gelişmeler büyük ölçüde fiyatlanmış ve etkisi sınırlı görünüyor.
@@ -118,6 +116,8 @@ Son işlemler:
 02.12 04:03 N  NEWS (11 new) score -0.50 conf 0.70: Güçlü ABD istihdam/JOLTS verileri faiz artışı beklentilerini yükseltti, dolar yeni zirvelere yaklaşırken tahvil getirileri (10 yıllık %5 üzeri) yükseldi; bu da altın için baskı oluşturuyor. Iran savaşı ve bütçe tartışmaları jeopolitik talebi destekliyor ancak etkisi sınırlı kaldı.
 02.12 04:15 N  GPT news failed: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.
 02.12 04:15 N  NEWS (6 new) score -0.50 conf 0.60: Güçlü ABD istihdam ve JOLTS verileri faiz artırımı beklentilerini yükseltti, 10 yıllık tahvil getirisi %5'in üzerine çıktı ve dolar yeni zirvelere yaklaştı; bu üçlü altın için net bir baskı oluşturuyor. İran savaşına ilişkin haberler güvenli liman talebini destekleyebilir, ancak bu etki zaten fiyatlanmış görünüyor ve tek başına dolar/faiz etkisini dengelemiyor.
+02.12 04:28 N  GPT news failed: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.
+02.12 04:28 N  NEWS (10 new) score -0.50 conf 0.60: Güçlü ABD istihdam/JOLTS verileri faiz artırımı beklentilerini yükseltti, 10 yıllık tahvil getirisi %5'in üzerine çıktı ve dolar yeni zirvelere yaklaştı; bu üçlü altın için net baskı yaratıyor. İran ve Ukrayna savaşına dair haberler ise büyük ölçüde eski/fiyatlanmış olduğu için güvenli liman talebini belirgin biçimde artırmıyor.
 ```
 
 Günlük analiz raporları: `reports/` klasörü. Ayarlar: `config.yaml`.
