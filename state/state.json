@@ -96,10 +96,6 @@
   },
   "equity_curve": [
    [
-    1795698918,
-    5145.97
-   ],
-   [
     1795698953,
     5145.97
    ],
@@ -12093,6 +12089,10 @@
    ],
    [
     1796213356,
+    5145.97
+   ],
+   [
+    1796213565,
     5145.97
    ]
   ],
@@ -15168,10 +15168,6 @@
   },
   "equity_curve": [
    [
-    1795698918,
-    4868.5
-   ],
-   [
     1795698953,
     4868.5
    ],
@@ -27166,15 +27162,19 @@
    [
     1796213356,
     4868.5
+   ],
+   [
+    1796213565,
+    4868.5
    ]
   ],
   "news": {
-   "score": 0.05,
-   "confidence": 0.2,
-   "reason": "Yeni ba\u015fl\u0131klar\u0131n \u00e7o\u011fu (Buffett'\u0131n \u00f6l\u00fcm\u00fc, MLB lokavt\u0131, Jensen Huang ifadesi, yerel haberler) alt\u0131n\u0131n fiyat\u0131n\u0131 do\u011frudan etkileyecek nitelikte de\u011fil. \u00c7in'in uzay silah\u0131 testi ve \u0130ngiltere'nin Rus uydu sistemine yapt\u0131r\u0131m\u0131 gibi jeopolitik haberler s\u0131n\u0131rl\u0131 bir g\u00fcvenli liman talebi yaratabilir, ancak etkisi k\u00fc\u00e7\u00fck ve b\u00fcy\u00fck \u00f6l\u00e7\u00fcde fiyatlanm\u0131\u015f g\u00f6r\u00fcn\u00fcyor; Fed, dolar veya enflasyon taraf\u0131nda yeni bir veri yok.",
-   "n": 21,
-   "ts": 1796212838799,
-   "new_headlines": 14,
+   "score": 0.03,
+   "confidence": 0.3,
+   "reason": "Yeni ba\u015fl\u0131klar\u0131n \u00e7o\u011fu alt\u0131n fiyat\u0131yla ilgisiz (Buffett'\u0131n \u00f6l\u00fcm\u00fc, spor, yerel haberler). Fed beklentileri, reel faizler, dolar veya enflasyon hakk\u0131nda yeni bir veri ya da a\u00e7\u0131klama yok; jeopolitik tarafta yaln\u0131zca \u00c7in'in uzay silah\u0131 testi ve \u0130ngiltere'nin Rus uydu sistemine yapt\u0131r\u0131m\u0131 gibi s\u0131n\u0131rl\u0131, b\u00fcy\u00fck \u00f6l\u00e7\u00fcde fiyatlanm\u0131\u015f haberler var. Bu nedenle etki s\u0131n\u0131rl\u0131 ve n\u00f6tr olarak de\u011ferlendiriliyor.",
+   "n": 22,
+   "ts": 1796213564155,
+   "new_headlines": 1,
    "key_events": [
     "\u00c7in'in yeni uzay tabanl\u0131 silah testi iddias\u0131 (Pentagon)",
     "\u0130ngiltere'nin Rus uydu sistemine yapt\u0131r\u0131m plan\u0131",
@@ -27185,15 +27185,6 @@
    "score_note": "none"
   },
   "news_history": [
-   {
-    "ts": 1795770465827,
-    "score": 0.15,
-    "confidence": 0.35,
-    "reason": "Alt\u0131n, dolar\u0131n zay\u0131flamas\u0131yla ve bir haftal\u0131k zirveye yak\u0131n i\u015flem g\u00f6rmesiyle hafif y\u00fckseli\u015f e\u011filiminde; Rusya'daki sald\u0131r\u0131 haberleri de s\u0131n\u0131rl\u0131 bir g\u00fcvenli liman talebi sa\u011fl\u0131yor. Ancak Fed faiz art\u0131r\u0131m\u0131 beklentileri ve sert politika riski alt\u0131n i\u00e7in s\u0131n\u0131rlay\u0131c\u0131, ayr\u0131ca bir\u00e7ok haber zaten fiyatlanm\u0131\u015f oldu\u011fu i\u00e7in g\u00fcven d\u00fc\u015f\u00fck.",
-    "new": 8,
-    "gpt_score": null,
-    "gpt_confidence": null
-   },
    {
     "ts": 1795771185277,
     "score": 0.05,
@@ -29884,13 +29875,23 @@
     "new": 14,
     "gpt_score": null,
     "gpt_confidence": null
+   },
+   {
+    "ts": 1796213564155,
+    "score": 0.03,
+    "confidence": 0.3,
+    "reason": "Yeni ba\u015fl\u0131klar\u0131n \u00e7o\u011fu alt\u0131n fiyat\u0131yla ilgisiz (Buffett'\u0131n \u00f6l\u00fcm\u00fc, spor, yerel haberler). Fed beklentileri, reel faizler, dolar veya enflasyon hakk\u0131nda yeni bir veri ya da a\u00e7\u0131klama yok; jeopolitik tarafta yaln\u0131zca \u00c7in'in uzay silah\u0131 testi ve \u0130ngiltere'nin Rus uydu sistemine yapt\u0131r\u0131m\u0131 gibi s\u0131n\u0131rl\u0131, b\u00fcy\u00fck \u00f6l\u00e7\u00fcde fiyatlanm\u0131\u015f haberler var. Bu nedenle etki s\u0131n\u0131rl\u0131 ve n\u00f6tr olarak de\u011ferlendiriliyor.",
+    "new": 1,
+    "gpt_score": null,
+    "gpt_confidence": null
    }
   ],
   "news_calls": {
    "date": "2026-12-02",
-   "n": 75
+   "n": 76
   },
   "news_seen": [
+   "Why a campaign for children to pray at dawn is dividing Algeria",
    "Several injured in fire at Central African Republic facility housing US-deported migrants",
    "UK to sanction 'Russia's answer' to Starlink satellite system",
    "China tested a new space-based weapon, Pentagon says",
@@ -29915,8 +29916,6 @@
   ]
  },
  "log": [
-  "01.12 13:01 N  GPT news failed: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.",
-  "01.12 13:01 N  NEWS (16 new) score -0.15 conf 0.35: Fed faiz art\u0131r\u0131m\u0131 beklentileri ve dolardaki y\u0131ll\u0131k zirveler alt\u0131n i\u00e7in bask\u0131 yarat\u0131yor, ancak dolar 20 ayl\u0131k zirvesinden geri \u00e7ekiliyor ve alt\u0131n yeniden toparlan\u0131yor; Ukrayna'daki sald\u0131r\u0131lar ve Ortado\u011fu gerilimi s\u0131n\u0131rl\u0131 bir g\u00fcvenli liman talebi sa\u011fl\u0131yor. Yakla\u015fan ABD i\u015fg\u00fcc\u00fc verisi y\u00f6n\u00fc belirleyece\u011fi i\u00e7in net sinyal zay\u0131f ve belirsiz.",
   "01.12 13:13 N  GPT news failed: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.",
   "01.12 13:13 N  NEWS (13 new) score -0.20 conf 0.40: Faiz art\u0131r\u0131m\u0131 beklentileri ve dolar\u0131 20 ayl\u0131k zirvesine ta\u015f\u0131yan g\u00fc\u00e7, alt\u0131n i\u00e7in bask\u0131 yarat\u0131yor; alt\u0131n ayr\u0131ca \u00fc\u00e7 ayl\u0131k d\u00fc\u015f\u00fc\u015f e\u011filiminde. Yeni gelen dolar gev\u015femesi ve ABD i\u015fg\u00fcc\u00fc verisi \u00f6ncesi temkin k\u0131smen bu bask\u0131y\u0131 hafifletiyor, Ukrayna'daki f\u00fcze sald\u0131r\u0131lar\u0131 ise s\u0131n\u0131rl\u0131 bir g\u00fcvenli liman talebi yaratabilir; bu nedenle etki hafif negatif kabul edildi.",
   "01.12 13:25 N  GPT news failed: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.",
@@ -30214,7 +30213,9 @@
   "02.12 14:47 N  GPT news failed: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.",
   "02.12 14:47 N  NEWS (13 new) score -0.25 conf 0.50: Rubio'nun Ukrayna sava\u015f\u0131n\u0131n yay\u0131lma riski uyar\u0131s\u0131 jeopolitik talebi hafif\u00e7e destekliyor, ancak bu haber tekrar tekrar ge\u00e7ti\u011fi i\u00e7in b\u00fcy\u00fck \u00f6l\u00e7\u00fcde fiyatlanm\u0131\u015f durumda. DXY'nin 21 ayl\u0131k zirvesi ve Fed faiz art\u0131r\u0131m\u0131 beklentilerinin y\u00fckselmesi ise alt\u0131n i\u00e7in belirgin bir bask\u0131 olu\u015fturuyor; bu nedenle k\u0131sa vadede hafif negatif bir g\u00f6r\u00fcn\u00fcm var.",
   "02.12 15:00 N  GPT news failed: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.",
-  "02.12 15:00 N  NEWS (14 new) score +0.05 conf 0.20: Yeni ba\u015fl\u0131klar\u0131n \u00e7o\u011fu (Buffett'\u0131n \u00f6l\u00fcm\u00fc, MLB lokavt\u0131, Jensen Huang ifadesi, yerel haberler) alt\u0131n\u0131n fiyat\u0131n\u0131 do\u011frudan etkileyecek nitelikte de\u011fil. \u00c7in'in uzay silah\u0131 testi ve \u0130ngiltere'nin Rus uydu sistemine yapt\u0131r\u0131m\u0131 gibi jeopolitik haberler s\u0131n\u0131rl\u0131 bir g\u00fcvenli liman talebi yaratabilir, ancak etkisi k\u00fc\u00e7\u00fck ve b\u00fcy\u00fck \u00f6l\u00e7\u00fcde fiyatlanm\u0131\u015f g\u00f6r\u00fcn\u00fcyor; Fed, dolar veya enflasyon taraf\u0131nda yeni bir veri yok."
+  "02.12 15:00 N  NEWS (14 new) score +0.05 conf 0.20: Yeni ba\u015fl\u0131klar\u0131n \u00e7o\u011fu (Buffett'\u0131n \u00f6l\u00fcm\u00fc, MLB lokavt\u0131, Jensen Huang ifadesi, yerel haberler) alt\u0131n\u0131n fiyat\u0131n\u0131 do\u011frudan etkileyecek nitelikte de\u011fil. \u00c7in'in uzay silah\u0131 testi ve \u0130ngiltere'nin Rus uydu sistemine yapt\u0131r\u0131m\u0131 gibi jeopolitik haberler s\u0131n\u0131rl\u0131 bir g\u00fcvenli liman talebi yaratabilir, ancak etkisi k\u00fc\u00e7\u00fck ve b\u00fcy\u00fck \u00f6l\u00e7\u00fcde fiyatlanm\u0131\u015f g\u00f6r\u00fcn\u00fcyor; Fed, dolar veya enflasyon taraf\u0131nda yeni bir veri yok.",
+  "02.12 15:12 N  GPT news failed: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.",
+  "02.12 15:12 N  NEWS (1 new) score +0.03 conf 0.30: Yeni ba\u015fl\u0131klar\u0131n \u00e7o\u011fu alt\u0131n fiyat\u0131yla ilgisiz (Buffett'\u0131n \u00f6l\u00fcm\u00fc, spor, yerel haberler). Fed beklentileri, reel faizler, dolar veya enflasyon hakk\u0131nda yeni bir veri ya da a\u00e7\u0131klama yok; jeopolitik tarafta yaln\u0131zca \u00c7in'in uzay silah\u0131 testi ve \u0130ngiltere'nin Rus uydu sistemine yapt\u0131r\u0131m\u0131 gibi s\u0131n\u0131rl\u0131, b\u00fcy\u00fck \u00f6l\u00e7\u00fcde fiyatlanm\u0131\u015f haberler var. Bu nedenle etki s\u0131n\u0131rl\u0131 ve n\u00f6tr olarak de\u011ferlendiriliyor."
  ],
  "gold_big": {
   "account": {
@@ -30401,10 +30402,6 @@
   },
   "equity_curve": [
    [
-    1795698918,
-    4963.78
-   ],
-   [
     1795698953,
     4963.78
    ],
@@ -42398,6 +42395,10 @@
    ],
    [
     1796213356,
+    4963.78
+   ],
+   [
+    1796213565,
     4963.78
    ]
   ],
@@ -42513,10 +42514,6 @@
   },
   "equity_curve": [
    [
-    1795698918,
-    4975.18
-   ],
-   [
     1795698953,
     4975.18
    ],
@@ -54510,6 +54507,10 @@
    ],
    [
     1796213356,
+    4975.18
+   ],
+   [
+    1796213565,
     4975.18
    ]
   ],
@@ -54595,10 +54596,6 @@
   },
   "equity_curve": [
    [
-    1795698918,
-    4993.28
-   ],
-   [
     1795698953,
     4993.28
    ],
@@ -66592,6 +66589,10 @@
    ],
    [
     1796213356,
+    4993.28
+   ],
+   [
+    1796213565,
     4993.28
    ]
   ]
@@ -66802,10 +66803,6 @@
   },
   "equity_curve": [
    [
-    1795698918,
-    4969.22
-   ],
-   [
     1795698953,
     4969.22
    ],
@@ -78799,6 +78796,10 @@
    ],
    [
     1796213356,
+    4969.22
+   ],
+   [
+    1796213565,
     4969.22
    ]
   ],
@@ -82877,10 +82878,6 @@
   },
   "equity_curve": [
    [
-    1795698918,
-    5297.35
-   ],
-   [
     1795698953,
     5297.35
    ],
@@ -94874,6 +94871,10 @@
    ],
    [
     1796213356,
+    5297.35
+   ],
+   [
+    1796213565,
     5297.35
    ]
   ],
@@ -96520,10 +96521,6 @@
   },
   "equity_curve": [
    [
-    1795698918,
-    128183.18
-   ],
-   [
     1795698953,
     128183.18
    ],
@@ -108517,6 +108514,10 @@
    ],
    [
     1796213356,
+    128183.18
+   ],
+   [
+    1796213565,
     128183.18
    ]
   ],
@@ -108701,10 +108702,6 @@
   },
   "equity_curve": [
    [
-    1795698918,
-    4876.96
-   ],
-   [
     1795698953,
     4876.96
    ],
@@ -120698,6 +120695,10 @@
    ],
    [
     1796213356,
+    4876.96
+   ],
+   [
+    1796213565,
     4876.96
    ]
   ],
@@ -120933,10 +120934,6 @@
   },
   "equity_curve": [
    [
-    1795698918,
-    100
-   ],
-   [
     1795698953,
     100
    ],
@@ -132930,6 +132927,10 @@
    ],
    [
     1796213356,
+    100
+   ],
+   [
+    1796213565,
     100
    ]
   ],

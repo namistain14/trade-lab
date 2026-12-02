@@ -1,7 +1,7 @@
 # trade-lab — SANAL işlem denemesi
 
 > ⚠️ Bu tamamen **sanal (paper) trading**. Hiçbir borsaya emir gitmez, gerçek para yoktur.
-> Son güncelleme: 02.12.2026 15:09 (İstanbul)
+> Son güncelleme: 02.12.2026 15:12 (İstanbul)
 
 ## Bot A — Kripto 1 saatlik trend (x1)
 
@@ -34,7 +34,7 @@ Son işlemler:
 
 **Hesap değeri: 5,297.35 $** (başlangıç 5,000 $, +297.35 $ / %+5.95)
 
-Son haber analizi (02.12 15:00): Claude puan **+0.05**, güven 0.20 — Yeni başlıkların çoğu (Buffett'ın ölümü, MLB lokavtı, Jensen Huang ifadesi, yerel haberler) altının fiyatını doğrudan etkileyecek nitelikte değil. Çin'in uzay silahı testi ve İngiltere'nin Rus uydu sistemine yaptırımı gibi jeopolitik haberler sınırlı bir güvenli liman talebi yaratabilir, ancak etkisi küçük ve büyük ölçüde fiyatlanmış görünüyor; Fed, dolar veya enflasyon tarafında yeni bir veri yok.
+Son haber analizi (02.12 15:12): Claude puan **+0.03**, güven 0.30 — Yeni başlıkların çoğu altın fiyatıyla ilgisiz (Buffett'ın ölümü, spor, yerel haberler). Fed beklentileri, reel faizler, dolar veya enflasyon hakkında yeni bir veri ya da açıklama yok; jeopolitik tarafta yalnızca Çin'in uzay silahı testi ve İngiltere'nin Rus uydu sistemine yaptırımı gibi sınırlı, büyük ölçüde fiyatlanmış haberler var. Bu nedenle etki sınırlı ve nötr olarak değerlendiriliyor.
 
 Son işlemler:
 
@@ -103,8 +103,6 @@ Son işlemler:
 ## Son olaylar
 
 ```
-02.12 13:35 N  NEWS (12 new) score +0.15 conf 0.35: Ukrayna'daki çatışma tırmanışı ve Rubio'nun yayılma uyarıları hafif güvenli liman talebini destekliyor, ancak bunların çoğu tekrarlayan ve büyük ölçüde fiyatlanmış haberler. Öte yandan güçlü ABD işgücü verisi ve sert ABD faiz beklentileri doları destekleyerek altı baskılıyor; altın ise yumuşak doların etkisiyle 3.600 doların üzerinde kırılgan bir toparlanma gösteriyor. Net etki hafif pozitif ama düşük güvenle.
-02.12 13:47 N  GPT news failed: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.
 02.12 13:47 N  NEWS (14 new) score -0.25 conf 0.50: Yeni haberlerde Fed'in şahin beklentileri, güçlü dolar ve yükselen ABD tahvil getirileri altın için baskı yaratıyor; gümüşün yükseliş yerine yüksek getiriler nedeniyle yatay seyretmesi de bu yönü destekliyor. Rubio'nun Ukrayna savaşının NATO topraklarına yayılma riskine dair uyarısı ve Trump'ın İran ile anlaşma olasılığını reddetmesi güvenli liman talebini bir miktar destekleyebilir, ancak bu risklerin büyük bölümü zaten fiyatlanmış görünüyor.
 02.12 13:59 N  GPT news failed: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.
 02.12 13:59 N  NEWS (25 new) score -0.15 conf 0.40: Ukrayna savaşının yayılma riski ve Rusya-İran füze iddiaları jeopolitik güvenli liman talebini destekliyor, ancak bu haberlerin büyük kısmı zaten fiyatlanmış görünüyor. Doların 21 aylık zirveye yakın seyretmesi, ABD faiz oranlarının sert kalması ve yen müdahalesi beklentileri altın için 1-4 saatlik dönemde baskılayıcı bir etki yaratabilir; net etki hafif negatif.
@@ -118,6 +116,8 @@ Son işlemler:
 02.12 14:47 N  NEWS (13 new) score -0.25 conf 0.50: Rubio'nun Ukrayna savaşının yayılma riski uyarısı jeopolitik talebi hafifçe destekliyor, ancak bu haber tekrar tekrar geçtiği için büyük ölçüde fiyatlanmış durumda. DXY'nin 21 aylık zirvesi ve Fed faiz artırımı beklentilerinin yükselmesi ise altın için belirgin bir baskı oluşturuyor; bu nedenle kısa vadede hafif negatif bir görünüm var.
 02.12 15:00 N  GPT news failed: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.
 02.12 15:00 N  NEWS (14 new) score +0.05 conf 0.20: Yeni başlıkların çoğu (Buffett'ın ölümü, MLB lokavtı, Jensen Huang ifadesi, yerel haberler) altının fiyatını doğrudan etkileyecek nitelikte değil. Çin'in uzay silahı testi ve İngiltere'nin Rus uydu sistemine yaptırımı gibi jeopolitik haberler sınırlı bir güvenli liman talebi yaratabilir, ancak etkisi küçük ve büyük ölçüde fiyatlanmış görünüyor; Fed, dolar veya enflasyon tarafında yeni bir veri yok.
+02.12 15:12 N  GPT news failed: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.
+02.12 15:12 N  NEWS (1 new) score +0.03 conf 0.30: Yeni başlıkların çoğu altın fiyatıyla ilgisiz (Buffett'ın ölümü, spor, yerel haberler). Fed beklentileri, reel faizler, dolar veya enflasyon hakkında yeni bir veri ya da açıklama yok; jeopolitik tarafta yalnızca Çin'in uzay silahı testi ve İngiltere'nin Rus uydu sistemine yaptırımı gibi sınırlı, büyük ölçüde fiyatlanmış haberler var. Bu nedenle etki sınırlı ve nötr olarak değerlendiriliyor.
 ```
 
 Günlük analiz raporları: `reports/` klasörü. Ayarlar: `config.yaml`.
