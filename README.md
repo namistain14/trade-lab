@@ -1,7 +1,7 @@
 # trade-lab — SANAL işlem denemesi
 
 > ⚠️ Bu tamamen **sanal (paper) trading**. Hiçbir borsaya emir gitmez, gerçek para yoktur.
-> Son güncelleme: 02.12.2026 09:29 (İstanbul)
+> Son güncelleme: 02.12.2026 09:32 (İstanbul)
 
 ## Bot A — Kripto 1 saatlik trend (x1)
 
@@ -34,7 +34,7 @@ Son işlemler:
 
 **Hesap değeri: 5,297.35 $** (başlangıç 5,000 $, +297.35 $ / %+5.95)
 
-Son haber analizi (02.12 09:20): Claude puan **-0.50**, güven 0.60 — Faiz artırımı beklentileri güçleniyor (CPI verisi Aralık artırımını destekliyor, JOLTS sonrası 0,5 puanlık artırım bahisleri canlandı) ve dolar güçleniyor; bu faktörler altını 3.600 dolar civarında baskılıyor. İran savaşı ve Hürmüz riski jeopolitik destek sağlasa da bu risk kısmen fiyatlanmış görünüyor ve ana etki hawkish Fed ile güçlü dolar olarak kalıyor.
+Son haber analizi (02.12 09:32): Claude puan **-0.40**, güven 0.60 — Baskın etki faiz artırımı beklentileri ve güçlü dolar yönünde: Ekim enflasyon verisi Aralık faiz artırımını destekliyor, Fed'in şahin olduğu ve dolar/yen 160 seviyesinde güçlü seyrediyor, bu da altını baskılıyor. İran savaşı ve Hürmüz/Körfez petrol riski güvenli liman talebini destekleyebilir, ancak bu risk haberlerinin büyük kısmı zaten fiyatlanmış ve etkisi şahin Fed mesajının gerisinde kalıyor. Haberlerin çoğu tekrar ve gürültü içerdiğinden güven orta seviyede tutuldu.
 
 Son işlemler:
 
@@ -103,8 +103,6 @@ Son işlemler:
 ## Son olaylar
 
 ```
-02.12 08:19 N  GPT news failed: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.
-02.12 08:19 N  NEWS (13 new) score -0.40 conf 0.55: Altın üzerindeki baskı ağırlıklı olarak şahin Fed beklentilerinden ve güçlenen dolardan geliyor: DXY 104.50 üzerinde seyrediyor, piyasa faiz artırımı ihtimallerini fiyatlıyor ve ABD istihdam verisi (ADP/NFP) öncesinde altın düşüyor. Orta Doğu'daki gerilim ve İran'ın Körfez petrol ihracatını tehdit etmesi sınırlı bir güvenli liman desteği sağlasa da, bu etki hem daha eski hem de ana baskıyı dengeleyecek kadar güçlü değil. Güven orta düzeyde, çünkü veri sonucu (ADP/NFP) yönü hızla değiştirebilir.
 02.12 08:19 ERROR B5P: No market data for BZ=F: https://query2.finance.yahoo.com: HTTP 200 {"chart":{"result":[{"meta":{"currency":"USD","symbol":"BZ=F","exchangeName":"NYM","fullExchangeName":"NY Mercantile","i
 02.12 08:31 N  GPT news failed: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.
 02.12 08:31 N  NEWS (9 new) score -0.30 conf 0.50: 
@@ -118,6 +116,8 @@ Son işlemler:
 02.12 09:07 N  NEWS (22 new) score -0.60 conf 0.60: Baskın etki negatif: Ekim enflasyonu (CPI) Aralık faiz artırımı olasılığını güçlendiriyor, Fed'in şahin beklentileri ve güçlü dolar (DXY 104.50 üzerinde) altın üzerinde baskı yaratıyor, birçok piyasada altın fiyatı düşüşte. Jeopolitik (İran-Körfez petrol riski, savaşlar) güvenli liman talebi destekleyici olsa da bu etki şahin Fed ve dolar etkisinin gerisinde kalıyor; bazı teknik "dip oluşumu" ve MCX'te yükseliş sinyalleri ise karışık olduğu için güven sınırlı.
 02.12 09:20 N  GPT news failed: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.
 02.12 09:20 N  NEWS (14 new) score -0.50 conf 0.60: Faiz artırımı beklentileri güçleniyor (CPI verisi Aralık artırımını destekliyor, JOLTS sonrası 0,5 puanlık artırım bahisleri canlandı) ve dolar güçleniyor; bu faktörler altını 3.600 dolar civarında baskılıyor. İran savaşı ve Hürmüz riski jeopolitik destek sağlasa da bu risk kısmen fiyatlanmış görünüyor ve ana etki hawkish Fed ile güçlü dolar olarak kalıyor.
+02.12 09:32 N  GPT news failed: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.
+02.12 09:32 N  NEWS (7 new) score -0.40 conf 0.60: Baskın etki faiz artırımı beklentileri ve güçlü dolar yönünde: Ekim enflasyon verisi Aralık faiz artırımını destekliyor, Fed'in şahin olduğu ve dolar/yen 160 seviyesinde güçlü seyrediyor, bu da altını baskılıyor. İran savaşı ve Hürmüz/Körfez petrol riski güvenli liman talebini destekleyebilir, ancak bu risk haberlerinin büyük kısmı zaten fiyatlanmış ve etkisi şahin Fed mesajının gerisinde kalıyor. Haberlerin çoğu tekrar ve gürültü içerdiğinden güven orta seviyede tutuldu.
 ```
 
 Günlük analiz raporları: `reports/` klasörü. Ayarlar: `config.yaml`.

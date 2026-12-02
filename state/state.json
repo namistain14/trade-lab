@@ -96,10 +96,6 @@
   },
   "equity_curve": [
    [
-    1795606935,
-    5145.97
-   ],
-   [
     1795607003,
     5145.97
    ],
@@ -12093,6 +12089,10 @@
    ],
    [
     1796192941,
+    5145.97
+   ],
+   [
+    1796193127,
     5145.97
    ]
   ],
@@ -15168,10 +15168,6 @@
   },
   "equity_curve": [
    [
-    1795606935,
-    4868.5
-   ],
-   [
     1795607003,
     4868.5
    ],
@@ -27166,15 +27162,19 @@
    [
     1796192941,
     4868.5
+   ],
+   [
+    1796193127,
+    4868.5
    ]
   ],
   "news": {
-   "score": -0.5,
+   "score": -0.4,
    "confidence": 0.6,
-   "reason": "Faiz art\u0131r\u0131m\u0131 beklentileri g\u00fc\u00e7leniyor (CPI verisi Aral\u0131k art\u0131r\u0131m\u0131n\u0131 destekliyor, JOLTS sonras\u0131 0,5 puanl\u0131k art\u0131r\u0131m bahisleri canland\u0131) ve dolar g\u00fc\u00e7leniyor; bu fakt\u00f6rler alt\u0131n\u0131 3.600 dolar civar\u0131nda bask\u0131l\u0131yor. \u0130ran sava\u015f\u0131 ve H\u00fcrm\u00fcz riski jeopolitik destek sa\u011flasa da bu risk k\u0131smen fiyatlanm\u0131\u015f g\u00f6r\u00fcn\u00fcyor ve ana etki hawkish Fed ile g\u00fc\u00e7l\u00fc dolar olarak kal\u0131yor.",
+   "reason": "Bask\u0131n etki faiz art\u0131r\u0131m\u0131 beklentileri ve g\u00fc\u00e7l\u00fc dolar y\u00f6n\u00fcnde: Ekim enflasyon verisi Aral\u0131k faiz art\u0131r\u0131m\u0131n\u0131 destekliyor, Fed'in \u015fahin oldu\u011fu ve dolar/yen 160 seviyesinde g\u00fc\u00e7l\u00fc seyrediyor, bu da alt\u0131n\u0131 bask\u0131l\u0131yor. \u0130ran sava\u015f\u0131 ve H\u00fcrm\u00fcz/K\u00f6rfez petrol riski g\u00fcvenli liman talebini destekleyebilir, ancak bu risk haberlerinin b\u00fcy\u00fck k\u0131sm\u0131 zaten fiyatlanm\u0131\u015f ve etkisi \u015fahin Fed mesaj\u0131n\u0131n gerisinde kal\u0131yor. Haberlerin \u00e7o\u011fu tekrar ve g\u00fcr\u00fclt\u00fc i\u00e7erdi\u011finden g\u00fcven orta seviyede tutuldu.",
    "n": 45,
-   "ts": 1796192405075,
-   "new_headlines": 14,
+   "ts": 1796193125133,
+   "new_headlines": 7,
    "key_events": [
     "ABD dolar\u0131 21 ayl\u0131k zirveye yak\u0131n; Fed'de \u015fahin faiz art\u0131r\u0131m\u0131 bahisleri alt\u0131na bask\u0131 yap\u0131yor",
     "Gold drops as dollar firms; ABD istihdam verisi (NFP/ADP) \u00f6ncesi temkinli seyir",
@@ -27185,15 +27185,6 @@
    "score_note": "none"
   },
   "news_history": [
-   {
-    "ts": 1795750026617,
-    "score": -0.3,
-    "confidence": 0.5,
-    "reason": "Dolar 22 ayl\u0131k zirveye yak\u0131n ve Fed faiz art\u0131r\u0131m\u0131 beklentisi g\u00fc\u00e7leniyor; bu, alt\u0131n i\u00e7in bask\u0131lay\u0131c\u0131 bir ortam yarat\u0131yor. Kuveyt'teki \u0130ran destekli sald\u0131r\u0131 ve Orta Do\u011fu gerilimi g\u00fcvenli liman talebini bir miktar destekliyor, ancak bu etki b\u00fcy\u00fck \u00f6l\u00e7\u00fcde fiyatlanm\u0131\u015f g\u00f6r\u00fcn\u00fcyor ve alt\u0131n 15 ayl\u0131k dipten yatay seyrediyor.",
-    "new": 16,
-    "gpt_score": null,
-    "gpt_confidence": null
-   },
    {
     "ts": 1795750746937,
     "score": -0.25,
@@ -29884,19 +29875,31 @@
     "new": 14,
     "gpt_score": null,
     "gpt_confidence": null
+   },
+   {
+    "ts": 1796193125133,
+    "score": -0.4,
+    "confidence": 0.6,
+    "reason": "Bask\u0131n etki faiz art\u0131r\u0131m\u0131 beklentileri ve g\u00fc\u00e7l\u00fc dolar y\u00f6n\u00fcnde: Ekim enflasyon verisi Aral\u0131k faiz art\u0131r\u0131m\u0131n\u0131 destekliyor, Fed'in \u015fahin oldu\u011fu ve dolar/yen 160 seviyesinde g\u00fc\u00e7l\u00fc seyrediyor, bu da alt\u0131n\u0131 bask\u0131l\u0131yor. \u0130ran sava\u015f\u0131 ve H\u00fcrm\u00fcz/K\u00f6rfez petrol riski g\u00fcvenli liman talebini destekleyebilir, ancak bu risk haberlerinin b\u00fcy\u00fck k\u0131sm\u0131 zaten fiyatlanm\u0131\u015f ve etkisi \u015fahin Fed mesaj\u0131n\u0131n gerisinde kal\u0131yor. Haberlerin \u00e7o\u011fu tekrar ve g\u00fcr\u00fclt\u00fc i\u00e7erdi\u011finden g\u00fcven orta seviyede tutuldu.",
+    "new": 7,
+    "gpt_score": null,
+    "gpt_confidence": null
    }
   ],
   "news_calls": {
    "date": "2026-12-02",
-   "n": 47
+   "n": 48
   },
   "news_seen": [
+   "New support hub opens after surge in demand",
+   "Gold price prediction today: Ahead of Fed meet, where is gold headed? Check December 2, 2026 outlook - The Times of India",
+   "Euro: Downside may be limited against US Dollar \u2013 UOB - FXStreet",
    "Analysis-Bank of Japan faces pressure on messaging, rate-hike plans from hawkish Fed and strong dollar - SRN News",
    "Christmas toy exchange cancelled over venue woes",
    "'Soaring cost has forced us to stop selling fuel'",
    "Gold (XAUUSD) & Silver Price Forecast: Gold Eyes $3,571 Support as Fed Hike Odds Build - FXEmpire",
+   "Israel blasts UN\u2019s \u2018Ode to Hezbollah\u2019 accusing IDF of war crimes - JNS",
    "Rubio has \u2018no policy announcements\u2019 on Judea, Samaria sanctions - JNS",
-   "Duterte in the Dock - Foreign Policy",
    "October CPI Data Reinforces Case for December Rate Hike as Inflation Pressures Persist - Vocal",
    "Iran War to Create Lasting Risk Premium for LNG Flow, Vitol Says - Bloomberg.com",
    "Gold price rises on MCX despite global weakness; silver trades lower - Business Standard",
@@ -29904,13 +29907,11 @@
    "From Omaha to ukuleles: What set billionaire Buffett apart from the super-rich",
    "Indian Rupee corrects further due to rising US Dollar, oil prices - FXStreet",
    "UK warns Israel of further sanctions unless aid restrictions on Gaza are lifted - \u30a2\u30e9\u30d6\u30cb\u30e5\u30fc\u30b9",
+   "Gold Rate Today in India, 02 Dec 2026 - Live 18K, 22K & 24K Gold Prices - Kotak Neo",
    "Warren Buffett: Not your average billionaire",
-   "Northern Star Resources (ASX:NST): Can Gold Hold US$3,600 as Federal Reserve Rate-Rise Bets Build? - Kalkine",
-   "Gold seems vulnerable below $3,600 amid hawkish Fed bets, bullish USD | FXStreet - \u0634\u0628\u0643\u0629 \u062a\u0648\u0627\u0635\u0644 \u0627\u0644\u0625\u062e\u0628\u0627\u0631\u064a\u0629",
-   "Gold Price Forecast: XAU/USD Hovers Near $3,600 as Job Openings Revive Half-Point Hike Bets - FXLeaders",
-   "Gold and silver prices edge up in Nepal - OnlineKhabar English News",
    "KU\u2019s Self shifts focus to Mizzou & Border War after Jayhawks blast Northern Iowa - Kansas City Star",
    "Markel launches AI agent to speed marine war breach decisions - Insurance Business",
+   "Gold Rate Today in Pune, 02 Dec 2026 - Live 18K, 22K & 24K Gold Prices - Kotak Neo",
    "Changing loyalties in Sudan\u2019s war are shifting the balance - Mission Network News",
    "Yen Breaks 160 Per Dollar, With Japan FX Intervention Seen After US FOMC - bloomingbit",
    "Falling Gold Prices Put Lenders on RBI\u2019s Radar, Test Growth Plans - Bloomberg.com",
@@ -29930,17 +29931,14 @@
    "Markel launches AI agent for marine war risk requests - Insurance Business",
    "UN investigation finds Israel committed war crimes in Lebanon - Middle East Eye",
    "Markel deploys AI to speed marine war breach decisions - Insurance Business",
+   "Watch: How Warren Buffett became a billionaire through investing",
    "Will the Federal Reserve begin cutting interest rates by the end of next year? Traders are placing heavy bets. - \u5bcc\u9014\u725b\u725b",
    "Republicans say Jensen Huang was evasive in hearing and had 'wilful blindness' in Chinese spy scandal",
    "Iran threatens Gulf oil exports as Trump says he\u2019s not looking for a deal - Al Jazeera",
-   "Gold prices fall - VnExpress International",
-   "Gold prices drop by Tk2,679 per bhori - Daily Sun",
-   "Jensen Huang tells US Congress he doesn't believe he gave sensitive information to alleged China spy"
+   "Gold prices fall - VnExpress International"
   ]
  },
  "log": [
-  "01.12 07:56 N  GPT news failed: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.",
-  "01.12 07:56 N  NEWS (9 new) score -0.35 conf 0.50: Dolar endeksi 104,40 civar\u0131nda 20 ayl\u0131k zirveye yak\u0131n seyrediyor ve faiz art\u0131r\u0131m\u0131 beklentileri alt\u0131na bask\u0131 yap\u0131yor; alt\u0131n \u00fc\u00e7 ayl\u0131k d\u00fc\u015f\u00fc\u015f yolunda. Yeni haberlerde USD'de hafif geri \u00e7ekilme ve Iran sava\u015f\u0131 kaynakl\u0131 g\u00fcvenli liman talebi g\u00f6r\u00fclm\u00fcyor, bu nedenle bask\u0131 s\u00fcr\u00fcyor. Haberlerin \u00e7o\u011fu tekrar ve yerel fiyat raporu niteli\u011finde oldu\u011fundan g\u00fcven orta d\u00fczeyde tutuldu.",
   "01.12 07:59 N  GPT news failed: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.",
   "01.12 07:59 B5P  NEWS (45 new) score +0.40 conf 0.50: ",
   "01.12 08:02 ERROR B5P: No market data for BZ=F: https://query2.finance.yahoo.com: HTTP 200 {\"chart\":{\"result\":[{\"meta\":{\"currency\":\"USD\",\"symbol\":\"BZ=F\",\"exchangeName\":\"NYM\",\"fullExchangeName\":\"NY Mercantile\",\"i",
@@ -30238,7 +30236,9 @@
   "02.12 09:07 N  GPT news failed: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.",
   "02.12 09:07 N  NEWS (22 new) score -0.60 conf 0.60: Bask\u0131n etki negatif: Ekim enflasyonu (CPI) Aral\u0131k faiz art\u0131r\u0131m\u0131 olas\u0131l\u0131\u011f\u0131n\u0131 g\u00fc\u00e7lendiriyor, Fed'in \u015fahin beklentileri ve g\u00fc\u00e7l\u00fc dolar (DXY 104.50 \u00fczerinde) alt\u0131n \u00fczerinde bask\u0131 yarat\u0131yor, bir\u00e7ok piyasada alt\u0131n fiyat\u0131 d\u00fc\u015f\u00fc\u015fte. Jeopolitik (\u0130ran-K\u00f6rfez petrol riski, sava\u015flar) g\u00fcvenli liman talebi destekleyici olsa da bu etki \u015fahin Fed ve dolar etkisinin gerisinde kal\u0131yor; baz\u0131 teknik \"dip olu\u015fumu\" ve MCX'te y\u00fckseli\u015f sinyalleri ise kar\u0131\u015f\u0131k oldu\u011fu i\u00e7in g\u00fcven s\u0131n\u0131rl\u0131.",
   "02.12 09:20 N  GPT news failed: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.",
-  "02.12 09:20 N  NEWS (14 new) score -0.50 conf 0.60: Faiz art\u0131r\u0131m\u0131 beklentileri g\u00fc\u00e7leniyor (CPI verisi Aral\u0131k art\u0131r\u0131m\u0131n\u0131 destekliyor, JOLTS sonras\u0131 0,5 puanl\u0131k art\u0131r\u0131m bahisleri canland\u0131) ve dolar g\u00fc\u00e7leniyor; bu fakt\u00f6rler alt\u0131n\u0131 3.600 dolar civar\u0131nda bask\u0131l\u0131yor. \u0130ran sava\u015f\u0131 ve H\u00fcrm\u00fcz riski jeopolitik destek sa\u011flasa da bu risk k\u0131smen fiyatlanm\u0131\u015f g\u00f6r\u00fcn\u00fcyor ve ana etki hawkish Fed ile g\u00fc\u00e7l\u00fc dolar olarak kal\u0131yor."
+  "02.12 09:20 N  NEWS (14 new) score -0.50 conf 0.60: Faiz art\u0131r\u0131m\u0131 beklentileri g\u00fc\u00e7leniyor (CPI verisi Aral\u0131k art\u0131r\u0131m\u0131n\u0131 destekliyor, JOLTS sonras\u0131 0,5 puanl\u0131k art\u0131r\u0131m bahisleri canland\u0131) ve dolar g\u00fc\u00e7leniyor; bu fakt\u00f6rler alt\u0131n\u0131 3.600 dolar civar\u0131nda bask\u0131l\u0131yor. \u0130ran sava\u015f\u0131 ve H\u00fcrm\u00fcz riski jeopolitik destek sa\u011flasa da bu risk k\u0131smen fiyatlanm\u0131\u015f g\u00f6r\u00fcn\u00fcyor ve ana etki hawkish Fed ile g\u00fc\u00e7l\u00fc dolar olarak kal\u0131yor.",
+  "02.12 09:32 N  GPT news failed: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.",
+  "02.12 09:32 N  NEWS (7 new) score -0.40 conf 0.60: Bask\u0131n etki faiz art\u0131r\u0131m\u0131 beklentileri ve g\u00fc\u00e7l\u00fc dolar y\u00f6n\u00fcnde: Ekim enflasyon verisi Aral\u0131k faiz art\u0131r\u0131m\u0131n\u0131 destekliyor, Fed'in \u015fahin oldu\u011fu ve dolar/yen 160 seviyesinde g\u00fc\u00e7l\u00fc seyrediyor, bu da alt\u0131n\u0131 bask\u0131l\u0131yor. \u0130ran sava\u015f\u0131 ve H\u00fcrm\u00fcz/K\u00f6rfez petrol riski g\u00fcvenli liman talebini destekleyebilir, ancak bu risk haberlerinin b\u00fcy\u00fck k\u0131sm\u0131 zaten fiyatlanm\u0131\u015f ve etkisi \u015fahin Fed mesaj\u0131n\u0131n gerisinde kal\u0131yor. Haberlerin \u00e7o\u011fu tekrar ve g\u00fcr\u00fclt\u00fc i\u00e7erdi\u011finden g\u00fcven orta seviyede tutuldu."
  ],
  "gold_big": {
   "account": {
@@ -30425,10 +30425,6 @@
   },
   "equity_curve": [
    [
-    1795606935,
-    4963.78
-   ],
-   [
     1795607003,
     4963.78
    ],
@@ -42422,6 +42418,10 @@
    ],
    [
     1796192941,
+    4963.78
+   ],
+   [
+    1796193127,
     4963.78
    ]
   ],
@@ -42537,10 +42537,6 @@
   },
   "equity_curve": [
    [
-    1795606935,
-    4975.18
-   ],
-   [
     1795607003,
     4975.18
    ],
@@ -54534,6 +54530,10 @@
    ],
    [
     1796192941,
+    4975.18
+   ],
+   [
+    1796193127,
     4975.18
    ]
   ],
@@ -54619,10 +54619,6 @@
   },
   "equity_curve": [
    [
-    1795606935,
-    4993.28
-   ],
-   [
     1795607003,
     4993.28
    ],
@@ -66616,6 +66612,10 @@
    ],
    [
     1796192941,
+    4993.28
+   ],
+   [
+    1796193127,
     4993.28
    ]
   ]
@@ -66826,10 +66826,6 @@
   },
   "equity_curve": [
    [
-    1795606935,
-    4969.22
-   ],
-   [
     1795607003,
     4969.22
    ],
@@ -78823,6 +78819,10 @@
    ],
    [
     1796192941,
+    4969.22
+   ],
+   [
+    1796193127,
     4969.22
    ]
   ],
@@ -82901,10 +82901,6 @@
   },
   "equity_curve": [
    [
-    1795606935,
-    5297.35
-   ],
-   [
     1795607003,
     5297.35
    ],
@@ -94898,6 +94894,10 @@
    ],
    [
     1796192941,
+    5297.35
+   ],
+   [
+    1796193127,
     5297.35
    ]
   ],
@@ -96544,10 +96544,6 @@
   },
   "equity_curve": [
    [
-    1795606935,
-    128183.18
-   ],
-   [
     1795607003,
     128183.18
    ],
@@ -108541,6 +108537,10 @@
    ],
    [
     1796192941,
+    128183.18
+   ],
+   [
+    1796193127,
     128183.18
    ]
   ],
@@ -108725,10 +108725,6 @@
   },
   "equity_curve": [
    [
-    1795606935,
-    4876.96
-   ],
-   [
     1795607003,
     4876.96
    ],
@@ -120722,6 +120718,10 @@
    ],
    [
     1796192941,
+    4876.96
+   ],
+   [
+    1796193127,
     4876.96
    ]
   ],
@@ -132543,6 +132543,10 @@
    [
     1796192941,
     100
+   ],
+   [
+    1796193127,
+    100
    ]
   ],
   "score": {},
@@ -132731,8 +132735,8 @@
    "NVDA": 1796173191000,
    "AAPL": 1796173183000,
    "TSLA": 1796173191000,
-   "BRENT": 1796191200000,
-   "WTI": 1796191200000
+   "BRENT": 1796192100000,
+   "WTI": 1796192100000
   },
   "cal": {
    "ts": 1796190388100,
