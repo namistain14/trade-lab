@@ -96,10 +96,6 @@
   },
   "equity_curve": [
    [
-    1795727764,
-    5145.97
-   ],
-   [
     1795727943,
     5145.97
    ],
@@ -12093,6 +12089,10 @@
    ],
    [
     1796242212,
+    5145.97
+   ],
+   [
+    1796242397,
     5145.97
    ]
   ],
@@ -15168,10 +15168,6 @@
   },
   "equity_curve": [
    [
-    1795727764,
-    4868.5
-   ],
-   [
     1795727943,
     4868.5
    ],
@@ -27165,6 +27161,10 @@
    ],
    [
     1796242212,
+    4868.5
+   ],
+   [
+    1796242397,
     4868.5
    ]
   ],
@@ -29939,8 +29939,6 @@
   ]
  },
  "log": [
-  "01.12 21:19 B6  GPT cevap vermedi: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.",
-  "01.12 21:19 B6  karar turu: Claude \u00abPiyasa teknoloji \u00f6nc\u00fcl\u00fc\u011f\u00fcnde pozitif ancak \u00f6\u011fleden sonra yatay ve d\u00fc\u015f\u00fck volatiliteyle konsolide oluyor.\u00bb / GPT \u00ab-\u00bb",
   "01.12 21:31 B6  GPT cevap vermedi: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.",
   "01.12 21:31 B6  karar turu: Claude \u00abPiyasa teknoloji \u00f6nc\u00fcl\u00fc\u011f\u00fcnde pozitif ancak son bir saatte yatay konsolidasyonda; se\u00e7ici ve hafif y\u00fckseli\u015f y\u00f6nl\u00fc bir duru\u015f uygun.\u00bb / GPT \u00ab-\u00bb",
   "01.12 21:43 B6  GPT cevap vermedi: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.",
@@ -30238,7 +30236,9 @@
   "02.12 22:48 B6  GPT cevap vermedi: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.",
   "02.12 22:48 B6  karar turu: Claude \u00abKapan\u0131\u015fa 12 dakika kala piyasa yatay ve teknoloji hafif zay\u0131f; bracket hedefleri bu s\u00fcrede ula\u015f\u0131lamaz oldu\u011fundan ve gece riski ta\u015f\u0131nmak istenmedi\u011finden yeni pozisyon a\u00e7\u0131lm\u0131yor.\u00bb / GPT \u00ab-\u00bb",
   "02.12 23:01 B6  GPT cevap vermedi: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.",
-  "02.12 23:01 B6  karar turu: Claude \u00abSaat 16:01 itibar\u0131yla normal seans kapand\u0131; endeksler yatay kapan\u0131rken mesai sonras\u0131 d\u00fc\u015f\u00fck likidite ve geni\u015f spreadler yeni pozisyon a\u00e7may\u0131 cazip k\u0131lm\u0131yor.\u00bb / GPT \u00ab-\u00bb"
+  "02.12 23:01 B6  karar turu: Claude \u00abSaat 16:01 itibar\u0131yla normal seans kapand\u0131; endeksler yatay kapan\u0131rken mesai sonras\u0131 d\u00fc\u015f\u00fck likidite ve geni\u015f spreadler yeni pozisyon a\u00e7may\u0131 cazip k\u0131lm\u0131yor.\u00bb / GPT \u00ab-\u00bb",
+  "02.12 23:13 B6  GPT cevap vermedi: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.",
+  "02.12 23:13 B6  karar turu: Claude \u00abSaat 16:13 itibar\u0131yla normal seans kapand\u0131; seans sonras\u0131 d\u00fc\u015f\u00fck likidite ve s\u0131n\u0131rl\u0131 haber ak\u0131\u015f\u0131 nedeniyle yeni pozisyon a\u00e7mak i\u00e7in yeterli avantaj g\u00f6r\u00fclm\u00fcyor.\u00bb / GPT \u00ab-\u00bb"
  ],
  "gold_big": {
   "account": {
@@ -30425,10 +30425,6 @@
   },
   "equity_curve": [
    [
-    1795727764,
-    4963.78
-   ],
-   [
     1795727943,
     4963.78
    ],
@@ -42422,6 +42418,10 @@
    ],
    [
     1796242212,
+    4963.78
+   ],
+   [
+    1796242397,
     4963.78
    ]
   ],
@@ -42537,10 +42537,6 @@
   },
   "equity_curve": [
    [
-    1795727764,
-    4975.18
-   ],
-   [
     1795727943,
     4975.18
    ],
@@ -54534,6 +54530,10 @@
    ],
    [
     1796242212,
+    4975.18
+   ],
+   [
+    1796242397,
     4975.18
    ]
   ],
@@ -54619,10 +54619,6 @@
   },
   "equity_curve": [
    [
-    1795727764,
-    4993.28
-   ],
-   [
     1795727943,
     4993.28
    ],
@@ -66616,6 +66612,10 @@
    ],
    [
     1796242212,
+    4993.28
+   ],
+   [
+    1796242397,
     4993.28
    ]
   ]
@@ -66826,10 +66826,6 @@
   },
   "equity_curve": [
    [
-    1795727764,
-    4969.22
-   ],
-   [
     1795727943,
     4969.22
    ],
@@ -78823,6 +78819,10 @@
    ],
    [
     1796242212,
+    4969.22
+   ],
+   [
+    1796242397,
     4969.22
    ]
   ],
@@ -82901,10 +82901,6 @@
   },
   "equity_curve": [
    [
-    1795727764,
-    5297.35
-   ],
-   [
     1795727943,
     5297.35
    ],
@@ -94898,6 +94894,10 @@
    ],
    [
     1796242212,
+    5297.35
+   ],
+   [
+    1796242397,
     5297.35
    ]
   ],
@@ -96544,10 +96544,6 @@
   },
   "equity_curve": [
    [
-    1795727764,
-    128183.18
-   ],
-   [
     1795727943,
     128183.18
    ],
@@ -108542,15 +108538,19 @@
    [
     1796242212,
     128183.18
+   ],
+   [
+    1796242397,
+    128183.18
    ]
   ],
   "open": {},
   "started": "2026-10-23T14:50:15+00:00",
   "market_open": true,
-  "last_decision_ms": 1796241670892,
+  "last_decision_ms": 1796242389685,
   "view": {
-   "ts": 1796241670892,
-   "claude": "Saat 16:01 itibar\u0131yla normal seans kapand\u0131; endeksler yatay kapan\u0131rken mesai sonras\u0131 d\u00fc\u015f\u00fck likidite ve geni\u015f spreadler yeni pozisyon a\u00e7may\u0131 cazip k\u0131lm\u0131yor.",
+   "ts": 1796242389685,
+   "claude": "Saat 16:13 itibar\u0131yla normal seans kapand\u0131; seans sonras\u0131 d\u00fc\u015f\u00fck likidite ve s\u0131n\u0131rl\u0131 haber ak\u0131\u015f\u0131 nedeniyle yeni pozisyon a\u00e7mak i\u00e7in yeterli avantaj g\u00f6r\u00fclm\u00fcyor.",
    "gpt": "",
    "gpt_model": null,
    "claude_model": "claude-opus-5-5",
@@ -108558,7 +108558,7 @@
     "SPY": {
      "claude": [
       "none",
-      0.85
+      0.2
      ],
      "gpt": [
       null,
@@ -108568,7 +108568,7 @@
     "QQQ": {
      "claude": [
       "none",
-      0.8
+      0.2
      ],
      "gpt": [
       null,
@@ -108578,7 +108578,7 @@
     "NVDA": {
      "claude": [
       "none",
-      0.75
+      0.3
      ],
      "gpt": [
       null,
@@ -108588,7 +108588,7 @@
     "AAPL": {
      "claude": [
       "none",
-      0.85
+      0.2
      ],
      "gpt": [
       null,
@@ -108598,7 +108598,7 @@
     "TSLA": {
      "claude": [
       "none",
-      0.7
+      0.3
      ],
      "gpt": [
       null,
@@ -108725,10 +108725,6 @@
   },
   "equity_curve": [
    [
-    1795727764,
-    4876.96
-   ],
-   [
     1795727943,
     4876.96
    ],
@@ -120722,6 +120718,10 @@
    ],
    [
     1796242212,
+    4876.96
+   ],
+   [
+    1796242397,
     4876.96
    ]
   ],
@@ -120980,10 +120980,6 @@
   },
   "equity_curve": [
    [
-    1795727764,
-    100
-   ],
-   [
     1795727943,
     100
    ],
@@ -132977,6 +132973,10 @@
    ],
    [
     1796242212,
+    100
+   ],
+   [
+    1796242397,
     100
    ]
   ],
