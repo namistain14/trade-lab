@@ -1,7 +1,7 @@
 # trade-lab — SANAL işlem denemesi
 
 > ⚠️ Bu tamamen **sanal (paper) trading**. Hiçbir borsaya emir gitmez, gerçek para yoktur.
-> Son güncelleme: 02.12.2026 08:12 (İstanbul)
+> Son güncelleme: 02.12.2026 08:15 (İstanbul)
 
 ## Bot A — Kripto 1 saatlik trend (x1)
 
@@ -103,7 +103,6 @@ Son işlemler:
 ## Son olaylar
 
 ```
-02.12 07:18 N  GPT news failed: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.
 02.12 07:18 N  NEWS (15 new) score -0.60 conf 0.70: Güçlü ABD istihdam verisi ve Fed'de faiz artırımı beklentilerinin yükselmesi, doları 21 aylık zirveye yakın tutarak altın üzerinde ciddi baskı yaratıyor. Orta Doğu ve Lübnan kaynaklı jeopolitik haberler jeopolitik talebi destekleyebilir, ancak bunlar büyük ölçüde fiyatlanmış durumda olduğundan etkisi sınırlı kalmalı.
 02.12 07:30 N  GPT news failed: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.
 02.12 07:30 N  NEWS (14 new) score -0.50 conf 0.60: Yeni başlıklarda dolar endeksi 104.50 üzerinde seyrediyor, Fed'de faiz artırımı beklentileri güçleniyor ve getiriler %5'in üzerinde; bu, altın için 1-4 saatlik dönemde baskı oluşturan bir tablo. Jeopolitik gerilim (İsrail-Lübnan, İran savaşı) haberleri risk primi destekleyebilir, ancak bunlar büyük ölçüde fiyatlanmış ve güçlü ABD iş verisi bu etkiyi geride bırakıyor; ADP verisi kısa vadede yeni bir oynaklık kaynağı olabilir.
@@ -118,6 +117,7 @@ Son işlemler:
 02.12 08:07 ERROR B5P: No market data for BZ=F: https://query2.finance.yahoo.com: HTTP 200 {"chart":{"result":[{"meta":{"currency":"USD","symbol":"BZ=F","exchangeName":"NYM","fullExchangeName":"NY Mercantile","i
 02.12 08:09 ERROR B5P: No market data for BZ=F: https://query2.finance.yahoo.com: HTTP 200 {"chart":{"result":[{"meta":{"currency":"USD","symbol":"BZ=F","exchangeName":"NYM","fullExchangeName":"NY Mercantile","i
 02.12 08:12 ERROR B5P: No market data for BZ=F: https://query2.finance.yahoo.com: HTTP 200 {"chart":{"result":[{"meta":{"currency":"USD","symbol":"BZ=F","exchangeName":"NYM","fullExchangeName":"NY Mercantile","i
+02.12 08:15 ERROR B5P: No market data for BZ=F: https://query2.finance.yahoo.com: HTTP 200 {"chart":{"result":[{"meta":{"currency":"USD","symbol":"BZ=F","exchangeName":"NYM","fullExchangeName":"NY Mercantile","i
 ```
 
 Günlük analiz raporları: `reports/` klasörü. Ayarlar: `config.yaml`.

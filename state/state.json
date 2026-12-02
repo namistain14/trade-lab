@@ -96,10 +96,6 @@
   },
   "equity_curve": [
    [
-    1795602213,
-    5145.97
-   ],
-   [
     1795602392,
     5145.97
    ],
@@ -12093,6 +12089,10 @@
    ],
    [
     1796188379,
+    5145.97
+   ],
+   [
+    1796188559,
     5145.97
    ]
   ],
@@ -15168,10 +15168,6 @@
   },
   "equity_curve": [
    [
-    1795602213,
-    4868.5
-   ],
-   [
     1795602392,
     4868.5
    ],
@@ -27165,6 +27161,10 @@
    ],
    [
     1796188379,
+    4868.5
+   ],
+   [
+    1796188559,
     4868.5
    ]
   ],
@@ -29939,7 +29939,6 @@
   ]
  },
  "log": [
-  "01.12 06:32 N  GPT news failed: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.",
   "01.12 06:32 N  NEWS (8 new) score -0.50 conf 0.60: Alt\u0131n, g\u00fc\u00e7lenen dolar ve Fed faiz art\u0131r\u0131m\u0131 beklentileri nedeniyle bask\u0131 alt\u0131nda; haberlerde alt\u0131n 3.600 dolara do\u011fru geriliyor ve ETF \u00e7\u0131k\u0131\u015flar\u0131 s\u00fcr\u00fcyor. Jeopolitik risk haberleri (Ukrayna, \u0130ran) g\u00fcvenli liman talebini destekleyebilir, ancak bu etki bug\u00fcnk\u00fc faiz ve dolar bask\u0131s\u0131n\u0131n gerisinde kal\u0131yor; ABD istihdam verisi k\u0131sa vadeli oynakl\u0131k yaratabilir.",
   "01.12 06:44 N  GPT news failed: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.",
   "01.12 06:44 N  NEWS (16 new) score -0.50 conf 0.60: Faiz art\u0131r\u0131m\u0131 beklentileri ve g\u00fc\u00e7lenen dolar alt\u0131n\u0131 bask\u0131l\u0131yor; alt\u0131n Kas\u0131m'da %6,3 d\u00fc\u015ft\u00fc, ETF \u00e7\u0131k\u0131\u015flar\u0131 s\u00fcr\u00fcyor ve fiyat 3.600 dolar civar\u0131na do\u011fru geriliyor. G\u00fcvenli liman talebini destekleyecek bir yeni jeopolitik \u015fok g\u00f6r\u00fcnm\u00fcyor, bu nedenle k\u0131sa vadeli g\u00f6r\u00fcn\u00fcm negatif; ancak ABD istihdam verisi \u00f6ncesi belirsizlik ve k\u0131sa vadeli teknik toparlanma riski g\u00fcveni s\u0131n\u0131rl\u0131yor.",
@@ -30238,7 +30237,8 @@
   "02.12 08:07 N  NEWS (11 new) score -0.50 conf 0.60: Faiz art\u0131r\u0131m\u0131 beklentileri (hatta 50 baz puanl\u0131k art\u0131\u015f ihtimali) ve 21 ayl\u0131k zirveye yak\u0131n dolar, alt\u0131n \u00fczerinde bask\u0131 yarat\u0131yor; FXStreet de alt\u0131n\u0131n 3.600 dolar\u0131n alt\u0131nda k\u0131r\u0131lgan oldu\u011funu belirtiyor. Ortadaki Orta Do\u011fu gerilimi ve \u0130ran'\u0131n K\u00f6rfez petrol ihracat\u0131n\u0131 tehdit etmesi g\u00fcvenli liman talebi yaratabilir, ancak bu etkiler petrol kaynakl\u0131 enflasyon ve sertle\u015fen Fed beklentileri yoluyla alt\u0131n\u0131 yine a\u015fa\u011f\u0131 \u00e7ekebilir; ABD i\u015fsizlik verisi \u00f6ncesi belirsizlik nedeniyle g\u00fcven s\u0131n\u0131rl\u0131.",
   "02.12 08:07 ERROR B5P: No market data for BZ=F: https://query2.finance.yahoo.com: HTTP 200 {\"chart\":{\"result\":[{\"meta\":{\"currency\":\"USD\",\"symbol\":\"BZ=F\",\"exchangeName\":\"NYM\",\"fullExchangeName\":\"NY Mercantile\",\"i",
   "02.12 08:09 ERROR B5P: No market data for BZ=F: https://query2.finance.yahoo.com: HTTP 200 {\"chart\":{\"result\":[{\"meta\":{\"currency\":\"USD\",\"symbol\":\"BZ=F\",\"exchangeName\":\"NYM\",\"fullExchangeName\":\"NY Mercantile\",\"i",
-  "02.12 08:12 ERROR B5P: No market data for BZ=F: https://query2.finance.yahoo.com: HTTP 200 {\"chart\":{\"result\":[{\"meta\":{\"currency\":\"USD\",\"symbol\":\"BZ=F\",\"exchangeName\":\"NYM\",\"fullExchangeName\":\"NY Mercantile\",\"i"
+  "02.12 08:12 ERROR B5P: No market data for BZ=F: https://query2.finance.yahoo.com: HTTP 200 {\"chart\":{\"result\":[{\"meta\":{\"currency\":\"USD\",\"symbol\":\"BZ=F\",\"exchangeName\":\"NYM\",\"fullExchangeName\":\"NY Mercantile\",\"i",
+  "02.12 08:15 ERROR B5P: No market data for BZ=F: https://query2.finance.yahoo.com: HTTP 200 {\"chart\":{\"result\":[{\"meta\":{\"currency\":\"USD\",\"symbol\":\"BZ=F\",\"exchangeName\":\"NYM\",\"fullExchangeName\":\"NY Mercantile\",\"i"
  ],
  "gold_big": {
   "account": {
@@ -30425,10 +30425,6 @@
   },
   "equity_curve": [
    [
-    1795602213,
-    4963.78
-   ],
-   [
     1795602392,
     4963.78
    ],
@@ -42422,6 +42418,10 @@
    ],
    [
     1796188379,
+    4963.78
+   ],
+   [
+    1796188559,
     4963.78
    ]
   ],
@@ -42537,10 +42537,6 @@
   },
   "equity_curve": [
    [
-    1795602213,
-    4975.18
-   ],
-   [
     1795602392,
     4975.18
    ],
@@ -54534,6 +54530,10 @@
    ],
    [
     1796188379,
+    4975.18
+   ],
+   [
+    1796188559,
     4975.18
    ]
   ],
@@ -54619,10 +54619,6 @@
   },
   "equity_curve": [
    [
-    1795602213,
-    4993.28
-   ],
-   [
     1795602392,
     4993.28
    ],
@@ -66616,6 +66612,10 @@
    ],
    [
     1796188379,
+    4993.28
+   ],
+   [
+    1796188559,
     4993.28
    ]
   ]
@@ -66826,10 +66826,6 @@
   },
   "equity_curve": [
    [
-    1795602213,
-    4969.22
-   ],
-   [
     1795602392,
     4969.22
    ],
@@ -78823,6 +78819,10 @@
    ],
    [
     1796188379,
+    4969.22
+   ],
+   [
+    1796188559,
     4969.22
    ]
   ],
@@ -82901,10 +82901,6 @@
   },
   "equity_curve": [
    [
-    1795602213,
-    5297.35
-   ],
-   [
     1795602392,
     5297.35
    ],
@@ -94898,6 +94894,10 @@
    ],
    [
     1796188379,
+    5297.35
+   ],
+   [
+    1796188559,
     5297.35
    ]
   ],
@@ -96544,10 +96544,6 @@
   },
   "equity_curve": [
    [
-    1795602213,
-    128183.18
-   ],
-   [
     1795602392,
     128183.18
    ],
@@ -108541,6 +108537,10 @@
    ],
    [
     1796188379,
+    128183.18
+   ],
+   [
+    1796188559,
     128183.18
    ]
   ],
@@ -108725,10 +108725,6 @@
   },
   "equity_curve": [
    [
-    1795602213,
-    4876.96
-   ],
-   [
     1795602392,
     4876.96
    ],
@@ -120722,6 +120718,10 @@
    ],
    [
     1796188379,
+    4876.96
+   ],
+   [
+    1796188559,
     4876.96
    ]
   ],
@@ -132435,6 +132435,10 @@
    [
     1796188379,
     100
+   ],
+   [
+    1796188559,
+    100
    ]
   ],
   "score": {},
@@ -132615,7 +132619,7 @@
    "AAPL": 1796173183000,
    "TSLA": 1796173191000,
    "BRENT": 1796185040000,
-   "WTI": 1796185800000
+   "WTI": 1796187600000
   },
   "cal": {
    "ts": 1796121995766,
