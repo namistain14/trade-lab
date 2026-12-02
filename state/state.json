@@ -96,10 +96,6 @@
   },
   "equity_curve": [
    [
-    1795710823,
-    5145.97
-   ],
-   [
     1795711003,
     5145.97
    ],
@@ -12093,6 +12089,10 @@
    ],
    [
     1796225438,
+    5145.97
+   ],
+   [
+    1796225623,
     5145.97
    ]
   ],
@@ -15168,10 +15168,6 @@
   },
   "equity_curve": [
    [
-    1795710823,
-    4868.5
-   ],
-   [
     1795711003,
     4868.5
    ],
@@ -27165,6 +27161,10 @@
    ],
    [
     1796225438,
+    4868.5
+   ],
+   [
+    1796225623,
     4868.5
    ]
   ],
@@ -29939,8 +29939,6 @@
   ]
  },
  "log": [
-  "01.12 17:43 B6  GPT cevap vermedi: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.",
-  "01.12 17:43 B6  karar turu: Claude \u00abPiyasa hafif pozitif ama son bir saatte yatay seyrediyor; hisse bazl\u0131 g\u00f6receli g\u00fc\u00e7 ve zay\u0131fl\u0131k \u00f6ne \u00e7\u0131k\u0131yor.\u00bb / GPT \u00ab-\u00bb",
   "01.12 17:46 S3  GPT: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.",
   "01.12 17:46 S3  KURUL AAPL: i\u015flem yok, \u00fc\u00e7 \u00fcyeden biri cevap vermedi",
   "01.12 17:50 N  GPT news failed: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.",
@@ -30238,7 +30236,9 @@
   "02.12 18:21 B6  GPT cevap vermedi: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.",
   "02.12 18:21 B6  karar turu: Claude \u00abPiyasa genelde yatay, teknoloji NVDA'n\u0131n d\u00fczenleyici haberleriyle bask\u0131 alt\u0131nda; hisseye \u00f6zg\u00fc haber ak\u0131\u015f\u0131 \u00f6n planda.\u00bb / GPT \u00ab-\u00bb",
   "02.12 18:30 N  GPT news failed: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.",
-  "02.12 18:30 N  NEWS (10 new) score +0.30 conf 0.45: Yeni haberlerde zay\u0131f istihdam verisinin faiz art\u0131r\u0131m\u0131 beklentilerini yumu\u015fatmas\u0131 alt\u0131n i\u00e7in olumlu; ABD-\u0130ran sava\u015f\u0131nda bar\u0131\u015f anla\u015fmas\u0131n\u0131n reddedilmesi ve Ukrayna sava\u015f\u0131n\u0131n yay\u0131lma riski de g\u00fcvenli liman talebini destekliyor. Buna kar\u015f\u0131n Fed'in faiz art\u0131r\u0131m\u0131 tart\u0131\u015fmalar\u0131 ve dolar/petrol kaynakl\u0131 bask\u0131 gibi eski haberler alt\u0131n\u0131 s\u0131n\u0131rlayabilir, bu nedenle g\u00fcven orta d\u00fczeyde tutuldu."
+  "02.12 18:30 N  NEWS (10 new) score +0.30 conf 0.45: Yeni haberlerde zay\u0131f istihdam verisinin faiz art\u0131r\u0131m\u0131 beklentilerini yumu\u015fatmas\u0131 alt\u0131n i\u00e7in olumlu; ABD-\u0130ran sava\u015f\u0131nda bar\u0131\u015f anla\u015fmas\u0131n\u0131n reddedilmesi ve Ukrayna sava\u015f\u0131n\u0131n yay\u0131lma riski de g\u00fcvenli liman talebini destekliyor. Buna kar\u015f\u0131n Fed'in faiz art\u0131r\u0131m\u0131 tart\u0131\u015fmalar\u0131 ve dolar/petrol kaynakl\u0131 bask\u0131 gibi eski haberler alt\u0131n\u0131 s\u0131n\u0131rlayabilir, bu nedenle g\u00fcven orta d\u00fczeyde tutuldu.",
+  "02.12 18:33 B6  GPT cevap vermedi: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.",
+  "02.12 18:33 B6  karar turu: Claude \u00abPiyasa hafif negatif ve y\u00f6ns\u00fcz; teknoloji NVDA haberiyle bask\u0131 alt\u0131nda, Tesla ise g\u00f6receli g\u00fc\u00e7 g\u00f6steriyor.\u00bb / GPT \u00ab-\u00bb"
  ],
  "gold_big": {
   "account": {
@@ -30425,10 +30425,6 @@
   },
   "equity_curve": [
    [
-    1795710823,
-    4963.78
-   ],
-   [
     1795711003,
     4963.78
    ],
@@ -42422,6 +42418,10 @@
    ],
    [
     1796225438,
+    4963.78
+   ],
+   [
+    1796225623,
     4963.78
    ]
   ],
@@ -42537,10 +42537,6 @@
   },
   "equity_curve": [
    [
-    1795710823,
-    4975.18
-   ],
-   [
     1795711003,
     4975.18
    ],
@@ -54534,6 +54530,10 @@
    ],
    [
     1796225438,
+    4975.18
+   ],
+   [
+    1796225623,
     4975.18
    ]
   ],
@@ -54619,10 +54619,6 @@
   },
   "equity_curve": [
    [
-    1795710823,
-    4993.28
-   ],
-   [
     1795711003,
     4993.28
    ],
@@ -66616,6 +66612,10 @@
    ],
    [
     1796225438,
+    4993.28
+   ],
+   [
+    1796225623,
     4993.28
    ]
   ]
@@ -66826,10 +66826,6 @@
   },
   "equity_curve": [
    [
-    1795710823,
-    4969.22
-   ],
-   [
     1795711003,
     4969.22
    ],
@@ -78823,6 +78819,10 @@
    ],
    [
     1796225438,
+    4969.22
+   ],
+   [
+    1796225623,
     4969.22
    ]
   ],
@@ -82901,10 +82901,6 @@
   },
   "equity_curve": [
    [
-    1795710823,
-    5297.35
-   ],
-   [
     1795711003,
     5297.35
    ],
@@ -94898,6 +94894,10 @@
    ],
    [
     1796225438,
+    5297.35
+   ],
+   [
+    1796225623,
     5297.35
    ]
   ],
@@ -96544,10 +96544,6 @@
   },
   "equity_curve": [
    [
-    1795710823,
-    128183.18
-   ],
-   [
     1795711003,
     128183.18
    ],
@@ -108542,15 +108538,19 @@
    [
     1796225438,
     128183.18
+   ],
+   [
+    1796225623,
+    128183.18
    ]
   ],
   "open": {},
   "started": "2026-10-23T14:50:15+00:00",
   "market_open": true,
-  "last_decision_ms": 1796224890486,
+  "last_decision_ms": 1796225611825,
   "view": {
-   "ts": 1796224890486,
-   "claude": "Piyasa genelde yatay, teknoloji NVDA'n\u0131n d\u00fczenleyici haberleriyle bask\u0131 alt\u0131nda; hisseye \u00f6zg\u00fc haber ak\u0131\u015f\u0131 \u00f6n planda.",
+   "ts": 1796225611825,
+   "claude": "Piyasa hafif negatif ve y\u00f6ns\u00fcz; teknoloji NVDA haberiyle bask\u0131 alt\u0131nda, Tesla ise g\u00f6receli g\u00fc\u00e7 g\u00f6steriyor.",
    "gpt": "",
    "gpt_model": null,
    "claude_model": "claude-opus-5-5",
@@ -108558,7 +108558,7 @@
     "SPY": {
      "claude": [
       "none",
-      0.25
+      0.4
      ],
      "gpt": [
       null,
@@ -108568,7 +108568,7 @@
     "QQQ": {
      "claude": [
       "none",
-      0.3
+      0.4
      ],
      "gpt": [
       null,
@@ -108577,7 +108577,7 @@
     },
     "NVDA": {
      "claude": [
-      "short",
+      "none",
       0.45
      ],
      "gpt": [
@@ -108588,7 +108588,7 @@
     "AAPL": {
      "claude": [
       "none",
-      0.3
+      0.5
      ],
      "gpt": [
       null,
@@ -108598,7 +108598,7 @@
     "TSLA": {
      "claude": [
       "long",
-      0.5
+      0.55
      ],
      "gpt": [
       null,
@@ -108725,10 +108725,6 @@
   },
   "equity_curve": [
    [
-    1795710823,
-    4876.96
-   ],
-   [
     1795711003,
     4876.96
    ],
@@ -120722,6 +120718,10 @@
    ],
    [
     1796225438,
+    4876.96
+   ],
+   [
+    1796225623,
     4876.96
    ]
   ],
@@ -120980,10 +120980,6 @@
   },
   "equity_curve": [
    [
-    1795710823,
-    100
-   ],
-   [
     1795711003,
     100
    ],
@@ -132977,6 +132973,10 @@
    ],
    [
     1796225438,
+    100
+   ],
+   [
+    1796225623,
     100
    ]
   ],
