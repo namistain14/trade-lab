@@ -96,10 +96,6 @@
   },
   "equity_curve": [
    [
-    1795701293,
-    5145.97
-   ],
-   [
     1795701472,
     5145.97
    ],
@@ -12093,6 +12089,10 @@
    ],
    [
     1796215755,
+    5145.97
+   ],
+   [
+    1796215940,
     5145.97
    ]
   ],
@@ -15168,10 +15168,6 @@
   },
   "equity_curve": [
    [
-    1795701293,
-    4868.5
-   ],
-   [
     1795701472,
     4868.5
    ],
@@ -27166,34 +27162,29 @@
    [
     1796215755,
     4868.5
+   ],
+   [
+    1796215940,
+    4868.5
    ]
   ],
   "news": {
-   "score": 0.05,
-   "confidence": 0.15,
-   "reason": "Ba\u015fl\u0131klar\u0131n b\u00fcy\u00fck \u00e7o\u011funlu\u011fu alt\u0131n fiyat\u0131n\u0131 do\u011frudan etkilemeyen konular (Buffett'\u0131n \u00f6l\u00fcm\u00fc, MLB lokavt\u0131, havaliman\u0131 ad\u0131 vb.). Fed, reel faiz, dolar, enflasyon veya merkez bankas\u0131 al\u0131mlar\u0131na dair yeni bir haber yok; yaln\u0131zca \u00c7in'in uzay tabanl\u0131 silah testi ve \u0130ngiltere'nin yapt\u0131r\u0131m duyurusu gibi zay\u0131f jeopolitik gerilim sinyalleri var, bunlar\u0131n g\u00fcvenli liman talebini belirgin bi\u00e7imde art\u0131rmas\u0131 beklenmez.",
-   "n": 24,
-   "ts": 1796215183025,
-   "new_headlines": 1,
+   "score": -0.6,
+   "confidence": 0.7,
+   "reason": "Fed'in faiz art\u0131r\u0131m\u0131 beklentileri g\u00fc\u00e7leniyor, dolar 21 ayl\u0131k zirvede ve ger\u00e7ek faizler y\u00fckseliyor; bu alt\u0131n i\u00e7in net bask\u0131. Jeopolitik tarafta g\u00fcvenli liman talebini destekleyecek yeni bir kriz ba\u015fl\u0131\u011f\u0131 yok, bu nedenle d\u00fc\u015f\u00fc\u015f y\u00f6nl\u00fc g\u00f6r\u00fc\u015f hakim.",
+   "n": 45,
+   "ts": 1796215937113,
+   "new_headlines": 37,
    "key_events": [
-    "\u00c7in'in uzay tabanl\u0131 silah testi (Pentagon) - s\u0131n\u0131rl\u0131 g\u00fcvenli liman etkisi",
-    "Kuzey Kore-\u00c7in yak\u0131nla\u015fmas\u0131 - jeopolitik, do\u011frudan etkisi zay\u0131f",
-    "Fed, enflasyon, dolar veya merkez bankas\u0131 alt\u0131na dair yeni haber yok"
+    "Fed'in bu ay ve gelecek y\u0131l ba\u015f\u0131nda faiz art\u0131rmas\u0131 beklentisi (Reuters)",
+    "DXY 21 ayl\u0131k zirvede; JOLTS i\u015fg\u00fcc\u00fc verisi g\u00fc\u00e7l\u00fc (7,74 milyon)",
+    "Alt\u0131n 3.600 dolar\u0131n alt\u0131na geriledi, i\u015fg\u00fcc\u00fc verisi sonras\u0131 bask\u0131"
    ],
    "gpt": null,
    "score_placeholder": "none",
    "score_note": "none"
   },
   "news_history": [
-   {
-    "ts": 1795772665695,
-    "score": -0.25,
-    "confidence": 0.4,
-    "reason": "",
-    "new": 13,
-    "gpt_score": null,
-    "gpt_confidence": null
-   },
    {
     "ts": 1795773385049,
     "score": -0.2,
@@ -29884,42 +29875,70 @@
     "new": 1,
     "gpt_score": null,
     "gpt_confidence": null
+   },
+   {
+    "ts": 1796215937113,
+    "score": -0.6,
+    "confidence": 0.7,
+    "reason": "Fed'in faiz art\u0131r\u0131m\u0131 beklentileri g\u00fc\u00e7leniyor, dolar 21 ayl\u0131k zirvede ve ger\u00e7ek faizler y\u00fckseliyor; bu alt\u0131n i\u00e7in net bask\u0131. Jeopolitik tarafta g\u00fcvenli liman talebini destekleyecek yeni bir kriz ba\u015fl\u0131\u011f\u0131 yok, bu nedenle d\u00fc\u015f\u00fc\u015f y\u00f6nl\u00fc g\u00f6r\u00fc\u015f hakim.",
+    "new": 37,
+    "gpt_score": null,
+    "gpt_confidence": null
    }
   ],
   "news_calls": {
    "date": "2026-12-02",
-   "n": 78
+   "n": 79
   },
   "news_seen": [
+   "Gold Fields raises cash in Northern Star bid to A$9.75 - businessnewssouthafrica.co.za",
+   "Australian Dollar: Likely to range-trade against US Dollar \u2013 UOB - Mitrade",
+   "Gold price today, Wednesday, December 2, 2026: Gold prices hold onto weekly gains for third straight day - Yahoo Finance",
+   "Fed to raise interest rates this month and again early next year - Reuters",
+   "Economists expect Fed funds rate to peak-4.5% amid inflation concerns - Crypto Briefing",
+   "Dollar firm on Fed hike bets, yen at 161 puts Japan intervention in focus - The Lufkin Daily News",
    "Where will Warren Buffett's billions go?",
+   "Gold Price Today 2 Dec 2026: Gold Below $3,600 on Jobs Data - Admirals",
+   "Could credit card interest rates change soon? What holiday shoppers should know - Scripps News",
    "California officials vote to strip John Wayne's name from airport",
+   "US Dollar Falls Early Wednesday Ahead of ADP Private Payrolls, Weekly Oil Stocks - marketscreener.com",
+   "Bengaluru Bullion Rates Dec 2: Gold & Silver Closing Prices - Rediff Money",
+   "Gold Price Drops Rs 2,000 to Rs 1.26 Lakh/10gm for 3rd Day - Rediff Money",
    "Why a campaign for children to pray at dawn is dividing Algeria",
+   "US Dollar: Strong rates backdrop supports Greenback \u2013 ING - FXStreet",
+   "Gold Price Analysis as Buyers Target $3,920 Ahead of December Trading - Brave New Coin",
+   "Gold Fields bets Northern Star investors will force talks - MiningMX",
+   "Gold rises ahead of US jobs data as strong dollar limits gains - \u0633\u0627\u0646\u0627",
+   "Dollar holds near liberation day highs as US JOLTS job openings jump to 7.74 million - FXStreet",
+   "US Dollar and Chinese Yuan Rise on BCSE on December 2 - REFORM.news",
+   "Gold prices rise by Tk 3,149 hours after morning cut - New Age BD",
+   "Cabral Gold Gives Ground as Cuiu Cuiu Ramp-Up Tests Patience - kalkine.ca",
+   "Japanese Yen: Weakness against US Dollar raises intervention risk - MUFG - FXStreet",
+   "Mike Wilson Says \u201cthe Market Has Done Much of the Fed\u2019s Work for It\u201d - 24/7 Wall St.",
+   "Gold Rate Today in India, 02 Dec 2026 - Live 18K, 22K & 24K Gold Prices - Kotak Neo",
+   "BAJUS reverses morning gold price cut within seven hours - Daily Observer",
+   "Dollar Rises to 21-Month High as Fed Rate-Rise Bets Ramp Up - marketscreener.com",
+   "Gold price at the close of the session on December 2: World gold prices surge - Laodong.vn",
+   "Indian Rupee tumbles due to rising oil prices, rallying US Dollar - FXStreet",
+   "US Dollar Index (DXY) hits fresh 21-month highs with ADP jobs data on tap - FXStreet",
    "Several injured in fire at Central African Republic facility housing US-deported migrants",
+   "US Dollar Index Hits 21-Month High as Japanese Yen Breaks 161 and Taiwan Dollar Slips Below 33 in Intraday Trading - BigGo Finance",
    "UK to sanction 'Russia's answer' to Starlink satellite system",
+   "What\u2019s Driving the Canadian Dollar\u2019s Losing Streak? - Morningstar",
+   "Gold Price Forecast: Tightening Liquidity Puts Recovery at Risk - FXEmpire",
+   "US Treasury says its moves to isolate Iran's economy are working - Reuters",
    "China tested a new space-based weapon, Pentagon says",
+   "Gold Price Today on December 02, 2026 - USA Today",
+   "Gold holds above $3,600, Fed rate hike bets keep gains in check - FXStreet",
+   "Private Investors Reload Gold Holdings as Prices Crash - BullionVault",
+   "Rupee drops 55 paise to settle at 92.97 against US dollar - Deccan Herald",
    "Open second bank account in case of cyber shutdown, Britons told",
+   "Gold price outlook: 8 factors that could determine whether prices fall further or rebound - TradingView",
    "Republicans say Huang was evasive in testimony and had 'wilful blindness' in China spy scandal",
-   "US considering new Arctic strategy that would push allies to ramp up security spending",
-   "How community supermarkets are a vital 'stop gap'",
-   "Obama and Clinton lead tributes after billionaire investor Warren Buffett dies aged 96",
-   "Ugandan music legend Jose Chameleone dies aged 47",
-   "Chinese cuisine gains Unesco cultural heritage status",
-   "MLB lockout begins after failure to agree deal",
-   "'Like Hogwarts' - why rising female tennis stars are off to US colleges",
-   "Chinese man to be charged with murder after pushing woman onto Tokyo train tracks",
-   "New Citizens Advice hub opens after demand",
-   "Christmas toy exchange cancelled over venue woes",
-   "'Soaring cost has forced us to stop selling fuel'",
-   "From Omaha to ukuleles: What set billionaire Buffett apart from the super-rich",
-   "Warren Buffett: Not your average billionaire",
-   "North Korea and China pledged closer ties in Kim's first state visit",
-   "Watch: How Warren Buffett became a billionaire through investing",
-   "Jensen Huang tells US Congress he doesn't believe he gave sensitive information to alleged China spy"
+   "Japanese Yen falls against US Dollar as fears of Japan\u2019s intervention intensify - www.tmgm.com"
   ]
  },
  "log": [
-  "01.12 13:47 S3  GPT: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.",
-  "01.12 13:47 S3  KURUL BRENT: i\u015flem yok, \u00fc\u00e7 \u00fcyeden biri cevap vermedi",
   "01.12 13:49 N  GPT news failed: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.",
   "01.12 13:49 N  NEWS (12 new) score -0.50 conf 0.60: Dolar 20 ayl\u0131k zirveye yak\u0131n seyrediyor ve Fed faiz art\u0131r\u0131m\u0131 beklentileri yeniden g\u00fc\u00e7leniyor; bu, alt\u0131n i\u00e7in hem g\u00fc\u00e7l\u00fc dolar hem de reel faiz bask\u0131s\u0131 anlam\u0131na geliyor. \u0130srail'in L\u00fcbnan'daki sava\u015f su\u00e7lar\u0131na ili\u015fkin BM raporu ve Ukrayna'daki sald\u0131r\u0131lar g\u00fcvenli liman talebini bir miktar destekleyebilir, ancak bu geli\u015fmelerin b\u00fcy\u00fck k\u0131sm\u0131 zaten fiyatlanm\u0131\u015f g\u00f6r\u00fcn\u00fcyor ve etkisi s\u0131n\u0131rl\u0131 kalabilir.",
   "01.12 14:01 N  GPT news failed: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.",
@@ -30217,7 +30236,9 @@
   "02.12 15:39 N  GPT news failed: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.",
   "02.12 15:39 N  NEWS (1 new) score +0.05 conf 0.15: Ba\u015fl\u0131klar\u0131n b\u00fcy\u00fck \u00e7o\u011funlu\u011fu alt\u0131n fiyat\u0131n\u0131 do\u011frudan etkilemeyen konular (Buffett'\u0131n \u00f6l\u00fcm\u00fc, MLB lokavt\u0131, havaliman\u0131 ad\u0131 vb.). Fed, reel faiz, dolar, enflasyon veya merkez bankas\u0131 al\u0131mlar\u0131na dair yeni bir haber yok; yaln\u0131zca \u00c7in'in uzay tabanl\u0131 silah testi ve \u0130ngiltere'nin yapt\u0131r\u0131m duyurusu gibi zay\u0131f jeopolitik gerilim sinyalleri var, bunlar\u0131n g\u00fcvenli liman talebini belirgin bi\u00e7imde art\u0131rmas\u0131 beklenmez.",
   "02.12 15:43 N  GPT news failed: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.",
-  "02.12 15:43 B5P  NEWS (45 new) score +0.60 conf 0.60: H\u00fcrm\u00fcz Bo\u011faz\u0131'nda tanker yang\u0131n\u0131 ve may\u0131n \u00e7arpmalar\u0131 haberleri (IRGC iddias\u0131, ba\u011f\u0131ms\u0131z do\u011frulama yok) arz riskini art\u0131r\u0131yor ve Brent'i 96 dolar\u0131 \u00fczerine ta\u015f\u0131yan y\u00fckseli\u015fi destekliyor. Bu haberler fiyatta k\u0131smen yans\u0131m\u0131\u015f oldu\u011fu ve kaynaklar\u0131n bir k\u0131sm\u0131 do\u011frulanmad\u0131\u011f\u0131 i\u00e7in g\u00fcven orta d\u00fczeyde tutuldu."
+  "02.12 15:43 B5P  NEWS (45 new) score +0.60 conf 0.60: H\u00fcrm\u00fcz Bo\u011faz\u0131'nda tanker yang\u0131n\u0131 ve may\u0131n \u00e7arpmalar\u0131 haberleri (IRGC iddias\u0131, ba\u011f\u0131ms\u0131z do\u011frulama yok) arz riskini art\u0131r\u0131yor ve Brent'i 96 dolar\u0131 \u00fczerine ta\u015f\u0131yan y\u00fckseli\u015fi destekliyor. Bu haberler fiyatta k\u0131smen yans\u0131m\u0131\u015f oldu\u011fu ve kaynaklar\u0131n bir k\u0131sm\u0131 do\u011frulanmad\u0131\u011f\u0131 i\u00e7in g\u00fcven orta d\u00fczeyde tutuldu.",
+  "02.12 15:52 N  GPT news failed: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.",
+  "02.12 15:52 N  NEWS (37 new) score -0.60 conf 0.70: Fed'in faiz art\u0131r\u0131m\u0131 beklentileri g\u00fc\u00e7leniyor, dolar 21 ayl\u0131k zirvede ve ger\u00e7ek faizler y\u00fckseliyor; bu alt\u0131n i\u00e7in net bask\u0131. Jeopolitik tarafta g\u00fcvenli liman talebini destekleyecek yeni bir kriz ba\u015fl\u0131\u011f\u0131 yok, bu nedenle d\u00fc\u015f\u00fc\u015f y\u00f6nl\u00fc g\u00f6r\u00fc\u015f hakim."
  ],
  "gold_big": {
   "account": {
@@ -30404,10 +30425,6 @@
   },
   "equity_curve": [
    [
-    1795701293,
-    4963.78
-   ],
-   [
     1795701472,
     4963.78
    ],
@@ -42401,6 +42418,10 @@
    ],
    [
     1796215755,
+    4963.78
+   ],
+   [
+    1796215940,
     4963.78
    ]
   ],
@@ -42516,10 +42537,6 @@
   },
   "equity_curve": [
    [
-    1795701293,
-    4975.18
-   ],
-   [
     1795701472,
     4975.18
    ],
@@ -54513,6 +54530,10 @@
    ],
    [
     1796215755,
+    4975.18
+   ],
+   [
+    1796215940,
     4975.18
    ]
   ],
@@ -54598,10 +54619,6 @@
   },
   "equity_curve": [
    [
-    1795701293,
-    4993.28
-   ],
-   [
     1795701472,
     4993.28
    ],
@@ -66595,6 +66612,10 @@
    ],
    [
     1796215755,
+    4993.28
+   ],
+   [
+    1796215940,
     4993.28
    ]
   ]
@@ -66805,10 +66826,6 @@
   },
   "equity_curve": [
    [
-    1795701293,
-    4969.22
-   ],
-   [
     1795701472,
     4969.22
    ],
@@ -78802,6 +78819,10 @@
    ],
    [
     1796215755,
+    4969.22
+   ],
+   [
+    1796215940,
     4969.22
    ]
   ],
@@ -82880,10 +82901,6 @@
   },
   "equity_curve": [
    [
-    1795701293,
-    5297.35
-   ],
-   [
     1795701472,
     5297.35
    ],
@@ -94877,6 +94894,10 @@
    ],
    [
     1796215755,
+    5297.35
+   ],
+   [
+    1796215940,
     5297.35
    ]
   ],
@@ -96523,10 +96544,6 @@
   },
   "equity_curve": [
    [
-    1795701293,
-    128183.18
-   ],
-   [
     1795701472,
     128183.18
    ],
@@ -108520,6 +108537,10 @@
    ],
    [
     1796215755,
+    128183.18
+   ],
+   [
+    1796215940,
     128183.18
    ]
   ],
@@ -108704,10 +108725,6 @@
   },
   "equity_curve": [
    [
-    1795701293,
-    4876.96
-   ],
-   [
     1795701472,
     4876.96
    ],
@@ -120701,6 +120718,10 @@
    ],
    [
     1796215755,
+    4876.96
+   ],
+   [
+    1796215940,
     4876.96
    ]
   ],
@@ -120950,10 +120971,6 @@
   },
   "equity_curve": [
    [
-    1795701293,
-    100
-   ],
-   [
     1795701472,
     100
    ],
@@ -132947,6 +132964,10 @@
    ],
    [
     1796215755,
+    100
+   ],
+   [
+    1796215940,
     100
    ]
   ],
