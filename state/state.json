@@ -96,10 +96,6 @@
   },
   "equity_curve": [
    [
-    1795760043,
-    5145.97
-   ],
-   [
     1795760229,
     5145.97
    ],
@@ -12093,6 +12089,10 @@
    ],
    [
     1796274632,
+    5145.97
+   ],
+   [
+    1796274812,
     5145.97
    ]
   ],
@@ -15168,10 +15168,6 @@
   },
   "equity_curve": [
    [
-    1795760043,
-    4868.5
-   ],
-   [
     1795760229,
     4868.5
    ],
@@ -27165,6 +27161,10 @@
    ],
    [
     1796274632,
+    4868.5
+   ],
+   [
+    1796274812,
     4868.5
    ]
   ],
@@ -29939,8 +29939,6 @@
   ]
  },
  "log": [
-  "02.12 11:33 N  NEWS (13 new) score -0.50 conf 0.60: Dolar 21 ayl\u0131k zirveye yak\u0131n seyrediyor ve Fed'de Aral\u0131k'ta faiz art\u0131r\u0131m\u0131 beklentileri g\u00fc\u00e7leniyor; g\u00fc\u00e7l\u00fc JOLTS verisi de bunu destekliyor. Bu ko\u015fullarda \u0130ran sava\u015f\u0131 gibi jeopolitik risklere ra\u011fmen alt\u0131n g\u00fcvenli liman talebini yans\u0131tamay\u0131p d\u00fc\u015f\u00fc\u015f e\u011filiminde kal\u0131yor; yine de ADP ve tar\u0131m d\u0131\u015f\u0131 istihdam verileri \u00f6ncesinde oynakl\u0131k ve ani tersine d\u00f6n\u00fc\u015f riski var.",
-  "02.12 11:45 N  GPT news failed: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.",
   "02.12 11:45 N  NEWS (13 new) score -0.50 conf 0.60: Dolar 21 ayl\u0131k zirvesine yak\u0131n seyrediyor ve piyasalar Aral\u0131k'ta Fed faiz art\u0131r\u0131m\u0131 ihtimalini fiyatl\u0131yor; g\u00fc\u00e7l\u00fc JOLTS verisi ve \u015fahin Fed beklentileri alt\u0131n\u0131 bask\u0131l\u0131yor. ABD-\u0130ran sava\u015f\u0131na ra\u011fmen g\u00fcvenli liman talebi alt\u0131n\u0131 destekleyemiyor, bu nedenle k\u0131sa vadeli bask\u0131 devam edebilir; ancak haberlerin bir k\u0131sm\u0131 zaten fiyatlanm\u0131\u015f oldu\u011fu i\u00e7in g\u00fcveni s\u0131n\u0131rl\u0131 tutuyorum.",
   "02.12 11:57 N  GPT news failed: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.",
   "02.12 11:57 N  NEWS (16 new) score -0.40 conf 0.50: Dolar 21 ayl\u0131k zirvesine yak\u0131n ve yen 160'\u0131 a\u015ft\u0131; g\u00fc\u00e7l\u00fc JOLTS verisi ve Aral\u0131k'ta Fed faiz art\u0131r\u0131m\u0131 beklentisi reel faizleri y\u00fckselterek alt\u0131n \u00fczerinde bask\u0131 yarat\u0131yor. ABD-\u0130ran sava\u015f\u0131 ve jeopolitik gerilim g\u00fcvenli liman talebini destekleyebilir, ancak haberlerde alt\u0131n\u0131n bu riske ra\u011fmen d\u00fc\u015ft\u00fc\u011f\u00fc belirtiliyor, bu da jeopolitik etkinin s\u0131n\u0131rl\u0131 kald\u0131\u011f\u0131n\u0131 g\u00f6steriyor.",
@@ -30238,7 +30236,9 @@
   "03.12 08:07 B  NEWS failed: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011CheDHZUuvDbM2UMyKahK9'}",
   "03.12 08:07 ERROR B5P: No market data for BZ=F: https://query2.finance.yahoo.com: HTTP 200 {\"chart\":{\"result\":[{\"meta\":{\"currency\":\"USD\",\"symbol\":\"BZ=F\",\"exchangeName\":\"NYM\",\"fullExchangeName\":\"NY Mercantile\",\"i",
   "03.12 08:10 B  NEWS failed: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011CheDWsmsLwxL5kc6d6xwz'}",
-  "03.12 08:10 ERROR B5P: No market data for BZ=F: https://query2.finance.yahoo.com: HTTP 200 {\"chart\":{\"result\":[{\"meta\":{\"currency\":\"USD\",\"symbol\":\"BZ=F\",\"exchangeName\":\"NYM\",\"fullExchangeName\":\"NY Mercantile\",\"i"
+  "03.12 08:10 ERROR B5P: No market data for BZ=F: https://query2.finance.yahoo.com: HTTP 200 {\"chart\":{\"result\":[{\"meta\":{\"currency\":\"USD\",\"symbol\":\"BZ=F\",\"exchangeName\":\"NYM\",\"fullExchangeName\":\"NY Mercantile\",\"i",
+  "03.12 08:13 B  NEWS failed: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011CheDkBkTNX2TkpqcUw6ef'}",
+  "03.12 08:13 ERROR B5P: No market data for BZ=F: https://query2.finance.yahoo.com: HTTP 200 {\"chart\":{\"result\":[{\"meta\":{\"currency\":\"USD\",\"symbol\":\"BZ=F\",\"exchangeName\":\"NYM\",\"fullExchangeName\":\"NY Mercantile\",\"i"
  ],
  "gold_big": {
   "account": {
@@ -30425,10 +30425,6 @@
   },
   "equity_curve": [
    [
-    1795760043,
-    4963.78
-   ],
-   [
     1795760229,
     4963.78
    ],
@@ -42422,6 +42418,10 @@
    ],
    [
     1796274632,
+    4963.78
+   ],
+   [
+    1796274812,
     4963.78
    ]
   ],
@@ -42537,10 +42537,6 @@
   },
   "equity_curve": [
    [
-    1795760043,
-    4975.18
-   ],
-   [
     1795760229,
     4975.18
    ],
@@ -54534,6 +54530,10 @@
    ],
    [
     1796274632,
+    4975.18
+   ],
+   [
+    1796274812,
     4975.18
    ]
   ],
@@ -54619,10 +54619,6 @@
   },
   "equity_curve": [
    [
-    1795760043,
-    4993.28
-   ],
-   [
     1795760229,
     4993.28
    ],
@@ -66616,6 +66612,10 @@
    ],
    [
     1796274632,
+    4993.28
+   ],
+   [
+    1796274812,
     4993.28
    ]
   ]
@@ -66826,10 +66826,6 @@
   },
   "equity_curve": [
    [
-    1795760043,
-    4969.22
-   ],
-   [
     1795760229,
     4969.22
    ],
@@ -78823,6 +78819,10 @@
    ],
    [
     1796274632,
+    4969.22
+   ],
+   [
+    1796274812,
     4969.22
    ]
   ],
@@ -82901,10 +82901,6 @@
   },
   "equity_curve": [
    [
-    1795760043,
-    5297.35
-   ],
-   [
     1795760229,
     5297.35
    ],
@@ -94898,6 +94894,10 @@
    ],
    [
     1796274632,
+    5297.35
+   ],
+   [
+    1796274812,
     5297.35
    ]
   ],
@@ -96544,10 +96544,6 @@
   },
   "equity_curve": [
    [
-    1795760043,
-    128183.18
-   ],
-   [
     1795760229,
     128183.18
    ],
@@ -108541,6 +108537,10 @@
    ],
    [
     1796274632,
+    128183.18
+   ],
+   [
+    1796274812,
     128183.18
    ]
   ],
@@ -108725,10 +108725,6 @@
   },
   "equity_curve": [
    [
-    1795760043,
-    4876.96
-   ],
-   [
     1795760229,
     4876.96
    ],
@@ -120722,6 +120718,10 @@
    ],
    [
     1796274632,
+    4876.96
+   ],
+   [
+    1796274812,
     4876.96
    ]
   ],
@@ -120980,10 +120980,6 @@
   },
   "equity_curve": [
    [
-    1795760043,
-    100
-   ],
-   [
     1795760229,
     100
    ],
@@ -132977,6 +132973,10 @@
    ],
    [
     1796274632,
+    100
+   ],
+   [
+    1796274812,
     100
    ]
   ],
