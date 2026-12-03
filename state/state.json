@@ -96,10 +96,6 @@
   },
   "equity_curve": [
    [
-    1795800750,
-    5145.97
-   ],
-   [
     1795800932,
     5145.97
    ],
@@ -12093,6 +12089,10 @@
    ],
    [
     1796315350,
+    5145.97
+   ],
+   [
+    1796315532,
     5145.97
    ]
   ],
@@ -15168,10 +15168,6 @@
   },
   "equity_curve": [
    [
-    1795800750,
-    4868.5
-   ],
-   [
     1795800932,
     4868.5
    ],
@@ -27165,6 +27161,10 @@
    ],
    [
     1796315350,
+    4868.5
+   ],
+   [
+    1796315532,
     4868.5
    ]
   ],
@@ -29939,10 +29939,6 @@
   ]
  },
  "log": [
-  "03.12 07:42 B  NEWS failed: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011CheBQfPpnjcCzrfye4uiJ'}",
-  "03.12 07:45 B  NEWS failed: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011CheBdyZ625o6XunukoCuL'}",
-  "03.12 07:48 B  NEWS failed: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011CheBsH4QGJYnKyiRyT7mH'}",
-  "03.12 07:51 B  NEWS failed: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011CheC6XhpxaooDYjFyCgcV'}",
   "03.12 07:54 B  NEWS failed: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011CheCKpWUnoEBRXvctGovK'}",
   "03.12 07:55 B  NEWS failed: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011CheCNZujX1MgVQRVhp1WT'}",
   "03.12 07:58 B  NEWS failed: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011CheCbninEBkpxgbTgvzSx'}",
@@ -30238,7 +30234,11 @@
   "03.12 19:20 B6  karar turu: Claude \u00ab-\u00bb / GPT \u00ab-\u00bb",
   "03.12 19:23 B  NEWS failed: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011Chf6p9sPzBcqEx6NURUNQ'}",
   "03.12 19:26 B  NEWS failed: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011Chf73SB3FBKuyCEPAK8so'}",
-  "03.12 19:29 B  NEWS failed: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011Chf7Gf4Jd7vHe6PPkSuY3'}"
+  "03.12 19:29 B  NEWS failed: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011Chf7Gf4Jd7vHe6PPkSuY3'}",
+  "03.12 19:32 B  NEWS failed: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011Chf7VyE4ETL8Uyosg5jHC'}",
+  "03.12 19:32 B6  Claude cevap vermedi: no Claude model available: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Yo",
+  "03.12 19:32 B6  GPT cevap vermedi: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.",
+  "03.12 19:32 B6  karar turu: Claude \u00ab-\u00bb / GPT \u00ab-\u00bb"
  ],
  "gold_big": {
   "account": {
@@ -30425,10 +30425,6 @@
   },
   "equity_curve": [
    [
-    1795800750,
-    4963.78
-   ],
-   [
     1795800932,
     4963.78
    ],
@@ -42422,6 +42418,10 @@
    ],
    [
     1796315350,
+    4963.78
+   ],
+   [
+    1796315532,
     4963.78
    ]
   ],
@@ -42537,10 +42537,6 @@
   },
   "equity_curve": [
    [
-    1795800750,
-    4975.18
-   ],
-   [
     1795800932,
     4975.18
    ],
@@ -54534,6 +54530,10 @@
    ],
    [
     1796315350,
+    4975.18
+   ],
+   [
+    1796315532,
     4975.18
    ]
   ],
@@ -54619,10 +54619,6 @@
   },
   "equity_curve": [
    [
-    1795800750,
-    4993.28
-   ],
-   [
     1795800932,
     4993.28
    ],
@@ -66616,6 +66612,10 @@
    ],
    [
     1796315350,
+    4993.28
+   ],
+   [
+    1796315532,
     4993.28
    ]
   ]
@@ -66826,10 +66826,6 @@
   },
   "equity_curve": [
    [
-    1795800750,
-    4969.22
-   ],
-   [
     1795800932,
     4969.22
    ],
@@ -78823,6 +78819,10 @@
    ],
    [
     1796315350,
+    4969.22
+   ],
+   [
+    1796315532,
     4969.22
    ]
   ],
@@ -82901,10 +82901,6 @@
   },
   "equity_curve": [
    [
-    1795800750,
-    5297.35
-   ],
-   [
     1795800932,
     5297.35
    ],
@@ -94898,6 +94894,10 @@
    ],
    [
     1796315350,
+    5297.35
+   ],
+   [
+    1796315532,
     5297.35
    ]
   ],
@@ -96544,10 +96544,6 @@
   },
   "equity_curve": [
    [
-    1795800750,
-    128183.18
-   ],
-   [
     1795800932,
     128183.18
    ],
@@ -108542,14 +108538,18 @@
    [
     1796315350,
     128183.18
+   ],
+   [
+    1796315532,
+    128183.18
    ]
   ],
   "open": {},
   "started": "2026-10-23T14:50:15+00:00",
   "market_open": true,
-  "last_decision_ms": 1796314811332,
+  "last_decision_ms": 1796315530437,
   "view": {
-   "ts": 1796314811332,
+   "ts": 1796315530437,
    "claude": "",
    "gpt": "",
    "gpt_model": null,
@@ -108725,10 +108725,6 @@
   },
   "equity_curve": [
    [
-    1795800750,
-    4876.96
-   ],
-   [
     1795800932,
     4876.96
    ],
@@ -120722,6 +120718,10 @@
    ],
    [
     1796315350,
+    4876.96
+   ],
+   [
+    1796315532,
     4876.96
    ]
   ],
@@ -120980,10 +120980,6 @@
   },
   "equity_curve": [
    [
-    1795800750,
-    100
-   ],
-   [
     1795800932,
     100
    ],
@@ -132977,6 +132973,10 @@
    ],
    [
     1796315350,
+    100
+   ],
+   [
+    1796315532,
     100
    ]
   ],
@@ -133287,11 +133287,11 @@
    "councils": 6
   },
   "seen": {
-   "NVDA": 1796313600000,
-   "AAPL": 1796313600000,
-   "TSLA": 1796313600000,
-   "BRENT": 1796313600000,
-   "WTI": 1796313600000
+   "NVDA": 1796314500000,
+   "AAPL": 1796314500000,
+   "TSLA": 1796314500000,
+   "BRENT": 1796314500000,
+   "WTI": 1796314500000
   },
   "cal": {
    "ts": 1796293048633,
