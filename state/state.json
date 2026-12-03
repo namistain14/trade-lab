@@ -96,10 +96,6 @@
   },
   "equity_curve": [
    [
-    1795769747,
-    5145.97
-   ],
-   [
     1795769921,
     5145.97
    ],
@@ -12093,6 +12089,10 @@
    ],
    [
     1796284457,
+    5145.97
+   ],
+   [
+    1796284637,
     5145.97
    ]
   ],
@@ -15168,10 +15168,6 @@
   },
   "equity_curve": [
    [
-    1795769747,
-    4868.5
-   ],
-   [
     1795769921,
     4868.5
    ],
@@ -27165,6 +27161,10 @@
    ],
    [
     1796284457,
+    4868.5
+   ],
+   [
+    1796284637,
     4868.5
    ]
   ],
@@ -29939,7 +29939,6 @@
   ]
  },
  "log": [
-  "02.12 17:29 N  NEWS (10 new) score +0.10 conf 0.35: Haberler kar\u0131\u015f\u0131k: ABD \u00f6zel sekt\u00f6r istihdam\u0131n\u0131n zay\u0131f seyretmesi ve Kitco'nun alt\u0131n y\u00fckseli\u015fi bildirmesi k\u0131sa vadede destekleyici, Rubio'nun Rusya-Ukrayna sava\u015f\u0131n\u0131n yay\u0131lma uyar\u0131s\u0131 g\u00fcvenli liman talebini art\u0131rabilir. Buna kar\u015f\u0131l\u0131k Fed'in bu ay ve gelecek y\u0131l ba\u015f\u0131nda yeniden faiz art\u0131rabilece\u011fi, Citigroup'un Ocak art\u0131\u015f\u0131 eklemesi ve g\u00fc\u00e7l\u00fc dolar\u0131n bask\u0131s\u0131 alt\u0131n i\u00e7in olumsuz; bu \u00e7eli\u015fkiler g\u00fcveni d\u00fc\u015f\u00fcr\u00fcyor.",
   "02.12 17:32 B6  GPT cevap vermedi: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.",
   "02.12 17:32 B6  karar turu: Claude \u00abSPY yatay seyrederken QQQ teknoloji a\u011f\u0131rl\u0131kl\u0131 sat\u0131\u015flarla hafif ekside; se\u00e7ici ve habere dayal\u0131 i\u015flemler \u00f6ne \u00e7\u0131k\u0131yor.\u00bb / GPT \u00ab-\u00bb",
   "02.12 17:41 N  GPT news failed: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.",
@@ -30238,7 +30237,8 @@
   "03.12 10:45 B  NEWS failed: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011CheRKcgbzcvM7L2inRw3a'}",
   "03.12 10:48 B  NEWS failed: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011CheRYvZjoRou3zHnmqZXS'}",
   "03.12 10:51 B  NEWS failed: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011CheRn8zxsVExur4STTZBv'}",
-  "03.12 10:54 B  NEWS failed: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011CheS1QJ5f355kWZpPEpb8'}"
+  "03.12 10:54 B  NEWS failed: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011CheS1QJ5f355kWZpPEpb8'}",
+  "03.12 10:57 B  NEWS failed: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011CheSEh4W9EApEVz2QBm3Q'}"
  ],
  "gold_big": {
   "account": {
@@ -30425,10 +30425,6 @@
   },
   "equity_curve": [
    [
-    1795769747,
-    4963.78
-   ],
-   [
     1795769921,
     4963.78
    ],
@@ -42422,6 +42418,10 @@
    ],
    [
     1796284457,
+    4963.78
+   ],
+   [
+    1796284637,
     4963.78
    ]
   ],
@@ -42537,10 +42537,6 @@
   },
   "equity_curve": [
    [
-    1795769747,
-    4975.18
-   ],
-   [
     1795769921,
     4975.18
    ],
@@ -54534,6 +54530,10 @@
    ],
    [
     1796284457,
+    4975.18
+   ],
+   [
+    1796284637,
     4975.18
    ]
   ],
@@ -54619,10 +54619,6 @@
   },
   "equity_curve": [
    [
-    1795769747,
-    4993.28
-   ],
-   [
     1795769921,
     4993.28
    ],
@@ -66616,6 +66612,10 @@
    ],
    [
     1796284457,
+    4993.28
+   ],
+   [
+    1796284637,
     4993.28
    ]
   ]
@@ -66826,10 +66826,6 @@
   },
   "equity_curve": [
    [
-    1795769747,
-    4969.22
-   ],
-   [
     1795769921,
     4969.22
    ],
@@ -78823,6 +78819,10 @@
    ],
    [
     1796284457,
+    4969.22
+   ],
+   [
+    1796284637,
     4969.22
    ]
   ],
@@ -82901,10 +82901,6 @@
   },
   "equity_curve": [
    [
-    1795769747,
-    5297.35
-   ],
-   [
     1795769921,
     5297.35
    ],
@@ -94898,6 +94894,10 @@
    ],
    [
     1796284457,
+    5297.35
+   ],
+   [
+    1796284637,
     5297.35
    ]
   ],
@@ -96544,10 +96544,6 @@
   },
   "equity_curve": [
    [
-    1795769747,
-    128183.18
-   ],
-   [
     1795769921,
     128183.18
    ],
@@ -108541,6 +108537,10 @@
    ],
    [
     1796284457,
+    128183.18
+   ],
+   [
+    1796284637,
     128183.18
    ]
   ],
@@ -108725,10 +108725,6 @@
   },
   "equity_curve": [
    [
-    1795769747,
-    4876.96
-   ],
-   [
     1795769921,
     4876.96
    ],
@@ -120722,6 +120718,10 @@
    ],
    [
     1796284457,
+    4876.96
+   ],
+   [
+    1796284637,
     4876.96
    ]
   ],
@@ -120980,10 +120980,6 @@
   },
   "equity_curve": [
    [
-    1795769747,
-    100
-   ],
-   [
     1795769921,
     100
    ],
@@ -132977,6 +132973,10 @@
    ],
    [
     1796284457,
+    100
+   ],
+   [
+    1796284637,
     100
    ]
   ],
