@@ -96,10 +96,6 @@
   },
   "equity_curve": [
    [
-    1795756403,
-    5145.97
-   ],
-   [
     1795756589,
     5145.97
    ],
@@ -12093,6 +12089,10 @@
    ],
    [
     1796270991,
+    5145.97
+   ],
+   [
+    1796271170,
     5145.97
    ]
   ],
@@ -15168,10 +15168,6 @@
   },
   "equity_curve": [
    [
-    1795756403,
-    4868.5
-   ],
-   [
     1795756589,
     4868.5
    ],
@@ -27165,6 +27161,10 @@
    ],
    [
     1796270991,
+    4868.5
+   ],
+   [
+    1796271170,
     4868.5
    ]
   ],
@@ -29939,7 +29939,6 @@
   ]
  },
  "log": [
-  "02.12 09:20 N  GPT news failed: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.",
   "02.12 09:20 N  NEWS (14 new) score -0.50 conf 0.60: Faiz art\u0131r\u0131m\u0131 beklentileri g\u00fc\u00e7leniyor (CPI verisi Aral\u0131k art\u0131r\u0131m\u0131n\u0131 destekliyor, JOLTS sonras\u0131 0,5 puanl\u0131k art\u0131r\u0131m bahisleri canland\u0131) ve dolar g\u00fc\u00e7leniyor; bu fakt\u00f6rler alt\u0131n\u0131 3.600 dolar civar\u0131nda bask\u0131l\u0131yor. \u0130ran sava\u015f\u0131 ve H\u00fcrm\u00fcz riski jeopolitik destek sa\u011flasa da bu risk k\u0131smen fiyatlanm\u0131\u015f g\u00f6r\u00fcn\u00fcyor ve ana etki hawkish Fed ile g\u00fc\u00e7l\u00fc dolar olarak kal\u0131yor.",
   "02.12 09:32 N  GPT news failed: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.",
   "02.12 09:32 N  NEWS (7 new) score -0.40 conf 0.60: Bask\u0131n etki faiz art\u0131r\u0131m\u0131 beklentileri ve g\u00fc\u00e7l\u00fc dolar y\u00f6n\u00fcnde: Ekim enflasyon verisi Aral\u0131k faiz art\u0131r\u0131m\u0131n\u0131 destekliyor, Fed'in \u015fahin oldu\u011fu ve dolar/yen 160 seviyesinde g\u00fc\u00e7l\u00fc seyrediyor, bu da alt\u0131n\u0131 bask\u0131l\u0131yor. \u0130ran sava\u015f\u0131 ve H\u00fcrm\u00fcz/K\u00f6rfez petrol riski g\u00fcvenli liman talebini destekleyebilir, ancak bu risk haberlerinin b\u00fcy\u00fck k\u0131sm\u0131 zaten fiyatlanm\u0131\u015f ve etkisi \u015fahin Fed mesaj\u0131n\u0131n gerisinde kal\u0131yor. Haberlerin \u00e7o\u011fu tekrar ve g\u00fcr\u00fclt\u00fc i\u00e7erdi\u011finden g\u00fcven orta seviyede tutuldu.",
@@ -30238,7 +30237,8 @@
   "03.12 07:03 B  NEWS failed: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011Che8Pxgm5jd7Anr3cQwTu'}",
   "03.12 07:06 B  NEWS failed: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011Che8dBCCXFqEgeMDqjENj'}",
   "03.12 07:06 B  NEWS failed: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011Che8ffhkPo1GiA7RZM5Gg'}",
-  "03.12 07:09 B  NEWS failed: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011Che8tnTQdJPxvnHSrihUM'}"
+  "03.12 07:09 B  NEWS failed: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011Che8tnTQdJPxvnHSrihUM'}",
+  "03.12 07:12 B  NEWS failed: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011Che97ykRrNocNXt1kAkSm'}"
  ],
  "gold_big": {
   "account": {
@@ -30425,10 +30425,6 @@
   },
   "equity_curve": [
    [
-    1795756403,
-    4963.78
-   ],
-   [
     1795756589,
     4963.78
    ],
@@ -42422,6 +42418,10 @@
    ],
    [
     1796270991,
+    4963.78
+   ],
+   [
+    1796271170,
     4963.78
    ]
   ],
@@ -42537,10 +42537,6 @@
   },
   "equity_curve": [
    [
-    1795756403,
-    4975.18
-   ],
-   [
     1795756589,
     4975.18
    ],
@@ -54534,6 +54530,10 @@
    ],
    [
     1796270991,
+    4975.18
+   ],
+   [
+    1796271170,
     4975.18
    ]
   ],
@@ -54619,10 +54619,6 @@
   },
   "equity_curve": [
    [
-    1795756403,
-    4993.28
-   ],
-   [
     1795756589,
     4993.28
    ],
@@ -66616,6 +66612,10 @@
    ],
    [
     1796270991,
+    4993.28
+   ],
+   [
+    1796271170,
     4993.28
    ]
   ]
@@ -66826,10 +66826,6 @@
   },
   "equity_curve": [
    [
-    1795756403,
-    4969.22
-   ],
-   [
     1795756589,
     4969.22
    ],
@@ -78823,6 +78819,10 @@
    ],
    [
     1796270991,
+    4969.22
+   ],
+   [
+    1796271170,
     4969.22
    ]
   ],
@@ -82901,10 +82901,6 @@
   },
   "equity_curve": [
    [
-    1795756403,
-    5297.35
-   ],
-   [
     1795756589,
     5297.35
    ],
@@ -94898,6 +94894,10 @@
    ],
    [
     1796270991,
+    5297.35
+   ],
+   [
+    1796271170,
     5297.35
    ]
   ],
@@ -96544,10 +96544,6 @@
   },
   "equity_curve": [
    [
-    1795756403,
-    128183.18
-   ],
-   [
     1795756589,
     128183.18
    ],
@@ -108541,6 +108537,10 @@
    ],
    [
     1796270991,
+    128183.18
+   ],
+   [
+    1796271170,
     128183.18
    ]
   ],
@@ -108725,10 +108725,6 @@
   },
   "equity_curve": [
    [
-    1795756403,
-    4876.96
-   ],
-   [
     1795756589,
     4876.96
    ],
@@ -120722,6 +120718,10 @@
    ],
    [
     1796270991,
+    4876.96
+   ],
+   [
+    1796271170,
     4876.96
    ]
   ],
@@ -120980,10 +120980,6 @@
   },
   "equity_curve": [
    [
-    1795756403,
-    100
-   ],
-   [
     1795756589,
     100
    ],
@@ -132977,6 +132973,10 @@
    ],
    [
     1796270991,
+    100
+   ],
+   [
+    1796271170,
     100
    ]
   ],
