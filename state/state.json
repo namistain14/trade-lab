@@ -96,10 +96,6 @@
   },
   "equity_curve": [
    [
-    1795752946,
-    5145.97
-   ],
-   [
     1795753120,
     5145.97
    ],
@@ -12093,6 +12089,10 @@
    ],
    [
     1796267590,
+    5145.97
+   ],
+   [
+    1796267864,
     5145.97
    ]
   ],
@@ -15168,10 +15168,6 @@
   },
   "equity_curve": [
    [
-    1795752946,
-    4868.5
-   ],
-   [
     1795753120,
     4868.5
    ],
@@ -27165,6 +27161,10 @@
    ],
    [
     1796267590,
+    4868.5
+   ],
+   [
+    1796267864,
     4868.5
    ]
   ],
@@ -29939,10 +29939,6 @@
   ]
  },
  "log": [
-  "02.12 07:54 N  GPT news failed: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.",
-  "02.12 07:54 N  NEWS (12 new) score -0.60 conf 0.60: Dolar yakla\u015f\u0131k 21 ayl\u0131k zirvede ve Fed'de s\u0131k\u0131la\u015fma (faiz art\u0131r\u0131m\u0131) beklentileri g\u00fc\u00e7leniyor; getiriler %5'in \u00fczerinde seyrediyor. Bu tablo alt\u0131n \u00fczerinde 1-4 saat i\u00e7inde bask\u0131 yarat\u0131yor. \u0130ran'\u0131n K\u00f6rfez petrol ihracat\u0131n\u0131 tehdit etmesi jeopolitik risk prim deste\u011fi sa\u011flasa da, bu etki dolar ve faiz bask\u0131s\u0131n\u0131n gerisinde kal\u0131yor; ayr\u0131ca ABD istihdam verisi \u00f6ncesi belirsizlik var.",
-  "02.12 08:00 ERROR B5P: No market data for BZ=F: https://query2.finance.yahoo.com: HTTP 200 {\"chart\":{\"result\":[{\"meta\":{\"currency\":\"USD\",\"symbol\":\"BZ=F\",\"exchangeName\":\"NYM\",\"fullExchangeName\":\"NY Mercantile\",\"i",
-  "02.12 08:03 ERROR B5P: No market data for BZ=F: https://query2.finance.yahoo.com: HTTP 200 {\"chart\":{\"result\":[{\"meta\":{\"currency\":\"USD\",\"symbol\":\"BZ=F\",\"exchangeName\":\"NYM\",\"fullExchangeName\":\"NY Mercantile\",\"i",
   "02.12 08:07 N  GPT news failed: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.",
   "02.12 08:07 N  NEWS (11 new) score -0.50 conf 0.60: Faiz art\u0131r\u0131m\u0131 beklentileri (hatta 50 baz puanl\u0131k art\u0131\u015f ihtimali) ve 21 ayl\u0131k zirveye yak\u0131n dolar, alt\u0131n \u00fczerinde bask\u0131 yarat\u0131yor; FXStreet de alt\u0131n\u0131n 3.600 dolar\u0131n alt\u0131nda k\u0131r\u0131lgan oldu\u011funu belirtiyor. Ortadaki Orta Do\u011fu gerilimi ve \u0130ran'\u0131n K\u00f6rfez petrol ihracat\u0131n\u0131 tehdit etmesi g\u00fcvenli liman talebi yaratabilir, ancak bu etkiler petrol kaynakl\u0131 enflasyon ve sertle\u015fen Fed beklentileri yoluyla alt\u0131n\u0131 yine a\u015fa\u011f\u0131 \u00e7ekebilir; ABD i\u015fsizlik verisi \u00f6ncesi belirsizlik nedeniyle g\u00fcven s\u0131n\u0131rl\u0131.",
   "02.12 08:07 ERROR B5P: No market data for BZ=F: https://query2.finance.yahoo.com: HTTP 200 {\"chart\":{\"result\":[{\"meta\":{\"currency\":\"USD\",\"symbol\":\"BZ=F\",\"exchangeName\":\"NYM\",\"fullExchangeName\":\"NY Mercantile\",\"i",
@@ -30238,7 +30234,11 @@
   "03.12 06:04 B  NEWS failed: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011Che3tJ715mVzcupyrPh1t'}",
   "03.12 06:07 B  NEWS failed: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011Che47aoxW31yN6XP3UWwM'}",
   "03.12 06:10 B  NEWS failed: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011Che4Ltgbh4V1FM73dYqLd'}",
-  "03.12 06:13 B  NEWS failed: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011Che4a7QSBTRb1Sb7u9SXg'}"
+  "03.12 06:13 B  NEWS failed: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011Che4a7QSBTRb1Sb7u9SXg'}",
+  "03.12 06:17 B  NEWS failed: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011Che4oMYc4woguFKEn6Dxf'}",
+  "03.12 06:17 S3  Fable: Claude cevap vermedi: claude-fable-5-2: 400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anth",
+  "03.12 06:17 S3  GPT: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.",
+  "03.12 06:17 S3  KURUL BRENT: i\u015flem yok, \u00fc\u00e7 \u00fcyeden biri cevap vermedi"
  ],
  "gold_big": {
   "account": {
@@ -30425,10 +30425,6 @@
   },
   "equity_curve": [
    [
-    1795752946,
-    4963.78
-   ],
-   [
     1795753120,
     4963.78
    ],
@@ -42422,6 +42418,10 @@
    ],
    [
     1796267590,
+    4963.78
+   ],
+   [
+    1796267864,
     4963.78
    ]
   ],
@@ -42537,10 +42537,6 @@
   },
   "equity_curve": [
    [
-    1795752946,
-    4975.18
-   ],
-   [
     1795753120,
     4975.18
    ],
@@ -54534,6 +54530,10 @@
    ],
    [
     1796267590,
+    4975.18
+   ],
+   [
+    1796267864,
     4975.18
    ]
   ],
@@ -54619,10 +54619,6 @@
   },
   "equity_curve": [
    [
-    1795752946,
-    4993.28
-   ],
-   [
     1795753120,
     4993.28
    ],
@@ -66616,6 +66612,10 @@
    ],
    [
     1796267590,
+    4993.28
+   ],
+   [
+    1796267864,
     4993.28
    ]
   ]
@@ -66826,10 +66826,6 @@
   },
   "equity_curve": [
    [
-    1795752946,
-    4969.22
-   ],
-   [
     1795753120,
     4969.22
    ],
@@ -78823,6 +78819,10 @@
    ],
    [
     1796267590,
+    4969.22
+   ],
+   [
+    1796267864,
     4969.22
    ]
   ],
@@ -82901,10 +82901,6 @@
   },
   "equity_curve": [
    [
-    1795752946,
-    5297.35
-   ],
-   [
     1795753120,
     5297.35
    ],
@@ -94898,6 +94894,10 @@
    ],
    [
     1796267590,
+    5297.35
+   ],
+   [
+    1796267864,
     5297.35
    ]
   ],
@@ -96544,10 +96544,6 @@
   },
   "equity_curve": [
    [
-    1795752946,
-    128183.18
-   ],
-   [
     1795753120,
     128183.18
    ],
@@ -108541,6 +108537,10 @@
    ],
    [
     1796267590,
+    128183.18
+   ],
+   [
+    1796267864,
     128183.18
    ]
   ],
@@ -108725,10 +108725,6 @@
   },
   "equity_curve": [
    [
-    1795752946,
-    4876.96
-   ],
-   [
     1795753120,
     4876.96
    ],
@@ -120722,6 +120718,10 @@
    ],
    [
     1796267590,
+    4876.96
+   ],
+   [
+    1796267864,
     4876.96
    ]
   ],
@@ -120980,10 +120980,6 @@
   },
   "equity_curve": [
    [
-    1795752946,
-    100
-   ],
-   [
     1795753120,
     100
    ],
@@ -132978,6 +132974,10 @@
    [
     1796267590,
     100
+   ],
+   [
+    1796267864,
+    100
    ]
   ],
   "score": {
@@ -133221,22 +133221,30 @@
     },
     "scored": true,
     "move_pct": 0.59
+   },
+   {
+    "t": 1796267864371,
+    "sym": "BRENT",
+    "ref": 92.36000061035156,
+    "votes": {
+     "deepseek": "wait"
+    }
    }
   ],
   "block_note": null,
   "day": {
    "date": "2026-12-03",
-   "councils": 0
+   "councils": 1
   },
   "seen": {
    "NVDA": 1796259597000,
    "AAPL": 1796259503000,
    "TSLA": 1796259599000,
-   "BRENT": 1796265900000,
-   "WTI": 1796265900000
+   "BRENT": 1796266800000,
+   "WTI": 1796266800000
   },
   "cal": {
-   "ts": 1796220116914,
+   "ts": 1796267770602,
    "events": [
     {
      "t": 1796391000000,
@@ -133253,18 +133261,18 @@
    ],
    "ok": true
   },
-  "last_council": 1796230022322,
+  "last_council": 1796267771552,
   "last_sym": {
    "AAPL": 1796136359253,
    "TSLA": 1796141874926,
    "WTI": 1796230022322,
-   "BRENT": 1796226343896,
+   "BRENT": 1796267771552,
    "NVDA": 1796222864278
   },
   "view": {
-   "ts": 1796230077994,
-   "claude": "WTI crude oil \u2014 wait (0.62): Saatlik trend yukar\u0131 ve H\u00fcrm\u00fcz haberleri destekliyor, ancak son 15 dakikada 87.28'den 86.42'ye sert d\u00fc\u015f\u00fc\u015f geldi ve fiyat 15dk EMA50'nin alt\u0131nda; d\u00f6n\u00fc\u015f hen\u00fcz teyit edilmedi. Stok art\u0131\u015f\u0131 ve zirveye yak\u0131n konum nedeniyle 86.25 dibinin tutundu\u011f",
-   "gpt": "DeepSeek: wait (0.25) 4 saatlik trend belirsiz, 15 dakikal\u0131k d\u00f6n\u00fc\u015f hen\u00fcz zay\u0131f ve haberler kar\u0131\u015f\u0131k (EIA stok art\u0131\u015f\u0131 ay\u0131, tanker sald\u0131r\u0131lar\u0131 bo\u011fa). Teyit bekliyorum."
+   "ts": 1796267864372,
+   "claude": "Brent crude oil \u2014 cevap yok",
+   "gpt": "DeepSeek: wait (0.70) 4 saatlik trend belirsiz, 15 dakikal\u0131k d\u00f6n\u00fc\u015f teyit edilmedi; haberler jeopolitik y\u00fckseli\u015fi desteklese de fiyat yap\u0131s\u0131 net de\u011fil. Teyit gelene kadar beklemek hayatta kalmak i\u00e7in daha g\u00fcvenli."
   }
  }
 }
