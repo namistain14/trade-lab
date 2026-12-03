@@ -96,10 +96,6 @@
   },
   "equity_curve": [
    [
-    1795762061,
-    5145.97
-   ],
-   [
     1795762241,
     5145.97
    ],
@@ -12093,6 +12089,10 @@
    ],
    [
     1796276639,
+    5145.97
+   ],
+   [
+    1796276962,
     5145.97
    ]
   ],
@@ -15168,10 +15168,6 @@
   },
   "equity_curve": [
    [
-    1795762061,
-    4868.5
-   ],
-   [
     1795762241,
     4868.5
    ],
@@ -27165,6 +27161,10 @@
    ],
    [
     1796276639,
+    4868.5
+   ],
+   [
+    1796276962,
     4868.5
    ]
   ],
@@ -29939,11 +29939,6 @@
   ]
  },
  "log": [
-  "02.12 13:10 N  NEWS (15 new) score +0.25 conf 0.40: Yeni haberlerde alt\u0131n i\u00e7in hafif yukar\u0131 y\u00f6nl\u00fc bir tablo var: dolar zay\u0131flamas\u0131 alt\u0131n\u0131 $3,600 \u00fczerinde toparlat\u0131yor ve Trump'\u0131n \u0130ran ile anla\u015fmay\u0131 reddetmesi ile Rusya-Ukrayna sava\u015f\u0131n\u0131n geni\u015fleme riski g\u00fcvenli liman talebini destekliyor. Buna kar\u015f\u0131n erken d\u00f6nemdeki \u015fahin Fed beklentileri, y\u00fckselen ABD tahvil faizleri ve bekleyen ABD istihdam verisi a\u015fa\u011f\u0131 y\u00f6nl\u00fc riskleri koruyor; bu \u00e7eli\u015fkiler g\u00fcveni s\u0131n\u0131rl\u0131yor.",
-  "02.12 13:23 N  GPT news failed: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.",
-  "02.12 13:23 N  NEWS (14 new) score -0.12 conf 0.35: Haberler kar\u0131\u015f\u0131k: g\u00fc\u00e7l\u00fc ABD i\u015fg\u00fcc\u00fc verisi ve \u015fahin Fed beklentileri dolar\u0131 ve tahvil faizlerini destekleyerek alt\u0131 bask\u0131l\u0131yor, ancak Ukrayna'da yay\u0131lma riski ile \u0130ran sava\u015f\u0131n\u0131n uzamas\u0131 jeopolitik talebi s\u0131n\u0131rl\u0131 da olsa destekliyor. Alt\u0131n toparlanma sinyali veriyor, fakat bu toparlanma zay\u0131f dolara ba\u011fl\u0131 ve k\u0131r\u0131lgan olarak tan\u0131mlan\u0131yor; bu nedenle hafif negatif, d\u00fc\u015f\u00fck g\u00fcvenli bir g\u00f6r\u00fcn\u00fcm.",
-  "02.12 13:35 N  GPT news failed: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.",
-  "02.12 13:35 N  NEWS (12 new) score +0.15 conf 0.35: Ukrayna'daki \u00e7at\u0131\u015fma t\u0131rman\u0131\u015f\u0131 ve Rubio'nun yay\u0131lma uyar\u0131lar\u0131 hafif g\u00fcvenli liman talebini destekliyor, ancak bunlar\u0131n \u00e7o\u011fu tekrarlayan ve b\u00fcy\u00fck \u00f6l\u00e7\u00fcde fiyatlanm\u0131\u015f haberler. \u00d6te yandan g\u00fc\u00e7l\u00fc ABD i\u015fg\u00fcc\u00fc verisi ve sert ABD faiz beklentileri dolar\u0131 destekleyerek alt\u0131 bask\u0131l\u0131yor; alt\u0131n ise yumu\u015fak dolar\u0131n etkisiyle 3.600 dolar\u0131n \u00fczerinde k\u0131r\u0131lgan bir toparlanma g\u00f6steriyor. Net etki hafif pozitif ama d\u00fc\u015f\u00fck g\u00fcvenle.",
   "02.12 13:47 N  GPT news failed: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.",
   "02.12 13:47 N  NEWS (14 new) score -0.25 conf 0.50: Yeni haberlerde Fed'in \u015fahin beklentileri, g\u00fc\u00e7l\u00fc dolar ve y\u00fckselen ABD tahvil getirileri alt\u0131n i\u00e7in bask\u0131 yarat\u0131yor; g\u00fcm\u00fc\u015f\u00fcn y\u00fckseli\u015f yerine y\u00fcksek getiriler nedeniyle yatay seyretmesi de bu y\u00f6n\u00fc destekliyor. Rubio'nun Ukrayna sava\u015f\u0131n\u0131n NATO topraklar\u0131na yay\u0131lma riskine dair uyar\u0131s\u0131 ve Trump'\u0131n \u0130ran ile anla\u015fma olas\u0131l\u0131\u011f\u0131n\u0131 reddetmesi g\u00fcvenli liman talebini bir miktar destekleyebilir, ancak bu risklerin b\u00fcy\u00fck b\u00f6l\u00fcm\u00fc zaten fiyatlanm\u0131\u015f g\u00f6r\u00fcn\u00fcyor.",
   "02.12 13:59 N  GPT news failed: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.",
@@ -30238,7 +30233,12 @@
   "03.12 08:37 B  NEWS failed: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011CheFaEjk89iSDrBHbYWDT'}",
   "03.12 08:40 B  NEWS failed: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011CheFoZt34qfNuZ18YdecD'}",
   "03.12 08:43 B  NEWS failed: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011CheG2qYENWZ8rZSSsGtjQ'}",
-  "03.12 08:43 B  NEWS failed: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011CheG57QXb5NXrdV6KsWyw'}"
+  "03.12 08:43 B  NEWS failed: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011CheG57QXb5NXrdV6KsWyw'}",
+  "03.12 08:49 B  NEWS failed: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011CheGJNs4h921zUoZkosov'}",
+  "03.12 08:49 S3  Fable: Claude cevap vermedi: claude-fable-5-2: 400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anth",
+  "03.12 08:49 S3  GPT: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.",
+  "03.12 08:49 S3  DeepSeek: Expecting value: line 1 column 1 (char 0)",
+  "03.12 08:49 S3  KURUL WTI: i\u015flem yok, \u00fc\u00e7 \u00fcyeden biri cevap vermedi"
  ],
  "gold_big": {
   "account": {
@@ -30425,10 +30425,6 @@
   },
   "equity_curve": [
    [
-    1795762061,
-    4963.78
-   ],
-   [
     1795762241,
     4963.78
    ],
@@ -42422,6 +42418,10 @@
    ],
    [
     1796276639,
+    4963.78
+   ],
+   [
+    1796276962,
     4963.78
    ]
   ],
@@ -42537,10 +42537,6 @@
   },
   "equity_curve": [
    [
-    1795762061,
-    4975.18
-   ],
-   [
     1795762241,
     4975.18
    ],
@@ -54534,6 +54530,10 @@
    ],
    [
     1796276639,
+    4975.18
+   ],
+   [
+    1796276962,
     4975.18
    ]
   ],
@@ -54619,10 +54619,6 @@
   },
   "equity_curve": [
    [
-    1795762061,
-    4993.28
-   ],
-   [
     1795762241,
     4993.28
    ],
@@ -66616,6 +66612,10 @@
    ],
    [
     1796276639,
+    4993.28
+   ],
+   [
+    1796276962,
     4993.28
    ]
   ]
@@ -66826,10 +66826,6 @@
   },
   "equity_curve": [
    [
-    1795762061,
-    4969.22
-   ],
-   [
     1795762241,
     4969.22
    ],
@@ -78823,6 +78819,10 @@
    ],
    [
     1796276639,
+    4969.22
+   ],
+   [
+    1796276962,
     4969.22
    ]
   ],
@@ -82901,10 +82901,6 @@
   },
   "equity_curve": [
    [
-    1795762061,
-    5297.35
-   ],
-   [
     1795762241,
     5297.35
    ],
@@ -94898,6 +94894,10 @@
    ],
    [
     1796276639,
+    5297.35
+   ],
+   [
+    1796276962,
     5297.35
    ]
   ],
@@ -96544,10 +96544,6 @@
   },
   "equity_curve": [
    [
-    1795762061,
-    128183.18
-   ],
-   [
     1795762241,
     128183.18
    ],
@@ -108541,6 +108537,10 @@
    ],
    [
     1796276639,
+    128183.18
+   ],
+   [
+    1796276962,
     128183.18
    ]
   ],
@@ -108725,10 +108725,6 @@
   },
   "equity_curve": [
    [
-    1795762061,
-    4876.96
-   ],
-   [
     1795762241,
     4876.96
    ],
@@ -120722,6 +120718,10 @@
    ],
    [
     1796276639,
+    4876.96
+   ],
+   [
+    1796276962,
     4876.96
    ]
   ],
@@ -120980,10 +120980,6 @@
   },
   "equity_curve": [
    [
-    1795762061,
-    100
-   ],
-   [
     1795762241,
     100
    ],
@@ -132977,6 +132973,10 @@
    ],
    [
     1796276639,
+    100
+   ],
+   [
+    1796276962,
     100
    ]
   ],
@@ -133237,19 +133237,25 @@
     "votes": {
      "deepseek": "wait"
     }
+   },
+   {
+    "t": 1796276962796,
+    "sym": "WTI",
+    "ref": 86.5999984741211,
+    "votes": {}
    }
   ],
   "block_note": null,
   "day": {
    "date": "2026-12-03",
-   "councils": 2
+   "councils": 3
   },
   "seen": {
    "NVDA": 1796259597000,
    "AAPL": 1796259503000,
    "TSLA": 1796259599000,
-   "BRENT": 1796274900000,
-   "WTI": 1796274900000
+   "BRENT": 1796275800000,
+   "WTI": 1796275800000
   },
   "cal": {
    "ts": 1796267770602,
@@ -133269,18 +133275,18 @@
    ],
    "ok": true
   },
-  "last_council": 1796275169502,
+  "last_council": 1796276820921,
   "last_sym": {
    "AAPL": 1796136359253,
    "TSLA": 1796141874926,
-   "WTI": 1796230022322,
+   "WTI": 1796276820921,
    "BRENT": 1796275169502,
    "NVDA": 1796222864278
   },
   "view": {
-   "ts": 1796275229095,
-   "claude": "Brent crude oil \u2014 cevap yok",
-   "gpt": "DeepSeek: wait (0.75) 1 saatlik trendde k\u0131sa vadeli d\u00fc\u015f\u00fc\u015f devam ediyor olabilir, haber olumlu olsa da fiyat tepkisiz. Onay gelmeden i\u015flem yapmak riskli."
+   "ts": 1796276962796,
+   "claude": "WTI crude oil \u2014 cevap yok",
+   "gpt": ""
   }
  }
 }
