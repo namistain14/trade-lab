@@ -1,7 +1,7 @@
 # trade-lab — SANAL işlem denemesi
 
 > ⚠️ Bu tamamen **sanal (paper) trading**. Hiçbir borsaya emir gitmez, gerçek para yoktur.
-> Son güncelleme: 03.12.2026 22:13 (İstanbul)
+> Son güncelleme: 03.12.2026 22:16 (İstanbul)
 
 ## Bot A — Kripto 1 saatlik trend (x1)
 
@@ -103,7 +103,6 @@ Son işlemler:
 ## Son olaylar
 
 ```
-03.12 21:49 B  NEWS failed: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011ChfHx4H3u85v3FJk5nUKv, path: /v1/messages, type: invalid_request_error)
 03.12 21:52 B  NEWS failed: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011ChfJBMFsjhiwFtKok16kd, path: /v1/messages, type: invalid_request_error)
 03.12 21:55 B  NEWS failed: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011ChfJQeHArqLAg6w2CYzrp, path: /v1/messages, type: invalid_request_error)
 03.12 21:58 B  NEWS failed: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011ChfJdwFVmuzPKXVJrFCxN, path: /v1/messages, type: invalid_request_error)
@@ -118,6 +117,7 @@ Son işlemler:
 03.12 22:10 B6  GPT cevap vermedi: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.
 03.12 22:10 B6  karar turu: Claude «-» / GPT «-»
 03.12 22:13 B  NEWS failed: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011ChfKnD3by8JKuna4oRwLo, path: /v1/messages, type: invalid_request_error)
+03.12 22:16 B  NEWS failed: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011ChfL1Y2ULPnTXLXrCidmd, path: /v1/messages, type: invalid_request_error)
 ```
 
 Günlük analiz raporları: `reports/` klasörü. Ayarlar: `config.yaml`.
