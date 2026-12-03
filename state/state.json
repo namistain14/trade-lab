@@ -87,7 +87,7 @@
     }
    ],
    "day": {
-    "date": "2026-12-03",
+    "date": "2026-12-04",
     "trades": 0,
     "pnl": 0.0,
     "stopped": false
@@ -95,10 +95,6 @@
    "last_check_ms": 0
   },
   "equity_curve": [
-   [
-    1795816801,
-    5145.97
-   ],
    [
     1795816982,
     5145.97
@@ -12093,6 +12089,10 @@
    ],
    [
     1796331588,
+    5145.97
+   ],
+   [
+    1796331771,
     5145.97
    ]
   ],
@@ -13946,12 +13946,12 @@
    }
   ],
   "trend_seen": {
-   "BTCUSDT": 1796324400000,
-   "ETHUSDT": 1796324400000,
-   "SOLUSDT": 1796324400000,
-   "BNBUSDT": 1796324400000,
-   "XRPUSDT": 1796324400000,
-   "DOGEUSDT": 1796324400000
+   "BTCUSDT": 1796328000000,
+   "ETHUSDT": 1796328000000,
+   "SOLUSDT": 1796328000000,
+   "BNBUSDT": 1796328000000,
+   "XRPUSDT": 1796328000000,
+   "DOGEUSDT": 1796328000000
   }
  },
  "gold_news": {
@@ -15167,10 +15167,6 @@
    "last_check_ms": 0
   },
   "equity_curve": [
-   [
-    1795816801,
-    4868.5
-   ],
    [
     1795816982,
     4868.5
@@ -27165,6 +27161,10 @@
    ],
    [
     1796331588,
+    4868.5
+   ],
+   [
+    1796331771,
     4868.5
    ]
   ],
@@ -29887,8 +29887,8 @@
    }
   ],
   "news_calls": {
-   "date": "2026-12-03",
-   "n": 15
+   "date": "2026-12-04",
+   "n": 0
   },
   "news_seen": [
    "Review: Dawn of War IV (PC) - Digitally Downloaded",
@@ -29939,7 +29939,6 @@
   ]
  },
  "log": [
-  "03.12 14:03 B  NEWS failed: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011ChegRWVCwrWdMGMZJgfJT'}",
   "03.12 14:06 B  NEWS failed: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011ChegemLHRPZ4c3ZhnDgke'}",
   "03.12 14:09 B  NEWS failed: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011Chegt1nYcW623kiWjypbW'}",
   "03.12 14:12 B  NEWS failed: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011Cheh7GtzjAXYbB187D494'}",
@@ -30238,7 +30237,8 @@
   "03.12 23:50 B  NEWS failed: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011ChfTEEpJDwYpWSSeka8mY, path: /v1/messages, type: invalid_request_error)",
   "03.12 23:53 B  NEWS failed: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011ChfTTBENXjKiq6wFEVDfe, path: /v1/messages, type: invalid_request_error)",
   "03.12 23:56 B  NEWS failed: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011ChfTgjhbdh4Pkf7DT6Swc, path: /v1/messages, type: invalid_request_error)",
-  "03.12 23:59 B  NEWS failed: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011ChfTueFYXRSoEtyVkd6Ei, path: /v1/messages, type: invalid_request_error)"
+  "03.12 23:59 B  NEWS failed: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011ChfTueFYXRSoEtyVkd6Ei, path: /v1/messages, type: invalid_request_error)",
+  "04.12 00:02 B  NEWS failed: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011ChfU95vFaWdATXUhNmZGP, path: /v1/messages, type: invalid_request_error)"
  ],
  "gold_big": {
   "account": {
@@ -30425,10 +30425,6 @@
   },
   "equity_curve": [
    [
-    1795816801,
-    4963.78
-   ],
-   [
     1795816982,
     4963.78
    ],
@@ -42422,6 +42418,10 @@
    ],
    [
     1796331588,
+    4963.78
+   ],
+   [
+    1796331771,
     4963.78
    ]
   ],
@@ -42537,10 +42537,6 @@
   },
   "equity_curve": [
    [
-    1795816801,
-    4975.18
-   ],
-   [
     1795816982,
     4975.18
    ],
@@ -54534,6 +54530,10 @@
    ],
    [
     1796331588,
+    4975.18
+   ],
+   [
+    1796331771,
     4975.18
    ]
   ],
@@ -54619,10 +54619,6 @@
   },
   "equity_curve": [
    [
-    1795816801,
-    4993.28
-   ],
-   [
     1795816982,
     4993.28
    ],
@@ -66616,6 +66612,10 @@
    ],
    [
     1796331588,
+    4993.28
+   ],
+   [
+    1796331771,
     4993.28
    ]
   ]
@@ -66826,10 +66826,6 @@
   },
   "equity_curve": [
    [
-    1795816801,
-    4969.22
-   ],
-   [
     1795816982,
     4969.22
    ],
@@ -78823,6 +78819,10 @@
    ],
    [
     1796331588,
+    4969.22
+   ],
+   [
+    1796331771,
     4969.22
    ]
   ],
@@ -82892,7 +82892,7 @@
     }
    ],
    "day": {
-    "date": "2026-12-03",
+    "date": "2026-12-04",
     "trades": 0,
     "pnl": 0.0,
     "stopped": false
@@ -82900,10 +82900,6 @@
    "last_check_ms": 0
   },
   "equity_curve": [
-   [
-    1795816801,
-    5297.35
-   ],
    [
     1795816982,
     5297.35
@@ -94898,6 +94894,10 @@
    ],
    [
     1796331588,
+    5297.35
+   ],
+   [
+    1796331771,
     5297.35
    ]
   ],
@@ -96544,10 +96544,6 @@
   },
   "equity_curve": [
    [
-    1795816801,
-    128183.18
-   ],
-   [
     1795816982,
     128183.18
    ],
@@ -108542,11 +108538,15 @@
    [
     1796331588,
     128183.18
+   ],
+   [
+    1796331771,
+    128183.18
    ]
   ],
   "open": {},
   "started": "2026-10-23T14:50:15+00:00",
-  "market_open": true,
+  "market_open": false,
   "last_decision_ms": 1796328654469,
   "view": {
    "ts": 1796328654469,
@@ -108607,8 +108607,8 @@
     }
    }
   },
-  "next_open": "2026-12-03T09:30:00-05:00",
-  "state": "aktif (seans a\u00e7\u0131k)",
+  "next_open": "2026-12-04T09:30:00-05:00",
+  "state": "uyku (piyasa kapal\u0131)",
   "premarket_day": "2026-12-03",
   "alpaca": {
    "multiplier": "4",
@@ -108716,7 +108716,7 @@
     }
    ],
    "day": {
-    "date": "2026-12-03",
+    "date": "2026-12-04",
     "trades": 0,
     "pnl": 0.0,
     "stopped": false
@@ -108724,10 +108724,6 @@
    "last_check_ms": 0
   },
   "equity_curve": [
-   [
-    1795816801,
-    4876.96
-   ],
    [
     1795816982,
     4876.96
@@ -120723,6 +120719,10 @@
    [
     1796331588,
     4876.96
+   ],
+   [
+    1796331771,
+    4876.96
    ]
   ],
   "news": {
@@ -120740,7 +120740,7 @@
    ]
   },
   "news_calls": {
-   "date": "2026-12-03",
+   "date": "2026-12-04",
    "n": 0
   },
   "news_seen": [
@@ -120971,7 +120971,7 @@
    "positions": [],
    "trades": [],
    "day": {
-    "date": "2026-12-03",
+    "date": "2026-12-04",
     "trades": 0,
     "pnl": 0.0,
     "stopped": false
@@ -120979,10 +120979,6 @@
    "last_check_ms": 0
   },
   "equity_curve": [
-   [
-    1795816801,
-    100
-   ],
    [
     1795816982,
     100
@@ -132977,6 +132973,10 @@
    ],
    [
     1796331588,
+    100
+   ],
+   [
+    1796331771,
     100
    ]
   ],
@@ -133283,15 +133283,15 @@
   ],
   "block_note": null,
   "day": {
-   "date": "2026-12-03",
-   "councils": 6
+   "date": "2026-12-04",
+   "councils": 0
   },
   "seen": {
-   "NVDA": 1796329800000,
-   "AAPL": 1796329800000,
-   "TSLA": 1796329800000,
-   "BRENT": 1796329800000,
-   "WTI": 1796329800000
+   "NVDA": 1796330700000,
+   "AAPL": 1796330700000,
+   "TSLA": 1796330700000,
+   "BRENT": 1796330700000,
+   "WTI": 1796330700000
   },
   "cal": {
    "ts": 1796293048633,
