@@ -1,7 +1,7 @@
 # trade-lab — SANAL işlem denemesi
 
 > ⚠️ Bu tamamen **sanal (paper) trading**. Hiçbir borsaya emir gitmez, gerçek para yoktur.
-> Son güncelleme: 03.12.2026 03:04 (İstanbul)
+> Son güncelleme: 03.12.2026 03:07 (İstanbul)
 
 ## Bot A — Kripto 1 saatlik trend (x1)
 
@@ -103,7 +103,6 @@ Son işlemler:
 ## Son olaylar
 
 ```
-03.12 01:39 N  GPT news failed: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.
 03.12 01:39 N  NEWS (6 new) score -0.20 conf 0.40: Dolar yeni zirvelere yaklaşıyor ve piyasalar Fed'in sıkılaştırma (faiz artırımı) ihtimaline fiyat veriyor; bu, reel faizleri yukarı çekip altın için baskı oluşturuyor. Ukrayna'daki tırmanış haberleri (Rubio uyarıları, Kiev'deki Alman büyükelçiliğinin hasar görmesi) jeopolitik talebi destekliyor, ancak bu haberlerin büyük kısmı eski ve kısmen fiyatlanmış olduğundan etkisi sınırlı kalıyor.
 03.12 01:51 N  GPT news failed: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.
 03.12 01:51 N  NEWS (7 new) score -0.05 conf 0.30: Jeopolitik tarafta Ukrayna'daki yayılma uyarıları ve Kyiv'deki büyükelçilik hasarı güvenli liman talebini destekliyor, ancak bunların çoğu zaten fiyatlanmış ve yeni bir kırılma yok. Öte yandan "Fed'in sıkılaşma beklentisi" ve ABD dolarının yeni zirvelere yaklaşması altın için net olarak baskı yaratıyor; bu nedenle etki hafif negatif ve düşük güvenli.
@@ -118,6 +117,7 @@ Son işlemler:
 03.12 02:51 N  GPT news failed: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.
 03.12 02:51 N  NEWS (8 new) score -0.10 conf 0.35: Haberlerde jeopolitik kaynaklı güvenli liman talebi var (Ukrayna'da savaşın yayılma riski, İran savaşı finansmanı), ancak etkisi sınırlı. Doların güçlü seyri, faiz artırımı beklentileri ve 10 yıllık tahvil getirisinin 5,5%'ye çıkabileceği öngörüsü altın için baskı yaratıyor. Zayıf ADP istihdam verisi ise altına kısa vadeli destek sağlayarak fiyatı 3.650 doların üzerine taşıdı; bu nedenle sinyaller karışık ve güven düşük.
 03.12 03:04 B  NEWS failed: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011ChdpAuqemAoA9rL6SqL6W'}
+03.12 03:07 B  NEWS failed: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011ChdpQCLhUTSwDv2VKupDp'}
 ```
 
 Günlük analiz raporları: `reports/` klasörü. Ayarlar: `config.yaml`.
