@@ -96,10 +96,6 @@
   },
   "equity_curve": [
    [
-    1795744191,
-    5145.97
-   ],
-   [
     1795744365,
     5145.97
    ],
@@ -12093,6 +12089,10 @@
    ],
    [
     1796258780,
+    5145.97
+   ],
+   [
+    1796258960,
     5145.97
    ]
   ],
@@ -15168,10 +15168,6 @@
   },
   "equity_curve": [
    [
-    1795744191,
-    4868.5
-   ],
-   [
     1795744365,
     4868.5
    ],
@@ -27165,6 +27161,10 @@
    ],
    [
     1796258780,
+    4868.5
+   ],
+   [
+    1796258960,
     4868.5
    ]
   ],
@@ -29939,7 +29939,6 @@
   ]
  },
  "log": [
-  "02.12 02:38 N  NEWS (13 new) score -0.45 conf 0.60: G\u00fc\u00e7l\u00fc ABD i\u015f verileri (JOLTS beklentiyi a\u015ft\u0131), 10 y\u0131ll\u0131k tahvil faizinin %5'in \u00fczerine \u00e7\u0131kmas\u0131 ve dolarda y\u00fckseli\u015f alt\u0131n\u0131 bask\u0131l\u0131yor; alt\u0131n yakla\u015f\u0131k 3.600 dolara geriledi. Jeopolitik risk (\u0130ran sava\u015f\u0131, Hormuz, petrol y\u00fckseli\u015fi) g\u00fcvenli liman talebi yaratabilir, ancak bu etki mevcut d\u00fc\u015f\u00fc\u015f\u00fc hen\u00fcz tersine \u00e7evirmiyor; Fed indirimlerinin 2027'ye ertelenmesi de k\u0131sa vadede negatif.",
   "02.12 02:51 N  GPT news failed: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.",
   "02.12 02:51 N  NEWS (11 new) score -0.60 conf 0.70: Yeni ba\u015fl\u0131klar net bi\u00e7imde alt\u0131n i\u00e7in bask\u0131lay\u0131c\u0131: g\u00fc\u00e7l\u00fc JOLTS ve istihdam verileri, 10 y\u0131ll\u0131k tahvil getirisinin %5'e yakla\u015fmas\u0131 ve dolar\u0131n yeni zirvelere yak\u0131n i\u015flem g\u00f6rmesi, faiz beklentilerini s\u0131k\u0131la\u015ft\u0131rarak alt\u0131n\u0131 geriletiyor. Jeopolitik ba\u015fl\u0131klar (\u0130ran sava\u015f\u0131, Senato'daki sava\u015f fonu tart\u0131\u015fmalar\u0131) g\u00fcvenli liman talebini destekleyebilir, ancak bu etki \u015fu an dolar ve getiri kaynakl\u0131 bask\u0131n\u0131n gerisinde kal\u0131yor. G\u00fcven, haberlerin b\u00fcy\u00fck \u00f6l\u00e7\u00fcde zaten fiyatlanm\u0131\u015f olabilece\u011fi ve k\u0131sa vadede tepki al\u0131mlar\u0131n\u0131n gelebilece\u011fi riski nedeniyle s\u0131n\u0131rl\u0131 tutuldu.",
   "02.12 03:03 N  GPT news failed: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.",
@@ -30238,7 +30237,8 @@
   "03.12 03:37 B  NEWS failed: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011ChdrgrM7ZR2ziBt91NDM6'}",
   "03.12 03:40 B  NEWS failed: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011Chdrv8vdD9VQyKZ9bqby6'}",
   "03.12 03:43 B  NEWS failed: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011Chds9N9jM2pEUuvCCHCU4'}",
-  "03.12 03:46 B  NEWS failed: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011ChdsNeRPCycpLJHMHmVT8'}"
+  "03.12 03:46 B  NEWS failed: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011ChdsNeRPCycpLJHMHmVT8'}",
+  "03.12 03:49 B  NEWS failed: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011Chdsbw7bN9jazx8JnFdWP'}"
  ],
  "gold_big": {
   "account": {
@@ -30425,10 +30425,6 @@
   },
   "equity_curve": [
    [
-    1795744191,
-    4963.78
-   ],
-   [
     1795744365,
     4963.78
    ],
@@ -42422,6 +42418,10 @@
    ],
    [
     1796258780,
+    4963.78
+   ],
+   [
+    1796258960,
     4963.78
    ]
   ],
@@ -42537,10 +42537,6 @@
   },
   "equity_curve": [
    [
-    1795744191,
-    4975.18
-   ],
-   [
     1795744365,
     4975.18
    ],
@@ -54534,6 +54530,10 @@
    ],
    [
     1796258780,
+    4975.18
+   ],
+   [
+    1796258960,
     4975.18
    ]
   ],
@@ -54619,10 +54619,6 @@
   },
   "equity_curve": [
    [
-    1795744191,
-    4993.28
-   ],
-   [
     1795744365,
     4993.28
    ],
@@ -66616,6 +66612,10 @@
    ],
    [
     1796258780,
+    4993.28
+   ],
+   [
+    1796258960,
     4993.28
    ]
   ]
@@ -66826,10 +66826,6 @@
   },
   "equity_curve": [
    [
-    1795744191,
-    4969.22
-   ],
-   [
     1795744365,
     4969.22
    ],
@@ -78823,6 +78819,10 @@
    ],
    [
     1796258780,
+    4969.22
+   ],
+   [
+    1796258960,
     4969.22
    ]
   ],
@@ -82901,10 +82901,6 @@
   },
   "equity_curve": [
    [
-    1795744191,
-    5297.35
-   ],
-   [
     1795744365,
     5297.35
    ],
@@ -94898,6 +94894,10 @@
    ],
    [
     1796258780,
+    5297.35
+   ],
+   [
+    1796258960,
     5297.35
    ]
   ],
@@ -96544,10 +96544,6 @@
   },
   "equity_curve": [
    [
-    1795744191,
-    128183.18
-   ],
-   [
     1795744365,
     128183.18
    ],
@@ -108541,6 +108537,10 @@
    ],
    [
     1796258780,
+    128183.18
+   ],
+   [
+    1796258960,
     128183.18
    ]
   ],
@@ -108725,10 +108725,6 @@
   },
   "equity_curve": [
    [
-    1795744191,
-    4876.96
-   ],
-   [
     1795744365,
     4876.96
    ],
@@ -120722,6 +120718,10 @@
    ],
    [
     1796258780,
+    4876.96
+   ],
+   [
+    1796258960,
     4876.96
    ]
   ],
@@ -120980,10 +120980,6 @@
   },
   "equity_curve": [
    [
-    1795744191,
-    100
-   ],
-   [
     1795744365,
     100
    ],
@@ -132977,6 +132973,10 @@
    ],
    [
     1796258780,
+    100
+   ],
+   [
+    1796258960,
     100
    ]
   ],
