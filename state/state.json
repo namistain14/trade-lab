@@ -96,10 +96,6 @@
   },
   "equity_curve": [
    [
-    1795778136,
-    5145.97
-   ],
-   [
     1795778315,
     5145.97
    ],
@@ -12093,6 +12089,10 @@
    ],
    [
     1796292876,
+    5145.97
+   ],
+   [
+    1796293094,
     5145.97
    ]
   ],
@@ -15168,10 +15168,6 @@
   },
   "equity_curve": [
    [
-    1795778136,
-    4868.5
-   ],
-   [
     1795778315,
     4868.5
    ],
@@ -27165,6 +27161,10 @@
    ],
    [
     1796292876,
+    4868.5
+   ],
+   [
+    1796293094,
     4868.5
    ]
   ],
@@ -29939,10 +29939,6 @@
   ]
  },
  "log": [
-  "02.12 19:47 B6  GPT cevap vermedi: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.",
-  "02.12 19:47 B6  karar turu: Claude \u00abPiyasa \u00f6\u011fleden sonra yatay ve karars\u0131z; teknoloji NVDA nedeniyle hafif zay\u0131f, en net f\u0131rsat taze olumsuz haberlerle TSLA'da.\u00bb / GPT \u00ab-\u00bb",
-  "02.12 19:47 S3  GPT: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.",
-  "02.12 19:47 S3  KURUL WTI: i\u015flem yok, \u00fc\u00e7 \u00fcyeden biri cevap vermedi",
   "02.12 19:55 N  GPT news failed: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.",
   "02.12 19:55 N  NEWS (10 new) score -0.30 conf 0.50: Fed faiz art\u0131r\u0131m\u0131 beklentileri ve dolardaki y\u00fckseli\u015f alt\u0131n i\u00e7in bask\u0131 olu\u015fturuyor; Rubio'nun Ukrayna sava\u015f\u0131n\u0131n yay\u0131lma riski uyar\u0131s\u0131 ise b\u00fcy\u00fck \u00f6l\u00e7\u00fcde s\u00f6ylem d\u00fczeyinde ve k\u0131smen fiyatlanm\u0131\u015f oldu\u011fu i\u00e7in g\u00fcvenli liman talebini s\u0131n\u0131rl\u0131 art\u0131r\u0131yor. Bu nedenle k\u0131sa vadede hafif negatif bir g\u00f6r\u00fcn\u00fcm var.",
   "02.12 19:59 B6  GPT cevap vermedi: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.",
@@ -30238,7 +30234,11 @@
   "03.12 13:05 B  NEWS failed: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011Chec2Dhnq7qpi8fhCc1At'}",
   "03.12 13:08 B  NEWS failed: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011ChecF2sn3pfKGHcg8Lb6p'}",
   "03.12 13:11 B  NEWS failed: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011ChecUqdkBKRHW8kNbDiw9'}",
-  "03.12 13:14 B  NEWS failed: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011ChechybLNyZi7B4aWo6Yn'}"
+  "03.12 13:14 B  NEWS failed: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011ChechybLNyZi7B4aWo6Yn'}",
+  "03.12 13:18 B  NEWS failed: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011ChecvgcVbRDfNjL69D7VU'}",
+  "03.12 13:18 S3  Fable: Claude cevap vermedi: claude-fable-5-2: 400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anth",
+  "03.12 13:18 S3  GPT: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.",
+  "03.12 13:18 S3  KURUL BRENT: i\u015flem yok, \u00fc\u00e7 \u00fcyeden biri cevap vermedi"
  ],
  "gold_big": {
   "account": {
@@ -30425,10 +30425,6 @@
   },
   "equity_curve": [
    [
-    1795778136,
-    4963.78
-   ],
-   [
     1795778315,
     4963.78
    ],
@@ -42422,6 +42418,10 @@
    ],
    [
     1796292876,
+    4963.78
+   ],
+   [
+    1796293094,
     4963.78
    ]
   ],
@@ -42537,10 +42537,6 @@
   },
   "equity_curve": [
    [
-    1795778136,
-    4975.18
-   ],
-   [
     1795778315,
     4975.18
    ],
@@ -54534,6 +54530,10 @@
    ],
    [
     1796292876,
+    4975.18
+   ],
+   [
+    1796293094,
     4975.18
    ]
   ],
@@ -54619,10 +54619,6 @@
   },
   "equity_curve": [
    [
-    1795778136,
-    4993.28
-   ],
-   [
     1795778315,
     4993.28
    ],
@@ -66616,6 +66612,10 @@
    ],
    [
     1796292876,
+    4993.28
+   ],
+   [
+    1796293094,
     4993.28
    ]
   ]
@@ -66826,10 +66826,6 @@
   },
   "equity_curve": [
    [
-    1795778136,
-    4969.22
-   ],
-   [
     1795778315,
     4969.22
    ],
@@ -78823,6 +78819,10 @@
    ],
    [
     1796292876,
+    4969.22
+   ],
+   [
+    1796293094,
     4969.22
    ]
   ],
@@ -82901,10 +82901,6 @@
   },
   "equity_curve": [
    [
-    1795778136,
-    5297.35
-   ],
-   [
     1795778315,
     5297.35
    ],
@@ -94898,6 +94894,10 @@
    ],
    [
     1796292876,
+    5297.35
+   ],
+   [
+    1796293094,
     5297.35
    ]
   ],
@@ -96544,10 +96544,6 @@
   },
   "equity_curve": [
    [
-    1795778136,
-    128183.18
-   ],
-   [
     1795778315,
     128183.18
    ],
@@ -108541,6 +108537,10 @@
    ],
    [
     1796292876,
+    128183.18
+   ],
+   [
+    1796293094,
     128183.18
    ]
   ],
@@ -108725,10 +108725,6 @@
   },
   "equity_curve": [
    [
-    1795778136,
-    4876.96
-   ],
-   [
     1795778315,
     4876.96
    ],
@@ -120722,6 +120718,10 @@
    ],
    [
     1796292876,
+    4876.96
+   ],
+   [
+    1796293094,
     4876.96
    ]
   ],
@@ -120980,10 +120980,6 @@
   },
   "equity_curve": [
    [
-    1795778136,
-    100
-   ],
-   [
     1795778315,
     100
    ],
@@ -132977,6 +132973,10 @@
    ],
    [
     1796292876,
+    100
+   ],
+   [
+    1796293094,
     100
    ]
   ],
@@ -133249,22 +133249,30 @@
     "votes": {},
     "scored": true,
     "move_pct": -0.61
+   },
+   {
+    "t": 1796293094618,
+    "sym": "BRENT",
+    "ref": 91.19000244140625,
+    "votes": {
+     "deepseek": "wait"
+    }
    }
   ],
   "block_note": null,
   "day": {
    "date": "2026-12-03",
-   "councils": 3
+   "councils": 4
   },
   "seen": {
-   "NVDA": 1796291100000,
-   "AAPL": 1796291100000,
-   "TSLA": 1796291100000,
-   "BRENT": 1796291100000,
-   "WTI": 1796291100000
+   "NVDA": 1796292000000,
+   "AAPL": 1796292000000,
+   "TSLA": 1796292000000,
+   "BRENT": 1796292000000,
+   "WTI": 1796292000000
   },
   "cal": {
-   "ts": 1796267770602,
+   "ts": 1796293048633,
    "events": [
     {
      "t": 1796391000000,
@@ -133281,18 +133289,18 @@
    ],
    "ok": true
   },
-  "last_council": 1796276820921,
+  "last_council": 1796293064862,
   "last_sym": {
    "AAPL": 1796136359253,
    "TSLA": 1796141874926,
    "WTI": 1796276820921,
-   "BRENT": 1796275169502,
+   "BRENT": 1796293064862,
    "NVDA": 1796222864278
   },
   "view": {
-   "ts": 1796276962796,
-   "claude": "WTI crude oil \u2014 cevap yok",
-   "gpt": ""
+   "ts": 1796293094618,
+   "claude": "Brent crude oil \u2014 cevap yok",
+   "gpt": "DeepSeek: wait (0.80) 4 saatlik trend belirsiz; fiyat son d\u00fc\u015f\u00fc\u015f e\u011filiminde ve haberler petrol fiyatlar\u0131nda d\u00fc\u015f\u00fc\u015fe i\u015faret ediyor. 15 dakikal\u0131k RSI 30 seviyesinde ama y\u00fckseli\u015f onay\u0131 yok, bu y\u00fczden beklemedeyim."
   }
  }
 }
