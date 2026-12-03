@@ -96,10 +96,6 @@
   },
   "equity_curve": [
    [
-    1795758242,
-    5145.97
-   ],
-   [
     1795758423,
     5145.97
    ],
@@ -12093,6 +12089,10 @@
    ],
    [
     1796272971,
+    5145.97
+   ],
+   [
+    1796273151,
     5145.97
    ]
   ],
@@ -15168,10 +15168,6 @@
   },
   "equity_curve": [
    [
-    1795758242,
-    4868.5
-   ],
-   [
     1795758423,
     4868.5
    ],
@@ -27165,6 +27161,10 @@
    ],
    [
     1796272971,
+    4868.5
+   ],
+   [
+    1796273151,
     4868.5
    ]
   ],
@@ -29939,7 +29939,6 @@
   ]
  },
  "log": [
-  "02.12 10:08 N  NEWS (12 new) score -0.50 conf 0.60: \u015eahinle\u015fen Fed beklentileri ve 21 ayl\u0131k zirveye yak\u0131n seyreden dolar (DXY) alt\u0131n i\u00e7in bask\u0131lay\u0131c\u0131; alt\u0131n 3.600 dolar civar\u0131nda zay\u0131f g\u00f6r\u00fcn\u00fcyor. Ukrayna ve \u0130ran sava\u015flar\u0131na dair haberler g\u00fcvenli liman talebini destekleyebilir, ancak bunlar\u0131n \u00e7o\u011fu zaten fiyatlanm\u0131\u015f ve etkisi s\u0131n\u0131rl\u0131 kalabilir.",
   "02.12 10:20 N  GPT news failed: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.",
   "02.12 10:20 N  NEWS (8 new) score -0.50 conf 0.60: Dolar endeksi 21 ayl\u0131k zirveye yak\u0131n seyrediyor ve piyasalar Fed'in faiz art\u0131r\u0131m\u0131 ihtimallerini fiyatl\u0131yor; Ekim enflasyonu da Aral\u0131k'ta faiz art\u0131\u015f\u0131n\u0131 destekliyor. Bu tablo alt\u0131n i\u00e7in 1-4 saatlik vadede bask\u0131 olu\u015fturur. Buna kar\u015f\u0131n jeopolitik haberler (Ukrayna, \u0130ran) b\u00fcy\u00fck \u00f6l\u00e7\u00fcde bilinen ve fiyatlanm\u0131\u015f konular oldu\u011fundan g\u00fcvenli liman talebini belirgin bi\u00e7imde art\u0131rm\u0131yor, ayr\u0131ca ADP ve ABD tar\u0131m d\u0131\u015f\u0131 istihdam verisi y\u00f6n de\u011fi\u015fikli\u011fine yol a\u00e7abilece\u011finden g\u00fcven orta d\u00fczeyde tutuldu.",
   "02.12 10:32 N  GPT news failed: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.",
@@ -30238,7 +30237,8 @@
   "03.12 07:33 B  NEWS failed: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011CheAiuiBBoZKKjdyPujF6'}",
   "03.12 07:36 B  NEWS failed: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011CheAxHBsbi4mchBKk9GNm'}",
   "03.12 07:39 B  NEWS failed: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011CheBBVGWp7VdgFAfgNndm'}",
-  "03.12 07:42 B  NEWS failed: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011CheBQfPpnjcCzrfye4uiJ'}"
+  "03.12 07:42 B  NEWS failed: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011CheBQfPpnjcCzrfye4uiJ'}",
+  "03.12 07:45 B  NEWS failed: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011CheBdyZ625o6XunukoCuL'}"
  ],
  "gold_big": {
   "account": {
@@ -30425,10 +30425,6 @@
   },
   "equity_curve": [
    [
-    1795758242,
-    4963.78
-   ],
-   [
     1795758423,
     4963.78
    ],
@@ -42422,6 +42418,10 @@
    ],
    [
     1796272971,
+    4963.78
+   ],
+   [
+    1796273151,
     4963.78
    ]
   ],
@@ -42537,10 +42537,6 @@
   },
   "equity_curve": [
    [
-    1795758242,
-    4975.18
-   ],
-   [
     1795758423,
     4975.18
    ],
@@ -54534,6 +54530,10 @@
    ],
    [
     1796272971,
+    4975.18
+   ],
+   [
+    1796273151,
     4975.18
    ]
   ],
@@ -54619,10 +54619,6 @@
   },
   "equity_curve": [
    [
-    1795758242,
-    4993.28
-   ],
-   [
     1795758423,
     4993.28
    ],
@@ -66616,6 +66612,10 @@
    ],
    [
     1796272971,
+    4993.28
+   ],
+   [
+    1796273151,
     4993.28
    ]
   ]
@@ -66826,10 +66826,6 @@
   },
   "equity_curve": [
    [
-    1795758242,
-    4969.22
-   ],
-   [
     1795758423,
     4969.22
    ],
@@ -78823,6 +78819,10 @@
    ],
    [
     1796272971,
+    4969.22
+   ],
+   [
+    1796273151,
     4969.22
    ]
   ],
@@ -82901,10 +82901,6 @@
   },
   "equity_curve": [
    [
-    1795758242,
-    5297.35
-   ],
-   [
     1795758423,
     5297.35
    ],
@@ -94898,6 +94894,10 @@
    ],
    [
     1796272971,
+    5297.35
+   ],
+   [
+    1796273151,
     5297.35
    ]
   ],
@@ -96544,10 +96544,6 @@
   },
   "equity_curve": [
    [
-    1795758242,
-    128183.18
-   ],
-   [
     1795758423,
     128183.18
    ],
@@ -108541,6 +108537,10 @@
    ],
    [
     1796272971,
+    128183.18
+   ],
+   [
+    1796273151,
     128183.18
    ]
   ],
@@ -108725,10 +108725,6 @@
   },
   "equity_curve": [
    [
-    1795758242,
-    4876.96
-   ],
-   [
     1795758423,
     4876.96
    ],
@@ -120722,6 +120718,10 @@
    ],
    [
     1796272971,
+    4876.96
+   ],
+   [
+    1796273151,
     4876.96
    ]
   ],
@@ -120980,10 +120980,6 @@
   },
   "equity_curve": [
    [
-    1795758242,
-    100
-   ],
-   [
     1795758423,
     100
    ],
@@ -132977,6 +132973,10 @@
    ],
    [
     1796272971,
+    100
+   ],
+   [
+    1796273151,
     100
    ]
   ],
@@ -133241,7 +133241,7 @@
    "AAPL": 1796259503000,
    "TSLA": 1796259599000,
    "BRENT": 1796270776000,
-   "WTI": 1796271300000
+   "WTI": 1796272200000
   },
   "cal": {
    "ts": 1796267770602,
