@@ -96,10 +96,6 @@
   },
   "equity_curve": [
    [
-    1795803668,
-    5145.97
-   ],
-   [
     1795803848,
     5145.97
    ],
@@ -12093,6 +12089,10 @@
    ],
    [
     1796318281,
+    5145.97
+   ],
+   [
+    1796318463,
     5145.97
    ]
   ],
@@ -15168,10 +15168,6 @@
   },
   "equity_curve": [
    [
-    1795803668,
-    4868.5
-   ],
-   [
     1795803848,
     4868.5
    ],
@@ -27165,6 +27161,10 @@
    ],
    [
     1796318281,
+    4868.5
+   ],
+   [
+    1796318463,
     4868.5
    ]
   ],
@@ -29939,10 +29939,6 @@
   ]
  },
  "log": [
-  "03.12 08:43 B  NEWS failed: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011CheG2qYENWZ8rZSSsGtjQ'}",
-  "03.12 08:43 B  NEWS failed: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011CheG57QXb5NXrdV6KsWyw'}",
-  "03.12 08:49 B  NEWS failed: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011CheGJNs4h921zUoZkosov'}",
-  "03.12 08:49 S3  Fable: Claude cevap vermedi: claude-fable-5-2: 400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anth",
   "03.12 08:49 S3  GPT: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.",
   "03.12 08:49 S3  DeepSeek: Expecting value: line 1 column 1 (char 0)",
   "03.12 08:49 S3  KURUL WTI: i\u015flem yok, \u00fc\u00e7 \u00fcyeden biri cevap vermedi",
@@ -30238,7 +30234,11 @@
   "03.12 20:09 B6  karar turu: Claude \u00ab-\u00bb / GPT \u00ab-\u00bb",
   "03.12 20:12 B  NEWS failed: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011ChfAYFz2DzGpbN5DbfNt3'}",
   "03.12 20:15 B  NEWS failed: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011ChfAmX9hN7tJU7VH82Km5'}",
-  "03.12 20:18 B  NEWS failed: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011ChfAziZug2UVauykVP5WU'}"
+  "03.12 20:18 B  NEWS failed: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011ChfAziZug2UVauykVP5WU'}",
+  "03.12 20:21 B  NEWS failed: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011ChfBE3aGTymry7hByX3Y7'}",
+  "03.12 20:21 B6  Claude cevap vermedi: no Claude model available: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Yo",
+  "03.12 20:21 B6  GPT cevap vermedi: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.",
+  "03.12 20:21 B6  karar turu: Claude \u00ab-\u00bb / GPT \u00ab-\u00bb"
  ],
  "gold_big": {
   "account": {
@@ -30425,10 +30425,6 @@
   },
   "equity_curve": [
    [
-    1795803668,
-    4963.78
-   ],
-   [
     1795803848,
     4963.78
    ],
@@ -42422,6 +42418,10 @@
    ],
    [
     1796318281,
+    4963.78
+   ],
+   [
+    1796318463,
     4963.78
    ]
   ],
@@ -42537,10 +42537,6 @@
   },
   "equity_curve": [
    [
-    1795803668,
-    4975.18
-   ],
-   [
     1795803848,
     4975.18
    ],
@@ -54534,6 +54530,10 @@
    ],
    [
     1796318281,
+    4975.18
+   ],
+   [
+    1796318463,
     4975.18
    ]
   ],
@@ -54619,10 +54619,6 @@
   },
   "equity_curve": [
    [
-    1795803668,
-    4993.28
-   ],
-   [
     1795803848,
     4993.28
    ],
@@ -66616,6 +66612,10 @@
    ],
    [
     1796318281,
+    4993.28
+   ],
+   [
+    1796318463,
     4993.28
    ]
   ]
@@ -66826,10 +66826,6 @@
   },
   "equity_curve": [
    [
-    1795803668,
-    4969.22
-   ],
-   [
     1795803848,
     4969.22
    ],
@@ -78823,6 +78819,10 @@
    ],
    [
     1796318281,
+    4969.22
+   ],
+   [
+    1796318463,
     4969.22
    ]
   ],
@@ -82901,10 +82901,6 @@
   },
   "equity_curve": [
    [
-    1795803668,
-    5297.35
-   ],
-   [
     1795803848,
     5297.35
    ],
@@ -94898,6 +94894,10 @@
    ],
    [
     1796318281,
+    5297.35
+   ],
+   [
+    1796318463,
     5297.35
    ]
   ],
@@ -96544,10 +96544,6 @@
   },
   "equity_curve": [
    [
-    1795803668,
-    128183.18
-   ],
-   [
     1795803848,
     128183.18
    ],
@@ -108542,14 +108538,18 @@
    [
     1796318281,
     128183.18
+   ],
+   [
+    1796318463,
+    128183.18
    ]
   ],
   "open": {},
   "started": "2026-10-23T14:50:15+00:00",
   "market_open": true,
-  "last_decision_ms": 1796317740654,
+  "last_decision_ms": 1796318461419,
   "view": {
-   "ts": 1796317740654,
+   "ts": 1796318461419,
    "claude": "",
    "gpt": "",
    "gpt_model": null,
@@ -108725,10 +108725,6 @@
   },
   "equity_curve": [
    [
-    1795803668,
-    4876.96
-   ],
-   [
     1795803848,
     4876.96
    ],
@@ -120722,6 +120718,10 @@
    ],
    [
     1796318281,
+    4876.96
+   ],
+   [
+    1796318463,
     4876.96
    ]
   ],
@@ -120980,10 +120980,6 @@
   },
   "equity_curve": [
    [
-    1795803668,
-    100
-   ],
-   [
     1795803848,
     100
    ],
@@ -132977,6 +132973,10 @@
    ],
    [
     1796318281,
+    100
+   ],
+   [
+    1796318463,
     100
    ]
   ],
