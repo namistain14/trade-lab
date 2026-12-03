@@ -96,10 +96,6 @@
   },
   "equity_curve": [
    [
-    1795759143,
-    5145.97
-   ],
-   [
     1795759324,
     5145.97
    ],
@@ -12093,6 +12089,10 @@
    ],
    [
     1796273728,
+    5145.97
+   ],
+   [
+    1796273907,
     5145.97
    ]
   ],
@@ -15168,10 +15168,6 @@
   },
   "equity_curve": [
    [
-    1795759143,
-    4868.5
-   ],
-   [
     1795759324,
     4868.5
    ],
@@ -27165,6 +27161,10 @@
    ],
    [
     1796273728,
+    4868.5
+   ],
+   [
+    1796273907,
     4868.5
    ]
   ],
@@ -29939,7 +29939,6 @@
   ]
  },
  "log": [
-  "02.12 10:44 N  GPT news failed: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.",
   "02.12 10:44 N  NEWS (14 new) score -0.60 conf 0.65: Dolar 21 ayl\u0131k zirvesine yak\u0131n seyrediyor, Fed'de Aral\u0131k faiz art\u0131r\u0131m\u0131 beklentileri g\u00fc\u00e7leniyor ve g\u00fc\u00e7l\u00fc JOLTS verisi bu beklentiyi destekliyor; ayr\u0131ca alt\u0131n ETF \u00e7\u0131k\u0131\u015flar\u0131 s\u00fcr\u00fcyor. Bu fakt\u00f6rler alt\u0131n \u00fczerinde bask\u0131 yarat\u0131yor. \u0130ran ve Ukrayna sava\u015flar\u0131na ba\u011fl\u0131 jeopolitik risk primi bir miktar destek sa\u011flayabilir, ancak bu etki faiz ve dolar bask\u0131s\u0131n\u0131n gerisinde kal\u0131yor. G\u00fc\u00e7l\u00fc ABD istihdam verisi (ADP ve NFP) gelirse d\u00fc\u015f\u00fc\u015f h\u0131zlanabilir.",
   "02.12 10:57 N  GPT news failed: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.",
   "02.12 10:57 N  NEWS (9 new) score -0.50 conf 0.60: Dolar\u0131n 21 ayl\u0131k zirveye yak\u0131n seyretmesi, Fed'de s\u0131k\u0131la\u015fma (faiz art\u0131r\u0131m\u0131) beklentilerinin g\u00fc\u00e7lenmesi ve g\u00fc\u00e7l\u00fc JOLTS verisi alt\u0131n i\u00e7in bask\u0131lay\u0131c\u0131. ETF \u00e7\u0131k\u0131\u015flar\u0131 ve \"Gold Eyes $3,571 Support\" gibi teknik ba\u015fl\u0131klar da zay\u0131fl\u0131\u011fa i\u015faret ediyor. Sava\u015f ve jeopolitik haberleri (\u0130ran, Ukrayna) g\u00fcvenli liman talebini destekliyor olsa da bunlar b\u00fcy\u00fck \u00f6l\u00e7\u00fcde fiyatlanm\u0131\u015f ve yeni bir t\u0131rmanma sinyali zay\u0131f, bu y\u00fczden etkisi s\u0131n\u0131rl\u0131.",
@@ -30238,7 +30237,8 @@
   "03.12 07:48 B  NEWS failed: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011CheBsH4QGJYnKyiRyT7mH'}",
   "03.12 07:51 B  NEWS failed: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011CheC6XhpxaooDYjFyCgcV'}",
   "03.12 07:54 B  NEWS failed: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011CheCKpWUnoEBRXvctGovK'}",
-  "03.12 07:55 B  NEWS failed: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011CheCNZujX1MgVQRVhp1WT'}"
+  "03.12 07:55 B  NEWS failed: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011CheCNZujX1MgVQRVhp1WT'}",
+  "03.12 07:58 B  NEWS failed: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011CheCbninEBkpxgbTgvzSx'}"
  ],
  "gold_big": {
   "account": {
@@ -30425,10 +30425,6 @@
   },
   "equity_curve": [
    [
-    1795759143,
-    4963.78
-   ],
-   [
     1795759324,
     4963.78
    ],
@@ -42422,6 +42418,10 @@
    ],
    [
     1796273728,
+    4963.78
+   ],
+   [
+    1796273907,
     4963.78
    ]
   ],
@@ -42537,10 +42537,6 @@
   },
   "equity_curve": [
    [
-    1795759143,
-    4975.18
-   ],
-   [
     1795759324,
     4975.18
    ],
@@ -54534,6 +54530,10 @@
    ],
    [
     1796273728,
+    4975.18
+   ],
+   [
+    1796273907,
     4975.18
    ]
   ],
@@ -54619,10 +54619,6 @@
   },
   "equity_curve": [
    [
-    1795759143,
-    4993.28
-   ],
-   [
     1795759324,
     4993.28
    ],
@@ -66616,6 +66612,10 @@
    ],
    [
     1796273728,
+    4993.28
+   ],
+   [
+    1796273907,
     4993.28
    ]
   ]
@@ -66826,10 +66826,6 @@
   },
   "equity_curve": [
    [
-    1795759143,
-    4969.22
-   ],
-   [
     1795759324,
     4969.22
    ],
@@ -78823,6 +78819,10 @@
    ],
    [
     1796273728,
+    4969.22
+   ],
+   [
+    1796273907,
     4969.22
    ]
   ],
@@ -82901,10 +82901,6 @@
   },
   "equity_curve": [
    [
-    1795759143,
-    5297.35
-   ],
-   [
     1795759324,
     5297.35
    ],
@@ -94898,6 +94894,10 @@
    ],
    [
     1796273728,
+    5297.35
+   ],
+   [
+    1796273907,
     5297.35
    ]
   ],
@@ -96544,10 +96544,6 @@
   },
   "equity_curve": [
    [
-    1795759143,
-    128183.18
-   ],
-   [
     1795759324,
     128183.18
    ],
@@ -108541,6 +108537,10 @@
    ],
    [
     1796273728,
+    128183.18
+   ],
+   [
+    1796273907,
     128183.18
    ]
   ],
@@ -108725,10 +108725,6 @@
   },
   "equity_curve": [
    [
-    1795759143,
-    4876.96
-   ],
-   [
     1795759324,
     4876.96
    ],
@@ -120722,6 +120718,10 @@
    ],
    [
     1796273728,
+    4876.96
+   ],
+   [
+    1796273907,
     4876.96
    ]
   ],
@@ -120980,10 +120980,6 @@
   },
   "equity_curve": [
    [
-    1795759143,
-    100
-   ],
-   [
     1795759324,
     100
    ],
@@ -132977,6 +132973,10 @@
    ],
    [
     1796273728,
+    100
+   ],
+   [
+    1796273907,
     100
    ]
   ],
@@ -133240,7 +133240,7 @@
    "NVDA": 1796259597000,
    "AAPL": 1796259503000,
    "TSLA": 1796259599000,
-   "BRENT": 1796272734000,
+   "BRENT": 1796272200000,
    "WTI": 1796272200000
   },
   "cal": {
