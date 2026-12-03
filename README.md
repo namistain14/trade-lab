@@ -1,7 +1,7 @@
 # trade-lab — SANAL işlem denemesi
 
 > ⚠️ Bu tamamen **sanal (paper) trading**. Hiçbir borsaya emir gitmez, gerçek para yoktur.
-> Son güncelleme: 03.12.2026 23:38 (İstanbul)
+> Son güncelleme: 03.12.2026 23:41 (İstanbul)
 
 ## Bot A — Kripto 1 saatlik trend (x1)
 
@@ -103,7 +103,6 @@ Son işlemler:
 ## Son olaylar
 
 ```
-03.12 23:07 B  NEWS failed: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011ChfPx6CM7s6CN9VMEQjia, path: /v1/messages, type: invalid_request_error)
 03.12 23:10 B  NEWS failed: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011ChfQBLKmb9TAzehvykBsN, path: /v1/messages, type: invalid_request_error)
 03.12 23:10 B6  Claude cevap vermedi: no Claude model available: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing 
 03.12 23:10 B6  GPT cevap vermedi: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.
@@ -118,6 +117,7 @@ Son işlemler:
 03.12 23:32 B  NEWS failed: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011ChfRpocF7R2ACo4pB9LuP, path: /v1/messages, type: invalid_request_error)
 03.12 23:35 B  NEWS failed: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011ChfS4CZEk65aFsJyBk47X, path: /v1/messages, type: invalid_request_error)
 03.12 23:38 B  NEWS failed: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011ChfSHNKi5PyvjptaZbeHj, path: /v1/messages, type: invalid_request_error)
+03.12 23:41 B  NEWS failed: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011ChfSYJVhcW7j7y3mE5cLx, path: /v1/messages, type: invalid_request_error)
 ```
 
 Günlük analiz raporları: `reports/` klasörü. Ayarlar: `config.yaml`.
