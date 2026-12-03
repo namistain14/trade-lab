@@ -1,7 +1,7 @@
 # trade-lab — SANAL işlem denemesi
 
 > ⚠️ Bu tamamen **sanal (paper) trading**. Hiçbir borsaya emir gitmez, gerçek para yoktur.
-> Son güncelleme: 03.12.2026 03:10 (İstanbul)
+> Son güncelleme: 03.12.2026 03:13 (İstanbul)
 
 ## Bot A — Kripto 1 saatlik trend (x1)
 
@@ -103,7 +103,6 @@ Son işlemler:
 ## Son olaylar
 
 ```
-03.12 01:51 N  GPT news failed: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.
 03.12 01:51 N  NEWS (7 new) score -0.05 conf 0.30: Jeopolitik tarafta Ukrayna'daki yayılma uyarıları ve Kyiv'deki büyükelçilik hasarı güvenli liman talebini destekliyor, ancak bunların çoğu zaten fiyatlanmış ve yeni bir kırılma yok. Öte yandan "Fed'in sıkılaşma beklentisi" ve ABD dolarının yeni zirvelere yaklaşması altın için net olarak baskı yaratıyor; bu nedenle etki hafif negatif ve düşük güvenli.
 03.12 02:03 N  GPT news failed: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.
 03.12 02:03 N  NEWS (10 new) score +0.02 conf 0.30: Ukrayna'daki savaş ve Rubio'nun yayılma uyarıları güvenli liman talebini hafif destekliyor, ancak bu haberlerin büyük çoğunluğu eski ve zaten fiyatlanmış. Dolar gücü ile yükselen/inatçı tahvil getirileri ve yaklaşan Fed kararı altın için baskılayıcı; bu nedenle net etki nötre yakın.
@@ -118,6 +117,7 @@ Son işlemler:
 03.12 03:04 B  NEWS failed: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011ChdpAuqemAoA9rL6SqL6W'}
 03.12 03:07 B  NEWS failed: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011ChdpQCLhUTSwDv2VKupDp'}
 03.12 03:10 B  NEWS failed: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011ChdpdRwsD9XXKcaMpUQXX'}
+03.12 03:13 B  NEWS failed: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011ChdpriLD22LjzCb2U7nnr'}
 ```
 
 Günlük analiz raporları: `reports/` klasörü. Ayarlar: `config.yaml`.
