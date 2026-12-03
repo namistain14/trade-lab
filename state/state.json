@@ -96,10 +96,6 @@
   },
   "equity_curve": [
    [
-    1795764980,
-    5145.97
-   ],
-   [
     1795765160,
     5145.97
    ],
@@ -12093,6 +12089,10 @@
    ],
    [
     1796279554,
+    5145.97
+   ],
+   [
+    1796279735,
     5145.97
    ]
   ],
@@ -15168,10 +15168,6 @@
   },
   "equity_curve": [
    [
-    1795764980,
-    4868.5
-   ],
-   [
     1795765160,
     4868.5
    ],
@@ -27165,6 +27161,10 @@
    ],
    [
     1796279554,
+    4868.5
+   ],
+   [
+    1796279735,
     4868.5
    ]
   ],
@@ -29939,7 +29939,6 @@
   ]
  },
  "log": [
-  "02.12 15:27 N  GPT news failed: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.",
   "02.12 15:27 N  NEWS (1 new) score +0.05 conf 0.20: Yeni ba\u015fl\u0131klar\u0131n \u00e7o\u011fu alt\u0131n fiyat\u0131yla do\u011frudan ili\u015fkili de\u011fil (Buffett'\u0131n \u00f6l\u00fcm\u00fc, spor, k\u00fclt\u00fcr haberleri). \u00c7in'in uzay tabanl\u0131 silah testi ve Kuzey Kore-\u00c7in yak\u0131nla\u015fmas\u0131 gibi jeopolitik geli\u015fmeler hafif bir g\u00fcvenli liman talebi yaratabilir, ancak etkisi s\u0131n\u0131rl\u0131 ve a\u011f\u0131rl\u0131kl\u0131 olarak zaten fiyatlanm\u0131\u015f g\u00f6r\u00fcn\u00fcyor; Fed, enflasyon, dolar veya merkez bankas\u0131 alt\u0131n al\u0131mlar\u0131na dair yeni bir sinyal yok.",
   "02.12 15:39 N  GPT news failed: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.",
   "02.12 15:39 N  NEWS (1 new) score +0.05 conf 0.15: Ba\u015fl\u0131klar\u0131n b\u00fcy\u00fck \u00e7o\u011funlu\u011fu alt\u0131n fiyat\u0131n\u0131 do\u011frudan etkilemeyen konular (Buffett'\u0131n \u00f6l\u00fcm\u00fc, MLB lokavt\u0131, havaliman\u0131 ad\u0131 vb.). Fed, reel faiz, dolar, enflasyon veya merkez bankas\u0131 al\u0131mlar\u0131na dair yeni bir haber yok; yaln\u0131zca \u00c7in'in uzay tabanl\u0131 silah testi ve \u0130ngiltere'nin yapt\u0131r\u0131m duyurusu gibi zay\u0131f jeopolitik gerilim sinyalleri var, bunlar\u0131n g\u00fcvenli liman talebini belirgin bi\u00e7imde art\u0131rmas\u0131 beklenmez.",
@@ -30238,7 +30237,8 @@
   "03.12 09:25 B  NEWS failed: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011CheKGqYEEbXCRoDJiqamS'}",
   "03.12 09:28 B  NEWS failed: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011CheKW6Dt9Laqnw7ZRAhPt'}",
   "03.12 09:32 B  NEWS failed: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011CheKjRcpPSexuoFDqjGTc'}",
-  "03.12 09:32 B  NEWS failed: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011CheKn1ET6FWADRViv7gtc'}"
+  "03.12 09:32 B  NEWS failed: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011CheKn1ET6FWADRViv7gtc'}",
+  "03.12 09:35 B  NEWS failed: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011CheL1JzejNfpjrYCor7PB'}"
  ],
  "gold_big": {
   "account": {
@@ -30425,10 +30425,6 @@
   },
   "equity_curve": [
    [
-    1795764980,
-    4963.78
-   ],
-   [
     1795765160,
     4963.78
    ],
@@ -42422,6 +42418,10 @@
    ],
    [
     1796279554,
+    4963.78
+   ],
+   [
+    1796279735,
     4963.78
    ]
   ],
@@ -42537,10 +42537,6 @@
   },
   "equity_curve": [
    [
-    1795764980,
-    4975.18
-   ],
-   [
     1795765160,
     4975.18
    ],
@@ -54534,6 +54530,10 @@
    ],
    [
     1796279554,
+    4975.18
+   ],
+   [
+    1796279735,
     4975.18
    ]
   ],
@@ -54619,10 +54619,6 @@
   },
   "equity_curve": [
    [
-    1795764980,
-    4993.28
-   ],
-   [
     1795765160,
     4993.28
    ],
@@ -66616,6 +66612,10 @@
    ],
    [
     1796279554,
+    4993.28
+   ],
+   [
+    1796279735,
     4993.28
    ]
   ]
@@ -66826,10 +66826,6 @@
   },
   "equity_curve": [
    [
-    1795764980,
-    4969.22
-   ],
-   [
     1795765160,
     4969.22
    ],
@@ -78823,6 +78819,10 @@
    ],
    [
     1796279554,
+    4969.22
+   ],
+   [
+    1796279735,
     4969.22
    ]
   ],
@@ -82901,10 +82901,6 @@
   },
   "equity_curve": [
    [
-    1795764980,
-    5297.35
-   ],
-   [
     1795765160,
     5297.35
    ],
@@ -94898,6 +94894,10 @@
    ],
    [
     1796279554,
+    5297.35
+   ],
+   [
+    1796279735,
     5297.35
    ]
   ],
@@ -96544,10 +96544,6 @@
   },
   "equity_curve": [
    [
-    1795764980,
-    128183.18
-   ],
-   [
     1795765160,
     128183.18
    ],
@@ -108541,6 +108537,10 @@
    ],
    [
     1796279554,
+    128183.18
+   ],
+   [
+    1796279735,
     128183.18
    ]
   ],
@@ -108725,10 +108725,6 @@
   },
   "equity_curve": [
    [
-    1795764980,
-    4876.96
-   ],
-   [
     1795765160,
     4876.96
    ],
@@ -120722,6 +120718,10 @@
    ],
    [
     1796279554,
+    4876.96
+   ],
+   [
+    1796279735,
     4876.96
    ]
   ],
@@ -120980,10 +120980,6 @@
   },
   "equity_curve": [
    [
-    1795764980,
-    100
-   ],
-   [
     1795765160,
     100
    ],
@@ -132977,6 +132973,10 @@
    ],
    [
     1796279554,
+    100
+   ],
+   [
+    1796279735,
     100
    ]
   ],
