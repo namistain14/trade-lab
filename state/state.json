@@ -96,10 +96,6 @@
   },
   "equity_curve": [
    [
-    1795881239,
-    5145.97
-   ],
-   [
     1795881419,
     5145.97
    ],
@@ -12093,6 +12089,10 @@
    ],
    [
     1796396316,
+    5145.97
+   ],
+   [
+    1796396589,
     5145.97
    ]
   ],
@@ -13946,12 +13946,12 @@
    }
   ],
   "trend_seen": {
-   "BTCUSDT": 1796389200000,
-   "ETHUSDT": 1796389200000,
-   "SOLUSDT": 1796389200000,
-   "BNBUSDT": 1796389200000,
-   "XRPUSDT": 1796389200000,
-   "DOGEUSDT": 1796389200000
+   "BTCUSDT": 1796392800000,
+   "ETHUSDT": 1796392800000,
+   "SOLUSDT": 1796392800000,
+   "BNBUSDT": 1796392800000,
+   "XRPUSDT": 1796392800000,
+   "DOGEUSDT": 1796392800000
   }
  },
  "gold_news": {
@@ -15167,10 +15167,6 @@
    "last_check_ms": 0
   },
   "equity_curve": [
-   [
-    1795881239,
-    4868.5
-   ],
    [
     1795881419,
     4868.5
@@ -27165,6 +27161,10 @@
    ],
    [
     1796396316,
+    4868.5
+   ],
+   [
+    1796396589,
     4868.5
    ]
   ],
@@ -29939,10 +29939,6 @@
   ]
  },
  "log": [
-  "04.12 04:21 B  NEWS failed: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011ChfosQ5mkAPPDKJ4MxvrM, path: /v1/messages, type: invalid_request_error)",
-  "04.12 04:24 B  NEWS failed: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011Chfp6c7BsncLLHmGEtP9v, path: /v1/messages, type: invalid_request_error)",
-  "04.12 04:27 B  NEWS failed: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011ChfpKsaUHnEEGgMVWuG2s, path: /v1/messages, type: invalid_request_error)",
-  "04.12 04:30 B  NEWS failed: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011ChfpZC64pfi68yB2De7Qz, path: /v1/messages, type: invalid_request_error)",
   "04.12 04:33 B  NEWS failed: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011ChfpnUC4BB6Azc4HExTub, path: /v1/messages, type: invalid_request_error)",
   "04.12 04:36 B  NEWS failed: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011Chfq1iNhjCSubLRhRaUMp, path: /v1/messages, type: invalid_request_error)",
   "04.12 04:39 B  NEWS failed: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011ChfqEzDZiZzKtM4komRUp, path: /v1/messages, type: invalid_request_error)",
@@ -30238,7 +30234,11 @@
   "04.12 17:55 B6  Claude cevap vermedi: no Claude model available: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing ",
   "04.12 17:55 B6  GPT cevap vermedi: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.",
   "04.12 17:55 B6  karar turu: Claude \u00ab-\u00bb / GPT \u00ab-\u00bb",
-  "04.12 17:58 B  NEWS failed: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011ChgtB2D7TtPeoNVT3J61m, path: /v1/messages, type: invalid_request_error)"
+  "04.12 17:58 B  NEWS failed: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011ChgtB2D7TtPeoNVT3J61m, path: /v1/messages, type: invalid_request_error)",
+  "04.12 18:03 B  NEWS failed: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011ChgtQGFZbgFwq3jzuiPWf, path: /v1/messages, type: invalid_request_error)",
+  "04.12 18:03 S3  GPT: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.",
+  "04.12 18:03 S3  Fable: Claude cevap vermedi: claude-fable-5-2: 400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anth",
+  "04.12 18:03 S3  KURUL AAPL: i\u015flem yok, \u00fc\u00e7 \u00fcyeden biri cevap vermedi"
  ],
  "gold_big": {
   "account": {
@@ -30425,10 +30425,6 @@
   },
   "equity_curve": [
    [
-    1795881239,
-    4963.78
-   ],
-   [
     1795881419,
     4963.78
    ],
@@ -42422,6 +42418,10 @@
    ],
    [
     1796396316,
+    4963.78
+   ],
+   [
+    1796396589,
     4963.78
    ]
   ],
@@ -42537,10 +42537,6 @@
   },
   "equity_curve": [
    [
-    1795881239,
-    4975.18
-   ],
-   [
     1795881419,
     4975.18
    ],
@@ -54534,6 +54530,10 @@
    ],
    [
     1796396316,
+    4975.18
+   ],
+   [
+    1796396589,
     4975.18
    ]
   ],
@@ -54619,10 +54619,6 @@
   },
   "equity_curve": [
    [
-    1795881239,
-    4993.28
-   ],
-   [
     1795881419,
     4993.28
    ],
@@ -66616,6 +66612,10 @@
    ],
    [
     1796396316,
+    4993.28
+   ],
+   [
+    1796396589,
     4993.28
    ]
   ]
@@ -66826,10 +66826,6 @@
   },
   "equity_curve": [
    [
-    1795881239,
-    4969.22
-   ],
-   [
     1795881419,
     4969.22
    ],
@@ -78823,6 +78819,10 @@
    ],
    [
     1796396316,
+    4969.22
+   ],
+   [
+    1796396589,
     4969.22
    ]
   ],
@@ -82901,10 +82901,6 @@
   },
   "equity_curve": [
    [
-    1795881239,
-    5297.35
-   ],
-   [
     1795881419,
     5297.35
    ],
@@ -94898,6 +94894,10 @@
    ],
    [
     1796396316,
+    5297.35
+   ],
+   [
+    1796396589,
     5297.35
    ]
   ],
@@ -96544,10 +96544,6 @@
   },
   "equity_curve": [
    [
-    1795881239,
-    128183.18
-   ],
-   [
     1795881419,
     128183.18
    ],
@@ -108541,6 +108537,10 @@
    ],
    [
     1796396316,
+    128183.18
+   ],
+   [
+    1796396589,
     128183.18
    ]
   ],
@@ -108725,10 +108725,6 @@
   },
   "equity_curve": [
    [
-    1795881239,
-    4876.96
-   ],
-   [
     1795881419,
     4876.96
    ],
@@ -120722,6 +120718,10 @@
    ],
    [
     1796396316,
+    4876.96
+   ],
+   [
+    1796396589,
     4876.96
    ]
   ],
@@ -120980,10 +120980,6 @@
   },
   "equity_curve": [
    [
-    1795881239,
-    100
-   ],
-   [
     1795881419,
     100
    ],
@@ -132977,6 +132973,10 @@
    ],
    [
     1796396316,
+    100
+   ],
+   [
+    1796396589,
     100
    ]
   ],
@@ -133279,22 +133279,30 @@
     },
     "scored": true,
     "move_pct": -0.42
+   },
+   {
+    "t": 1796396589569,
+    "sym": "AAPL",
+    "ref": 348.9800109863281,
+    "votes": {
+     "deepseek": "short"
+    }
    }
   ],
   "block_note": null,
   "day": {
    "date": "2026-12-04",
-   "councils": 0
+   "councils": 1
   },
   "seen": {
-   "NVDA": 1796394600000,
-   "AAPL": 1796394600000,
-   "TSLA": 1796394600000,
-   "BRENT": 1796394600000,
-   "WTI": 1796394600000
+   "NVDA": 1796395500000,
+   "AAPL": 1796395500000,
+   "TSLA": 1796395500000,
+   "BRENT": 1796395500000,
+   "WTI": 1796395500000
   },
   "cal": {
-   "ts": 1796293048633,
+   "ts": 1796396496346,
    "events": [
     {
      "t": 1796391000000,
@@ -133311,18 +133319,18 @@
    ],
    "ok": true
   },
-  "last_council": 1796300204922,
+  "last_council": 1796396497064,
   "last_sym": {
-   "AAPL": 1796136359253,
+   "AAPL": 1796396497064,
    "TSLA": 1796141874926,
    "WTI": 1796295620686,
    "BRENT": 1796300204922,
    "NVDA": 1796222864278
   },
   "view": {
-   "ts": 1796300232440,
-   "claude": "Brent crude oil \u2014 cevap yok",
-   "gpt": "DeepSeek: wait (0.80) 4 saatlik trend belirsiz, 15 dakikal\u0131k toparlanma zay\u0131f ve haberler kar\u0131\u015f\u0131k; yeterli uyum yok, beklemek en do\u011frusu."
+   "ts": 1796396589569,
+   "claude": "Apple shares \u2014 cevap yok",
+   "gpt": "DeepSeek: short (0.70) 1 saatlik d\u00fc\u015f\u00fc\u015f trendi, 15 dakikal\u0131k y\u00fckseli\u015fin 350.62'de reddedilmesi ve olumsuz haber ak\u0131\u015f\u0131 k\u0131sa pozisyonu destekliyor; stop 350.92 \u00fczerinde, hedef 344.66 ile oran maliyet sonras\u0131 yeterli."
   }
  }
 }
