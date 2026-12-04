@@ -103,7 +103,6 @@ Son işlemler:
 ## Son olaylar
 
 ```
-04.12 05:59 B  NEWS failed: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011ChfwJFVrALe8qGAHbfEjC, path: /v1/messages, type: invalid_request_error)
 04.12 06:01 B  NEWS failed: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011ChfwXUY3XBzxVLXSXSkrf, path: /v1/messages, type: invalid_request_error)
 04.12 06:05 B  NEWS failed: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011Chfwkqj7Y9rB4afAQ6ySG, path: /v1/messages, type: invalid_request_error)
 04.12 06:07 B  NEWS failed: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011ChfwyzxrcEhcCYSsUVKaU, path: /v1/messages, type: invalid_request_error)
@@ -118,6 +117,7 @@ Son işlemler:
 04.12 06:34 B  NEWS failed: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011Chfz3VXtgkdGxiQbhhWS5, path: /v1/messages, type: invalid_request_error)
 04.12 06:37 B  NEWS failed: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011ChfzGj5qURyv3yH3V7LZy, path: /v1/messages, type: invalid_request_error)
 04.12 06:41 B  NEWS failed: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011ChfzVxSsPQq3B2J4haKKF, path: /v1/messages, type: invalid_request_error)
+04.12 06:41 B  NEWS failed: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011ChfzYSqyERUUTGY9AvMyL, path: /v1/messages, type: invalid_request_error)
 ```
 
 Günlük analiz raporları: `reports/` klasörü. Ayarlar: `config.yaml`.
