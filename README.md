@@ -1,7 +1,7 @@
 # trade-lab — SANAL işlem denemesi
 
 > ⚠️ Bu tamamen **sanal (paper) trading**. Hiçbir borsaya emir gitmez, gerçek para yoktur.
-> Son güncelleme: 04.12.2026 20:25 (İstanbul)
+> Son güncelleme: 04.12.2026 20:28 (İstanbul)
 
 ## Bot A — Kripto 1 saatlik trend (x1)
 
@@ -103,7 +103,6 @@ Son işlemler:
 ## Son olaylar
 
 ```
-04.12 20:01 B  NEWS failed: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011Chh3aMjniE2ACgx3YNtuL, path: /v1/messages, type: invalid_request_error)
 04.12 20:04 B  NEWS failed: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011Chh3oi3HvkCMsiYTLg4EF, path: /v1/messages, type: invalid_request_error)
 04.12 20:07 B  NEWS failed: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011Chh42uZhCtAExs36kdVp9, path: /v1/messages, type: invalid_request_error)
 04.12 20:07 B6  Claude cevap vermedi: no Claude model available: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing 
@@ -118,6 +117,7 @@ Son işlemler:
 04.12 20:19 B6  karar turu: Claude «-» / GPT «-»
 04.12 20:22 B  NEWS failed: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011Chh5BG3qWpwtmtrayfs4B, path: /v1/messages, type: invalid_request_error)
 04.12 20:25 B  NEWS failed: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011Chh5QWmjBNZSUhpcKfxmN, path: /v1/messages, type: invalid_request_error)
+04.12 20:28 B  NEWS failed: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011Chh5dpJ3BmkdbQrvftLwY, path: /v1/messages, type: invalid_request_error)
 ```
 
 Günlük analiz raporları: `reports/` klasörü. Ayarlar: `config.yaml`.
