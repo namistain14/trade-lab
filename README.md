@@ -1,7 +1,7 @@
 # trade-lab — SANAL işlem denemesi
 
 > ⚠️ Bu tamamen **sanal (paper) trading**. Hiçbir borsaya emir gitmez, gerçek para yoktur.
-> Son güncelleme: 04.12.2026 18:51 (İstanbul)
+> Son güncelleme: 04.12.2026 18:52 (İstanbul)
 
 ## Bot A — Kripto 1 saatlik trend (x1)
 
@@ -103,7 +103,6 @@ Son işlemler:
 ## Son olaylar
 
 ```
-04.12 18:31 B6  GPT cevap vermedi: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.
 04.12 18:31 B6  karar turu: Claude «-» / GPT «-»
 04.12 18:31 S3  GPT: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.
 04.12 18:31 S3  Fable: Claude cevap vermedi: claude-fable-5-2: 400 {"type":"error","error":{"type":"invalid_request_error","message":"Your credit balance is too low to access the Anth
@@ -118,6 +117,7 @@ Son işlemler:
 04.12 18:45 B  NEWS failed: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011Chgwmqqb1NgDmaktw3hZL, path: /v1/messages, type: invalid_request_error)
 04.12 18:48 B  NEWS failed: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011Chgx16H7N3eLTpSuc76XX, path: /v1/messages, type: invalid_request_error)
 04.12 18:51 B  NEWS failed: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011ChgxEQMBCBDHRSpABSMPf, path: /v1/messages, type: invalid_request_error)
+04.12 18:52 B  NEWS failed: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011ChgxGtFFv2JSWSiqxR2cK, path: /v1/messages, type: invalid_request_error)
 ```
 
 Günlük analiz raporları: `reports/` klasörü. Ayarlar: `config.yaml`.
