@@ -96,10 +96,6 @@
   },
   "equity_curve": [
    [
-    1796073313,
-    5145.97
-   ],
-   [
     1796073485,
     5145.97
    ],
@@ -12093,6 +12089,10 @@
    ],
    [
     1796588539,
+    5145.97
+   ],
+   [
+    1796588719,
     5145.97
    ]
   ],
@@ -15168,10 +15168,6 @@
   },
   "equity_curve": [
    [
-    1796073313,
-    4868.5
-   ],
-   [
     1796073485,
     4868.5
    ],
@@ -27165,6 +27161,10 @@
    ],
    [
     1796588539,
+    4868.5
+   ],
+   [
+    1796588719,
     4868.5
    ]
   ],
@@ -29939,7 +29939,6 @@
   ]
  },
  "log": [
-  "06.12 09:05 ERROR B5P: No market data for BZ=F: https://query2.finance.yahoo.com: HTTP 200 {\"chart\":{\"result\":[{\"meta\":{\"currency\":\"USD\",\"symbol\":\"BZ=F\",\"exchangeName\":\"NYM\",\"fullExchangeName\":\"NY Mercantile\",\"i",
   "06.12 09:08 ERROR B5P: No market data for BZ=F: https://query2.finance.yahoo.com: HTTP 200 {\"chart\":{\"result\":[{\"meta\":{\"currency\":\"USD\",\"symbol\":\"BZ=F\",\"exchangeName\":\"NYM\",\"fullExchangeName\":\"NY Mercantile\",\"i",
   "06.12 09:11 ERROR B5P: No market data for BZ=F: https://query2.finance.yahoo.com: HTTP 200 {\"chart\":{\"result\":[{\"meta\":{\"currency\":\"USD\",\"symbol\":\"BZ=F\",\"exchangeName\":\"NYM\",\"fullExchangeName\":\"NY Mercantile\",\"i",
   "06.12 09:14 ERROR B5P: No market data for BZ=F: https://query2.finance.yahoo.com: HTTP 200 {\"chart\":{\"result\":[{\"meta\":{\"currency\":\"USD\",\"symbol\":\"BZ=F\",\"exchangeName\":\"NYM\",\"fullExchangeName\":\"NY Mercantile\",\"i",
@@ -30238,7 +30237,8 @@
   "06.12 23:13 ERROR B5P: No market data for BZ=F: https://query2.finance.yahoo.com: HTTP 200 {\"chart\":{\"result\":[{\"meta\":{\"currency\":\"USD\",\"symbol\":\"BZ=F\",\"exchangeName\":\"NYM\",\"fullExchangeName\":\"NY Mercantile\",\"i",
   "06.12 23:16 ERROR B5P: No market data for BZ=F: https://query2.finance.yahoo.com: HTTP 200 {\"chart\":{\"result\":[{\"meta\":{\"currency\":\"USD\",\"symbol\":\"BZ=F\",\"exchangeName\":\"NYM\",\"fullExchangeName\":\"NY Mercantile\",\"i",
   "06.12 23:19 ERROR B5P: No market data for BZ=F: https://query2.finance.yahoo.com: HTTP 200 {\"chart\":{\"result\":[{\"meta\":{\"currency\":\"USD\",\"symbol\":\"BZ=F\",\"exchangeName\":\"NYM\",\"fullExchangeName\":\"NY Mercantile\",\"i",
-  "06.12 23:22 ERROR B5P: No market data for BZ=F: https://query2.finance.yahoo.com: HTTP 200 {\"chart\":{\"result\":[{\"meta\":{\"currency\":\"USD\",\"symbol\":\"BZ=F\",\"exchangeName\":\"NYM\",\"fullExchangeName\":\"NY Mercantile\",\"i"
+  "06.12 23:22 ERROR B5P: No market data for BZ=F: https://query2.finance.yahoo.com: HTTP 200 {\"chart\":{\"result\":[{\"meta\":{\"currency\":\"USD\",\"symbol\":\"BZ=F\",\"exchangeName\":\"NYM\",\"fullExchangeName\":\"NY Mercantile\",\"i",
+  "06.12 23:25 ERROR B5P: No market data for BZ=F: https://query2.finance.yahoo.com: HTTP 200 {\"chart\":{\"result\":[{\"meta\":{\"currency\":\"USD\",\"symbol\":\"BZ=F\",\"exchangeName\":\"NYM\",\"fullExchangeName\":\"NY Mercantile\",\"i"
  ],
  "gold_big": {
   "account": {
@@ -30425,10 +30425,6 @@
   },
   "equity_curve": [
    [
-    1796073313,
-    4963.78
-   ],
-   [
     1796073485,
     4963.78
    ],
@@ -42422,6 +42418,10 @@
    ],
    [
     1796588539,
+    4963.78
+   ],
+   [
+    1796588719,
     4963.78
    ]
   ],
@@ -42537,10 +42537,6 @@
   },
   "equity_curve": [
    [
-    1796073313,
-    4975.18
-   ],
-   [
     1796073485,
     4975.18
    ],
@@ -54534,6 +54530,10 @@
    ],
    [
     1796588539,
+    4975.18
+   ],
+   [
+    1796588719,
     4975.18
    ]
   ],
@@ -54619,10 +54619,6 @@
   },
   "equity_curve": [
    [
-    1796073313,
-    4993.28
-   ],
-   [
     1796073485,
     4993.28
    ],
@@ -66616,6 +66612,10 @@
    ],
    [
     1796588539,
+    4993.28
+   ],
+   [
+    1796588719,
     4993.28
    ]
   ]
@@ -66826,10 +66826,6 @@
   },
   "equity_curve": [
    [
-    1796073313,
-    4969.22
-   ],
-   [
     1796073485,
     4969.22
    ],
@@ -78823,6 +78819,10 @@
    ],
    [
     1796588539,
+    4969.22
+   ],
+   [
+    1796588719,
     4969.22
    ]
   ],
@@ -82901,10 +82901,6 @@
   },
   "equity_curve": [
    [
-    1796073313,
-    5297.35
-   ],
-   [
     1796073485,
     5297.35
    ],
@@ -94898,6 +94894,10 @@
    ],
    [
     1796588539,
+    5297.35
+   ],
+   [
+    1796588719,
     5297.35
    ]
   ],
@@ -96544,10 +96544,6 @@
   },
   "equity_curve": [
    [
-    1796073313,
-    128183.18
-   ],
-   [
     1796073485,
     128183.18
    ],
@@ -108541,6 +108537,10 @@
    ],
    [
     1796588539,
+    128183.18
+   ],
+   [
+    1796588719,
     128183.18
    ]
   ],
@@ -108725,10 +108725,6 @@
   },
   "equity_curve": [
    [
-    1796073313,
-    4876.96
-   ],
-   [
     1796073485,
     4876.96
    ],
@@ -120722,6 +120718,10 @@
    ],
    [
     1796588539,
+    4876.96
+   ],
+   [
+    1796588719,
     4876.96
    ]
   ],
@@ -120980,10 +120980,6 @@
   },
   "equity_curve": [
    [
-    1796073313,
-    100
-   ],
-   [
     1796073485,
     100
    ],
@@ -132977,6 +132973,10 @@
    ],
    [
     1796588539,
+    100
+   ],
+   [
+    1796588719,
     100
    ]
   ],
