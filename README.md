@@ -1,7 +1,7 @@
 # trade-lab — SANAL işlem denemesi
 
 > ⚠️ Bu tamamen **sanal (paper) trading**. Hiçbir borsaya emir gitmez, gerçek para yoktur.
-> Son güncelleme: 07.12.2026 19:35 (İstanbul)
+> Son güncelleme: 07.12.2026 19:37 (İstanbul)
 
 ## Bot A — Kripto 1 saatlik trend (x1)
 
@@ -12,7 +12,7 @@
 | Kazanma oranı | %0.0 | %75.0 |
 | Ödenen komisyon/spread | 0.00 $ | 6.58 $ |
 
-**Hesap değeri: 5,196.87 $** (başlangıç 5,000 $, +196.87 $ / %+3.94)
+**Hesap değeri: 5,204.71 $** (başlangıç 5,000 $, +204.71 $ / %+4.09)
 
 Açık pozisyonlar: BTCUSDT short @ 47922.73 (TP 44824.46 / SL 49471.87); ETHUSDT short @ 1491.04 (TP 1402.86 / SL 1535.13)
 
@@ -34,13 +34,13 @@ Son işlemler:
 | Kazanma oranı | %33.3 | %45.9 |
 | Ödenen komisyon/spread | 36.03 $ | 2343.19 $ |
 
-**Hesap değeri: 5,263.45 $** (başlangıç 5,000 $, +263.45 $ / %+5.27)
+**Hesap değeri: 5,256.62 $** (başlangıç 5,000 $, +256.62 $ / %+5.13)
 
 Açık pozisyonlar: PAXGUSDT short @ 3736.05 (TP 3724.84 / SL 3743.52)
 
-Son haber analizi (07.12 19:25): Claude puan **-0.05**, güven 0.35 — Yeni başlıkların çoğu jeopolitik gürültü ve piyasayı etkilemeyen haberler; NY Fed beklenen enflasyonun düşmesi altın için hafif olumlu, ancak Aralık'ta Fed faiz artırımı beklentisi ve güçlenen dolar baskı yaratıyor. Net etki sınırlı ve karışık olduğu için skor sıfıra yakın, güven düşük.
+Son haber analizi (07.12 19:37): Claude puan **-0.15**, güven 0.40 — Fed'in Aralık'ta faiz artırabileceği beklentisi ve güçlenen dolar altın için baskı yaratıyor; NY Fed enflasyon beklentilerinin gerilemesi ise sınırlı bir destek. Houthi genişlemesi ve Ukrayna savaşı güvenli liman talebini hafifçe artırsa da etkisi fiyatlanmış ve sınırlı görünüyor; bu çelişkili sinyaller güveni düşürüyor.
 
-GPT (gpt-6-luna): puan **-0.12**, güven 0.35 — Doların güçlenmesi ve altının geri çekildiğine dair haber kısa vadede baskı yaratıyor. New York Fed anketinde enflasyon beklentilerinin gerilemesi altın için destekleyici olsa da savaş başlıkları belirgin bir tırmanışa işaret etmiyor; sinyaller karışık.
+GPT (gpt-6-luna): puan **+0.18**, güven 0.36 — NY Fed anketinde enflasyon beklentilerinin gerilemesi ve krediye erişimin sıkılaşması, faiz beklentileri ve büyüme kaygıları üzerinden altını sınırlı destekleyebilir; Babü’l Mendep çevresindeki Husi tırmanışı da güvenli liman talebini artırabilir. Ancak beklenen Fed faiz artışı ve doların güçlenmesi
 
 Son işlemler:
 
@@ -83,7 +83,7 @@ Son işlemler:
 | Kazanma oranı | %0.0 | %53.2 |
 | Ödenen komisyon/spread | 0.00 $ | 0.00 $ |
 
-**Hesap değeri: 126,283.79 $** (başlangıç 100,000 $, +26283.79 $ / %+26.28)
+**Hesap değeri: 126,289.78 $** (başlangıç 100,000 $, +26289.78 $ / %+26.29)
 
 Açık pozisyonlar: AAPL long @ 351.28 (TP 354.43 / SL 345.70); NVDA long @ 130.49 (TP 132.51 / SL 129.24); QQQ long @ 647.15 (TP 656.99 / SL 640.81); SPY short @ 723.78 (TP 712.05 / SL 730.12)
 
@@ -117,7 +117,7 @@ Son işlemler:
 | Kazanma oranı | %0.0 | %0.0 |
 | Ödenen komisyon/spread | 0.00 $ | 0.00 $ |
 
-**Hesap değeri: 8.96 $** (başlangıç 10 $, -1.04 $ / %-10.42)
+**Hesap değeri: 8.81 $** (başlangıç 10 $, -1.19 $ / %-11.92)
 
 Açık pozisyonlar: BRENT long @ 91.64 (TP 92.97 / SL 90.91)
 
@@ -160,8 +160,6 @@ Son işlemler:
 ## Son olaylar
 
 ```
-07.12 18:46 B5  SHORT gold 25000 USD x10 @ 3736.05 (TP 3724.84, SL 3743.52; news -0.20)
-07.12 18:46 B6  karar turu: Claude «Endeksler teknoloji ağırlıklı satışla ekside ancak son saatte yatay seyrediyor; sert düşen isimlerde tepki alımları görülüyor.» / GPT «Endeksler günlük kayıplarını koruyup son saatte yatay seyrederken Tesla’daki toparlanma sınırlı bir alım avantajı sunuyor; eski haberler ve 1:4 kaldıraç temkin gerektiriyor.»
 07.12 18:49 N  NEWS (11 new) score -0.20 conf 0.40: Piyasalar bu hafta Fed faiz artırımı bekliyor ve enflasyon baskısı güçleniyor; bu, altın için kısa vadede baskılayıcı bir faktör. Jeopolitik riskler (Ukrayna'da uzayan savaş, İran'ın ABD deniz ablukası) güvenli liman talebini destekleyebilir, ancak bunlar büyük ölçüde fiyatlanmış durumda ve dolar zayıflamasına rağmen altın geri kalıyor.
 07.12 18:49 N  GPT  score -0.08 conf 0.28: Fed faiz artırımı beklentisi ve enflasyon baskısı altın için hafif negatif; doların gevşemesi ve Ukrayna savaşının süreceğine dair haberler bunu kısmen dengeliyor. Haberlerin çoğu yeni bir gelişmeden ziyade beklenti veya tekrar niteliğinde olduğundan kısa vadeli yön sinyali zayıf.
 07.12 18:58 B6  karar turu: Claude «Endeksler teknoloji ağırlıklı satışla ekside ama son bir saatte yatay seyrediyor; sert düşen isimlerde kısa vadeli tepki alımları öne çıkıyor.» / GPT «Endekslerde gün içi zayıflık sürerken son saatte yataylaşma görülüyor; yüksek kaldıraç ve haberlerin güncelliğini yitirmesi temkin gerektiriyor.»
@@ -175,6 +173,8 @@ Son işlemler:
 07.12 19:25 N  NEWS (8 new) score -0.05 conf 0.35: Yeni başlıkların çoğu jeopolitik gürültü ve piyasayı etkilemeyen haberler; NY Fed beklenen enflasyonun düşmesi altın için hafif olumlu, ancak Aralık'ta Fed faiz artırımı beklentisi ve güçlenen dolar baskı yaratıyor. Net etki sınırlı ve karışık olduğu için skor sıfıra yakın, güven düşük.
 07.12 19:25 N  GPT  score -0.12 conf 0.35: Doların güçlenmesi ve altının geri çekildiğine dair haber kısa vadede baskı yaratıyor. New York Fed anketinde enflasyon beklentilerinin gerilemesi altın için destekleyici olsa da savaş başlıkları belirgin bir tırmanışa işaret etmiyor; sinyaller karışık.
 07.12 19:35 B6  karar turu: Claude «Endeksler teknoloji ağırlıklı satışla gün içi düşük seviyelerine yakın, risk iştahı zayıf ve dipten alım için henüz net bir dönüş sinyali yok.» / GPT «Endekslerdeki düşüş risk iştahını baskılarken TSLA'da mevcut hareketi kovalamak veya kaldıraçlı tepki alımı yapmak için yeterli avantaj görünmüyor.»
+07.12 19:37 N  NEWS (13 new) score -0.15 conf 0.40: Fed'in Aralık'ta faiz artırabileceği beklentisi ve güçlenen dolar altın için baskı yaratıyor; NY Fed enflasyon beklentilerinin gerilemesi ise sınırlı bir destek. Houthi genişlemesi ve Ukrayna savaşı güvenli liman talebini hafifçe artırsa da etkisi fiyatlanmış ve sınırlı görünüyor; bu çelişkili sinyaller güveni düşürüyor.
+07.12 19:37 N  GPT  score +0.18 conf 0.36: NY Fed anketinde enflasyon beklentilerinin gerilemesi ve krediye erişimin sıkılaşması, faiz beklentileri ve büyüme kaygıları üzerinden altını sınırlı destekleyebilir; Babü’l Mendep çevresindeki Husi tırmanışı da güvenli liman talebini artırabilir. Ancak beklenen Fed faiz artışı ve doların güçlenmesi
 ```
 
 Günlük analiz raporları: `reports/` klasörü. Ayarlar: `config.yaml`.
