@@ -1,7 +1,7 @@
 # trade-lab — SANAL işlem denemesi
 
 > ⚠️ Bu tamamen **sanal (paper) trading**. Hiçbir borsaya emir gitmez, gerçek para yoktur.
-> Son güncelleme: 07.12.2026 14:45 (İstanbul)
+> Son güncelleme: 07.12.2026 14:48 (İstanbul)
 
 ## Bot A — Kripto 1 saatlik trend (x1)
 
@@ -12,7 +12,7 @@
 | Kazanma oranı | %0.0 | %75.0 |
 | Ödenen komisyon/spread | 0.00 $ | 6.58 $ |
 
-**Hesap değeri: 5,154.93 $** (başlangıç 5,000 $, +154.93 $ / %+3.10)
+**Hesap değeri: 5,181.55 $** (başlangıç 5,000 $, +181.55 $ / %+3.63)
 
 Açık pozisyonlar: BTCUSDT short @ 47922.73 (TP 44824.46 / SL 49471.87); ETHUSDT short @ 1491.04 (TP 1402.86 / SL 1535.13)
 
@@ -34,7 +34,7 @@ Son işlemler:
 | Kazanma oranı | %0.0 | %46.1 |
 | Ödenen komisyon/spread | 0.00 $ | 2307.16 $ |
 
-**Hesap değeri: 5,284.86 $** (başlangıç 5,000 $, +284.86 $ / %+5.70)
+**Hesap değeri: 5,313.20 $** (başlangıç 5,000 $, +313.20 $ / %+6.26)
 
 Açık pozisyonlar: PAXGUSDT short @ 3740.82 (TP 3729.60 / SL 3748.30)
 
@@ -115,7 +115,7 @@ Son işlemler:
 | Kazanma oranı | %0.0 | %0.0 |
 | Ödenen komisyon/spread | 0.00 $ | 0.00 $ |
 
-**Hesap değeri: 9.88 $** (başlangıç 10 $, -0.12 $ / %-1.25)
+**Hesap değeri: 9.78 $** (başlangıç 10 $, -0.22 $ / %-2.25)
 
 Açık pozisyonlar: BRENT long @ 92.30 (TP 93.46 / SL 91.61)
 
@@ -134,19 +134,22 @@ Açık pozisyonlar: BRENT long @ 92.30 (TP 93.46 / SL 91.61)
 
 | | Bugün | Toplam |
 |---|---|---|
-| Net kâr/zarar | +0.00 $ | +0.00 $ |
-| İşlem sayısı | 0 | 0 |
+| Net kâr/zarar | -1.15 $ | -1.15 $ |
+| İşlem sayısı | 1 | 1 |
 | Kazanma oranı | %0.0 | %0.0 |
 | Ödenen komisyon/spread | 0.00 $ | 0.00 $ |
 
-**Hesap değeri: 9.63 $** (başlangıç 10 $, -0.37 $ / %-3.74)
+**Hesap değeri: 8.85 $** (başlangıç 10 $, -1.15 $ / %-11.52)
 
-Açık pozisyonlar: BRENT long @ 92.30 (TP 92.95 / SL 91.94)
+Son işlemler:
+
+| Kapanış | Parite | Yön | Sonuç | Neden |
+|---|---|---|---|---|
+| 07.12 14:39 | BRENT | long | -1.15 $ | stop |
 
 ## Son olaylar
 
 ```
-07.12 14:03 S3  GPT: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.
 07.12 14:03 S3  KURUL BRENT: işlem yok, üç üyeden biri cevap vermedi
 07.12 14:09 N  NEWS (14 new) score -0.30 conf 0.40: Fed'in Aralık'ta faiz artırması beklentisi ve yaklaşan enflasyon verisi, reel faiz ve dolar tarafında altın için baskı yaratıyor; altın da iki haftalık zirveden geri çekildi. İran savaşı ve jeopolitik gerilim sınırlı bir güvenli liman desteği sağlasa da, bu risk zaten fiyatlanmış görünüyor ve haberler çelişkili olduğu için güven düşük tutuldu.
 07.12 14:09 N  GPT  score -0.18 conf 0.30: Altın fiyatındaki düşüş ve güçlü dolar haberleri kısa vadede baskıya işaret ediyor; ancak doların Fed öncesinde kazanımlarının bir kısmını geri vermesi bu etkiyi sınırlıyor. Fed kararı ve enflasyon verileri henüz açıklanmadığından yön konusunda belirsizlik yüksek.
@@ -161,6 +164,7 @@ Açık pozisyonlar: BRENT long @ 92.30 (TP 92.95 / SL 91.94)
 07.12 14:45 N  NEWS (7 new) score -0.20 conf 0.40: Fed kararı ve ABD enflasyon verisi öncesinde sıkılaşma beklentisi (SocGen: "Fed sıkılaşması doları destekliyor", "faiz artırımı sürecek") altına baskı yaratıyor; altın zaten düşüşte. İran savaşı ve jeopolitik gerilim güvenli liman talebini destekliyor olsa da, bu etki Fed beklentilerinin gölgesinde kalıyor ve haberler çelişkili.
 07.12 14:45 N  GPT  score -0.18 conf 0.36: İran savaşı ve bütçe tartışmaları güvenli liman talebini destekleyebilir; ancak yeni bir tırmanış haberi yok. Fed kararı ve enflasyon verisi öncesi dolar/faiz beklentileri ile altındaki yakın dönem düşüş kısa vadede aşağı yönlü baskıyı biraz daha ağır basar kılıyor.
 07.12 14:45 AG  GPT EURUSD: işlem yok, bekle. 1 saatlik düşüş etiketi son fiyatların güçlü yükselişiyle çelişiyor; 15 dakikalık RSI’ın 76’da sabit kalması aşağı dönüş teyidi değil. Fiyat
+07.12 14:48 AD  KAPANDI BRENT long stop: -1.15 USD (gölge hesap, bakiye 8.85)
 ```
 
 Günlük analiz raporları: `reports/` klasörü. Ayarlar: `config.yaml`.

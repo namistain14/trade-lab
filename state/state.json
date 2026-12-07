@@ -125,10 +125,6 @@
   },
   "equity_curve": [
    [
-    1796128739,
-    5145.97
-   ],
-   [
     1796128914,
     5145.97
    ],
@@ -12123,6 +12119,10 @@
    [
     1796643940,
     5154.93
+   ],
+   [
+    1796644105,
+    5181.55
    ]
   ],
   "archive": [
@@ -15197,10 +15197,6 @@
   },
   "equity_curve": [
    [
-    1796128739,
-    4868.5
-   ],
-   [
     1796128914,
     4868.5
    ],
@@ -27194,6 +27190,10 @@
    ],
    [
     1796643940,
+    4868.5
+   ],
+   [
+    1796644105,
     4868.5
    ]
   ],
@@ -29978,7 +29978,6 @@
   ]
  },
  "log": [
-  "06.12 20:29 ERROR B5P: No market data for BZ=F: https://query2.finance.yahoo.com: HTTP 200 {\"chart\":{\"result\":[{\"meta\":{\"currency\":\"USD\",\"symbol\":\"BZ=F\",\"exchangeName\":\"NYM\",\"fullExchangeName\":\"NY Mercantile\",\"i",
   "06.12 20:32 ERROR B5P: No market data for BZ=F: https://query2.finance.yahoo.com: HTTP 200 {\"chart\":{\"result\":[{\"meta\":{\"currency\":\"USD\",\"symbol\":\"BZ=F\",\"exchangeName\":\"NYM\",\"fullExchangeName\":\"NY Mercantile\",\"i",
   "06.12 20:35 ERROR B5P: No market data for BZ=F: https://query2.finance.yahoo.com: HTTP 200 {\"chart\":{\"result\":[{\"meta\":{\"currency\":\"USD\",\"symbol\":\"BZ=F\",\"exchangeName\":\"NYM\",\"fullExchangeName\":\"NY Mercantile\",\"i",
   "06.12 20:38 ERROR B5P: No market data for BZ=F: https://query2.finance.yahoo.com: HTTP 200 {\"chart\":{\"result\":[{\"meta\":{\"currency\":\"USD\",\"symbol\":\"BZ=F\",\"exchangeName\":\"NYM\",\"fullExchangeName\":\"NY Mercantile\",\"i",
@@ -30277,7 +30276,8 @@
   "07.12 14:33 N  GPT  score -0.25 conf 0.48: Alt\u0131n\u0131n %0,7 d\u00fc\u015fmesi ve Fed karar\u0131 \u00f6ncesinde dolar\u0131n/faiz beklentilerinin bask\u0131 olu\u015fturmas\u0131 k\u0131sa vadede a\u015fa\u011f\u0131 y\u00f6nl\u00fc sinyal veriyor. \u0130ran sava\u015f\u0131 ve jeopolitik riskler g\u00fcvenli liman talebini destekleyebilir; haber ak\u0131\u015f\u0131 bu nedenle kar\u0131\u015f\u0131k ve Fed karar\u0131 yakla\u015f\u0131rken g\u00fcven s\u0131n\u0131rl\u0131.",
   "07.12 14:45 N  NEWS (7 new) score -0.20 conf 0.40: Fed karar\u0131 ve ABD enflasyon verisi \u00f6ncesinde s\u0131k\u0131la\u015fma beklentisi (SocGen: \"Fed s\u0131k\u0131la\u015fmas\u0131 dolar\u0131 destekliyor\", \"faiz art\u0131r\u0131m\u0131 s\u00fcrecek\") alt\u0131na bask\u0131 yarat\u0131yor; alt\u0131n zaten d\u00fc\u015f\u00fc\u015fte. \u0130ran sava\u015f\u0131 ve jeopolitik gerilim g\u00fcvenli liman talebini destekliyor olsa da, bu etki Fed beklentilerinin g\u00f6lgesinde kal\u0131yor ve haberler \u00e7eli\u015fkili.",
   "07.12 14:45 N  GPT  score -0.18 conf 0.36: \u0130ran sava\u015f\u0131 ve b\u00fct\u00e7e tart\u0131\u015fmalar\u0131 g\u00fcvenli liman talebini destekleyebilir; ancak yeni bir t\u0131rman\u0131\u015f haberi yok. Fed karar\u0131 ve enflasyon verisi \u00f6ncesi dolar/faiz beklentileri ile alt\u0131ndaki yak\u0131n d\u00f6nem d\u00fc\u015f\u00fc\u015f k\u0131sa vadede a\u015fa\u011f\u0131 y\u00f6nl\u00fc bask\u0131y\u0131 biraz daha a\u011f\u0131r basar k\u0131l\u0131yor.",
-  "07.12 14:45 AG  GPT EURUSD: i\u015flem yok, bekle. 1 saatlik d\u00fc\u015f\u00fc\u015f etiketi son fiyatlar\u0131n g\u00fc\u00e7l\u00fc y\u00fckseli\u015fiyle \u00e7eli\u015fiyor; 15 dakikal\u0131k RSI\u2019\u0131n 76\u2019da sabit kalmas\u0131 a\u015fa\u011f\u0131 d\u00f6n\u00fc\u015f teyidi de\u011fil. Fiyat"
+  "07.12 14:45 AG  GPT EURUSD: i\u015flem yok, bekle. 1 saatlik d\u00fc\u015f\u00fc\u015f etiketi son fiyatlar\u0131n g\u00fc\u00e7l\u00fc y\u00fckseli\u015fiyle \u00e7eli\u015fiyor; 15 dakikal\u0131k RSI\u2019\u0131n 76\u2019da sabit kalmas\u0131 a\u015fa\u011f\u0131 d\u00f6n\u00fc\u015f teyidi de\u011fil. Fiyat",
+  "07.12 14:48 AD  KAPANDI BRENT long stop: -1.15 USD (g\u00f6lge hesap, bakiye 8.85)"
  ],
  "gold_big": {
   "account": {
@@ -30464,10 +30464,6 @@
   },
   "equity_curve": [
    [
-    1796128739,
-    4963.78
-   ],
-   [
     1796128914,
     4963.78
    ],
@@ -42461,6 +42457,10 @@
    ],
    [
     1796643940,
+    4963.78
+   ],
+   [
+    1796644105,
     4963.78
    ]
   ],
@@ -42576,10 +42576,6 @@
   },
   "equity_curve": [
    [
-    1796128739,
-    4975.18
-   ],
-   [
     1796128914,
     4975.18
    ],
@@ -54573,6 +54569,10 @@
    ],
    [
     1796643940,
+    4975.18
+   ],
+   [
+    1796644105,
     4975.18
    ]
   ],
@@ -54658,10 +54658,6 @@
   },
   "equity_curve": [
    [
-    1796128739,
-    4993.28
-   ],
-   [
     1796128914,
     4993.28
    ],
@@ -66655,6 +66651,10 @@
    ],
    [
     1796643940,
+    4993.28
+   ],
+   [
+    1796644105,
     4993.28
    ]
   ]
@@ -66865,10 +66865,6 @@
   },
   "equity_curve": [
    [
-    1796128739,
-    4969.22
-   ],
-   [
     1796128914,
     4969.22
    ],
@@ -78862,6 +78858,10 @@
    ],
    [
     1796643940,
+    4969.22
+   ],
+   [
+    1796644105,
     4969.22
    ]
   ],
@@ -82955,10 +82955,6 @@
    "last_check_ms": 0
   },
   "equity_curve": [
-   [
-    1796128739,
-    5297.35
-   ],
    [
     1796128914,
     5297.35
@@ -94954,6 +94950,10 @@
    [
     1796643940,
     5284.86
+   ],
+   [
+    1796644105,
+    5313.2
    ]
   ],
   "news_calls": {
@@ -96599,10 +96599,6 @@
   },
   "equity_curve": [
    [
-    1796128739,
-    128183.18
-   ],
-   [
     1796128914,
     128183.18
    ],
@@ -108596,6 +108592,10 @@
    ],
    [
     1796643940,
+    128183.18
+   ],
+   [
+    1796644105,
     128183.18
    ]
   ],
@@ -108780,10 +108780,6 @@
   },
   "equity_curve": [
    [
-    1796128739,
-    4876.96
-   ],
-   [
     1796128914,
     4876.96
    ],
@@ -120777,6 +120773,10 @@
    ],
    [
     1796643940,
+    4876.96
+   ],
+   [
+    1796644105,
     4876.96
    ]
   ],
@@ -121035,10 +121035,6 @@
   },
   "equity_curve": [
    [
-    1796128739,
-    100
-   ],
-   [
     1796128914,
     100
    ],
@@ -133032,6 +133028,10 @@
    ],
    [
     1796643940,
+    100
+   ],
+   [
+    1796644105,
     100
    ]
   ],
@@ -133566,6 +133566,10 @@
    [
     1796643940,
     9.88
+   ],
+   [
+    1796644105,
+    9.78
    ]
   ],
   "day": {
@@ -133713,6 +133717,10 @@
    [
     1796643940,
     10
+   ],
+   [
+    1796644105,
+    10
    ]
   ],
   "day": {
@@ -133784,9 +133792,10 @@
  },
  "arena_deepseek": {
   "account": {
-   "balance": 10,
+   "balance": 8.848213729053612,
    "start": 10,
-   "positions": [
+   "positions": [],
+   "trades": [
     {
      "id": "93c6d084",
      "symbol": "BRENT",
@@ -133799,14 +133808,19 @@
      "entry_cost": 0.0,
      "max_hold_min": 360,
      "margin": 2.769143019470215,
-     "note": "1 saatlik y\u00fckseli\u015f trendi ve tanker sald\u0131r\u0131lar\u0131 arz endi\u015fesi destekliyor; 15 dakikal\u0131k geri \u00e7ekilme RSI 39'dan 41'e d\u00f6n\u00fcyor. Stop son dip 92.19 alt\u0131nda, hedef son zirveye do\u011fru."
+     "note": "1 saatlik y\u00fckseli\u015f trendi ve tanker sald\u0131r\u0131lar\u0131 arz endi\u015fesi destekliyor; 15 dakikal\u0131k geri \u00e7ekilme RSI 39'dan 41'e d\u00f6n\u00fcyor. Stop son dip 92.19 alt\u0131nda, hedef son zirveye do\u011fru.",
+     "exit": 91.9208385586917,
+     "closed_ms": 1796643540000,
+     "reason": "stop",
+     "gross": -1.1518,
+     "costs": 0.0,
+     "pnl": -1.1518
     }
    ],
-   "trades": [],
    "day": {
     "date": "2026-12-07",
     "trades": 1,
-    "pnl": 0.0,
+    "pnl": -1.1517862709463884,
     "stopped": false
    },
    "last_check_ms": 0
@@ -133859,6 +133873,10 @@
    [
     1796643940,
     9.63
+   ],
+   [
+    1796644105,
+    8.85
    ]
   ],
   "day": {
