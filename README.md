@@ -1,7 +1,7 @@
 # trade-lab — SANAL işlem denemesi
 
 > ⚠️ Bu tamamen **sanal (paper) trading**. Hiçbir borsaya emir gitmez, gerçek para yoktur.
-> Son güncelleme: 07.12.2026 21:18 (İstanbul)
+> Son güncelleme: 07.12.2026 21:22 (İstanbul)
 
 ## Bot A — Kripto 1 saatlik trend (x1)
 
@@ -12,7 +12,7 @@
 | Kazanma oranı | %0.0 | %75.0 |
 | Ödenen komisyon/spread | 0.00 $ | 6.58 $ |
 
-**Hesap değeri: 5,164.69 $** (başlangıç 5,000 $, +164.69 $ / %+3.29)
+**Hesap değeri: 5,154.43 $** (başlangıç 5,000 $, +154.43 $ / %+3.09)
 
 Açık pozisyonlar: BTCUSDT short @ 47922.73 (TP 44824.46 / SL 49471.87); ETHUSDT short @ 1491.04 (TP 1402.86 / SL 1535.13)
 
@@ -34,7 +34,7 @@ Son işlemler:
 | Kazanma oranı | %50.0 | %46.2 |
 | Ödenen komisyon/spread | 48.04 $ | 2355.20 $ |
 
-**Hesap değeri: 5,276.11 $** (başlangıç 5,000 $, +276.11 $ / %+5.52)
+**Hesap değeri: 5,276.71 $** (başlangıç 5,000 $, +276.71 $ / %+5.53)
 
 Açık pozisyonlar: PAXGUSDT short @ 3729.52 (TP 3718.34 / SL 3736.98)
 
@@ -83,7 +83,7 @@ Son işlemler:
 | Kazanma oranı | %0.0 | %52.5 |
 | Ödenen komisyon/spread | 0.00 $ | 0.00 $ |
 
-**Hesap değeri: 126,071.77 $** (başlangıç 100,000 $, +26071.77 $ / %+26.07)
+**Hesap değeri: 126,017.31 $** (başlangıç 100,000 $, +26017.31 $ / %+26.02)
 
 Açık pozisyonlar: AAPL long @ 346.66 (TP 351.84 / SL 343.17); NVDA long @ 130.49 (TP 132.51 / SL 129.24); QQQ long @ 647.15 (TP 656.99 / SL 640.81); SPY short @ 723.78 (TP 712.05 / SL 730.12)
 
@@ -158,7 +158,6 @@ Son işlemler:
 ## Son olaylar
 
 ```
-07.12 20:33 B6  karar turu: Claude «Teknoloji ağırlıklı satış baskısı sürüyor ancak son bir saatte endeksler yatay seyrederek dengelenme arayışında.» / GPT «Endeksler günlük kayıplarının ardından yatay seyrediyor; taze şirket haberi desteği olmadığından aşağı kırılmalarda tepki yükselişi riski yüksek.»
 07.12 20:36 N  NEWS (9 new) score -0.20 conf 0.35: Piyasa 9 Aralık Fed toplantısında faiz artırımı beklentisini büyük ölçüde fiyatlamış durumda; bu, reel faizleri yükselterek altın için hafif baskılayıcı bir etki yaratır. PBOC alımları ve İran savaşına ilişkin jeopolitik gerilim altı destekleyebilir, ancak NY Fed enflasyon beklentilerinin gerilemesi ve ABD'nin bazı İran bağlantılı tankerleri yaptırım listesinden çıkarması karşıt yönde sinyaller veriyor, bu yüzden etki sınırlı ve karışık.
 07.12 20:36 N  GPT  score -0.15 conf 0.30: Fed faiz artırımı beklentisi ve iyileşen enflasyon/istihdam beklentileri kısa vadede dolar ve reel faizler üzerinden altını sınırlayabilir. PBOC alımına ilişkin başlık destekleyici olsa da yeni bir alım teyidi değil; haber akışı karışık ve önemli ölçüde beklenti içeriyor.
 07.12 20:46 B6  karar turu: Claude «Piyasa teknoloji ağırlıklı satış baskısıyla zayıf seyrediyor ancak son bir saatte yatay konsolidasyon var, yeni katalizör olmadan yön belirsiz.» / GPT «Endekslerde görünüm zayıf, ancak son diplerden toparlanma ve taze katalizör eksikliği yeni pozisyonların avantajını sınırlıyor.»
@@ -173,6 +172,7 @@ Son işlemler:
 07.12 21:12 N  NEWS (7 new) score -0.40 conf 0.60: Yeni başlıklar Fed'in faiz artırımı beklentisini öne çıkarıyor ve altın bu beklentiyle %1 düşüşe geçmiş; faiz artırımı beklentisi reel faizleri ve doları destekleyerek altın için kısa vadede baskı yaratır. İran savaşı ve PBOC alımları gibi destekleyici unsurlar olsa da, bunlar daha eski veya çelişkili olduğu için etkisi sınırlı kalıyor.
 07.12 21:12 N  GPT  score -0.35 conf 0.48: Fed’in faiz artırımı beklentisi ve altının gerilediğine dair yeni haberler kısa vadede baskı yaratıyor. PBOC alımı haberi destekleyici olsa da daha çok tahmine dayanıyor; savaş başlıklarında belirgin yeni bir tırmanış yok.
 07.12 21:16 AD  DeepSeek SILVER: işlem yok, bekle. 1 saatlik trend zayıflıyor, 15 dakikalık düşüş trendi sürüyor ve Fed faiz artırımı beklentisi değerli metalleri baskılıyor; RSI 35 tek başın
+07.12 21:22 B6  karar turu: Claude «Endeksler gün içinde düşüşte olsa da son bir saatte hafif toparlanma var; teknoloji hisselerinde baskı sürüyor ve yön belirsiz.» / GPT «Endekslerde sınırlı saatlik toparlanmaya rağmen günlük satış baskısı sürüyor; TSLA’da yeni pozisyon için belirgin yön avantajı yok.»
 ```
 
 Günlük analiz raporları: `reports/` klasörü. Ayarlar: `config.yaml`.
