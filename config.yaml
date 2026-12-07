@@ -289,6 +289,69 @@ bots:
           - "https://news.google.com/rss/search?q=Tesla+stock+TSLA+when:1d&hl=en-US&gl=US&ceid=US:en"
           - "https://news.google.com/rss/search?q=%22stock+market%22+OR+Nasdaq+OR+Fed+when:1d&hl=en-US&gl=US&ceid=US:en"
 
+  # ---- Arena (Erdem 07.12): three models, each alone with its own 10 USD. See lab/arena.py and bridge/arena_kopru.bat ----
+  arena_fable: &arena
+    type: arena
+    member: fable
+    label: "Arena — Fable 5.2 (kendi 10 $'ı, tek başına karar)"
+    tag: "AF"
+    enabled: true
+    start_usd: 10
+    death_usd: 3               # below this the model is dead (the PC bridge enforces it on the real money)
+    risk_pct: 12               # a stopped trade costs ~12% of that model's own account
+    max_risk_pct: 16           # hard ceiling when the smallest tradable size is a bit bigger
+    models:
+      fable: ["claude-fable-5-2", "claude-opus-5-5"]
+      gpt: ["gpt-6-astra", "gpt-6.1-sol"]
+      deepseek: ["deepseek-v4-pro", "deepseek-flash"]
+    fable_effort: medium
+    max_asks_per_day: 8        # cost cap per model
+    min_gap_minutes: 20
+    symbol_cooldown_minutes: 120
+    min_confidence: 0.55
+    min_reward_risk: 1.5
+    min_stop_pct: 0.35
+    max_stop_pct: 3.0
+    max_hold_hours: 24
+    signal_valid_minutes: 15
+    # markets: everything on Erdem's XM Ultra Low Micro account whose SMALLEST size fits a 10 USD account
+    # (xm_ozellik report 07.12). Nasdaq, Dow and DAX are out: their smallest trade risks 9-25 USD.
+    symbols:
+      - {id: GOLD, name: "Gold", mt5: "GOLDm#", ticker: "GC=F", min_qty: 0.1, qty_step: 0.01, spread_pct: 0.008, min_stop_pct: 0.25,
+         session_utc: ["00:05", "20:45"], feeds: &gold_f ["https://news.google.com/rss/search?q=gold+price+OR+XAU+OR+bullion+when:1d&hl=en-US&gl=US&ceid=US:en", "https://news.google.com/rss/search?q=Fed+OR+inflation+OR+%22interest+rates%22+OR+dollar+when:1d&hl=en-US&gl=US&ceid=US:en"]}
+      - {id: SILVER, name: "Silver", mt5: "SILVERm#", ticker: "SI=F", min_qty: 5, qty_step: 0.5, spread_pct: 0.11, min_stop_pct: 0.45,
+         session_utc: ["00:05", "20:45"], feeds: *gold_f}
+      - {id: EURUSD, name: "EUR/USD", mt5: "EURUSDm#", ticker: "EURUSD=X", min_qty: 100, qty_step: 10, spread_pct: 0.0092, min_stop_pct: 0.12,
+         session_utc: ["00:05", "20:45"], feeds: &fx_f ["https://news.google.com/rss/search?q=EUR%2FUSD+OR+GBP%2FUSD+OR+ECB+OR+%22Bank+of+England%22+when:1d&hl=en-US&gl=US&ceid=US:en", "https://news.google.com/rss/search?q=Fed+OR+inflation+OR+%22interest+rates%22+OR+dollar+when:1d&hl=en-US&gl=US&ceid=US:en"]}
+      - {id: GBPUSD, name: "GBP/USD", mt5: "GBPUSDm#", ticker: "GBPUSD=X", min_qty: 100, qty_step: 10, spread_pct: 0.0092, min_stop_pct: 0.12,
+         session_utc: ["00:05", "20:45"], feeds: *fx_f}
+      - {id: BRENT, name: "Brent crude oil", mt5: "BRENTCash#", ticker: "BZ=F", min_qty: 1, qty_step: 1, spread_pct: 0.032, min_stop_pct: 0.4,
+         session_utc: ["01:15", "20:45"], feeds: &oil_f ["https://news.google.com/rss/search?q=brent+OR+%22crude+oil%22+OR+OPEC+when:1d&hl=en-US&gl=US&ceid=US:en", "https://news.google.com/rss/search?q=oil+tanker+OR+Hormuz+OR+%22Red+Sea%22+OR+pipeline+OR+refinery+when:1d&hl=en-US&gl=US&ceid=US:en"]}
+      - {id: WTI, name: "WTI crude oil", mt5: "OILCash#", ticker: "CL=F", min_qty: 1, qty_step: 1, spread_pct: 0.048, min_stop_pct: 0.4,
+         session_utc: ["01:15", "20:45"], feeds: *oil_f}
+      - {id: US500, name: "S&P 500 index", mt5: "US500Cash#", ticker: "ES=F", min_qty: 0.1, qty_step: 0.1, spread_pct: 0.009, min_stop_pct: 0.2,
+         session_utc: ["00:05", "20:45"], feeds: &stk_f ["https://news.google.com/rss/search?q=%22stock+market%22+OR+Nasdaq+OR+%22S%26P+500%22+OR+Fed+when:1d&hl=en-US&gl=US&ceid=US:en", "https://news.google.com/rss/search?q=Fed+OR+inflation+OR+%22interest+rates%22+OR+dollar+when:1d&hl=en-US&gl=US&ceid=US:en"]}
+      - {id: BTC, name: "Bitcoin", mt5: "BTCUSD#", ticker: "BTC-USD", min_qty: 0.01, qty_step: 0.01, spread_pct: 0.032, min_stop_pct: 0.35,
+         session_utc: ["00:05", "20:45"], feeds: &cr_f ["https://news.google.com/rss/search?q=bitcoin+OR+ethereum+OR+crypto+when:1d&hl=en-US&gl=US&ceid=US:en", "https://news.google.com/rss/search?q=Fed+OR+inflation+OR+%22interest+rates%22+OR+dollar+when:1d&hl=en-US&gl=US&ceid=US:en"]}
+      - {id: ETH, name: "Ethereum", mt5: "ETHUSD#", ticker: "ETH-USD", min_qty: 0.02, qty_step: 0.01, spread_pct: 0.13, min_stop_pct: 0.6,
+         session_utc: ["00:05", "20:45"], feeds: *cr_f}
+      - {id: NVDA, name: "Nvidia shares", mt5: "Nvidia", ticker: "NVDA", min_qty: 0.5, qty_step: 0.1, spread_pct: 0.08, min_stop_pct: 0.5,
+         session_utc: ["14:45", "20:40"], feeds: ["https://news.google.com/rss/search?q=Nvidia+stock+when:1d&hl=en-US&gl=US&ceid=US:en", "https://news.google.com/rss/search?q=%22stock+market%22+OR+Nasdaq+OR+%22S%26P+500%22+OR+Fed+when:1d&hl=en-US&gl=US&ceid=US:en"]}
+      - {id: AAPL, name: "Apple shares", mt5: "Apple", ticker: "AAPL", min_qty: 0.2, qty_step: 0.1, spread_pct: 0.08, min_stop_pct: 0.5,
+         session_utc: ["14:45", "20:40"], feeds: ["https://news.google.com/rss/search?q=Apple+stock+AAPL+when:1d&hl=en-US&gl=US&ceid=US:en", "https://news.google.com/rss/search?q=%22stock+market%22+OR+Nasdaq+OR+%22S%26P+500%22+OR+Fed+when:1d&hl=en-US&gl=US&ceid=US:en"]}
+      - {id: TSLA, name: "Tesla shares", mt5: "Tesla", ticker: "TSLA", min_qty: 0.2, qty_step: 0.1, spread_pct: 0.08, min_stop_pct: 0.5,
+         session_utc: ["14:45", "20:40"], feeds: ["https://news.google.com/rss/search?q=Tesla+stock+TSLA+when:1d&hl=en-US&gl=US&ceid=US:en", "https://news.google.com/rss/search?q=%22stock+market%22+OR+Nasdaq+OR+%22S%26P+500%22+OR+Fed+when:1d&hl=en-US&gl=US&ceid=US:en"]}
+  arena_gpt:
+    <<: *arena
+    member: gpt
+    label: "Arena — GPT-6 Astra (kendi 10 $'ı, tek başına karar)"
+    tag: "AG"
+  arena_deepseek:
+    <<: *arena
+    member: deepseek
+    label: "Arena — DeepSeek (kendi 10 $'ı, tek başına karar)"
+    tag: "AD"
+
 # Erdem's one-off balance resets: the bot starts again from a clean account (old trades are kept in state as "archive")
 resets:
   - id: "b5-5000-2910"

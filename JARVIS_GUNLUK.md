@@ -1,3 +1,10 @@
+## 07.12.2026 14:09 — Trade Agent App
+- Yapılan: Arena kuruldu: Fable, GPT ve DeepSeek her biri kendi 10 $'lık gölge hesabıyla tek başına karar veriyor (lab/arena.py, config arena_fable/arena_gpt/arena_deepseek, 12 piyasa); sinyaller state/arena_signals.json'a yazılıyor. Bilgisayar köprüsü bridge/arena_kopru.bat gerçek hesapta model başına 10 $ defter tutuyor; canlı işlem yalnızca Erdem EVET yazınca başlar.
+- Durum: yarım
+- Yarım kalan: köprünün Erdem'in bilgisayarında canlı başlatılması; ilk gerçek emirlerin kontrolü
+- Erdem'den beklenen: bilgisayarda arena_kopru.bat'ı açıp EVET yazmak; aynı hesapta başka robot çalıştırmamak
+- Yeni ajan/otomasyon: ajan: Arena AF/AG/AD (tick.yml içinde çalışır, yeni workflow yok)
+
 ## 30.11.2026 15:23 — Trade Agent App
 - Yapılan: US30 botuna telefona anlık bildirim eklendi (ntfy; giriş, çıkış, açık işlem ara durumu, hata) ve bilgisayarda yeni sürüm başlatıldı. Konu adı depoda tutulmuyor, yalnızca bilgisayardaki kopyada.
 - Durum: bitti

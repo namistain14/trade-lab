@@ -10,6 +10,7 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 
 import bots  # noqa: E402
+import arena  # noqa: E402
 import council  # noqa: E402
 import market  # noqa: E402
 import paper  # noqa: E402
@@ -193,6 +194,8 @@ def main() -> None:
                 prices.update(stocks.stocks_tick(st[name], bc, cfg["news"], log, key, tag=tag))
             elif kind == "council":
                 prices.update(council.tick(st[name], bc, cfg, log, tag=tag))
+            elif kind == "arena":
+                prices.update(arena.tick(st[name], bc, cfg, log, tag=tag))
         except Exception as e:  # noqa: BLE001
             errors.append(f"{tag}: {e}")
 
