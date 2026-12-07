@@ -125,10 +125,6 @@
   },
   "equity_curve": [
    [
-    1796145898,
-    5145.97
-   ],
-   [
     1796146077,
     5145.97
    ],
@@ -12123,6 +12119,10 @@
    [
     1796661106,
     5196.67
+   ],
+   [
+    1796661307,
+    5196.87
    ]
   ],
   "archive": [
@@ -15197,10 +15197,6 @@
   },
   "equity_curve": [
    [
-    1796145898,
-    4868.5
-   ],
-   [
     1796146077,
     4868.5
    ],
@@ -27194,6 +27190,10 @@
    ],
    [
     1796661106,
+    4868.5
+   ],
+   [
+    1796661307,
     4868.5
    ]
   ],
@@ -29978,7 +29978,6 @@
   ]
  },
  "log": [
-  "07.12 00:16 ERROR B5P: No market data for BZ=F: https://query2.finance.yahoo.com: HTTP 200 {\"chart\":{\"result\":[{\"meta\":{\"currency\":\"USD\",\"symbol\":\"BZ=F\",\"exchangeName\":\"NYM\",\"fullExchangeName\":\"NY Mercantile\",\"i",
   "07.12 00:19 ERROR B5P: No market data for BZ=F: https://query2.finance.yahoo.com: HTTP 200 {\"chart\":{\"result\":[{\"meta\":{\"currency\":\"USD\",\"symbol\":\"BZ=F\",\"exchangeName\":\"NYM\",\"fullExchangeName\":\"NY Mercantile\",\"i",
   "07.12 00:20 ERROR B5P: No market data for BZ=F: https://query2.finance.yahoo.com: HTTP 200 {\"chart\":{\"result\":[{\"meta\":{\"currency\":\"USD\",\"symbol\":\"BZ=F\",\"exchangeName\":\"NYM\",\"fullExchangeName\":\"NY Mercantile\",\"i",
   "07.12 00:23 ERROR B5P: No market data for BZ=F: https://query2.finance.yahoo.com: HTTP 200 {\"chart\":{\"result\":[{\"meta\":{\"currency\":\"USD\",\"symbol\":\"BZ=F\",\"exchangeName\":\"NYM\",\"fullExchangeName\":\"NY Mercantile\",\"i",
@@ -30277,7 +30276,8 @@
   "07.12 19:14 N  GPT  score -0.20 conf 0.43: Dolar\u0131n g\u00fc\u00e7lenmesi ve Fed\u2019in faiz art\u0131r\u0131m\u0131 beklentisi alt\u0131n\u0131 k\u0131sa vadede bask\u0131l\u0131yor. NY Fed\u2019in gerileyen enflasyon beklentileri bu etkiyi k\u0131smen dengelese de y\u00f6n\u00fc net bi\u00e7imde tersine \u00e7evirmiyor.",
   "07.12 19:23 B6  karar turu: Claude \u00abPiyasa teknoloji a\u011f\u0131rl\u0131kl\u0131 sat\u0131\u015f bask\u0131s\u0131yla zay\u0131f seyrediyor; QQQ'daki d\u00fc\u015f\u00fc\u015f s\u00fcr\u00fcyor, bu y\u00fczden pozisyonlarda temkinli olmak gerekiyor.\u00bb / GPT \u00abEndekslerde g\u00fcn i\u00e7i sat\u0131\u015f bask\u0131s\u0131 s\u00fcr\u00fcyor ancak Tesla\u2019da sert d\u00fc\u015f\u00fc\u015f\u00fcn ard\u0131ndan yeni bir y\u00f6nl\u00fc i\u015flemi destekleyecek taze kataliz\u00f6r bulunmuyor.\u00bb",
   "07.12 19:25 N  NEWS (8 new) score -0.05 conf 0.35: Yeni ba\u015fl\u0131klar\u0131n \u00e7o\u011fu jeopolitik g\u00fcr\u00fclt\u00fc ve piyasay\u0131 etkilemeyen haberler; NY Fed beklenen enflasyonun d\u00fc\u015fmesi alt\u0131n i\u00e7in hafif olumlu, ancak Aral\u0131k'ta Fed faiz art\u0131r\u0131m\u0131 beklentisi ve g\u00fc\u00e7lenen dolar bask\u0131 yarat\u0131yor. Net etki s\u0131n\u0131rl\u0131 ve kar\u0131\u015f\u0131k oldu\u011fu i\u00e7in skor s\u0131f\u0131ra yak\u0131n, g\u00fcven d\u00fc\u015f\u00fck.",
-  "07.12 19:25 N  GPT  score -0.12 conf 0.35: Dolar\u0131n g\u00fc\u00e7lenmesi ve alt\u0131n\u0131n geri \u00e7ekildi\u011fine dair haber k\u0131sa vadede bask\u0131 yarat\u0131yor. New York Fed anketinde enflasyon beklentilerinin gerilemesi alt\u0131n i\u00e7in destekleyici olsa da sava\u015f ba\u015fl\u0131klar\u0131 belirgin bir t\u0131rman\u0131\u015fa i\u015faret etmiyor; sinyaller kar\u0131\u015f\u0131k."
+  "07.12 19:25 N  GPT  score -0.12 conf 0.35: Dolar\u0131n g\u00fc\u00e7lenmesi ve alt\u0131n\u0131n geri \u00e7ekildi\u011fine dair haber k\u0131sa vadede bask\u0131 yarat\u0131yor. New York Fed anketinde enflasyon beklentilerinin gerilemesi alt\u0131n i\u00e7in destekleyici olsa da sava\u015f ba\u015fl\u0131klar\u0131 belirgin bir t\u0131rman\u0131\u015fa i\u015faret etmiyor; sinyaller kar\u0131\u015f\u0131k.",
+  "07.12 19:35 B6  karar turu: Claude \u00abEndeksler teknoloji a\u011f\u0131rl\u0131kl\u0131 sat\u0131\u015fla g\u00fcn i\u00e7i d\u00fc\u015f\u00fck seviyelerine yak\u0131n, risk i\u015ftah\u0131 zay\u0131f ve dipten al\u0131m i\u00e7in hen\u00fcz net bir d\u00f6n\u00fc\u015f sinyali yok.\u00bb / GPT \u00abEndekslerdeki d\u00fc\u015f\u00fc\u015f risk i\u015ftah\u0131n\u0131 bask\u0131larken TSLA'da mevcut hareketi kovalamak veya kald\u0131ra\u00e7l\u0131 tepki al\u0131m\u0131 yapmak i\u00e7in yeterli avantaj g\u00f6r\u00fcnm\u00fcyor.\u00bb"
  ],
  "gold_big": {
   "account": {
@@ -30464,10 +30464,6 @@
   },
   "equity_curve": [
    [
-    1796145898,
-    4963.78
-   ],
-   [
     1796146077,
     4963.78
    ],
@@ -42461,6 +42457,10 @@
    ],
    [
     1796661106,
+    4963.78
+   ],
+   [
+    1796661307,
     4963.78
    ]
   ],
@@ -42576,10 +42576,6 @@
   },
   "equity_curve": [
    [
-    1796145898,
-    4975.18
-   ],
-   [
     1796146077,
     4975.18
    ],
@@ -54573,6 +54569,10 @@
    ],
    [
     1796661106,
+    4975.18
+   ],
+   [
+    1796661307,
     4975.18
    ]
   ],
@@ -54658,10 +54658,6 @@
   },
   "equity_curve": [
    [
-    1796145898,
-    4993.28
-   ],
-   [
     1796146077,
     4993.28
    ],
@@ -66655,6 +66651,10 @@
    ],
    [
     1796661106,
+    4993.28
+   ],
+   [
+    1796661307,
     4993.28
    ]
   ]
@@ -66865,10 +66865,6 @@
   },
   "equity_curve": [
    [
-    1796145898,
-    4969.22
-   ],
-   [
     1796146077,
     4969.22
    ],
@@ -78862,6 +78858,10 @@
    ],
    [
     1796661106,
+    4969.22
+   ],
+   [
+    1796661307,
     4969.22
    ]
   ],
@@ -83018,10 +83018,6 @@
    "last_check_ms": 0
   },
   "equity_curve": [
-   [
-    1796145898,
-    5297.35
-   ],
    [
     1796146077,
     5297.35
@@ -95017,6 +95013,10 @@
    [
     1796661106,
     5253.41
+   ],
+   [
+    1796661307,
+    5263.45
    ]
   ],
   "news_calls": {
@@ -95224,7 +95224,7 @@
  },
  "stocks_ai": {
   "account": {
-   "balance": 128183.18498099998,
+   "balance": 128183.17998100001,
    "start": 100000.0,
    "positions": [
     {
@@ -95239,7 +95239,7 @@
      "entry_cost": 0.0,
      "friction": 0.0,
      "note": "Claude 0.55: Zay\u0131f piyasada g\u00f6reli g\u00fc\u00e7 g\u00f6steriyor ve AI ajan uygulama ma\u011fazas\u0131 haberi taze bir olumlu kataliz\u00f6r. | GPT 0.64: Zay\u0131f piyasaya kar\u015f\u0131 g\u00fcnl\u00fck ve saatlik g\u00fc\u00e7 ile AI ajan ma\u011fazas\u0131 haberi uzun pozisyonu destekliyor.",
-     "cur": 346.91
+     "cur": 346.49
     },
     {
      "id": "2f1d3f9c-cbd9-4102-b83d-cd80bc5c1c3b",
@@ -95253,7 +95253,7 @@
      "entry_cost": 0.0,
      "friction": 0.0,
      "note": "Claude 0.55: Sert d\u00fc\u015f\u00fc\u015f\u00fcn ard\u0131ndan 127.5 dibinden y\u00fckselen diplerle toparlan\u0131yor; QQQ'nun son saatteki g\u00fcc\u00fc k\u0131sa vadeli tepki al\u0131m\u0131n\u0131 destekliyor. | GPT 0.63: Y\u00fckselen dipler ve QQQ\u2019daki toparlanma k\u0131sa vadeli al\u0131m\u0131 destekliyor, ancak haber g\u00fc\u00e7l\u00fc bir kataliz\u00f6r de\u011fil.",
-     "cur": 130.675
+     "cur": 130.79
     },
     {
      "id": "753bdc75-9264-4823-9164-80a69ef97397",
@@ -95267,7 +95267,7 @@
      "entry_cost": 0.0,
      "friction": 0.0,
      "note": "Claude 0.55: G\u00fcn\u00fcn d\u00fc\u015f\u00fc\u015f\u00fcne ra\u011fmen son bir saatte toparlanma ve y\u00fckselen dipler k\u0131sa vadeli bir tepki al\u0131m\u0131na i\u015faret ediyor. | GPT 0.6: Son saatteki y\u00fckseli\u015f ve toparlanan kapan\u0131\u015flar k\u0131sa vadeli tepki al\u0131m\u0131n\u0131 destekliyor.",
-     "cur": 643.18
+     "cur": 643.43
     },
     {
      "id": "e493cba3-bbd9-4515-9d38-64e39fcb9e47",
@@ -95281,7 +95281,7 @@
      "entry_cost": 0.0,
      "friction": 0.0,
      "note": "Claude 0.52: Endeks g\u00fcn i\u00e7inde d\u00fc\u015f\u00fck tepeler yap\u0131yor ve son bir saatte zay\u0131fl\u0131k s\u00fcr\u00fcyor; trend y\u00f6n\u00fcnde \u0131l\u0131ml\u0131 bir k\u0131sa pozisyon. | GPT 0.6: Son kapan\u0131\u015flardaki a\u015fa\u011f\u0131 y\u00f6nl\u00fc yap\u0131 ve zay\u0131f tepki, s\u0131n\u0131rl\u0131 d\u00fc\u015f\u00fc\u015fe ra\u011fmen sat\u0131\u015f devam\u0131 lehine \u0131l\u0131ml\u0131 avantaj sunuyor.",
-     "cur": 720.675
+     "cur": 720.77
     }
    ],
    "trades": [
@@ -96710,18 +96710,14 @@
    ],
    "day": {
     "date": "2026-12-07",
-    "pnl": -1765.09,
+    "pnl": -1846.34,
     "trades": 0,
     "stopped": false
    },
    "last_check_ms": 0,
-   "equity": 126418.09
+   "equity": 126336.84
   },
   "equity_curve": [
-   [
-    1796145898,
-    128183.18
-   ],
    [
     1796146077,
     128183.18
@@ -108717,6 +108713,10 @@
    [
     1796661106,
     126251.61
+   ],
+   [
+    1796661307,
+    126283.79
    ]
   ],
   "open": {
@@ -108767,11 +108767,11 @@
   },
   "started": "2026-10-23T14:50:15+00:00",
   "market_open": true,
-  "last_decision_ms": 1796660559509,
+  "last_decision_ms": 1796661279810,
   "view": {
-   "ts": 1796660559509,
-   "claude": "Piyasa teknoloji a\u011f\u0131rl\u0131kl\u0131 sat\u0131\u015f bask\u0131s\u0131yla zay\u0131f seyrediyor; QQQ'daki d\u00fc\u015f\u00fc\u015f s\u00fcr\u00fcyor, bu y\u00fczden pozisyonlarda temkinli olmak gerekiyor.",
-   "gpt": "Endekslerde g\u00fcn i\u00e7i sat\u0131\u015f bask\u0131s\u0131 s\u00fcr\u00fcyor ancak Tesla\u2019da sert d\u00fc\u015f\u00fc\u015f\u00fcn ard\u0131ndan yeni bir y\u00f6nl\u00fc i\u015flemi destekleyecek taze kataliz\u00f6r bulunmuyor.",
+   "ts": 1796661279810,
+   "claude": "Endeksler teknoloji a\u011f\u0131rl\u0131kl\u0131 sat\u0131\u015fla g\u00fcn i\u00e7i d\u00fc\u015f\u00fck seviyelerine yak\u0131n, risk i\u015ftah\u0131 zay\u0131f ve dipten al\u0131m i\u00e7in hen\u00fcz net bir d\u00f6n\u00fc\u015f sinyali yok.",
+   "gpt": "Endekslerdeki d\u00fc\u015f\u00fc\u015f risk i\u015ftah\u0131n\u0131 bask\u0131larken TSLA'da mevcut hareketi kovalamak veya kald\u0131ra\u00e7l\u0131 tepki al\u0131m\u0131 yapmak i\u00e7in yeterli avantaj g\u00f6r\u00fcnm\u00fcyor.",
    "gpt_model": "gpt-6.1-sol",
    "claude_model": "claude-opus-5-5",
    "picks": {
@@ -108817,12 +108817,12 @@
     },
     "TSLA": {
      "claude": [
-      "long",
-      0.4
+      "none",
+      0.35
      ],
      "gpt": [
       "none",
-      0.78
+      0.67
      ]
     }
    }
@@ -108944,10 +108944,6 @@
    "last_check_ms": 0
   },
   "equity_curve": [
-   [
-    1796145898,
-    4876.96
-   ],
    [
     1796146077,
     4876.96
@@ -120942,6 +120938,10 @@
    ],
    [
     1796661106,
+    4876.96
+   ],
+   [
+    1796661307,
     4876.96
    ]
   ],
@@ -121200,10 +121200,6 @@
   },
   "equity_curve": [
    [
-    1796145898,
-    100
-   ],
-   [
     1796146077,
     100
    ],
@@ -133197,6 +133193,10 @@
    ],
    [
     1796661106,
+    100
+   ],
+   [
+    1796661307,
     100
    ]
   ],
@@ -134164,6 +134164,10 @@
    [
     1796661106,
     9.11
+   ],
+   [
+    1796661307,
+    8.96
    ]
   ],
   "day": {
@@ -134725,6 +134729,10 @@
    ],
    [
     1796661106,
+    10
+   ],
+   [
+    1796661307,
     10
    ]
   ],
@@ -135297,6 +135305,10 @@
    [
     1796661106,
     8.81
+   ],
+   [
+    1796661307,
+    8.9
    ]
   ],
   "day": {
