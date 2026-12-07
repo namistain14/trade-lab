@@ -1,7 +1,7 @@
 # trade-lab — SANAL işlem denemesi
 
 > ⚠️ Bu tamamen **sanal (paper) trading**. Hiçbir borsaya emir gitmez, gerçek para yoktur.
-> Son güncelleme: 07.12.2026 14:54 (İstanbul)
+> Son güncelleme: 07.12.2026 14:55 (İstanbul)
 
 ## Bot A — Kripto 1 saatlik trend (x1)
 
@@ -12,7 +12,7 @@
 | Kazanma oranı | %0.0 | %75.0 |
 | Ödenen komisyon/spread | 0.00 $ | 6.58 $ |
 
-**Hesap değeri: 5,173.95 $** (başlangıç 5,000 $, +173.95 $ / %+3.48)
+**Hesap değeri: 5,172.56 $** (başlangıç 5,000 $, +172.56 $ / %+3.45)
 
 Açık pozisyonlar: BTCUSDT short @ 47922.73 (TP 44824.46 / SL 49471.87); ETHUSDT short @ 1491.04 (TP 1402.86 / SL 1535.13)
 
@@ -34,7 +34,7 @@ Son işlemler:
 | Kazanma oranı | %0.0 | %46.1 |
 | Ödenen komisyon/spread | 0.00 $ | 2307.16 $ |
 
-**Hesap değeri: 5,330.91 $** (başlangıç 5,000 $, +330.91 $ / %+6.62)
+**Hesap değeri: 5,330.84 $** (başlangıç 5,000 $, +330.84 $ / %+6.62)
 
 Açık pozisyonlar: PAXGUSDT short @ 3740.82 (TP 3729.60 / SL 3748.30)
 
@@ -115,7 +115,7 @@ Son işlemler:
 | Kazanma oranı | %0.0 | %0.0 |
 | Ödenen komisyon/spread | 0.00 $ | 0.00 $ |
 
-**Hesap değeri: 9.75 $** (başlangıç 10 $, -0.25 $ / %-2.55)
+**Hesap değeri: 9.70 $** (başlangıç 10 $, -0.30 $ / %-3.05)
 
 Açık pozisyonlar: BRENT long @ 92.30 (TP 93.46 / SL 91.61)
 
