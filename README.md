@@ -1,7 +1,7 @@
 # trade-lab — SANAL işlem denemesi
 
 > ⚠️ Bu tamamen **sanal (paper) trading**. Hiçbir borsaya emir gitmez, gerçek para yoktur.
-> Son güncelleme: 07.12.2026 17:57 (İstanbul)
+> Son güncelleme: 07.12.2026 18:00 (İstanbul)
 
 ## Bot A — Kripto 1 saatlik trend (x1)
 
@@ -12,7 +12,7 @@
 | Kazanma oranı | %0.0 | %75.0 |
 | Ödenen komisyon/spread | 0.00 $ | 6.58 $ |
 
-**Hesap değeri: 5,239.39 $** (başlangıç 5,000 $, +239.39 $ / %+4.79)
+**Hesap değeri: 5,239.26 $** (başlangıç 5,000 $, +239.26 $ / %+4.79)
 
 Açık pozisyonlar: BTCUSDT short @ 47922.73 (TP 44824.46 / SL 49471.87); ETHUSDT short @ 1491.04 (TP 1402.86 / SL 1535.13)
 
@@ -36,9 +36,9 @@ Son işlemler:
 
 **Hesap değeri: 5,254.33 $** (başlangıç 5,000 $, +254.33 $ / %+5.09)
 
-Son haber analizi (07.12 17:48): Claude puan **-0.20**, güven 0.35 — Piyasa Fed'in olası faiz artırımına ve ABD enflasyon verisine odaklanmış durumda; "Fed sıkılaştırması fiyatlanmış" ve doların ihtiyatlı toparlanması altın üzerinde kısa vadeli baskı yaratıyor. Jeopolitik haberler (Orta Doğu, Ukrayna) büyük ölçüde eski ve fiyatlanmış olduğundan güvenli liman talebini belirgin biçimde artırmıyor; Çin merkez bankasının altın alımı ise destekleyici ama sınırlı bir etken.
+Son haber analizi (07.12 18:00): Claude puan **-0.20**, güven 0.40 — Piyasalar Fed'in faiz artırımı beklediğini ve enflasyon baskısının arttığını fiyatlıyor; bu da altın için kısa vadede baskı yaratıyor ve altın Fed kararı öncesi geri çekiliyor. Buna karşın tarım dışı istihdamın beklenmedik şekilde gerilemesi ve Rabobank'ın Fed'in fiyatlamanın altında kalabileceği yorumu daha yumuşak bir ihtimale işaret ediyor; jeopolitik haberler ise ağırlıklı olarak eski ve güvenli liman talebini artıracak yeni bir kriz içermiyor. Bu çelişkiler nedeniyle güven düşük tutuldu.
 
-GPT (gpt-6-luna): puan **-0.15**, güven 0.38 — Fed kararı öncesi doların yeniden güçlenebileceği beklentisi ve altının iki haftalık zirveden geri çekilmesi kısa vadede hafif aşağı yönlü baskı yaratıyor. Ancak zayıf istihdam verisi, doların kazançlarının bir kısmını geri vermesi ve Çin merkez bankasının altın alımları bu görünümü dengeliyor.
+GPT (gpt-6-luna): puan **-0.20**, güven 0.38 — Fed’in faiz artıracağı beklentisi ve altının karar öncesi geri çekilmesi kısa vadede baskı yaratıyor; ancak faiz patikasına dair haberler çelişkili ve yeni jeopolitik başlıklar belirgin bir tırmanış göstermiyor. Bu nedenle yön eğilimi hafif aşağı, güven düşük.
 
 Son işlemler:
 
@@ -81,7 +81,7 @@ Son işlemler:
 | Kazanma oranı | %0.0 | %53.2 |
 | Ödenen komisyon/spread | 0.00 $ | 0.00 $ |
 
-**Hesap değeri: 128,205.78 $** (başlangıç 100,000 $, +28205.78 $ / %+28.21)
+**Hesap değeri: 128,092.76 $** (başlangıç 100,000 $, +28092.76 $ / %+28.09)
 
 Açık pozisyonlar: AAPL long @ 351.28 (TP 354.43 / SL 345.70); SPY short @ 723.78 (TP 712.05 / SL 730.12)
 
@@ -115,7 +115,7 @@ Son işlemler:
 | Kazanma oranı | %0.0 | %0.0 |
 | Ödenen komisyon/spread | 0.00 $ | 0.00 $ |
 
-**Hesap değeri: 9.98 $** (başlangıç 10 $, -0.02 $ / %-0.25)
+**Hesap değeri: 9.82 $** (başlangıç 10 $, -0.18 $ / %-1.85)
 
 Açık pozisyonlar: BRENT long @ 92.30 (TP 93.46 / SL 91.61)
 
@@ -152,9 +152,6 @@ Son işlemler:
 ## Son olaylar
 
 ```
-07.12 17:02 AG  GPT EURUSD: işlem yok, bekle. Saatlik düşüş etiketi son fiyat yapısıyla uyuşmuyor: fiyat EMA50 üzerinde, 15 dakikalık trend yukarı ve haberler doların zayıflamasına işare
-07.12 17:11 N  NEWS (13 new) score -0.15 conf 0.35: Altın için net bir jeopolitik şok yok; haberlerin çoğu Fed kararı ve CPI öncesi beklentilere odaklı. TD Securities'in üst üste üç faiz artışı beklentisi ve dolarda toparlanma altın için hafif baskılayıcı, ancak dolar kazançlarını geri veriyor ve Fed kararı çift yönlü risk taşıyor, bu yüzden sinyal zayıf ve güven düşük.
-07.12 17:11 N  GPT  score +0.10 conf 0.28: Doların Fed öncesinde kazanımlarının bir kısmını geri vermesi ve tahvil getirilerindeki düşüş altına hafif destek sağlayabilir. Ancak Fed ve enflasyon belirsizliği ile yakın tarihli güçlü dolar baskısı yönü sınırlıyor; yeni başlıklar arasında belirleyici bir gelişme yok.
 07.12 17:24 N  NEWS (18 new) score -0.30 conf 0.50: Fed'in sıkılaştırma (faiz artırımı) beklentisi, güçlü doların sınırlı kalması ve reel faiz baskısı altın için olumsuz; ABD tarım dışı istihdamının beklenmedik şekilde gerilemesi ve Fed kararı öncesi belirsizlik ise zıt yönde etki yaratabileceğinden güven orta düzeyde tutuldu. Orta Doğu ve Ukrayna'daki jeopolitik haberler ise yeni bir güvenli liman talebi sinyali vermiyor.
 07.12 17:24 N  GPT  score -0.15 conf 0.35: Fed’in art arda faiz artıracağı beklentisi ve yüksek reel getiriler altın için kısa vadede baskı oluşturuyor; ancak bu beklentilerin büyük ölçüde fiyatlanmış olması ve doların kazançlarının bir kısmını geri vermesi düşüşü sınırlıyor. Ukrayna kaynaklı riskler destekleyici olsa da başlıklar yeni ve be
 07.12 17:33 B5  CLOSE short stop: -56.02 USD
@@ -167,6 +164,9 @@ Son işlemler:
 07.12 17:48 N  NEWS (12 new) score -0.20 conf 0.35: Piyasa Fed'in olası faiz artırımına ve ABD enflasyon verisine odaklanmış durumda; "Fed sıkılaştırması fiyatlanmış" ve doların ihtiyatlı toparlanması altın üzerinde kısa vadeli baskı yaratıyor. Jeopolitik haberler (Orta Doğu, Ukrayna) büyük ölçüde eski ve fiyatlanmış olduğundan güvenli liman talebini belirgin biçimde artırmıyor; Çin merkez bankasının altın alımı ise destekleyici ama sınırlı bir etken.
 07.12 17:48 N  GPT  score -0.15 conf 0.38: Fed kararı öncesi doların yeniden güçlenebileceği beklentisi ve altının iki haftalık zirveden geri çekilmesi kısa vadede hafif aşağı yönlü baskı yaratıyor. Ancak zayıf istihdam verisi, doların kazançlarının bir kısmını geri vermesi ve Çin merkez bankasının altın alımları bu görünümü dengeliyor.
 07.12 17:57 B6  karar turu: Claude «Piyasa teknoloji ağırlıklı satış baskısı altında ancak gün içinde dengelenme ve hafif toparlanma sinyalleri görülüyor.» / GPT «Piyasa zayıf ancak satışlar hisseler arasında ayrışıyor; yeni güçlü katalizör yokken dört kat kaldıraçla yalnızca seçici işlem açmak uygun.»
+07.12 18:00 N  NEWS (18 new) score -0.20 conf 0.40: Piyasalar Fed'in faiz artırımı beklediğini ve enflasyon baskısının arttığını fiyatlıyor; bu da altın için kısa vadede baskı yaratıyor ve altın Fed kararı öncesi geri çekiliyor. Buna karşın tarım dışı istihdamın beklenmedik şekilde gerilemesi ve Rabobank'ın Fed'in fiyatlamanın altında kalabileceği yorumu daha yumuşak bir ihtimale işaret ediyor; jeopolitik haberler ise ağırlıklı olarak eski ve güvenli liman talebini artıracak yeni bir kriz içermiyor. Bu çelişkiler nedeniyle güven düşük tutuldu.
+07.12 18:00 N  GPT  score -0.20 conf 0.38: Fed’in faiz artıracağı beklentisi ve altının karar öncesi geri çekilmesi kısa vadede baskı yaratıyor; ancak faiz patikasına dair haberler çelişkili ve yeni jeopolitik başlıklar belirgin bir tırmanış göstermiyor. Bu nedenle yön eğilimi hafif aşağı, güven düşük.
+07.12 18:00 AG  GPT AAPL: işlem yok, bekle. 1 saatlik düşüş etiketiyle fiyatın önemli ortalamaların üzerine çıkması çelişiyor; 4 saatlik yön belirsiz ve olumlu haberler kısa pozisyonu 
 ```
 
 Günlük analiz raporları: `reports/` klasörü. Ayarlar: `config.yaml`.
