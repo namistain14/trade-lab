@@ -1,7 +1,7 @@
 # trade-lab — SANAL işlem denemesi
 
 > ⚠️ Bu tamamen **sanal (paper) trading**. Hiçbir borsaya emir gitmez, gerçek para yoktur.
-> Son güncelleme: 07.12.2026 19:53 (İstanbul)
+> Son güncelleme: 07.12.2026 19:57 (İstanbul)
 
 ## Bot A — Kripto 1 saatlik trend (x1)
 
@@ -12,7 +12,7 @@
 | Kazanma oranı | %0.0 | %75.0 |
 | Ödenen komisyon/spread | 0.00 $ | 6.58 $ |
 
-**Hesap değeri: 5,210.59 $** (başlangıç 5,000 $, +210.59 $ / %+4.21)
+**Hesap değeri: 5,201.55 $** (başlangıç 5,000 $, +201.55 $ / %+4.03)
 
 Açık pozisyonlar: BTCUSDT short @ 47922.73 (TP 44824.46 / SL 49471.87); ETHUSDT short @ 1491.04 (TP 1402.86 / SL 1535.13)
 
@@ -34,7 +34,7 @@ Son işlemler:
 | Kazanma oranı | %33.3 | %45.9 |
 | Ödenen komisyon/spread | 36.03 $ | 2343.19 $ |
 
-**Hesap değeri: 5,279.71 $** (başlangıç 5,000 $, +279.71 $ / %+5.59)
+**Hesap değeri: 5,250.87 $** (başlangıç 5,000 $, +250.87 $ / %+5.02)
 
 Açık pozisyonlar: PAXGUSDT short @ 3736.05 (TP 3724.84 / SL 3743.52)
 
@@ -83,7 +83,7 @@ Son işlemler:
 | Kazanma oranı | %0.0 | %52.5 |
 | Ödenen komisyon/spread | 0.00 $ | 0.00 $ |
 
-**Hesap değeri: 126,067.05 $** (başlangıç 100,000 $, +26067.05 $ / %+26.07)
+**Hesap değeri: 126,131.78 $** (başlangıç 100,000 $, +26131.78 $ / %+26.13)
 
 Açık pozisyonlar: NVDA long @ 130.49 (TP 132.51 / SL 129.24); QQQ long @ 647.15 (TP 656.99 / SL 640.81); SPY short @ 723.78 (TP 712.05 / SL 730.12)
 
@@ -146,7 +146,7 @@ Son işlemler:
 | Kazanma oranı | %0.0 | %0.0 |
 | Ödenen komisyon/spread | 0.00 $ | 0.00 $ |
 
-**Hesap değeri: 9.09 $** (başlangıç 10 $, -0.91 $ / %-9.05)
+**Hesap değeri: 9.00 $** (başlangıç 10 $, -1.00 $ / %-10.01)
 
 Açık pozisyonlar: EURUSD short @ 1.09 (TP 1.08 / SL 1.09)
 
@@ -159,7 +159,6 @@ Son işlemler:
 ## Son olaylar
 
 ```
-07.12 19:14 N  NEWS (12 new) score -0.20 conf 0.35: Yeni başlıklar karışık: Fed'in aralıkta faiz artırabileceği beklentisi ve dolarda toparlanma altın üzerinde kısa vadeli baskı yaratıyor. Buna karşın NY Fed'in yıllık enflasyon beklentisinin 3.5%'e gerilemesi reel faiz baskısını hafifletebilir ve İran savaşı ile ilgili jeopolitik gerilim sınırlı bir güvenli liman talebi destekleyebilir. Haberlerin çelişkili olması ve birçoğunun zaten fiyatlanmış olması güveni düşürüyor.
 07.12 19:14 N  GPT  score -0.20 conf 0.43: Doların güçlenmesi ve Fed’in faiz artırımı beklentisi altını kısa vadede baskılıyor. NY Fed’in gerileyen enflasyon beklentileri bu etkiyi kısmen dengelese de yönü net biçimde tersine çevirmiyor.
 07.12 19:23 B6  karar turu: Claude «Piyasa teknoloji ağırlıklı satış baskısıyla zayıf seyrediyor; QQQ'daki düşüş sürüyor, bu yüzden pozisyonlarda temkinli olmak gerekiyor.» / GPT «Endekslerde gün içi satış baskısı sürüyor ancak Tesla’da sert düşüşün ardından yeni bir yönlü işlemi destekleyecek taze katalizör bulunmuyor.»
 07.12 19:25 N  NEWS (8 new) score -0.05 conf 0.35: Yeni başlıkların çoğu jeopolitik gürültü ve piyasayı etkilemeyen haberler; NY Fed beklenen enflasyonun düşmesi altın için hafif olumlu, ancak Aralık'ta Fed faiz artırımı beklentisi ve güçlenen dolar baskı yaratıyor. Net etki sınırlı ve karışık olduğu için skor sıfıra yakın, güven düşük.
@@ -174,6 +173,7 @@ Son işlemler:
 07.12 19:47 AF  Fable US500: işlem yok, bekle. Trend ve haberler aşağı yönlü, ama fiyat 24 saatte %1,35 düşmüş ve 15dk RSI 24 ile aşırı satımda; kırılımı dipten kovalamak kötü bir risk/öd
 07.12 19:48 N  NEWS (13 new) score -0.30 conf 0.50: Fed'in 9 Aralık'ta faiz artırması beklentisi ve güçlenen dolar altın için baskı oluşturuyor; ayrıca ABD'nin İran bağlantılı tankerleri yaptırım listesinden çıkarması jeopolitik risk primini azaltıyor. Buna karşılık Husilerin genişleyen savaşı ve Trump'ın faiz indirimi talebi gibi unsurlar çelişkili olduğu için güveni sınırlıyor.
 07.12 19:48 N  GPT  score -0.12 conf 0.40: NY Fed’in enflasyon beklentilerindeki düşüş altın için faizler kanalıyla destekleyici olsa da doların güçlenmesi ve Fed kararına ilişkin belirsizlik kısa vadede baskın. İran bağlantılı tankerlerin yaptırım listesinden çıkarılması jeopolitik risk primini bir miktar azaltabilir; haber akışı genel olar
+07.12 19:57 B6  karar turu: Claude «Piyasa gün içinde zayıf seyrediyor ancak son yarım saatte endekslerde hafif toparlanma görülüyor.» / GPT «Endeksler gün içi diplerinden toparlanıyor ancak günlük görünüm zayıf; dört kat kaldıraçta toplam riski artırırken mevcut pozisyonlarla korelasyon gözetilmeli.»
 ```
 
 Günlük analiz raporları: `reports/` klasörü. Ayarlar: `config.yaml`.
