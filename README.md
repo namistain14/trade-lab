@@ -1,7 +1,7 @@
 # trade-lab — SANAL işlem denemesi
 
 > ⚠️ Bu tamamen **sanal (paper) trading**. Hiçbir borsaya emir gitmez, gerçek para yoktur.
-> Son güncelleme: 07.12.2026 20:42 (İstanbul)
+> Son güncelleme: 07.12.2026 20:46 (İstanbul)
 
 ## Bot A — Kripto 1 saatlik trend (x1)
 
@@ -12,7 +12,7 @@
 | Kazanma oranı | %0.0 | %75.0 |
 | Ödenen komisyon/spread | 0.00 $ | 6.58 $ |
 
-**Hesap değeri: 5,199.66 $** (başlangıç 5,000 $, +199.66 $ / %+3.99)
+**Hesap değeri: 5,193.29 $** (başlangıç 5,000 $, +193.29 $ / %+3.87)
 
 Açık pozisyonlar: BTCUSDT short @ 47922.73 (TP 44824.46 / SL 49471.87); ETHUSDT short @ 1491.04 (TP 1402.86 / SL 1535.13)
 
@@ -81,7 +81,7 @@ Son işlemler:
 | Kazanma oranı | %0.0 | %52.5 |
 | Ödenen komisyon/spread | 0.00 $ | 0.00 $ |
 
-**Hesap değeri: 125,669.02 $** (başlangıç 100,000 $, +25669.02 $ / %+25.67)
+**Hesap değeri: 125,717.76 $** (başlangıç 100,000 $, +25717.76 $ / %+25.72)
 
 Açık pozisyonlar: AAPL long @ 346.66 (TP 351.84 / SL 343.17); NVDA long @ 130.49 (TP 132.51 / SL 129.24); QQQ long @ 647.15 (TP 656.99 / SL 640.81); SPY short @ 723.78 (TP 712.05 / SL 730.12)
 
@@ -144,7 +144,7 @@ Son işlemler:
 | Kazanma oranı | %0.0 | %0.0 |
 | Ödenen komisyon/spread | 0.00 $ | 0.00 $ |
 
-**Hesap değeri: 9.00 $** (başlangıç 10 $, -1.00 $ / %-10.01)
+**Hesap değeri: 8.90 $** (başlangıç 10 $, -1.10 $ / %-10.97)
 
 Açık pozisyonlar: EURUSD short @ 1.09 (TP 1.08 / SL 1.09)
 
@@ -157,7 +157,6 @@ Son işlemler:
 ## Son olaylar
 
 ```
-07.12 19:57 B6  karar turu: Claude «Piyasa gün içinde zayıf seyrediyor ancak son yarım saatte endekslerde hafif toparlanma görülüyor.» / GPT «Endeksler gün içi diplerinden toparlanıyor ancak günlük görünüm zayıf; dört kat kaldıraçta toplam riski artırırken mevcut pozisyonlarla korelasyon gözetilmeli.»
 07.12 20:00 N  NEWS (14 new) score -0.30 conf 0.50: Piyasa Fed'in 9 Aralık'ta faiz artırabileceğini fiyatlıyor ve dolar güçleniyor; bu, altın için 1-4 saatlik vadede baskılayıcı. Enflasyon beklentilerinin gerilemesi ve İran bağlantılı tankerlerin yaptırım listesinden çıkarılması jeopolitik primi azaltarak ek olarak hafif negatif etki yaratıyor; öte yandan Trump'ın indirim talebi ve Heraeus'un "sonun görünmesi" halinde rallinin mümkün olduğu yorumu belirsizliği artırıyor.
 07.12 20:00 N  GPT  score -0.30 conf 0.43: Fed faiz artırımı beklentisi ve güçlenen dolar kısa vadede altın üzerinde baskı yaratıyor. Ancak enflasyon beklentilerinin gerilemesi ve haberlerin önemli kısmının beklenen karar etrafında şekillenmesi düşüş sinyalini sınırlıyor.
 07.12 20:09 B6  karar turu: Claude «Piyasa teknoloji ağırlıklı satış baskısı altında ancak son bir saatte yatay seyirle dengelenme çabası görülüyor.» / GPT «Endeksler son saatte yatay fakat gün genelinde zayıf; agresif işlemlerde göreli güçlü hisseler tercih edilmeli.»
@@ -172,6 +171,7 @@ Son işlemler:
 07.12 20:33 B6  karar turu: Claude «Teknoloji ağırlıklı satış baskısı sürüyor ancak son bir saatte endeksler yatay seyrederek dengelenme arayışında.» / GPT «Endeksler günlük kayıplarının ardından yatay seyrediyor; taze şirket haberi desteği olmadığından aşağı kırılmalarda tepki yükselişi riski yüksek.»
 07.12 20:36 N  NEWS (9 new) score -0.20 conf 0.35: Piyasa 9 Aralık Fed toplantısında faiz artırımı beklentisini büyük ölçüde fiyatlamış durumda; bu, reel faizleri yükselterek altın için hafif baskılayıcı bir etki yaratır. PBOC alımları ve İran savaşına ilişkin jeopolitik gerilim altı destekleyebilir, ancak NY Fed enflasyon beklentilerinin gerilemesi ve ABD'nin bazı İran bağlantılı tankerleri yaptırım listesinden çıkarması karşıt yönde sinyaller veriyor, bu yüzden etki sınırlı ve karışık.
 07.12 20:36 N  GPT  score -0.15 conf 0.30: Fed faiz artırımı beklentisi ve iyileşen enflasyon/istihdam beklentileri kısa vadede dolar ve reel faizler üzerinden altını sınırlayabilir. PBOC alımına ilişkin başlık destekleyici olsa da yeni bir alım teyidi değil; haber akışı karışık ve önemli ölçüde beklenti içeriyor.
+07.12 20:46 B6  karar turu: Claude «Piyasa teknoloji ağırlıklı satış baskısıyla zayıf seyrediyor ancak son bir saatte yatay konsolidasyon var, yeni katalizör olmadan yön belirsiz.» / GPT «Endekslerde görünüm zayıf, ancak son diplerden toparlanma ve taze katalizör eksikliği yeni pozisyonların avantajını sınırlıyor.»
 ```
 
 Günlük analiz raporları: `reports/` klasörü. Ayarlar: `config.yaml`.
