@@ -1,7 +1,7 @@
 # trade-lab — SANAL işlem denemesi
 
 > ⚠️ Bu tamamen **sanal (paper) trading**. Hiçbir borsaya emir gitmez, gerçek para yoktur.
-> Son güncelleme: 07.12.2026 14:06 (İstanbul)
+> Son güncelleme: 07.12.2026 14:09 (İstanbul)
 
 ## Bot A — Kripto 1 saatlik trend (x1)
 
@@ -12,7 +12,7 @@
 | Kazanma oranı | %0.0 | %75.0 |
 | Ödenen komisyon/spread | 0.00 $ | 6.58 $ |
 
-**Hesap değeri: 5,163.01 $** (başlangıç 5,000 $, +163.01 $ / %+3.26)
+**Hesap değeri: 5,166.45 $** (başlangıç 5,000 $, +166.45 $ / %+3.33)
 
 Açık pozisyonlar: BTCUSDT short @ 47922.73 (TP 44824.46 / SL 49471.87); ETHUSDT short @ 1491.04 (TP 1402.86 / SL 1535.13)
 
@@ -36,7 +36,9 @@ Son işlemler:
 
 **Hesap değeri: 5,297.35 $** (başlangıç 5,000 $, +297.35 $ / %+5.95)
 
-Son haber analizi (07.12 13:56): Claude puan **-0.35**, güven 0.50 — Fed'in aralıkta faiz artırmasının beklendiği ve daha fazla artırım ihtimalinin konuşulması, güçlü dolar ve "altın %0,7 düştü" haberi altını baskılıyor. Hormuz'daki savaş riski ise "dost ateşi" açıklamasıyla bir miktar yatıştı; jeopolitik güvenli liman talebi zayıf kalıyor. Dolar bir miktar geri verse de Fed beklentisi belirleyici olduğundan, kısa vadeli görünüm hafif negatif.
+Son haber analizi (07.12 14:09): Claude puan **-0.30**, güven 0.40 — Fed'in Aralık'ta faiz artırması beklentisi ve yaklaşan enflasyon verisi, reel faiz ve dolar tarafında altın için baskı yaratıyor; altın da iki haftalık zirveden geri çekildi. İran savaşı ve jeopolitik gerilim sınırlı bir güvenli liman desteği sağlasa da, bu risk zaten fiyatlanmış görünüyor ve haberler çelişkili olduğu için güven düşük tutuldu.
+
+GPT (gpt-6-luna): puan **-0.18**, güven 0.30 — Altın fiyatındaki düşüş ve güçlü dolar haberleri kısa vadede baskıya işaret ediyor; ancak doların Fed öncesinde kazanımlarının bir kısmını geri vermesi bu etkiyi sınırlıyor. Fed kararı ve enflasyon verileri henüz açıklanmadığından yön konusunda belirsizlik yüksek.
 
 Son işlemler:
 
@@ -105,8 +107,6 @@ Son işlemler:
 ## Son olaylar
 
 ```
-07.12 13:17 B  NEWS failed: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011ChnCBtgp365LiPZBYoC1C, path: /v1/messages, type: invalid_request_error)
-07.12 13:20 B  NEWS failed: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011ChnCR6UbDZiDVTFv6d6Lg, path: /v1/messages, type: invalid_request_error)
 07.12 13:23 B  NEWS failed: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011ChnCeRWBwvEUGZQztMFEu, path: /v1/messages, type: invalid_request_error)
 07.12 13:26 B  NEWS failed: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011ChnCshGLDKHC93Cf1WGt9, path: /v1/messages, type: invalid_request_error)
 07.12 13:29 B  NEWS failed: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011ChnD6tE1V5z7eEC2oJi19, path: /v1/messages, type: invalid_request_error)
@@ -120,6 +120,8 @@ Son işlemler:
 07.12 13:56 N  NEWS (9 new) score -0.35 conf 0.50: Fed'in aralıkta faiz artırmasının beklendiği ve daha fazla artırım ihtimalinin konuşulması, güçlü dolar ve "altın %0,7 düştü" haberi altını baskılıyor. Hormuz'daki savaş riski ise "dost ateşi" açıklamasıyla bir miktar yatıştı; jeopolitik güvenli liman talebi zayıf kalıyor. Dolar bir miktar geri verse de Fed beklentisi belirleyici olduğundan, kısa vadeli görünüm hafif negatif.
 07.12 14:03 S3  GPT: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.
 07.12 14:03 S3  KURUL BRENT: işlem yok, üç üyeden biri cevap vermedi
+07.12 14:09 N  NEWS (14 new) score -0.30 conf 0.40: Fed'in Aralık'ta faiz artırması beklentisi ve yaklaşan enflasyon verisi, reel faiz ve dolar tarafında altın için baskı yaratıyor; altın da iki haftalık zirveden geri çekildi. İran savaşı ve jeopolitik gerilim sınırlı bir güvenli liman desteği sağlasa da, bu risk zaten fiyatlanmış görünüyor ve haberler çelişkili olduğu için güven düşük tutuldu.
+07.12 14:09 N  GPT  score -0.18 conf 0.30: Altın fiyatındaki düşüş ve güçlü dolar haberleri kısa vadede baskıya işaret ediyor; ancak doların Fed öncesinde kazanımlarının bir kısmını geri vermesi bu etkiyi sınırlıyor. Fed kararı ve enflasyon verileri henüz açıklanmadığından yön konusunda belirsizlik yüksek.
 ```
 
 Günlük analiz raporları: `reports/` klasörü. Ayarlar: `config.yaml`.
