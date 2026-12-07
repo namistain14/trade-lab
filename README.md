@@ -1,7 +1,7 @@
 # trade-lab — SANAL işlem denemesi
 
 > ⚠️ Bu tamamen **sanal (paper) trading**. Hiçbir borsaya emir gitmez, gerçek para yoktur.
-> Son güncelleme: 07.12.2026 18:31 (İstanbul)
+> Son güncelleme: 07.12.2026 18:34 (İstanbul)
 
 ## Bot A — Kripto 1 saatlik trend (x1)
 
@@ -12,7 +12,7 @@
 | Kazanma oranı | %0.0 | %75.0 |
 | Ödenen komisyon/spread | 0.00 $ | 6.58 $ |
 
-**Hesap değeri: 5,211.57 $** (başlangıç 5,000 $, +211.57 $ / %+4.23)
+**Hesap değeri: 5,195.41 $** (başlangıç 5,000 $, +195.41 $ / %+3.91)
 
 Açık pozisyonlar: BTCUSDT short @ 47922.73 (TP 44824.46 / SL 49471.87); ETHUSDT short @ 1491.04 (TP 1402.86 / SL 1535.13)
 
@@ -81,7 +81,7 @@ Son işlemler:
 | Kazanma oranı | %0.0 | %53.2 |
 | Ödenen komisyon/spread | 0.00 $ | 0.00 $ |
 
-**Hesap değeri: 127,040.55 $** (başlangıç 100,000 $, +27040.55 $ / %+27.04)
+**Hesap değeri: 127,110.43 $** (başlangıç 100,000 $, +27110.43 $ / %+27.11)
 
 Açık pozisyonlar: AAPL long @ 351.28 (TP 354.43 / SL 345.70); NVDA long @ 130.49 (TP 132.51 / SL 129.24); QQQ long @ 647.15 (TP 656.99 / SL 640.81); SPY short @ 723.78 (TP 712.05 / SL 730.12)
 
@@ -115,7 +115,7 @@ Son işlemler:
 | Kazanma oranı | %0.0 | %0.0 |
 | Ödenen komisyon/spread | 0.00 $ | 0.00 $ |
 
-**Hesap değeri: 9.28 $** (başlangıç 10 $, -0.72 $ / %-7.22)
+**Hesap değeri: 9.42 $** (başlangıç 10 $, -0.58 $ / %-5.82)
 
 Açık pozisyonlar: BRENT long @ 91.64 (TP 92.97 / SL 90.91)
 
@@ -145,7 +145,7 @@ Son işlemler:
 | Kazanma oranı | %0.0 | %0.0 |
 | Ödenen komisyon/spread | 0.00 $ | 0.00 $ |
 
-**Hesap değeri: 9.00 $** (başlangıç 10 $, -1.00 $ / %-10.01)
+**Hesap değeri: 8.71 $** (başlangıç 10 $, -1.29 $ / %-12.88)
 
 Açık pozisyonlar: EURUSD short @ 1.09 (TP 1.08 / SL 1.09)
 
@@ -158,7 +158,6 @@ Son işlemler:
 ## Son olaylar
 
 ```
-07.12 18:00 N  NEWS (18 new) score -0.20 conf 0.40: Piyasalar Fed'in faiz artırımı beklediğini ve enflasyon baskısının arttığını fiyatlıyor; bu da altın için kısa vadede baskı yaratıyor ve altın Fed kararı öncesi geri çekiliyor. Buna karşın tarım dışı istihdamın beklenmedik şekilde gerilemesi ve Rabobank'ın Fed'in fiyatlamanın altında kalabileceği yorumu daha yumuşak bir ihtimale işaret ediyor; jeopolitik haberler ise ağırlıklı olarak eski ve güvenli liman talebini artıracak yeni bir kriz içermiyor. Bu çelişkiler nedeniyle güven düşük tutuldu.
 07.12 18:00 N  GPT  score -0.20 conf 0.38: Fed’in faiz artıracağı beklentisi ve altının karar öncesi geri çekilmesi kısa vadede baskı yaratıyor; ancak faiz patikasına dair haberler çelişkili ve yeni jeopolitik başlıklar belirgin bir tırmanış göstermiyor. Bu nedenle yön eğilimi hafif aşağı, güven düşük.
 07.12 18:00 AG  GPT AAPL: işlem yok, bekle. 1 saatlik düşüş etiketiyle fiyatın önemli ortalamaların üzerine çıkması çelişiyor; 4 saatlik yön belirsiz ve olumlu haberler kısa pozisyonu 
 07.12 18:09 B6  karar turu: Claude «Piyasa gün içinde ekside ama teknoloji ağırlıklı endekslerde son bir saatte toparlanma var; seçici ve kısa vadeli tepki alımları öne çıkıyor.» / GPT «Genel piyasa zayıf kalırken teknoloji hisselerindeki toparlanma seçici tepki alımlarını destekliyor; dört kat kaldıraç nedeniyle pozisyon büyüklüğü sınırlı tutulmalı.»
@@ -173,6 +172,7 @@ Son işlemler:
 07.12 18:25 N  GPT  score +0.20 conf 0.36: İran’ın ABD ile müzakereleri savaşın ve deniz ablukasının sona ermesine bağlaması jeopolitik riskleri canlı tutarak altına sınırlı güvenli liman desteği sağlayabilir; doların gerilemesi de hafifçe destekleyici. Ancak altının dolar düşüşüne tepki vermemesi ve Fed öncesi faiz artışı beklentileri yükse
 07.12 18:31 AF  Fable SİNYAL BRENT ALIŞ @ 91.6447 (stop %0.8, hedef %1.45, güven 0.55, risk 0.73 USD): Hürmüz'deki tanker saldırıları ve mayın haberi arz riskini canlı tutuyor; fiyat 1 saatlik EMA50 ile 15 dakikalık EMA200 desteğine geri çekil
 07.12 18:31 AG  GPT BRENT: işlem yok, bekle. Saatlik trend yukarı olsa da kısa vadede düşen tepeler, 15 dakikalık EMA50 altında fiyat ve RSI 37, dönüşün henüz teyit edilmediğini gösteri
+07.12 18:34 B6  karar turu: Claude «Endeksler teknoloji ağırlıklı satışla ezik açıldı ancak son bir saatte hafif toparlanma eğiliminde.» / GPT «Endeksler günlük ekside kalırken saatlik toparlanma görülüyor; TSLA'da yüksek oynaklık nedeniyle 1:4 kaldıraçla küçük pozisyon tercih edilmeli.»
 ```
 
 Günlük analiz raporları: `reports/` klasörü. Ayarlar: `config.yaml`.
