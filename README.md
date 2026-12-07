@@ -1,7 +1,7 @@
 # trade-lab — SANAL işlem denemesi
 
 > ⚠️ Bu tamamen **sanal (paper) trading**. Hiçbir borsaya emir gitmez, gerçek para yoktur.
-> Son güncelleme: 07.12.2026 19:07 (İstanbul)
+> Son güncelleme: 07.12.2026 19:11 (İstanbul)
 
 ## Bot A — Kripto 1 saatlik trend (x1)
 
@@ -12,7 +12,7 @@
 | Kazanma oranı | %0.0 | %75.0 |
 | Ödenen komisyon/spread | 0.00 $ | 6.58 $ |
 
-**Hesap değeri: 5,168.99 $** (başlangıç 5,000 $, +168.99 $ / %+3.38)
+**Hesap değeri: 5,158.76 $** (başlangıç 5,000 $, +158.76 $ / %+3.18)
 
 Açık pozisyonlar: BTCUSDT short @ 47922.73 (TP 44824.46 / SL 49471.87); ETHUSDT short @ 1491.04 (TP 1402.86 / SL 1535.13)
 
@@ -34,7 +34,7 @@ Son işlemler:
 | Kazanma oranı | %33.3 | %45.9 |
 | Ödenen komisyon/spread | 36.03 $ | 2343.19 $ |
 
-**Hesap değeri: 5,268.13 $** (başlangıç 5,000 $, +268.13 $ / %+5.36)
+**Hesap değeri: 5,272.61 $** (başlangıç 5,000 $, +272.61 $ / %+5.45)
 
 Açık pozisyonlar: PAXGUSDT short @ 3736.05 (TP 3724.84 / SL 3743.52)
 
@@ -83,7 +83,7 @@ Son işlemler:
 | Kazanma oranı | %0.0 | %53.2 |
 | Ödenen komisyon/spread | 0.00 $ | 0.00 $ |
 
-**Hesap değeri: 127,209.35 $** (başlangıç 100,000 $, +27209.35 $ / %+27.21)
+**Hesap değeri: 127,231.26 $** (başlangıç 100,000 $, +27231.26 $ / %+27.23)
 
 Açık pozisyonlar: AAPL long @ 351.28 (TP 354.43 / SL 345.70); NVDA long @ 130.49 (TP 132.51 / SL 129.24); QQQ long @ 647.15 (TP 656.99 / SL 640.81); SPY short @ 723.78 (TP 712.05 / SL 730.12)
 
@@ -117,7 +117,7 @@ Son işlemler:
 | Kazanma oranı | %0.0 | %0.0 |
 | Ödenen komisyon/spread | 0.00 $ | 0.00 $ |
 
-**Hesap değeri: 9.30 $** (başlangıç 10 $, -0.70 $ / %-7.02)
+**Hesap değeri: 9.24 $** (başlangıç 10 $, -0.76 $ / %-7.62)
 
 Açık pozisyonlar: BRENT long @ 91.64 (TP 92.97 / SL 90.91)
 
@@ -147,7 +147,7 @@ Son işlemler:
 | Kazanma oranı | %0.0 | %0.0 |
 | Ödenen komisyon/spread | 0.00 $ | 0.00 $ |
 
-**Hesap değeri: 8.81 $** (başlangıç 10 $, -1.19 $ / %-11.92)
+**Hesap değeri: 8.62 $** (başlangıç 10 $, -1.38 $ / %-13.84)
 
 Açık pozisyonlar: EURUSD short @ 1.09 (TP 1.08 / SL 1.09)
 
@@ -160,7 +160,6 @@ Son işlemler:
 ## Son olaylar
 
 ```
-07.12 18:25 N  NEWS (10 new) score -0.20 conf 0.35: Piyasanın Fed faiz artırımı fiyatlaması ve enflasyon baskısı altın için baskılayıcı; dolar düşmesine rağmen altın geride kalıyor. İran-ABD savaşı ve Ukrayna'daki gelişmeler sınırlı bir güvenli liman desteği sağlasa da, bu haberler büyük ölçüde fiyatlanmış ve yönsüz görünüyor.
 07.12 18:25 N  GPT  score +0.20 conf 0.36: İran’ın ABD ile müzakereleri savaşın ve deniz ablukasının sona ermesine bağlaması jeopolitik riskleri canlı tutarak altına sınırlı güvenli liman desteği sağlayabilir; doların gerilemesi de hafifçe destekleyici. Ancak altının dolar düşüşüne tepki vermemesi ve Fed öncesi faiz artışı beklentileri yükse
 07.12 18:31 AF  Fable SİNYAL BRENT ALIŞ @ 91.6447 (stop %0.8, hedef %1.45, güven 0.55, risk 0.73 USD): Hürmüz'deki tanker saldırıları ve mayın haberi arz riskini canlı tutuyor; fiyat 1 saatlik EMA50 ile 15 dakikalık EMA200 desteğine geri çekil
 07.12 18:31 AG  GPT BRENT: işlem yok, bekle. Saatlik trend yukarı olsa da kısa vadede düşen tepeler, 15 dakikalık EMA50 altında fiyat ve RSI 37, dönüşün henüz teyit edilmediğini gösteri
@@ -175,6 +174,7 @@ Son işlemler:
 07.12 19:02 N  NEWS (11 new) score -0.20 conf 0.40: Piyasalar bu hafta bir Fed faiz artırımını fiyatlıyor ve bu, reel faiz beklentilerini yükselterek altın için kısa vadede baskı oluşturuyor. Dolar ise bazı haberlerde zayıf seyrediyor ve İran-ABD savaşı gibi jeopolitik gerilimler sınırlı bir güvenli liman talebi yaratabilir; ancak bu unsurlar büyük ölçüde fiyatlanmış durumda olduğundan etkisi sınırlı kalacaktır.
 07.12 19:02 N  GPT  score +0.08 conf 0.30: Trump’ın Fed’den faiz indirimi istemesi altın için hafif destekleyici olsa da bu, Fed politikasında somut bir değişiklik değil. Enflasyon baskısı ve güçlü perakende satışlarına ilişkin haberler bu etkiyi dengeliyor; kısa vadeli görünüm belirsiz.
 07.12 19:02 AG  GPT US500: işlem yok, bekle. 1 saatlik ve 15 dakikalık yapı düşüş yönünde; ancak fiyat 5 günlük dibin hemen üzerinde, RSI düşük ve haberler net bir yön teyidi vermiyor. 
+07.12 19:11 B6  karar turu: Claude «Teknoloji ağırlıklı satış baskısı sürüyor; endeksler gün dibine yakın, yatay ve zayıf bir seyir izliyor.» / GPT «Endekslerde zayıflık sürerken hisseler ayrışıyor; TSLA'daki sert günlük kayıp nedeniyle tepki yükselişi riski yüksek.»
 ```
 
 Günlük analiz raporları: `reports/` klasörü. Ayarlar: `config.yaml`.
