@@ -1,7 +1,7 @@
 # trade-lab — SANAL işlem denemesi
 
 > ⚠️ Bu tamamen **sanal (paper) trading**. Hiçbir borsaya emir gitmez, gerçek para yoktur.
-> Son güncelleme: 07.12.2026 16:56 (İstanbul)
+> Son güncelleme: 07.12.2026 16:59 (İstanbul)
 
 ## Bot A — Kripto 1 saatlik trend (x1)
 
@@ -12,7 +12,7 @@
 | Kazanma oranı | %0.0 | %75.0 |
 | Ödenen komisyon/spread | 0.00 $ | 6.58 $ |
 
-**Hesap değeri: 5,232.66 $** (başlangıç 5,000 $, +232.66 $ / %+4.65)
+**Hesap değeri: 5,232.29 $** (başlangıç 5,000 $, +232.29 $ / %+4.65)
 
 Açık pozisyonlar: BTCUSDT short @ 47922.73 (TP 44824.46 / SL 49471.87); ETHUSDT short @ 1491.04 (TP 1402.86 / SL 1535.13)
 
@@ -34,11 +34,13 @@ Son işlemler:
 | Kazanma oranı | %50.0 | %46.2 |
 | Ödenen komisyon/spread | 24.02 $ | 2331.18 $ |
 
-**Hesap değeri: 5,310.34 $** (başlangıç 5,000 $, +310.34 $ / %+6.21)
+**Hesap değeri: 5,304.34 $** (başlangıç 5,000 $, +304.34 $ / %+6.09)
 
-Son haber analizi (07.12 16:47): Claude puan **-0.10**, güven 0.40 — Piyasa, bu hafta faiz artırımı beklenen ve doların güçlendiği bir Fed ortamına odaklanıyor; bu da altın için 1-4 saatlik görünümde hafif negatif. İran savaşı ve yaptırım haberleri güvenli liman talebini destekleyebilir, ancak bu haberlerin çoğu bilinen ve fiyatlanmış gelişmeler; Trump'ın faiz indirimi çağrısı ise çelişkili bir sinyal olarak güveni düşürüyor.
+Açık pozisyonlar: PAXGUSDT short @ 3729.60 (TP 3718.42 / SL 3737.06)
 
-GPT (gpt-6-luna): puan **-0.18**, güven 0.36 — Üç ardışık Fed faiz artışı beklentisi ve yaklaşan Fed/CPI gündemi kısa vadede altın için baskı oluşturabilir; ancak bu haberler tahmin niteliğinde ve büyük ölçüde beklentilere yansımış olabilir. Tahvil getirilerindeki düşüş, Çin’in altın rezervlerindeki artış haberi ve bölgesel gerilimler aşağı yönl
+Son haber analizi (07.12 16:59): Claude puan **-0.30**, güven 0.40 — Piyasa, bu hafta faiz artırımı beklenen ve doların güçlendiği bir Fed ortamına odaklanıyor; bu da altın için 1-4 saatlik görünümde hafif negatif. İran savaşı ve yaptırım haberleri güvenli liman talebini destekleyebilir, ancak bu haberlerin çoğu bilinen ve fiyatlanmış gelişmeler; Trump'ın faiz indirimi çağrısı ise çelişkili bir sinyal olarak güveni düşürüyor.
+
+GPT (gpt-6-luna): puan **-0.35**, güven 0.48 — Altın fiyatının güçlü dolar ve Fed’in art arda faiz artırabileceği beklentisiyle gerilediği haberi kısa vadede baskı yaratıyor. Jeopolitik riskler destekleyici olsa da başlıklar çelişkili ve çoğu yeni bir tırmanış değil; bu nedenle düşüş eğilimi sınırlı güven taşıyor.
 
 Son işlemler:
 
@@ -137,7 +139,7 @@ Açık pozisyonlar: BRENT long @ 92.30 (TP 93.46 / SL 91.61)
 | Kazanma oranı | %0.0 | %0.0 |
 | Ödenen komisyon/spread | 0.00 $ | 0.00 $ |
 
-**Hesap değeri: 8.62 $** (başlangıç 10 $, -1.38 $ / %-13.84)
+**Hesap değeri: 8.81 $** (başlangıç 10 $, -1.19 $ / %-11.92)
 
 Açık pozisyonlar: EURUSD short @ 1.09 (TP 1.08 / SL 1.09)
 
@@ -150,9 +152,6 @@ Son işlemler:
 ## Son olaylar
 
 ```
-07.12 15:47 S3  KURUL BRENT: işlem yok, oybirliği yok (Fable wait, GPT wait, DeepSeek wait)
-07.12 15:47 AG  GPT GOLD: işlem yok, bekle. Saatlik ana eğilim yukarı olsa da fiyat 15 dakikalık EMA50'nin altında; son düşüş dizisindeki tek sıçrama dönüşü henüz doğrulamıyor. Zayıf i
-07.12 15:58 N  NEWS (11 new) score -0.20 conf 0.40: Piyasa, yaklaşan Fed toplantısı ve CPI verisi öncesinde sıkılaşma beklentilerini ve güçlenen doları fiyatlıyor; bu da altın için kısa vadede hafif negatif. İran savaşı ve jet yakıtı şokları güvenli liman talebini destekliyor olsa da bu etki büyük ölçüde fiyatlanmış durumda ve zayıf istihdam verisinin yarattığı yükseliş sönümleniyor.
 07.12 15:58 N  GPT  score +0.05 conf 0.34: İran savaşı kaynaklı enerji baskısı ve Rusya’ya yaptırımların süreceği mesajı güvenli liman talebini destekleyebilir; ancak doların Fed ve enflasyon verileri öncesinde güçlü seyri altını sınırlıyor. Yeni başlıklar kısa vadeli yön için net bir katalizör sunmadığından etki büyük olasılıkla hafif ve ka
 07.12 16:10 N  NEWS (12 new) score -0.10 conf 0.35: Piyasa, yaklaşan Fed toplantısı ve CPI verisi öncesinde sıkılaşma (faiz artırımı) beklentisine odaklı; bu, altın için kısa vadede baskı oluşturuyor. Buna karşın ABD tahvil getirilerinin düşmesi ve doların hafif geri çekilmesi altını destekliyor, bu yüzden etki sınırlı ve yön belirsiz.
 07.12 16:10 N  GPT  score +0.24 conf 0.38: ABD dolarındaki geri çekilme ve Hazine tahvil getirilerindeki düşüş kısa vadede altını destekliyor; Rusya’nın savaşı yakın zamanda bitirmesinin beklenmemesi de güvenli liman talebine katkı sağlayabilir. Ancak Fed ve enflasyon verisi öncesindeki belirsizlik ile olası sıkılaşma beklentileri yükselişi 
@@ -165,6 +164,9 @@ Son işlemler:
 07.12 16:47 N  NEWS (16 new) score -0.10 conf 0.40: 
 07.12 16:47 N  GPT  score -0.18 conf 0.36: Üç ardışık Fed faiz artışı beklentisi ve yaklaşan Fed/CPI gündemi kısa vadede altın için baskı oluşturabilir; ancak bu haberler tahmin niteliğinde ve büyük ölçüde beklentilere yansımış olabilir. Tahvil getirilerindeki düşüş, Çin’in altın rezervlerindeki artış haberi ve bölgesel gerilimler aşağı yönl
 07.12 16:50 B5  CLOSE short stop: -56.01 USD
+07.12 16:59 N  NEWS (9 new) score -0.30 conf 0.40: 
+07.12 16:59 N  GPT  score -0.35 conf 0.48: Altın fiyatının güçlü dolar ve Fed’in art arda faiz artırabileceği beklentisiyle gerilediği haberi kısa vadede baskı yaratıyor. Jeopolitik riskler destekleyici olsa da başlıklar çelişkili ve çoğu yeni bir tırmanış değil; bu nedenle düşüş eğilimi sınırlı güven taşıyor.
+07.12 16:59 B5  SHORT gold 25000 USD x10 @ 3729.60 (TP 3718.42, SL 3737.06; news -0.32)
 ```
 
 Günlük analiz raporları: `reports/` klasörü. Ayarlar: `config.yaml`.
