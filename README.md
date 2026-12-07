@@ -12,7 +12,7 @@
 | Kazanma oranı | %0.0 | %75.0 |
 | Ödenen komisyon/spread | 0.00 $ | 6.58 $ |
 
-**Hesap değeri: 5,228.33 $** (başlangıç 5,000 $, +228.33 $ / %+4.57)
+**Hesap değeri: 5,221.16 $** (başlangıç 5,000 $, +221.16 $ / %+4.42)
 
 Açık pozisyonlar: BTCUSDT short @ 47922.73 (TP 44824.46 / SL 49471.87); ETHUSDT short @ 1491.04 (TP 1402.86 / SL 1535.13)
 
@@ -81,9 +81,9 @@ Son işlemler:
 | Kazanma oranı | %0.0 | %53.2 |
 | Ödenen komisyon/spread | 0.00 $ | 0.00 $ |
 
-**Hesap değeri: 127,900.82 $** (başlangıç 100,000 $, +27900.82 $ / %+27.90)
+**Hesap değeri: 127,895.91 $** (başlangıç 100,000 $, +27895.91 $ / %+27.90)
 
-Açık pozisyonlar: AAPL long @ 351.28 (TP 354.43 / SL 345.70); SPY short @ 723.78 (TP 712.05 / SL 730.12)
+Açık pozisyonlar: AAPL long @ 351.28 (TP 354.43 / SL 345.70); QQQ long @ 647.15 (TP 656.99 / SL 640.81); SPY short @ 723.78 (TP 712.05 / SL 730.12)
 
 Son işlemler:
 
