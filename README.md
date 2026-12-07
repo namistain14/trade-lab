@@ -1,7 +1,7 @@
 # trade-lab — SANAL işlem denemesi
 
 > ⚠️ Bu tamamen **sanal (paper) trading**. Hiçbir borsaya emir gitmez, gerçek para yoktur.
-> Son güncelleme: 07.12.2026 21:55 (İstanbul)
+> Son güncelleme: 07.12.2026 21:58 (İstanbul)
 
 ## Bot A — Kripto 1 saatlik trend (x1)
 
@@ -12,7 +12,7 @@
 | Kazanma oranı | %0.0 | %75.0 |
 | Ödenen komisyon/spread | 0.00 $ | 6.58 $ |
 
-**Hesap değeri: 5,188.84 $** (başlangıç 5,000 $, +188.84 $ / %+3.78)
+**Hesap değeri: 5,196.81 $** (başlangıç 5,000 $, +196.81 $ / %+3.94)
 
 Açık pozisyonlar: BTCUSDT short @ 47922.73 (TP 44824.46 / SL 49471.87); ETHUSDT short @ 1491.04 (TP 1402.86 / SL 1535.13)
 
@@ -34,7 +34,7 @@ Son işlemler:
 | Kazanma oranı | %40.0 | %46.0 |
 | Ödenen komisyon/spread | 60.06 $ | 2367.21 $ |
 
-**Hesap değeri: 5,261.32 $** (başlangıç 5,000 $, +261.32 $ / %+5.23)
+**Hesap değeri: 5,264.00 $** (başlangıç 5,000 $, +264.00 $ / %+5.28)
 
 Açık pozisyonlar: PAXGUSDT short @ 3734.24 (TP 3723.04 / SL 3741.71)
 
@@ -83,7 +83,7 @@ Son işlemler:
 | Kazanma oranı | %0.0 | %52.5 |
 | Ödenen komisyon/spread | 0.00 $ | 0.00 $ |
 
-**Hesap değeri: 126,312.49 $** (başlangıç 100,000 $, +26312.49 $ / %+26.31)
+**Hesap değeri: 126,307.61 $** (başlangıç 100,000 $, +26307.61 $ / %+26.31)
 
 Açık pozisyonlar: AAPL long @ 346.66 (TP 351.84 / SL 343.17); NVDA long @ 130.49 (TP 132.51 / SL 129.24); QQQ long @ 647.15 (TP 656.99 / SL 640.81); SPY short @ 723.78 (TP 712.05 / SL 730.12)
 
@@ -158,7 +158,6 @@ Son işlemler:
 ## Son olaylar
 
 ```
-07.12 21:12 N  GPT  score -0.35 conf 0.48: Fed’in faiz artırımı beklentisi ve altının gerilediğine dair yeni haberler kısa vadede baskı yaratıyor. PBOC alımı haberi destekleyici olsa da daha çok tahmine dayanıyor; savaş başlıklarında belirgin yeni bir tırmanış yok.
 07.12 21:16 AD  DeepSeek SILVER: işlem yok, bekle. 1 saatlik trend zayıflıyor, 15 dakikalık düşüş trendi sürüyor ve Fed faiz artırımı beklentisi değerli metalleri baskılıyor; RSI 35 tek başın
 07.12 21:22 B6  karar turu: Claude «Endeksler gün içinde düşüşte olsa da son bir saatte hafif toparlanma var; teknoloji hisselerinde baskı sürüyor ve yön belirsiz.» / GPT «Endekslerde sınırlı saatlik toparlanmaya rağmen günlük satış baskısı sürüyor; TSLA’da yeni pozisyon için belirgin yön avantajı yok.»
 07.12 21:24 B5  CLOSE short stop: -56.02 USD
@@ -173,6 +172,7 @@ Son işlemler:
 07.12 21:49 N  NEWS (11 new) score -0.25 conf 0.40: Piyasa beklentisi Fed'in faiz artırımına (sıkılaşma) yöneliyor ve bu reel faizleri yükselterek altın üzerinde baskı yaratıyor; altın 3.800$ desteğini kaybetti ve %1 düştü. İran savaşı ve F-16 düşürülmesi gibi jeopolitik gelişmeler güvenli liman talebini destekleyebilir, Polonya Merkez Bankası'nın altın alım planı ise uzun vadeli destek sağlıyor, ancak bu unsurlar Fed sıkılaşma riskini dengelemeye yetmiyor. Haberlerin bir kısmı eski veya fiyatlanmış olduğundan güven düşük.
 07.12 21:49 N  GPT  score -0.30 conf 0.43: Fed kararı ve ABD TÜFE’si öncesinde faiz artışı beklentileri ile altının 3.800 doların altına çekilmesi kısa vadede baskı yaratıyor. Trump’ın faiz indirimi çağrısı ters yönde olsa da etkisi belirsiz; yeni jeopolitik başlıklar yakın vadeli fiyatlama için sınırlı görünüyor.
 07.12 21:55 B5  SHORT gold 25000 USD x10 @ 3734.24 (TP 3723.04, SL 3741.71; news -0.28)
+07.12 21:58 B6  karar turu: Claude «Piyasa gün genelinde teknoloji ağırlıklı satış baskısında ve son yarım saatte SPY/QQQ hafifçe geri çekiliyor, kapanışa doğru temkinli negatif görünüm hakim.» / GPT «Endekslerde son bölümde satış baskısı artıyor, ancak kapanışa yaklaşık bir saat kala yeni pozisyon için belirgin yön avantajı yok.»
 ```
 
 Günlük analiz raporları: `reports/` klasörü. Ayarlar: `config.yaml`.
