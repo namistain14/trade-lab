@@ -1,7 +1,7 @@
 # trade-lab — SANAL işlem denemesi
 
 > ⚠️ Bu tamamen **sanal (paper) trading**. Hiçbir borsaya emir gitmez, gerçek para yoktur.
-> Son güncelleme: 07.12.2026 15:55 (İstanbul)
+> Son güncelleme: 07.12.2026 15:58 (İstanbul)
 
 ## Bot A — Kripto 1 saatlik trend (x1)
 
@@ -12,7 +12,7 @@
 | Kazanma oranı | %0.0 | %75.0 |
 | Ödenen komisyon/spread | 0.00 $ | 6.58 $ |
 
-**Hesap değeri: 5,208.85 $** (başlangıç 5,000 $, +208.85 $ / %+4.18)
+**Hesap değeri: 5,217.66 $** (başlangıç 5,000 $, +217.66 $ / %+4.35)
 
 Açık pozisyonlar: BTCUSDT short @ 47922.73 (TP 44824.46 / SL 49471.87); ETHUSDT short @ 1491.04 (TP 1402.86 / SL 1535.13)
 
@@ -34,13 +34,13 @@ Son işlemler:
 | Kazanma oranı | %100.0 | %46.4 |
 | Ödenen komisyon/spread | 12.01 $ | 2319.17 $ |
 
-**Hesap değeri: 5,370.80 $** (başlangıç 5,000 $, +370.80 $ / %+7.42)
+**Hesap değeri: 5,394.65 $** (başlangıç 5,000 $, +394.65 $ / %+7.89)
 
 Açık pozisyonlar: PAXGUSDT short @ 3732.54 (TP 3721.35 / SL 3740.01)
 
-Son haber analizi (07.12 15:46): Claude puan **+0.05**, güven 0.35 — Zayıf Kasım istihdam raporu altını yukarı taşıdı, ancak Fed'in faiz artırımı beklentisi ve güçlenen dolar (DXY kırılımı, Fed öncesi pozisyonlanma) kısa vadede baskı yaratıyor. Haberler birbiriyle çelişiyor ve yaklaşan Fed/CPI kararı belirsizliği artırdığı için güven düşük.
+Son haber analizi (07.12 15:58): Claude puan **-0.20**, güven 0.40 — Piyasa, yaklaşan Fed toplantısı ve CPI verisi öncesinde sıkılaşma beklentilerini ve güçlenen doları fiyatlıyor; bu da altın için kısa vadede hafif negatif. İran savaşı ve jet yakıtı şokları güvenli liman talebini destekliyor olsa da bu etki büyük ölçüde fiyatlanmış durumda ve zayıf istihdam verisinin yarattığı yükseliş sönümleniyor.
 
-GPT (gpt-6-luna): puan **+0.15**, güven 0.35 — Zayıf istihdam verisinin dolar uzun pozisyonlarını sarsması ve Slok’un enflasyonun zirve yaptığı, faiz artışının hata olacağı görüşü altını kısa vadede destekleyebilir. Ancak doların Fed ve enflasyon verileri öncesinde güçlenmesi ile altının son zirvesinden gevşemesi bu desteği sınırlıyor; haber akı
+GPT (gpt-6-luna): puan **+0.05**, güven 0.34 — İran savaşı kaynaklı enerji baskısı ve Rusya’ya yaptırımların süreceği mesajı güvenli liman talebini destekleyebilir; ancak doların Fed ve enflasyon verileri öncesinde güçlü seyri altını sınırlıyor. Yeni başlıklar kısa vadeli yön için net bir katalizör sunmadığından etki büyük olasılıkla hafif ve ka
 
 Son işlemler:
 
@@ -139,7 +139,7 @@ Açık pozisyonlar: BRENT long @ 92.30 (TP 93.46 / SL 91.61)
 | Kazanma oranı | %0.0 | %0.0 |
 | Ödenen komisyon/spread | 0.00 $ | 0.00 $ |
 
-**Hesap değeri: 9.09 $** (başlangıç 10 $, -0.91 $ / %-9.05)
+**Hesap değeri: 9.19 $** (başlangıç 10 $, -0.81 $ / %-8.10)
 
 Açık pozisyonlar: EURUSD short @ 1.09 (TP 1.08 / SL 1.09)
 
@@ -152,8 +152,6 @@ Son işlemler:
 ## Son olaylar
 
 ```
-07.12 14:58 N  NEWS (10 new) score -0.20 conf 0.35: Haberlerin çoğu Fed'in sıkılaştırma beklentisini ve doların desteğini öne çıkarıyor; bu altın için hafif negatif. Ancak İran savaşı ve Çin'in yörüngedeki silah haberi jeopolitik talebi destekliyor, ayrıca istihdam verisindeki sürpriz zayıflık dolar pozisyonlarını bozabilir; bu çelişkiler güveni düşürüyor.
-07.12 14:58 N  GPT  score -0.15 conf 0.30: Fed kararı ve enflasyon verisi öncesinde doların Fed sıkılaşmasıyla desteklenebileceği beklentisi altın için hafif negatif. Ancak yeni başlıkların çoğu piyasa açısından etkisiz; İran savaşı kaynaklı güvenli liman talebi ve zayıf istihdam sürprizi bu görünümü dengeliyor.
 07.12 15:02 AD  DeepSeek SİNYAL EURUSD SATIŞ @ 1.08714 (stop %0.12, hedef %0.2, güven 0.6, risk 1.06 USD): 1 saatlik düşüş trendinde fiyat 1.0880 direncine yaklaştı, RSI aşırı alım bölgesinde ve 15 dakikalık yükseliş ivmesi zayıflıyor; stop son zi
 07.12 15:04 B5  CLOSE short take profit: +69.01 USD
 07.12 15:10 N  NEWS (10 new) score -0.30 conf 0.50: Haberlerin çoğu Fed'in faiz artırımına devam edeceği ve doların güçleneceği yönünde; bu, altın için 1-4 saatlik görünümde baskı oluşturuyor. Öte yandan İran savaşı gibi jeopolitik riskler güvenli liman talebini destekleyebilir ve istihdam verisindeki sürpriz zayıflık doların pozisyonlarını bozabilir, bu yüzden güven sınırlı.
@@ -167,6 +165,8 @@ Son işlemler:
 07.12 15:47 N  GPT  score +0.15 conf 0.35: Zayıf istihdam verisinin dolar uzun pozisyonlarını sarsması ve Slok’un enflasyonun zirve yaptığı, faiz artışının hata olacağı görüşü altını kısa vadede destekleyebilir. Ancak doların Fed ve enflasyon verileri öncesinde güçlenmesi ile altının son zirvesinden gevşemesi bu desteği sınırlıyor; haber akı
 07.12 15:47 S3  KURUL BRENT: işlem yok, oybirliği yok (Fable wait, GPT wait, DeepSeek wait)
 07.12 15:47 AG  GPT GOLD: işlem yok, bekle. Saatlik ana eğilim yukarı olsa da fiyat 15 dakikalık EMA50'nin altında; son düşüş dizisindeki tek sıçrama dönüşü henüz doğrulamıyor. Zayıf i
+07.12 15:58 N  NEWS (11 new) score -0.20 conf 0.40: Piyasa, yaklaşan Fed toplantısı ve CPI verisi öncesinde sıkılaşma beklentilerini ve güçlenen doları fiyatlıyor; bu da altın için kısa vadede hafif negatif. İran savaşı ve jet yakıtı şokları güvenli liman talebini destekliyor olsa da bu etki büyük ölçüde fiyatlanmış durumda ve zayıf istihdam verisinin yarattığı yükseliş sönümleniyor.
+07.12 15:58 N  GPT  score +0.05 conf 0.34: İran savaşı kaynaklı enerji baskısı ve Rusya’ya yaptırımların süreceği mesajı güvenli liman talebini destekleyebilir; ancak doların Fed ve enflasyon verileri öncesinde güçlü seyri altını sınırlıyor. Yeni başlıklar kısa vadeli yön için net bir katalizör sunmadığından etki büyük olasılıkla hafif ve ka
 ```
 
 Günlük analiz raporları: `reports/` klasörü. Ayarlar: `config.yaml`.
