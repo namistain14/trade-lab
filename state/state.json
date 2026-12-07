@@ -125,10 +125,6 @@
   },
   "equity_curve": [
    [
-    1796148096,
-    5145.97
-   ],
-   [
     1796148276,
     5145.97
    ],
@@ -12123,6 +12119,10 @@
    [
     1796663354,
     5200.63
+   ],
+   [
+    1796663525,
+    5202.65
    ]
   ],
   "archive": [
@@ -15197,10 +15197,6 @@
   },
   "equity_curve": [
    [
-    1796148096,
-    4868.5
-   ],
-   [
     1796148276,
     4868.5
    ],
@@ -27195,14 +27191,18 @@
    [
     1796663354,
     4868.5
+   ],
+   [
+    1796663525,
+    4868.5
    ]
   ],
   "news": {
    "score": -0.3,
    "confidence": 0.5,
-   "reason": "Piyasa Fed'in 9 Aral\u0131k'ta faiz art\u0131rabilece\u011fini fiyatl\u0131yor ve dolar g\u00fc\u00e7leniyor; bu, alt\u0131n i\u00e7in 1-4 saatlik vadede bask\u0131lay\u0131c\u0131. Enflasyon beklentilerinin gerilemesi ve \u0130ran ba\u011flant\u0131l\u0131 tankerlerin yapt\u0131r\u0131m listesinden \u00e7\u0131kar\u0131lmas\u0131 jeopolitik primi azaltarak ek olarak hafif negatif etki yarat\u0131yor; \u00f6te yandan Trump'\u0131n indirim talebi ve Heraeus'un \"sonun g\u00f6r\u00fcnmesi\" halinde rallinin m\u00fcmk\u00fcn oldu\u011fu yorumu belirsizli\u011fi art\u0131r\u0131yor.",
+   "reason": "Piyasa 9 Aral\u0131k'ta Fed faiz art\u0131r\u0131m\u0131 bekliyor ve enflasyon yakla\u015f\u0131k %4 seviyesinde; bu, reel faizler ve dolar a\u00e7\u0131s\u0131ndan alt\u0131 bask\u0131layan s\u0131k\u0131la\u015ft\u0131r\u0131c\u0131 bir tablo. \u00d6te yandan Trump'\u0131n agresif indirim talebi, \u0130ran ve Husi kaynakl\u0131 \u00e7at\u0131\u015fmalar\u0131n geni\u015flemesi ve g\u00fc\u00e7lenen dolar haberleri birbiriyle \u00e7eli\u015fiyor; bu nedenle g\u00fcven orta d\u00fczeyde tutuldu.",
    "n": 45,
-   "ts": 1796662801004,
+   "ts": 1796663521131,
    "new_headlines": 14,
    "key_events": [
     "NY Fed: 1 y\u0131ll\u0131k enflasyon beklentisi %3.5'e geriledi (hafif alt\u0131n lehine)",
@@ -27210,13 +27210,13 @@
     "Dolar g\u00fc\u00e7lenirken alt\u0131n geri \u00e7ekildi (k\u0131sa vadeli bask\u0131)"
    ],
    "gpt": {
-    "score": -0.3,
-    "confidence": 0.43,
-    "reason": "Fed faiz art\u0131r\u0131m\u0131 beklentisi ve g\u00fc\u00e7lenen dolar k\u0131sa vadede alt\u0131n \u00fczerinde bask\u0131 yarat\u0131yor. Ancak enflasyon beklentilerinin gerilemesi ve haberlerin \u00f6nemli k\u0131sm\u0131n\u0131n beklenen karar etraf\u0131nda \u015fekillenmesi d\u00fc\u015f\u00fc\u015f sinyalini s\u0131n\u0131rl\u0131yor.",
+    "score": -0.25,
+    "confidence": 0.44,
+    "reason": "Fed faiz art\u0131r\u0131m\u0131 beklentisinin g\u00fc\u00e7lenmesi ve dolar\u0131n kuvvetli seyri alt\u0131n \u00fczerinde k\u0131sa vadeli bask\u0131 yaratabilir. \u0130ran \u00e7evresindeki gerilim g\u00fcvenli liman talebini desteklese de haberler kar\u0131\u015f\u0131k ve Fed karar\u0131 hen\u00fcz ger\u00e7ekle\u015fmi\u015f de\u011fil.",
     "key_events": [
      "Fed faiz art\u0131r\u0131m\u0131 beklentisi",
-     "Dolar g\u00fc\u00e7lenirken alt\u0131nda geri \u00e7ekilme",
-     "New York Fed anketinde enflasyon beklentileri geriledi"
+     "Dolar g\u00fc\u00e7lenirken alt\u0131n geri \u00e7ekildi",
+     "Bab\u00fclmendep \u00e7evresinde \u00e7at\u0131\u015fma iddias\u0131"
     ],
     "model": "gpt-6-luna"
    },
@@ -27224,15 +27224,6 @@
    "score_note": "none"
   },
   "news_history": [
-   {
-    "ts": 1796033923703,
-    "score": -0.2,
-    "confidence": 0.4,
-    "reason": "K\u0131sa vadede dolar\u0131n g\u00fc\u00e7lenmesi ve Fed'in s\u0131k\u0131la\u015ft\u0131rma beklentileri (hawkish Fed bahisleri) alt\u0131n \u00fczerinde bask\u0131 yarat\u0131yor; alt\u0131n dip yap\u0131yor ve ayl\u0131k d\u00fc\u015f\u00fc\u015f serisi haberleri var. Buna kar\u015f\u0131l\u0131k \u0130ran'\u0131n sava\u015f\u0131n yeniden ba\u015flamas\u0131 halinde tehdit savurmas\u0131 ve Ukrayna/Asya'daki jeopolitik gerilimler g\u00fcvenli liman talebini destekleyebilir, ancak bu haberler b\u00fcy\u00fck \u00f6l\u00e7\u00fcde fiyatlanm\u0131\u015f ve etkisi s\u0131n\u0131rl\u0131 g\u00f6r\u00fcn\u00fcyor.",
-    "new": 13,
-    "gpt_score": null,
-    "gpt_confidence": null
-   },
    {
     "ts": 1796034674978,
     "score": -0.15,
@@ -29923,63 +29914,70 @@
     "new": 14,
     "gpt_score": -0.3,
     "gpt_confidence": 0.43
+   },
+   {
+    "ts": 1796663521131,
+    "score": -0.3,
+    "confidence": 0.5,
+    "reason": "Piyasa 9 Aral\u0131k'ta Fed faiz art\u0131r\u0131m\u0131 bekliyor ve enflasyon yakla\u015f\u0131k %4 seviyesinde; bu, reel faizler ve dolar a\u00e7\u0131s\u0131ndan alt\u0131 bask\u0131layan s\u0131k\u0131la\u015ft\u0131r\u0131c\u0131 bir tablo. \u00d6te yandan Trump'\u0131n agresif indirim talebi, \u0130ran ve Husi kaynakl\u0131 \u00e7at\u0131\u015fmalar\u0131n geni\u015flemesi ve g\u00fc\u00e7lenen dolar haberleri birbiriyle \u00e7eli\u015fiyor; bu nedenle g\u00fcven orta d\u00fczeyde tutuldu.",
+    "new": 14,
+    "gpt_score": -0.25,
+    "gpt_confidence": 0.44
    }
   ],
   "news_calls": {
    "date": "2026-12-07",
-   "n": 32
+   "n": 33
   },
   "news_seen": [
+   "Gears of War: E-Day Composer Used DPA 4099 Microphones to Capture Instrument Detail - Sports Video Group",
+   "Sudan's Other War: The International Battle to Control the Narrative - www.lvivherald.com",
+   "Bond investors brace for Fed hike, but some wonder if it's warranted - San Luis Obispo Tribune",
+   "Tehran urges US admin to show 'courage' to end war - WRAL",
+   "Fed preview: Fed considers oversized hike as Trump presses for 'giant' cut - www.mpamag.com",
+   "Sanctions Threatened Over \u2018Brazen Judge Shopping\u2019 in IP Suits - Bloomberg Law News",
    "The Fed Is About To Make A 'Big Mistake.' Trump Isn't The Only Critic. - Investor's Business Daily",
    "Bond investors brace for Fed hike, but some wonder if it's warranted - Reuters",
-   "Navy successfully tests adaptable deck launcher with Evolved SeaSparrow Missile - navy.mil",
    "Nvidia shares fall further as Huang's affair delays financial filing",
+   "ICC is willing to talk to the US about sanctions but will not concede independence - The Seattle Times",
    "Weapons makers\u2019 revenue hits record high, fueled by war and military AI - Los Angeles Times",
    "From Missile Strikes to Wartime Concerts: Ukrainian Photographers Win Nine Awards in Tokyo - UNITED24 Media",
+   "Federal Reserve - The Herald Journal",
+   "Federal Reserve - chronicleonline.com",
    "Federal Reserve - WV News",
-   "ICC is willing to talk to the US about sanctions but will not concede independence - WJTV",
+   "Federal Reserve - The Batesville Daily Guard",
    "Gold forecast: Fed decision and CPI could expose limits to dollar strength - FOREX.com",
    "The Sound of Survival in \"Gears of War: E-Day\" Starts With Capturing the Smallest Details - Mixonline",
    "Trump Demands \u2018Giant\u2019 Fed Rate Cut; Hike Expected - RVBusiness",
    "US Removes Iran-Linked Tankers From Sanctions List - Kurdistan24",
    "NY Fed Survey: Inflation expectations ease, credit access tightens - FXStreet",
    "Pro Farmer Podcast | Farm bill impact, a surging dollar and December WASDE - Pro Farmer",
+   "Houthis Seize Mocha and Expand War Toward Bab al-Mandab Strait - Substack",
    "What we know about New York subway killing of chef Liang Jie Cai",
    "KU routs Mizzou 97-64 in final Border War basketball game. Here's what to know - Kansas City Star",
    "One of the last surviving Navajo Code Talkers from World War II has died - Durango Herald",
    "UK Startup Reveals New Satellite Images as Iran War Boosts Need - Bloomberg",
    "The Fed is likely to raise interest rates on Dec. 9 \u2014 here's what that means for borrowers - CNBC",
    "Ukraine's biggest retailers grow sales but struggle to stay profitable amid war - The Kyiv Independent",
+   "Inflation Is Nearly 4%. Here's How Far the S&P 500 Has Outrun It Since 2016. - Nasdaq",
    "A missile designed to be cheap and aimed at jet-powered Geran drones has been tested, Ukraine's top commander says - Euromaidan Press",
    "Britain to supply Ukraine with more long-range missiles, Burnham says during Zelenskyy visit - ABC News - Breaking News, Latest News and Videos",
    "Kursk Governor Proposes Turning Ukraine War Battlegrounds Into Tourist Sites - The Moscow Times",
    "Switzerland set to consider drug pricing options amid US pressures - Reuters",
    "ND Law Professor Mary Ellen O\u2019Connell delivers 2026 Richard O\u2019Sullivan Memorial Lecture, \u201cThere is No Just War: Natural Law Teaching on War and Peace Lecture\u201d - University of Notre Dame",
-   "Maverick Vinales escalates war of words with Guenther Steiner - Yahoo Sports",
    "Consumers' short- and long-term inflation expectations ease in November, NY Fed says - TradingView",
    "NY Fed finds moderating expected inflation and anxiety over finances - Reuters",
    "Australian gold output falls 8% as big mines falter - The Northern Miner",
+   "UW halts admissions, hiring for people residing in Iran, citing federal sanctions - www.dailyuw.com",
    "FILE PHOTO: A man walks past the Federal Reserve in Washington - The Lufkin Daily News",
+   "NY Fed finds moderating expected inflation and anxiety over finances - The Lufkin Daily News",
    "US Treasury removes outdated sanctions targets, including Iran-linked vessels - Iran International",
    "Thomas H. Begay, Who Used Navajo to Help Win World War II, Dies at 101 - The New York Times",
    "Gold Prices Pull Back as US Dollar Strengthens - Caspian Post",
-   "US Removes Nine Iran-Linked Oil Tankers from Sanctions List - - WANA News Agency",
-   "Gold Rate Today in Indore (07 Dec 2026) - Kotak Neo",
-   "US Short- and Medium-Term Inflation Expectations Decline; Household Finance Expectations Mixed - Forex Factory",
-   "Thomas Begay, one of the last surviving Navajo Code Talkers from World War II, has died - Anchorage Daily News",
-   "Cryptocurrency markets face renewed uncertainty ahead of Federal Reserve decision - Economies.com",
-   "Inflation Is Nearly 4%. Here's How Far the S&P 500 Has Outrun It Since 2016. - The Motley Fool",
-   "Consumers\u2019 Inflation Expectations Dip, New York Fed Survey Finds - Bloomberg",
-   "Gold and silver prices could rally despite a Fed hike if markets see the end in sight \u2013 Heraeus - Kitco",
-   "FACT FOCUS: Trump claims there \u2018is no real inflation,\u2019 demands Fed cut rates - The Oakland Press",
-   "FACT FOCUS: Trump claims there \u2018is no real inflation,\u2019 demands Fed cut rates - thereporteronline",
-   "FACT FOCUS: Trump claims there \u2018is no real inflation,\u2019 demands Fed cut rates - Lowell Sun",
-   "US yields little changed as Fed, inflation data awaited - TradingView"
+   "US Removes Nine Iran-Linked Oil Tankers from Sanctions List - - WANA News Agency"
   ]
  },
  "log": [
-  "07.12 00:59 ERROR B5P: No market data for BZ=F: https://query2.finance.yahoo.com: HTTP 200 {\"chart\":{\"result\":[{\"meta\":{\"currency\":\"USD\",\"symbol\":\"BZ=F\",\"exchangeName\":\"NYM\",\"fullExchangeName\":\"NY Mercantile\",\"i",
-  "07.12 01:02 ERROR B5P: No market data for BZ=F: https://query2.finance.yahoo.com: HTTP 200 {\"chart\":{\"result\":[{\"meta\":{\"currency\":\"USD\",\"symbol\":\"BZ=F\",\"exchangeName\":\"NYM\",\"fullExchangeName\":\"NY Mercantile\",\"i",
   "07.12 01:05 ERROR B5P: No market data for BZ=F: https://query2.finance.yahoo.com: HTTP 200 {\"chart\":{\"result\":[{\"meta\":{\"currency\":\"USD\",\"symbol\":\"BZ=F\",\"exchangeName\":\"NYM\",\"fullExchangeName\":\"NY Mercantile\",\"i",
   "07.12 01:08 ERROR B5P: No market data for BZ=F: https://query2.finance.yahoo.com: HTTP 200 {\"chart\":{\"result\":[{\"meta\":{\"currency\":\"USD\",\"symbol\":\"BZ=F\",\"exchangeName\":\"NYM\",\"fullExchangeName\":\"NY Mercantile\",\"i",
   "07.12 01:09 ERROR B5P: No market data for BZ=F: https://query2.finance.yahoo.com: HTTP 200 {\"chart\":{\"result\":[{\"meta\":{\"currency\":\"USD\",\"symbol\":\"BZ=F\",\"exchangeName\":\"NYM\",\"fullExchangeName\":\"NY Mercantile\",\"i",
@@ -30277,7 +30275,9 @@
   "07.12 20:00 N  NEWS (14 new) score -0.30 conf 0.50: Piyasa Fed'in 9 Aral\u0131k'ta faiz art\u0131rabilece\u011fini fiyatl\u0131yor ve dolar g\u00fc\u00e7leniyor; bu, alt\u0131n i\u00e7in 1-4 saatlik vadede bask\u0131lay\u0131c\u0131. Enflasyon beklentilerinin gerilemesi ve \u0130ran ba\u011flant\u0131l\u0131 tankerlerin yapt\u0131r\u0131m listesinden \u00e7\u0131kar\u0131lmas\u0131 jeopolitik primi azaltarak ek olarak hafif negatif etki yarat\u0131yor; \u00f6te yandan Trump'\u0131n indirim talebi ve Heraeus'un \"sonun g\u00f6r\u00fcnmesi\" halinde rallinin m\u00fcmk\u00fcn oldu\u011fu yorumu belirsizli\u011fi art\u0131r\u0131yor.",
   "07.12 20:00 N  GPT  score -0.30 conf 0.43: Fed faiz art\u0131r\u0131m\u0131 beklentisi ve g\u00fc\u00e7lenen dolar k\u0131sa vadede alt\u0131n \u00fczerinde bask\u0131 yarat\u0131yor. Ancak enflasyon beklentilerinin gerilemesi ve haberlerin \u00f6nemli k\u0131sm\u0131n\u0131n beklenen karar etraf\u0131nda \u015fekillenmesi d\u00fc\u015f\u00fc\u015f sinyalini s\u0131n\u0131rl\u0131yor.",
   "07.12 20:09 B6  karar turu: Claude \u00abPiyasa teknoloji a\u011f\u0131rl\u0131kl\u0131 sat\u0131\u015f bask\u0131s\u0131 alt\u0131nda ancak son bir saatte yatay seyirle dengelenme \u00e7abas\u0131 g\u00f6r\u00fcl\u00fcyor.\u00bb / GPT \u00abEndeksler son saatte yatay fakat g\u00fcn genelinde zay\u0131f; agresif i\u015flemlerde g\u00f6reli g\u00fc\u00e7l\u00fc hisseler tercih edilmeli.\u00bb",
-  "07.12 20:09 B6  ALI\u015e AAPL 363 adet \u2248 125,830 $ (1:4) @ 346.64 (TP 351.84, SL 343.17; ikisi de hemfikir, g\u00fcven 0.55)"
+  "07.12 20:09 B6  ALI\u015e AAPL 363 adet \u2248 125,830 $ (1:4) @ 346.64 (TP 351.84, SL 343.17; ikisi de hemfikir, g\u00fcven 0.55)",
+  "07.12 20:12 N  NEWS (14 new) score -0.30 conf 0.50: Piyasa 9 Aral\u0131k'ta Fed faiz art\u0131r\u0131m\u0131 bekliyor ve enflasyon yakla\u015f\u0131k %4 seviyesinde; bu, reel faizler ve dolar a\u00e7\u0131s\u0131ndan alt\u0131 bask\u0131layan s\u0131k\u0131la\u015ft\u0131r\u0131c\u0131 bir tablo. \u00d6te yandan Trump'\u0131n agresif indirim talebi, \u0130ran ve Husi kaynakl\u0131 \u00e7at\u0131\u015fmalar\u0131n geni\u015flemesi ve g\u00fc\u00e7lenen dolar haberleri birbiriyle \u00e7eli\u015fiyor; bu nedenle g\u00fcven orta d\u00fczeyde tutuldu.",
+  "07.12 20:12 N  GPT  score -0.25 conf 0.44: Fed faiz art\u0131r\u0131m\u0131 beklentisinin g\u00fc\u00e7lenmesi ve dolar\u0131n kuvvetli seyri alt\u0131n \u00fczerinde k\u0131sa vadeli bask\u0131 yaratabilir. \u0130ran \u00e7evresindeki gerilim g\u00fcvenli liman talebini desteklese de haberler kar\u0131\u015f\u0131k ve Fed karar\u0131 hen\u00fcz ger\u00e7ekle\u015fmi\u015f de\u011fil."
  ],
  "gold_big": {
   "account": {
@@ -30464,10 +30464,6 @@
   },
   "equity_curve": [
    [
-    1796148096,
-    4963.78
-   ],
-   [
     1796148276,
     4963.78
    ],
@@ -42461,6 +42457,10 @@
    ],
    [
     1796663354,
+    4963.78
+   ],
+   [
+    1796663525,
     4963.78
    ]
   ],
@@ -42576,10 +42576,6 @@
   },
   "equity_curve": [
    [
-    1796148096,
-    4975.18
-   ],
-   [
     1796148276,
     4975.18
    ],
@@ -54573,6 +54569,10 @@
    ],
    [
     1796663354,
+    4975.18
+   ],
+   [
+    1796663525,
     4975.18
    ]
   ],
@@ -54658,10 +54658,6 @@
   },
   "equity_curve": [
    [
-    1796148096,
-    4993.28
-   ],
-   [
     1796148276,
     4993.28
    ],
@@ -66655,6 +66651,10 @@
    ],
    [
     1796663354,
+    4993.28
+   ],
+   [
+    1796663525,
     4993.28
    ]
   ]
@@ -66865,10 +66865,6 @@
   },
   "equity_curve": [
    [
-    1796148096,
-    4969.22
-   ],
-   [
     1796148276,
     4969.22
    ],
@@ -78862,6 +78858,10 @@
    ],
    [
     1796663354,
+    4969.22
+   ],
+   [
+    1796663525,
     4969.22
    ]
   ],
@@ -83018,10 +83018,6 @@
    "last_check_ms": 0
   },
   "equity_curve": [
-   [
-    1796148096,
-    5297.35
-   ],
    [
     1796148276,
     5297.35
@@ -95017,6 +95013,10 @@
    [
     1796663354,
     5244.44
+   ],
+   [
+    1796663525,
+    5233.27
    ]
   ],
   "news_calls": {
@@ -95224,9 +95224,23 @@
  },
  "stocks_ai": {
   "account": {
-   "balance": 126132.09501400002,
+   "balance": 126132.090113,
    "start": 100000.0,
    "positions": [
+    {
+     "id": "ac0d045c-09c9-40d8-a03f-1a1002ed805c",
+     "symbol": "AAPL",
+     "side": "long",
+     "qty": 363.0,
+     "entry": 346.657273,
+     "tp": 351.84,
+     "sl": 343.17,
+     "opened_ms": 1796663333080,
+     "entry_cost": 0.0,
+     "friction": 0.0,
+     "note": "Claude 0.55: Piyasa d\u00fc\u015ferken g\u00f6receli g\u00fc\u00e7 g\u00f6steriyor ve AI ajan App Store haberi olumlu kataliz\u00f6r sa\u011fl\u0131yor. | GPT 0.56: Zay\u0131f endekslere kar\u015f\u0131 pozitif ayr\u0131\u015fma ve saat i\u00e7i diplerden toparlanma, s\u0131n\u0131rl\u0131 bir al\u0131m avantaj\u0131 sa\u011fl\u0131yor.",
+     "cur": 346.51
+    },
     {
      "id": "2f1d3f9c-cbd9-4102-b83d-cd80bc5c1c3b",
      "symbol": "NVDA",
@@ -95239,7 +95253,7 @@
      "entry_cost": 0.0,
      "friction": 0.0,
      "note": "Claude 0.55: Sert d\u00fc\u015f\u00fc\u015f\u00fcn ard\u0131ndan 127.5 dibinden y\u00fckselen diplerle toparlan\u0131yor; QQQ'nun son saatteki g\u00fcc\u00fc k\u0131sa vadeli tepki al\u0131m\u0131n\u0131 destekliyor. | GPT 0.63: Y\u00fckselen dipler ve QQQ\u2019daki toparlanma k\u0131sa vadeli al\u0131m\u0131 destekliyor, ancak haber g\u00fc\u00e7l\u00fc bir kataliz\u00f6r de\u011fil.",
-     "cur": 130.63
+     "cur": 130.61
     },
     {
      "id": "753bdc75-9264-4823-9164-80a69ef97397",
@@ -95253,7 +95267,7 @@
      "entry_cost": 0.0,
      "friction": 0.0,
      "note": "Claude 0.55: G\u00fcn\u00fcn d\u00fc\u015f\u00fc\u015f\u00fcne ra\u011fmen son bir saatte toparlanma ve y\u00fckselen dipler k\u0131sa vadeli bir tepki al\u0131m\u0131na i\u015faret ediyor. | GPT 0.6: Son saatteki y\u00fckseli\u015f ve toparlanan kapan\u0131\u015flar k\u0131sa vadeli tepki al\u0131m\u0131n\u0131 destekliyor.",
-     "cur": 644.26
+     "cur": 644.56
     },
     {
      "id": "e493cba3-bbd9-4515-9d38-64e39fcb9e47",
@@ -95267,7 +95281,7 @@
      "entry_cost": 0.0,
      "friction": 0.0,
      "note": "Claude 0.52: Endeks g\u00fcn i\u00e7inde d\u00fc\u015f\u00fck tepeler yap\u0131yor ve son bir saatte zay\u0131fl\u0131k s\u00fcr\u00fcyor; trend y\u00f6n\u00fcnde \u0131l\u0131ml\u0131 bir k\u0131sa pozisyon. | GPT 0.6: Son kapan\u0131\u015flardaki a\u015fa\u011f\u0131 y\u00f6nl\u00fc yap\u0131 ve zay\u0131f tepki, s\u0131n\u0131rl\u0131 d\u00fc\u015f\u00fc\u015fe ra\u011fmen sat\u0131\u015f devam\u0131 lehine \u0131l\u0131ml\u0131 avantaj sunuyor.",
-     "cur": 721.605
+     "cur": 721.8
     }
    ],
    "trades": [
@@ -96714,18 +96728,14 @@
    ],
    "day": {
     "date": "2026-12-07",
-    "pnl": -2181.69,
+    "pnl": -2217.95,
     "trades": 1,
     "stopped": false
    },
    "last_check_ms": 0,
-   "equity": 126001.49
+   "equity": 125965.23
   },
   "equity_curve": [
-   [
-    1796148096,
-    128183.18
-   ],
    [
     1796148276,
     128183.18
@@ -108721,6 +108731,10 @@
    [
     1796663354,
     126139.55
+   ],
+   [
+    1796663525,
+    126133.97
    ]
   ],
   "open": {
@@ -108836,7 +108850,7 @@
   "premarket_day": "2026-12-07",
   "alpaca": {
    "multiplier": "4",
-   "buying_power": "143715.46",
+   "buying_power": "0",
    "daytrading_buying_power": null
   },
   "rebuilt": "v2"
@@ -108948,10 +108962,6 @@
    "last_check_ms": 0
   },
   "equity_curve": [
-   [
-    1796148096,
-    4876.96
-   ],
    [
     1796148276,
     4876.96
@@ -120946,6 +120956,10 @@
    ],
    [
     1796663354,
+    4876.96
+   ],
+   [
+    1796663525,
     4876.96
    ]
   ],
@@ -121204,10 +121218,6 @@
   },
   "equity_curve": [
    [
-    1796148096,
-    100
-   ],
-   [
     1796148276,
     100
    ],
@@ -133201,6 +133211,10 @@
    ],
    [
     1796663354,
+    100
+   ],
+   [
+    1796663525,
     100
    ]
   ],
@@ -134227,6 +134241,10 @@
    [
     1796663354,
     8.55
+   ],
+   [
+    1796663525,
+    8.55
    ]
   ],
   "day": {
@@ -134841,6 +134859,10 @@
    ],
    [
     1796663354,
+    10
+   ],
+   [
+    1796663525,
     10
    ]
   ],
@@ -135465,6 +135487,10 @@
    [
     1796663354,
     8.62
+   ],
+   [
+    1796663525,
+    8.52
    ]
   ],
   "day": {
