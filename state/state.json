@@ -125,10 +125,6 @@
   },
   "equity_curve": [
    [
-    1796147706,
-    5145.97
-   ],
-   [
     1796147877,
     5145.97
    ],
@@ -12123,6 +12119,10 @@
    [
     1796662806,
     5211.06
+   ],
+   [
+    1796662976,
+    5224.52
    ]
   ],
   "archive": [
@@ -13977,10 +13977,10 @@
   "trend_seen": {
    "BTCUSDT": 1796626800000,
    "ETHUSDT": 1796626800000,
-   "SOLUSDT": 1796655600000,
-   "BNBUSDT": 1796655600000,
-   "XRPUSDT": 1796655600000,
-   "DOGEUSDT": 1796655600000
+   "SOLUSDT": 1796659200000,
+   "BNBUSDT": 1796659200000,
+   "XRPUSDT": 1796659200000,
+   "DOGEUSDT": 1796659200000
   }
  },
  "gold_news": {
@@ -15196,10 +15196,6 @@
    "last_check_ms": 0
   },
   "equity_curve": [
-   [
-    1796147706,
-    4868.5
-   ],
    [
     1796147877,
     4868.5
@@ -27194,6 +27190,10 @@
    ],
    [
     1796662806,
+    4868.5
+   ],
+   [
+    1796662976,
     4868.5
    ]
   ],
@@ -30464,10 +30464,6 @@
   },
   "equity_curve": [
    [
-    1796147706,
-    4963.78
-   ],
-   [
     1796147877,
     4963.78
    ],
@@ -42461,6 +42457,10 @@
    ],
    [
     1796662806,
+    4963.78
+   ],
+   [
+    1796662976,
     4963.78
    ]
   ],
@@ -42576,10 +42576,6 @@
   },
   "equity_curve": [
    [
-    1796147706,
-    4975.18
-   ],
-   [
     1796147877,
     4975.18
    ],
@@ -54573,6 +54569,10 @@
    ],
    [
     1796662806,
+    4975.18
+   ],
+   [
+    1796662976,
     4975.18
    ]
   ],
@@ -54658,10 +54658,6 @@
   },
   "equity_curve": [
    [
-    1796147706,
-    4993.28
-   ],
-   [
     1796147877,
     4993.28
    ],
@@ -66655,6 +66651,10 @@
    ],
    [
     1796662806,
+    4993.28
+   ],
+   [
+    1796662976,
     4993.28
    ]
   ]
@@ -66865,10 +66865,6 @@
   },
   "equity_curve": [
    [
-    1796147706,
-    4969.22
-   ],
-   [
     1796147877,
     4969.22
    ],
@@ -78862,6 +78858,10 @@
    ],
    [
     1796662806,
+    4969.22
+   ],
+   [
+    1796662976,
     4969.22
    ]
   ],
@@ -83018,10 +83018,6 @@
    "last_check_ms": 0
   },
   "equity_curve": [
-   [
-    1796147706,
-    5297.35
-   ],
    [
     1796147877,
     5297.35
@@ -95017,6 +95013,10 @@
    [
     1796662806,
     5268.4
+   ],
+   [
+    1796662976,
+    5261.84
    ]
   ],
   "news_calls": {
@@ -95224,7 +95224,7 @@
  },
  "stocks_ai": {
   "account": {
-   "balance": 126140.66001400004,
+   "balance": 126132.09001400003,
    "start": 100000.0,
    "positions": [
     {
@@ -95239,7 +95239,7 @@
      "entry_cost": 0.0,
      "friction": 0.0,
      "note": "Claude 0.55: Sert d\u00fc\u015f\u00fc\u015f\u00fcn ard\u0131ndan 127.5 dibinden y\u00fckselen diplerle toparlan\u0131yor; QQQ'nun son saatteki g\u00fcc\u00fc k\u0131sa vadeli tepki al\u0131m\u0131n\u0131 destekliyor. | GPT 0.63: Y\u00fckselen dipler ve QQQ\u2019daki toparlanma k\u0131sa vadeli al\u0131m\u0131 destekliyor, ancak haber g\u00fc\u00e7l\u00fc bir kataliz\u00f6r de\u011fil.",
-     "cur": 131.045
+     "cur": 130.66
     },
     {
      "id": "753bdc75-9264-4823-9164-80a69ef97397",
@@ -95253,7 +95253,7 @@
      "entry_cost": 0.0,
      "friction": 0.0,
      "note": "Claude 0.55: G\u00fcn\u00fcn d\u00fc\u015f\u00fc\u015f\u00fcne ra\u011fmen son bir saatte toparlanma ve y\u00fckselen dipler k\u0131sa vadeli bir tepki al\u0131m\u0131na i\u015faret ediyor. | GPT 0.6: Son saatteki y\u00fckseli\u015f ve toparlanan kapan\u0131\u015flar k\u0131sa vadeli tepki al\u0131m\u0131n\u0131 destekliyor.",
-     "cur": 644.185
+     "cur": 643.31
     },
     {
      "id": "e493cba3-bbd9-4515-9d38-64e39fcb9e47",
@@ -95267,7 +95267,7 @@
      "entry_cost": 0.0,
      "friction": 0.0,
      "note": "Claude 0.52: Endeks g\u00fcn i\u00e7inde d\u00fc\u015f\u00fck tepeler yap\u0131yor ve son bir saatte zay\u0131fl\u0131k s\u00fcr\u00fcyor; trend y\u00f6n\u00fcnde \u0131l\u0131ml\u0131 bir k\u0131sa pozisyon. | GPT 0.6: Son kapan\u0131\u015flardaki a\u015fa\u011f\u0131 y\u00f6nl\u00fc yap\u0131 ve zay\u0131f tepki, s\u0131n\u0131rl\u0131 d\u00fc\u015f\u00fc\u015fe ra\u011fmen sat\u0131\u015f devam\u0131 lehine \u0131l\u0131ml\u0131 avantaj sunuyor.",
-     "cur": 721.5
+     "cur": 720.98
     }
    ],
    "trades": [
@@ -96714,18 +96714,14 @@
    ],
    "day": {
     "date": "2026-12-07",
-    "pnl": -2022.33,
+    "pnl": -2246.65,
     "trades": 1,
     "stopped": false
    },
    "last_check_ms": 0,
-   "equity": 126160.85
+   "equity": 125936.53
   },
   "equity_curve": [
-   [
-    1796147706,
-    128183.18
-   ],
    [
     1796147877,
     128183.18
@@ -108721,6 +108717,10 @@
    [
     1796662806,
     126152.0
+   ],
+   [
+    1796662976,
+    126063.97
    ]
   ],
   "open": {
@@ -108825,7 +108825,7 @@
   "premarket_day": "2026-12-07",
   "alpaca": {
    "multiplier": "4",
-   "buying_power": "144193.55",
+   "buying_power": "143799.09",
    "daytrading_buying_power": null
   },
   "rebuilt": "v2"
@@ -108937,10 +108937,6 @@
    "last_check_ms": 0
   },
   "equity_curve": [
-   [
-    1796147706,
-    4876.96
-   ],
    [
     1796147877,
     4876.96
@@ -120935,6 +120931,10 @@
    ],
    [
     1796662806,
+    4876.96
+   ],
+   [
+    1796662976,
     4876.96
    ]
   ],
@@ -121193,10 +121193,6 @@
   },
   "equity_curve": [
    [
-    1796147706,
-    100
-   ],
-   [
     1796147877,
     100
    ],
@@ -133190,6 +133186,10 @@
    ],
    [
     1796662806,
+    100
+   ],
+   [
+    1796662976,
     100
    ]
   ],
@@ -134204,6 +134204,10 @@
    [
     1796662806,
     8.55
+   ],
+   [
+    1796662976,
+    8.55
    ]
   ],
   "day": {
@@ -134806,6 +134810,10 @@
    ],
    [
     1796662806,
+    10
+   ],
+   [
+    1796662976,
     10
    ]
   ],
@@ -135418,6 +135426,10 @@
    [
     1796662806,
     9.0
+   ],
+   [
+    1796662976,
+    8.62
    ]
   ],
   "day": {
