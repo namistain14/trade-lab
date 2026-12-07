@@ -103,7 +103,6 @@ Son işlemler:
 ## Son olaylar
 
 ```
-07.12 08:41 B  NEWS failed: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011Chmq68gZtTm48C2AWMbyr, path: /v1/messages, type: invalid_request_error)
 07.12 08:44 B  NEWS failed: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011ChmqKSXUgaBMsJ228PKbL, path: /v1/messages, type: invalid_request_error)
 07.12 08:47 B  NEWS failed: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011ChmqYhWzQRbW6EBqGH1Hi, path: /v1/messages, type: invalid_request_error)
 07.12 08:47 S3  Fable: Claude cevap vermedi: claude-fable-5-2: 400 {"type":"error","error":{"type":"invalid_request_error","message":"Your credit balance is too low to access the Anth
@@ -118,6 +117,7 @@ Son işlemler:
 07.12 09:08 B  NEWS failed: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011Chms9dD7uvt3j8NiTwEv5, path: /v1/messages, type: invalid_request_error)
 07.12 09:11 B  NEWS failed: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011ChmsNo16fdxCNTZPteCFp, path: /v1/messages, type: invalid_request_error)
 07.12 09:14 B  NEWS failed: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011Chmsc9sa875dZsDquXSWS, path: /v1/messages, type: invalid_request_error)
+07.12 09:14 B  NEWS failed: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011ChmsfBTQetTPW1GkTJxa4, path: /v1/messages, type: invalid_request_error)
 ```
 
 Günlük analiz raporları: `reports/` klasörü. Ayarlar: `config.yaml`.
