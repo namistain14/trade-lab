@@ -1,7 +1,7 @@
 # trade-lab — SANAL işlem denemesi
 
 > ⚠️ Bu tamamen **sanal (paper) trading**. Hiçbir borsaya emir gitmez, gerçek para yoktur.
-> Son güncelleme: 07.12.2026 14:58 (İstanbul)
+> Son güncelleme: 07.12.2026 15:02 (İstanbul)
 
 ## Bot A — Kripto 1 saatlik trend (x1)
 
@@ -12,7 +12,7 @@
 | Kazanma oranı | %0.0 | %75.0 |
 | Ödenen komisyon/spread | 0.00 $ | 6.58 $ |
 
-**Hesap değeri: 5,165.67 $** (başlangıç 5,000 $, +165.67 $ / %+3.31)
+**Hesap değeri: 5,169.83 $** (başlangıç 5,000 $, +169.83 $ / %+3.40)
 
 Açık pozisyonlar: BTCUSDT short @ 47922.73 (TP 44824.46 / SL 49471.87); ETHUSDT short @ 1491.04 (TP 1402.86 / SL 1535.13)
 
@@ -34,7 +34,7 @@ Son işlemler:
 | Kazanma oranı | %0.0 | %46.1 |
 | Ödenen komisyon/spread | 0.00 $ | 2307.16 $ |
 
-**Hesap değeri: 5,350.29 $** (başlangıç 5,000 $, +350.29 $ / %+7.01)
+**Hesap değeri: 5,352.83 $** (başlangıç 5,000 $, +352.83 $ / %+7.06)
 
 Açık pozisyonlar: PAXGUSDT short @ 3740.82 (TP 3729.60 / SL 3748.30)
 
@@ -115,7 +115,7 @@ Son işlemler:
 | Kazanma oranı | %0.0 | %0.0 |
 | Ödenen komisyon/spread | 0.00 $ | 0.00 $ |
 
-**Hesap değeri: 9.70 $** (başlangıç 10 $, -0.30 $ / %-3.05)
+**Hesap değeri: 9.40 $** (başlangıç 10 $, -0.60 $ / %-6.05)
 
 Açık pozisyonlar: BRENT long @ 92.30 (TP 93.46 / SL 91.61)
 
@@ -139,7 +139,9 @@ Açık pozisyonlar: BRENT long @ 92.30 (TP 93.46 / SL 91.61)
 | Kazanma oranı | %0.0 | %0.0 |
 | Ödenen komisyon/spread | 0.00 $ | 0.00 $ |
 
-**Hesap değeri: 8.85 $** (başlangıç 10 $, -1.15 $ / %-11.52)
+**Hesap değeri: 8.81 $** (başlangıç 10 $, -1.19 $ / %-11.92)
+
+Açık pozisyonlar: EURUSD short @ 1.09 (TP 1.08 / SL 1.09)
 
 Son işlemler:
 
@@ -150,7 +152,6 @@ Son işlemler:
 ## Son olaylar
 
 ```
-07.12 14:09 N  GPT  score -0.18 conf 0.30: Altın fiyatındaki düşüş ve güçlü dolar haberleri kısa vadede baskıya işaret ediyor; ancak doların Fed öncesinde kazanımlarının bir kısmını geri vermesi bu etkiyi sınırlıyor. Fed kararı ve enflasyon verileri henüz açıklanmadığından yön konusunda belirsizlik yüksek.
 07.12 14:16 AF  Fable SİNYAL BRENT ALIŞ @ 92.3048 (stop %0.75, hedef %1.25, güven 0.55, risk 0.69 USD): 1 saatlik yükseliş trendinde fiyat kırılım bölgesine geri çekildi ve tanker saldırısı haberleri arz endişesini destekliyor. Stop 91.60 civar
 07.12 14:16 AG  GPT BRENT: işlem yok, bekle. Saatlik trend yukarı olsa da fiyat 15 dakikalık EMA50 altında; RSI'ın 41'e toparlanması ve son küçük yükseliş, düşen kısa vadeli yapının kır
 07.12 14:16 AD  DeepSeek SİNYAL BRENT ALIŞ @ 92.3048 (stop %0.4, hedef %0.7, güven 0.62, risk 1.11 USD): 1 saatlik yükseliş trendi ve tanker saldırıları arz endişesi destekliyor; 15 dakikalık geri çekilme RSI 39'dan 41'e dönüyor. Stop son dip 92
@@ -165,6 +166,7 @@ Son işlemler:
 07.12 14:48 AD  KAPANDI BRENT long stop: -1.15 USD (gölge hesap, bakiye 8.85)
 07.12 14:58 N  NEWS (10 new) score -0.20 conf 0.35: Haberlerin çoğu Fed'in sıkılaştırma beklentisini ve doların desteğini öne çıkarıyor; bu altın için hafif negatif. Ancak İran savaşı ve Çin'in yörüngedeki silah haberi jeopolitik talebi destekliyor, ayrıca istihdam verisindeki sürpriz zayıflık dolar pozisyonlarını bozabilir; bu çelişkiler güveni düşürüyor.
 07.12 14:58 N  GPT  score -0.15 conf 0.30: Fed kararı ve enflasyon verisi öncesinde doların Fed sıkılaşmasıyla desteklenebileceği beklentisi altın için hafif negatif. Ancak yeni başlıkların çoğu piyasa açısından etkisiz; İran savaşı kaynaklı güvenli liman talebi ve zayıf istihdam sürprizi bu görünümü dengeliyor.
+07.12 15:02 AD  DeepSeek SİNYAL EURUSD SATIŞ @ 1.08714 (stop %0.12, hedef %0.2, güven 0.6, risk 1.06 USD): 1 saatlik düşüş trendinde fiyat 1.0880 direncine yaklaştı, RSI aşırı alım bölgesinde ve 15 dakikalık yükseliş ivmesi zayıflıyor; stop son zi
 ```
 
 Günlük analiz raporları: `reports/` klasörü. Ayarlar: `config.yaml`.
