@@ -1,0 +1,22 @@
+{
+ "version": 1,
+ "updated_ms": 1796641944964,
+ "start_usd": 10,
+ "death_usd": 3,
+ "risk_pct": 12,
+ "max_risk_pct": 16,
+ "members": {
+  "fable": {
+   "dead": false,
+   "signals": []
+  },
+  "gpt": {
+   "dead": false,
+   "signals": []
+  },
+  "deepseek": {
+   "dead": false,
+   "signals": []
+  }
+ }
+}
