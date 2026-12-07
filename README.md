@@ -1,7 +1,7 @@
 # trade-lab — SANAL işlem denemesi
 
 > ⚠️ Bu tamamen **sanal (paper) trading**. Hiçbir borsaya emir gitmez, gerçek para yoktur.
-> Son güncelleme: 07.12.2026 15:31 (İstanbul)
+> Son güncelleme: 07.12.2026 15:34 (İstanbul)
 
 ## Bot A — Kripto 1 saatlik trend (x1)
 
@@ -12,7 +12,7 @@
 | Kazanma oranı | %0.0 | %75.0 |
 | Ödenen komisyon/spread | 0.00 $ | 6.58 $ |
 
-**Hesap değeri: 5,197.20 $** (başlangıç 5,000 $, +197.20 $ / %+3.94)
+**Hesap değeri: 5,197.21 $** (başlangıç 5,000 $, +197.21 $ / %+3.94)
 
 Açık pozisyonlar: BTCUSDT short @ 47922.73 (TP 44824.46 / SL 49471.87); ETHUSDT short @ 1491.04 (TP 1402.86 / SL 1535.13)
 
@@ -34,13 +34,13 @@ Son işlemler:
 | Kazanma oranı | %100.0 | %46.4 |
 | Ödenen komisyon/spread | 12.01 $ | 2319.17 $ |
 
-**Hesap değeri: 5,378.50 $** (başlangıç 5,000 $, +378.50 $ / %+7.57)
+**Hesap değeri: 5,341.73 $** (başlangıç 5,000 $, +341.73 $ / %+6.83)
 
 Açık pozisyonlar: PAXGUSDT short @ 3732.54 (TP 3721.35 / SL 3740.01)
 
-Son haber analizi (07.12 15:22): Claude puan **-0.20**, güven 0.40 — Fed kararı ve ABD enflasyon verisi öncesinde başlıklar sıkılaşma beklentisini ve dolar desteğini öne çıkarıyor; bu, altın için kısa vadede baskı yaratıyor. İran savaşı ve Hürmüz'deki olaylar güvenli liman talebini destekliyor, ancak bu etki büyük ölçüde fiyatlanmış görünüyor ve çelişkili sinyaller güveni düşürüyor.
+Son haber analizi (07.12 15:34): Claude puan **-0.30**, güven 0.50 — Piyasa beklentileri Fed'in sıkılaştırma yönüne kayıyor (Warsh'un faiz artırabileceği, SocGen ve ING'nin doların Fed öncesi ve sonrası güçleneceği yorumları), bu da altın için kısa vadede baskı oluşturuyor. İran savaşının sürmesi güvenli liman talebini destekliyor, ancak haberlerde altın Fed toplantısı öncesi iki haftalık zirveden geri çekildi; Trump'ın 'devasa indirim' çağrısı ise beklentilerle çelişen, net yön vermeyen bir unsur.
 
-GPT (gpt-6-luna): puan **+0.20**, güven 0.36 — Çin’in uzay tabanlı silah testi ve İran savaşı çevresindeki gerilim güvenli liman talebini bir miktar destekleyebilir; ancak Hürmüz’deki uçak olayı dost ateşi olarak aktarılıyor. Fed öncesi doların güçlenebileceği beklentisi yükselişi sınırlıyor ve kısa vadeli net etki belirsiz kalıyor.
+GPT (gpt-6-luna): puan **-0.22**, güven 0.46 — Fed kararı öncesi doların güçlenebileceği ve altının iki haftalık zirveden geri çekildiği haberleri kısa vadede aşağı yönlü baskı yaratıyor. İran savaşı kaynaklı riskler güvenli liman talebini desteklese de bu etki kısmen fiyatlanmış olabilir; Fed belirsizliği yön konusunda güveni sınırlıyor.
 
 Son işlemler:
 
@@ -115,7 +115,7 @@ Son işlemler:
 | Kazanma oranı | %0.0 | %0.0 |
 | Ödenen komisyon/spread | 0.00 $ | 0.00 $ |
 
-**Hesap değeri: 9.63 $** (başlangıç 10 $, -0.37 $ / %-3.75)
+**Hesap değeri: 9.61 $** (başlangıç 10 $, -0.39 $ / %-3.95)
 
 Açık pozisyonlar: BRENT long @ 92.30 (TP 93.46 / SL 91.61)
 
@@ -152,8 +152,6 @@ Son işlemler:
 ## Son olaylar
 
 ```
-07.12 14:33 N  NEWS (15 new) score -0.30 conf 0.45: Altın, Fed kararı ve enflasyon verisi öncesinde baskı altında; "faiz artırımı" beklentisi ve dolar gücü altını olumsuz etkiliyor. İstihdam verisinin beklentinin altında kalması ve doların yükselişinin sorgulanması kısmen destekleyici olsa da, İran savaşına ilişkin jeopolitik haberler büyük ölçüde fiyatlanmış durumda.
-07.12 14:33 N  GPT  score -0.25 conf 0.48: Altının %0,7 düşmesi ve Fed kararı öncesinde doların/faiz beklentilerinin baskı oluşturması kısa vadede aşağı yönlü sinyal veriyor. İran savaşı ve jeopolitik riskler güvenli liman talebini destekleyebilir; haber akışı bu nedenle karışık ve Fed kararı yaklaşırken güven sınırlı.
 07.12 14:45 N  NEWS (7 new) score -0.20 conf 0.40: Fed kararı ve ABD enflasyon verisi öncesinde sıkılaşma beklentisi (SocGen: "Fed sıkılaşması doları destekliyor", "faiz artırımı sürecek") altına baskı yaratıyor; altın zaten düşüşte. İran savaşı ve jeopolitik gerilim güvenli liman talebini destekliyor olsa da, bu etki Fed beklentilerinin gölgesinde kalıyor ve haberler çelişkili.
 07.12 14:45 N  GPT  score -0.18 conf 0.36: İran savaşı ve bütçe tartışmaları güvenli liman talebini destekleyebilir; ancak yeni bir tırmanış haberi yok. Fed kararı ve enflasyon verisi öncesi dolar/faiz beklentileri ile altındaki yakın dönem düşüş kısa vadede aşağı yönlü baskıyı biraz daha ağır basar kılıyor.
 07.12 14:45 AG  GPT EURUSD: işlem yok, bekle. 1 saatlik düşüş etiketi son fiyatların güçlü yükselişiyle çelişiyor; 15 dakikalık RSI’ın 76’da sabit kalması aşağı dönüş teyidi değil. Fiyat
@@ -167,6 +165,8 @@ Son işlemler:
 07.12 15:10 B5  SHORT gold 25000 USD x10 @ 3732.54 (TP 3721.35, SL 3740.01; news -0.32)
 07.12 15:22 N  NEWS (11 new) score -0.20 conf 0.40: Fed kararı ve ABD enflasyon verisi öncesinde başlıklar sıkılaşma beklentisini ve dolar desteğini öne çıkarıyor; bu, altın için kısa vadede baskı yaratıyor. İran savaşı ve Hürmüz'deki olaylar güvenli liman talebini destekliyor, ancak bu etki büyük ölçüde fiyatlanmış görünüyor ve çelişkili sinyaller güveni düşürüyor.
 07.12 15:22 N  GPT  score +0.20 conf 0.36: Çin’in uzay tabanlı silah testi ve İran savaşı çevresindeki gerilim güvenli liman talebini bir miktar destekleyebilir; ancak Hürmüz’deki uçak olayı dost ateşi olarak aktarılıyor. Fed öncesi doların güçlenebileceği beklentisi yükselişi sınırlıyor ve kısa vadeli net etki belirsiz kalıyor.
+07.12 15:34 N  NEWS (9 new) score -0.30 conf 0.50: Piyasa beklentileri Fed'in sıkılaştırma yönüne kayıyor (Warsh'un faiz artırabileceği, SocGen ve ING'nin doların Fed öncesi ve sonrası güçleneceği yorumları), bu da altın için kısa vadede baskı oluşturuyor. İran savaşının sürmesi güvenli liman talebini destekliyor, ancak haberlerde altın Fed toplantısı öncesi iki haftalık zirveden geri çekildi; Trump'ın 'devasa indirim' çağrısı ise beklentilerle çelişen, net yön vermeyen bir unsur.
+07.12 15:34 N  GPT  score -0.22 conf 0.46: Fed kararı öncesi doların güçlenebileceği ve altının iki haftalık zirveden geri çekildiği haberleri kısa vadede aşağı yönlü baskı yaratıyor. İran savaşı kaynaklı riskler güvenli liman talebini desteklese de bu etki kısmen fiyatlanmış olabilir; Fed belirsizliği yön konusunda güveni sınırlıyor.
 ```
 
 Günlük analiz raporları: `reports/` klasörü. Ayarlar: `config.yaml`.
