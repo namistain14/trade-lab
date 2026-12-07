@@ -125,10 +125,6 @@
   },
   "equity_curve": [
    [
-    1796151379,
-    5145.97
-   ],
-   [
     1796151551,
     5145.97
    ],
@@ -12123,6 +12119,10 @@
    [
     1796666630,
     5208.39
+   ],
+   [
+    1796666810,
+    5192.7
    ]
   ],
   "archive": [
@@ -15197,10 +15197,6 @@
   },
   "equity_curve": [
    [
-    1796151379,
-    4868.5
-   ],
-   [
     1796151551,
     4868.5
    ],
@@ -27194,6 +27190,10 @@
    ],
    [
     1796666630,
+    4868.5
+   ],
+   [
+    1796666810,
     4868.5
    ]
   ],
@@ -29978,7 +29978,6 @@
   ]
  },
  "log": [
-  "07.12 01:48 ERROR B5P: No market data for BZ=F: https://query2.finance.yahoo.com: HTTP 200 {\"chart\":{\"result\":[{\"meta\":{\"currency\":\"USD\",\"symbol\":\"BZ=F\",\"exchangeName\":\"NYM\",\"fullExchangeName\":\"NY Mercantile\",\"i",
   "07.12 01:51 ERROR B5P: No market data for BZ=F: https://query2.finance.yahoo.com: HTTP 200 {\"chart\":{\"result\":[{\"meta\":{\"currency\":\"USD\",\"symbol\":\"BZ=F\",\"exchangeName\":\"NYM\",\"fullExchangeName\":\"NY Mercantile\",\"i",
   "07.12 01:54 ERROR B5P: No market data for BZ=F: https://query2.finance.yahoo.com: HTTP 200 {\"chart\":{\"result\":[{\"meta\":{\"currency\":\"USD\",\"symbol\":\"BZ=F\",\"exchangeName\":\"NYM\",\"fullExchangeName\":\"NY Mercantile\",\"i",
   "07.12 01:57 ERROR B5P: No market data for BZ=F: https://query2.finance.yahoo.com: HTTP 200 {\"chart\":{\"result\":[{\"meta\":{\"currency\":\"USD\",\"symbol\":\"BZ=F\",\"exchangeName\":\"NYM\",\"fullExchangeName\":\"NY Mercantile\",\"i",
@@ -30277,7 +30276,8 @@
   "07.12 20:48 B5  SHORT gold 25000 USD x10 @ 3729.52 (TP 3718.34, SL 3736.98; news -0.30)",
   "07.12 20:58 B6  karar turu: Claude \u00abTeknoloji a\u011f\u0131rl\u0131kl\u0131 sat\u0131\u015f bask\u0131s\u0131yla piyasa negatif seyrediyor; QQQ %2 ve NVDA %6,6 d\u00fc\u015f\u00fc\u015fte, son saatte de hafif zay\u0131fl\u0131k s\u00fcr\u00fcyor.\u00bb / GPT \u00abEndekslerde sat\u0131\u015f bask\u0131s\u0131 s\u00fcr\u00fcyor ancak TSLA'n\u0131n yatayla\u015fmas\u0131 mevcut seviyeden yeni pozisyon i\u00e7in yeterli y\u00f6nsel avantaj sa\u011flam\u0131yor.\u00bb",
   "07.12 21:00 N  NEWS (16 new) score -0.30 conf 0.40: Piyasada Fed'in faiz art\u0131r\u0131m\u0131 beklentisi (bond yat\u0131r\u0131mc\u0131lar\u0131n\u0131n art\u0131r\u0131ma haz\u0131rland\u0131\u011f\u0131, \"oversized hike\" tart\u0131\u015fmas\u0131) ve \"gold prices drop sharply\" ba\u015fl\u0131\u011f\u0131, k\u0131sa vadede alt\u0131 bask\u0131l\u0131yor; g\u00fc\u00e7l\u00fc dolar ve sert faiz beklentisi alt\u0131n i\u00e7in negatif. Buna kar\u015f\u0131l\u0131k \u0130ran sava\u015f\u0131 ve bloke s\u00fcreci gibi jeopolitik riskler g\u00fcvenli liman talebini destekliyor, ancak bu haberler b\u00fcy\u00fck \u00f6l\u00e7\u00fcde fiyatlanm\u0131\u015f ve Trump'\u0131n indirim bask\u0131s\u0131 \u00e7eli\u015fkili sinyal veriyor, bu y\u00fczden g\u00fcven d\u00fc\u015f\u00fck.",
-  "07.12 21:00 N  GPT  score -0.25 conf 0.38: Fed\u2019in faiz art\u0131rabilece\u011fine dair haberler ve alt\u0131n\u0131n sert d\u00fc\u015ft\u00fc\u011f\u00fc bildirimi k\u0131sa vadede bask\u0131 yarat\u0131yor. \u0130ran sava\u015f\u0131 ve tanker sald\u0131r\u0131s\u0131 g\u00fcvenli liman talebini destekleyebilir; ancak haberlerin \u00e7o\u011fu teyitsiz yorum veya tekrarlanan ba\u015fl\u0131k oldu\u011fundan y\u00f6n konusunda g\u00fcven d\u00fc\u015f\u00fck."
+  "07.12 21:00 N  GPT  score -0.25 conf 0.38: Fed\u2019in faiz art\u0131rabilece\u011fine dair haberler ve alt\u0131n\u0131n sert d\u00fc\u015ft\u00fc\u011f\u00fc bildirimi k\u0131sa vadede bask\u0131 yarat\u0131yor. \u0130ran sava\u015f\u0131 ve tanker sald\u0131r\u0131s\u0131 g\u00fcvenli liman talebini destekleyebilir; ancak haberlerin \u00e7o\u011fu teyitsiz yorum veya tekrarlanan ba\u015fl\u0131k oldu\u011fundan y\u00f6n konusunda g\u00fcven d\u00fc\u015f\u00fck.",
+  "07.12 21:06 AD  KAPANDI EURUSD short time limit: -0.08 USD (g\u00f6lge hesap, bakiye 8.77)"
  ],
  "gold_big": {
   "account": {
@@ -30464,10 +30464,6 @@
   },
   "equity_curve": [
    [
-    1796151379,
-    4963.78
-   ],
-   [
     1796151551,
     4963.78
    ],
@@ -42461,6 +42457,10 @@
    ],
    [
     1796666630,
+    4963.78
+   ],
+   [
+    1796666810,
     4963.78
    ]
   ],
@@ -42576,10 +42576,6 @@
   },
   "equity_curve": [
    [
-    1796151379,
-    4975.18
-   ],
-   [
     1796151551,
     4975.18
    ],
@@ -54573,6 +54569,10 @@
    ],
    [
     1796666630,
+    4975.18
+   ],
+   [
+    1796666810,
     4975.18
    ]
   ],
@@ -54658,10 +54658,6 @@
   },
   "equity_curve": [
    [
-    1796151379,
-    4993.28
-   ],
-   [
     1796151551,
     4993.28
    ],
@@ -66655,6 +66651,10 @@
    ],
    [
     1796666630,
+    4993.28
+   ],
+   [
+    1796666810,
     4993.28
    ]
   ]
@@ -66865,10 +66865,6 @@
   },
   "equity_curve": [
    [
-    1796151379,
-    4969.22
-   ],
-   [
     1796151551,
     4969.22
    ],
@@ -78862,6 +78858,10 @@
    ],
    [
     1796666630,
+    4969.22
+   ],
+   [
+    1796666810,
     4969.22
    ]
   ],
@@ -83039,10 +83039,6 @@
    "last_check_ms": 0
   },
   "equity_curve": [
-   [
-    1796151379,
-    5297.35
-   ],
    [
     1796151551,
     5297.35
@@ -95038,6 +95034,10 @@
    [
     1796666630,
     5320.62
+   ],
+   [
+    1796666810,
+    5324.37
    ]
   ],
   "news_calls": {
@@ -95245,7 +95245,7 @@
  },
  "stocks_ai": {
   "account": {
-   "balance": 126132.09011300001,
+   "balance": 126136.01101300001,
    "start": 100000.0,
    "positions": [
     {
@@ -95260,7 +95260,7 @@
      "entry_cost": 0.0,
      "friction": 0.0,
      "note": "Claude 0.55: Piyasa d\u00fc\u015ferken g\u00f6receli g\u00fc\u00e7 g\u00f6steriyor ve AI ajan App Store haberi olumlu kataliz\u00f6r sa\u011fl\u0131yor. | GPT 0.56: Zay\u0131f endekslere kar\u015f\u0131 pozitif ayr\u0131\u015fma ve saat i\u00e7i diplerden toparlanma, s\u0131n\u0131rl\u0131 bir al\u0131m avantaj\u0131 sa\u011fl\u0131yor.",
-     "cur": 346.18
+     "cur": 346.33
     },
     {
      "id": "2f1d3f9c-cbd9-4102-b83d-cd80bc5c1c3b",
@@ -95274,7 +95274,7 @@
      "entry_cost": 0.0,
      "friction": 0.0,
      "note": "Claude 0.55: Sert d\u00fc\u015f\u00fc\u015f\u00fcn ard\u0131ndan 127.5 dibinden y\u00fckselen diplerle toparlan\u0131yor; QQQ'nun son saatteki g\u00fcc\u00fc k\u0131sa vadeli tepki al\u0131m\u0131n\u0131 destekliyor. | GPT 0.63: Y\u00fckselen dipler ve QQQ\u2019daki toparlanma k\u0131sa vadeli al\u0131m\u0131 destekliyor, ancak haber g\u00fc\u00e7l\u00fc bir kataliz\u00f6r de\u011fil.",
-     "cur": 129.65
+     "cur": 129.8691
     },
     {
      "id": "753bdc75-9264-4823-9164-80a69ef97397",
@@ -95288,7 +95288,7 @@
      "entry_cost": 0.0,
      "friction": 0.0,
      "note": "Claude 0.55: G\u00fcn\u00fcn d\u00fc\u015f\u00fc\u015f\u00fcne ra\u011fmen son bir saatte toparlanma ve y\u00fckselen dipler k\u0131sa vadeli bir tepki al\u0131m\u0131na i\u015faret ediyor. | GPT 0.6: Son saatteki y\u00fckseli\u015f ve toparlanan kapan\u0131\u015flar k\u0131sa vadeli tepki al\u0131m\u0131n\u0131 destekliyor.",
-     "cur": 641.9
+     "cur": 642.42
     },
     {
      "id": "e493cba3-bbd9-4515-9d38-64e39fcb9e47",
@@ -95302,7 +95302,7 @@
      "entry_cost": 0.0,
      "friction": 0.0,
      "note": "Claude 0.52: Endeks g\u00fcn i\u00e7inde d\u00fc\u015f\u00fck tepeler yap\u0131yor ve son bir saatte zay\u0131fl\u0131k s\u00fcr\u00fcyor; trend y\u00f6n\u00fcnde \u0131l\u0131ml\u0131 bir k\u0131sa pozisyon. | GPT 0.6: Son kapan\u0131\u015flardaki a\u015fa\u011f\u0131 y\u00f6nl\u00fc yap\u0131 ve zay\u0131f tepki, s\u0131n\u0131rl\u0131 d\u00fc\u015f\u00fc\u015fe ra\u011fmen sat\u0131\u015f devam\u0131 lehine \u0131l\u0131ml\u0131 avantaj sunuyor.",
-     "cur": 719.45
+     "cur": 719.7999
     }
    ],
    "trades": [
@@ -96749,18 +96749,14 @@
    ],
    "day": {
     "date": "2026-12-07",
-    "pnl": -2782.99,
+    "pnl": -2607.07,
     "trades": 1,
     "stopped": false
    },
    "last_check_ms": 0,
-   "equity": 125400.19
+   "equity": 125576.11
   },
   "equity_curve": [
-   [
-    1796151379,
-    128183.18
-   ],
    [
     1796151551,
     128183.18
@@ -108756,6 +108752,10 @@
    [
     1796666630,
     125356.79
+   ],
+   [
+    1796666810,
+    125400.7
    ]
   ],
   "open": {
@@ -108983,10 +108983,6 @@
    "last_check_ms": 0
   },
   "equity_curve": [
-   [
-    1796151379,
-    4876.96
-   ],
    [
     1796151551,
     4876.96
@@ -120981,6 +120977,10 @@
    ],
    [
     1796666630,
+    4876.96
+   ],
+   [
+    1796666810,
     4876.96
    ]
   ],
@@ -121239,10 +121239,6 @@
   },
   "equity_curve": [
    [
-    1796151379,
-    100
-   ],
-   [
     1796151551,
     100
    ],
@@ -133236,6 +133232,10 @@
    ],
    [
     1796666630,
+    100
+   ],
+   [
+    1796666810,
     100
    ]
   ],
@@ -134338,6 +134338,10 @@
    [
     1796666630,
     8.55
+   ],
+   [
+    1796666810,
+    8.55
    ]
   ],
   "day": {
@@ -135030,6 +135034,10 @@
    [
     1796666630,
     10
+   ],
+   [
+    1796666810,
+    10
    ]
   ],
   "day": {
@@ -135105,24 +135113,9 @@
  },
  "arena_deepseek": {
   "account": {
-   "balance": 8.848213729053612,
+   "balance": 8.767196114665293,
    "start": 10,
-   "positions": [
-    {
-     "id": "ec734424",
-     "symbol": "EURUSD",
-     "side": "short",
-     "qty": 810,
-     "entry": 1.08714288215518,
-     "tp": 1.0849685963908697,
-     "sl": 1.0884474536137665,
-     "opened_ms": 1796644931832,
-     "entry_cost": 0.0,
-     "max_hold_min": 360,
-     "margin": 8.805857345456959,
-     "note": "1 saatlik d\u00fc\u015f\u00fc\u015f trendinde fiyat 1.0880 direncine yakla\u015ft\u0131, RSI a\u015f\u0131r\u0131 al\u0131m b\u00f6lgesinde ve 15 dakikal\u0131k y\u00fckseli\u015f ivmesi zay\u0131fl\u0131yor; stop son zirvenin \u00fczerinde, hedef 1.0850."
-    }
-   ],
+   "positions": [],
    "trades": [
     {
      "id": "93c6d084",
@@ -135143,12 +135136,32 @@
      "gross": -1.1518,
      "costs": 0.0,
      "pnl": -1.1518
+    },
+    {
+     "id": "ec734424",
+     "symbol": "EURUSD",
+     "side": "short",
+     "qty": 810,
+     "entry": 1.08714288215518,
+     "tp": 1.0849685963908697,
+     "sl": 1.0884474536137665,
+     "opened_ms": 1796644931832,
+     "entry_cost": 0.0,
+     "max_hold_min": 360,
+     "margin": 8.805857345456959,
+     "note": "1 saatlik d\u00fc\u015f\u00fc\u015f trendinde fiyat 1.0880 direncine yakla\u015ft\u0131, RSI a\u015f\u0131r\u0131 al\u0131m b\u00f6lgesinde ve 15 dakikal\u0131k y\u00fckseli\u015f ivmesi zay\u0131fl\u0131yor; stop son zirvenin \u00fczerinde, hedef 1.0850.",
+     "exit": 1.0872429039013385,
+     "closed_ms": 1796666640000,
+     "reason": "time limit",
+     "gross": -0.081,
+     "costs": 0.0,
+     "pnl": -0.081
     }
    ],
    "day": {
     "date": "2026-12-07",
     "trades": 2,
-    "pnl": -1.1517862709463884,
+    "pnl": -1.2328038853347074,
     "stopped": false
    },
    "last_check_ms": 0
@@ -135729,6 +135742,10 @@
    [
     1796666630,
     8.81
+   ],
+   [
+    1796666810,
+    8.77
    ]
   ],
   "day": {
