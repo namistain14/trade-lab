@@ -1,7 +1,7 @@
 # trade-lab — SANAL işlem denemesi
 
 > ⚠️ Bu tamamen **sanal (paper) trading**. Hiçbir borsaya emir gitmez, gerçek para yoktur.
-> Son güncelleme: 07.12.2026 18:54 (İstanbul)
+> Son güncelleme: 07.12.2026 18:58 (İstanbul)
 
 ## Bot A — Kripto 1 saatlik trend (x1)
 
@@ -12,7 +12,7 @@
 | Kazanma oranı | %0.0 | %75.0 |
 | Ödenen komisyon/spread | 0.00 $ | 6.58 $ |
 
-**Hesap değeri: 5,167.56 $** (başlangıç 5,000 $, +167.56 $ / %+3.35)
+**Hesap değeri: 5,165.32 $** (başlangıç 5,000 $, +165.32 $ / %+3.31)
 
 Açık pozisyonlar: BTCUSDT short @ 47922.73 (TP 44824.46 / SL 49471.87); ETHUSDT short @ 1491.04 (TP 1402.86 / SL 1535.13)
 
@@ -34,7 +34,7 @@ Son işlemler:
 | Kazanma oranı | %33.3 | %45.9 |
 | Ödenen komisyon/spread | 36.03 $ | 2343.19 $ |
 
-**Hesap değeri: 5,235.41 $** (başlangıç 5,000 $, +235.41 $ / %+4.71)
+**Hesap değeri: 5,233.47 $** (başlangıç 5,000 $, +233.47 $ / %+4.67)
 
 Açık pozisyonlar: PAXGUSDT short @ 3736.05 (TP 3724.84 / SL 3743.52)
 
@@ -83,7 +83,7 @@ Son işlemler:
 | Kazanma oranı | %0.0 | %53.2 |
 | Ödenen komisyon/spread | 0.00 $ | 0.00 $ |
 
-**Hesap değeri: 127,070.75 $** (başlangıç 100,000 $, +27070.75 $ / %+27.07)
+**Hesap değeri: 127,099.37 $** (başlangıç 100,000 $, +27099.37 $ / %+27.10)
 
 Açık pozisyonlar: AAPL long @ 351.28 (TP 354.43 / SL 345.70); NVDA long @ 130.49 (TP 132.51 / SL 129.24); QQQ long @ 647.15 (TP 656.99 / SL 640.81); SPY short @ 723.78 (TP 712.05 / SL 730.12)
 
@@ -147,7 +147,7 @@ Son işlemler:
 | Kazanma oranı | %0.0 | %0.0 |
 | Ödenen komisyon/spread | 0.00 $ | 0.00 $ |
 
-**Hesap değeri: 9.19 $** (başlangıç 10 $, -0.81 $ / %-8.10)
+**Hesap değeri: 9.09 $** (başlangıç 10 $, -0.91 $ / %-9.05)
 
 Açık pozisyonlar: EURUSD short @ 1.09 (TP 1.08 / SL 1.09)
 
@@ -160,7 +160,6 @@ Son işlemler:
 ## Son olaylar
 
 ```
-07.12 18:13 N  GPT  score -0.15 conf 0.35: Fed kararı öncesi olası faiz artışı ve altının dolar zayıflığına rağmen gerilemesi kısa vadede baskı yaratıyor. Ukrayna’dan Avrupa finans sistemlerine saldırı uyarısı güvenli liman talebini destekleyebilir; etkiler bu nedenle sınırlı ve karışık.
 07.12 18:22 B6  karar turu: Claude «Endeksler teknoloji ağırlıklı satışla ezik, ancak gün içinde dengelenme ve sert düşen isimlerde tepki alımı belirtileri görülüyor.» / GPT «Genel piyasa zayıf kalırken teknoloji hisselerindeki toparlanma seçici alımları destekliyor; dört kat kaldıraç küçük pozisyon gerektiriyor.»
 07.12 18:22 B6  ALIŞ NVDA 354 adet ≈ 46,215 $ (1:4) @ 130.55 (TP 132.51, SL 129.24; ikisi de hemfikir, güven 0.55)
 07.12 18:22 AF  KAPANDI BRENT long stop: -0.71 USD (gölge hesap, bakiye 9.29)
@@ -175,6 +174,7 @@ Son işlemler:
 07.12 18:46 B6  karar turu: Claude «Endeksler teknoloji ağırlıklı satışla ekside ancak son saatte yatay seyrediyor; sert düşen isimlerde tepki alımları görülüyor.» / GPT «Endeksler günlük kayıplarını koruyup son saatte yatay seyrederken Tesla’daki toparlanma sınırlı bir alım avantajı sunuyor; eski haberler ve 1:4 kaldıraç temkin gerektiriyor.»
 07.12 18:49 N  NEWS (11 new) score -0.20 conf 0.40: Piyasalar bu hafta Fed faiz artırımı bekliyor ve enflasyon baskısı güçleniyor; bu, altın için kısa vadede baskılayıcı bir faktör. Jeopolitik riskler (Ukrayna'da uzayan savaş, İran'ın ABD deniz ablukası) güvenli liman talebini destekleyebilir, ancak bunlar büyük ölçüde fiyatlanmış durumda ve dolar zayıflamasına rağmen altın geri kalıyor.
 07.12 18:49 N  GPT  score -0.08 conf 0.28: Fed faiz artırımı beklentisi ve enflasyon baskısı altın için hafif negatif; doların gevşemesi ve Ukrayna savaşının süreceğine dair haberler bunu kısmen dengeliyor. Haberlerin çoğu yeni bir gelişmeden ziyade beklenti veya tekrar niteliğinde olduğundan kısa vadeli yön sinyali zayıf.
+07.12 18:58 B6  karar turu: Claude «Endeksler teknoloji ağırlıklı satışla ekside ama son bir saatte yatay seyrediyor; sert düşen isimlerde kısa vadeli tepki alımları öne çıkıyor.» / GPT «Endekslerde gün içi zayıflık sürerken son saatte yataylaşma görülüyor; yüksek kaldıraç ve haberlerin güncelliğini yitirmesi temkin gerektiriyor.»
 ```
 
 Günlük analiz raporları: `reports/` klasörü. Ayarlar: `config.yaml`.
