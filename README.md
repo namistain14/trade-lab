@@ -1,7 +1,7 @@
 # trade-lab — SANAL işlem denemesi
 
 > ⚠️ Bu tamamen **sanal (paper) trading**. Hiçbir borsaya emir gitmez, gerçek para yoktur.
-> Son güncelleme: 07.12.2026 18:00 (İstanbul)
+> Son güncelleme: 07.12.2026 18:02 (İstanbul)
 
 ## Bot A — Kripto 1 saatlik trend (x1)
 
@@ -12,7 +12,7 @@
 | Kazanma oranı | %0.0 | %75.0 |
 | Ödenen komisyon/spread | 0.00 $ | 6.58 $ |
 
-**Hesap değeri: 5,239.26 $** (başlangıç 5,000 $, +239.26 $ / %+4.79)
+**Hesap değeri: 5,221.43 $** (başlangıç 5,000 $, +221.43 $ / %+4.43)
 
 Açık pozisyonlar: BTCUSDT short @ 47922.73 (TP 44824.46 / SL 49471.87); ETHUSDT short @ 1491.04 (TP 1402.86 / SL 1535.13)
 
@@ -81,7 +81,7 @@ Son işlemler:
 | Kazanma oranı | %0.0 | %53.2 |
 | Ödenen komisyon/spread | 0.00 $ | 0.00 $ |
 
-**Hesap değeri: 128,092.76 $** (başlangıç 100,000 $, +28092.76 $ / %+28.09)
+**Hesap değeri: 127,958.11 $** (başlangıç 100,000 $, +27958.11 $ / %+27.96)
 
 Açık pozisyonlar: AAPL long @ 351.28 (TP 354.43 / SL 345.70); SPY short @ 723.78 (TP 712.05 / SL 730.12)
 
@@ -115,7 +115,7 @@ Son işlemler:
 | Kazanma oranı | %0.0 | %0.0 |
 | Ödenen komisyon/spread | 0.00 $ | 0.00 $ |
 
-**Hesap değeri: 9.82 $** (başlangıç 10 $, -0.18 $ / %-1.85)
+**Hesap değeri: 9.79 $** (başlangıç 10 $, -0.21 $ / %-2.15)
 
 Açık pozisyonlar: BRENT long @ 92.30 (TP 93.46 / SL 91.61)
 
