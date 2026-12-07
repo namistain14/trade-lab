@@ -125,10 +125,6 @@
   },
   "equity_curve": [
    [
-    1796136186,
-    5145.97
-   ],
-   [
     1796136389,
     5145.97
    ],
@@ -12123,6 +12119,10 @@
    [
     1796651254,
     5225.65
+   ],
+   [
+    1796651425,
+    5225.67
    ]
   ],
   "archive": [
@@ -15197,10 +15197,6 @@
   },
   "equity_curve": [
    [
-    1796136186,
-    4868.5
-   ],
-   [
     1796136389,
     4868.5
    ],
@@ -27194,6 +27190,10 @@
    ],
    [
     1796651254,
+    4868.5
+   ],
+   [
+    1796651425,
     4868.5
    ]
   ],
@@ -29978,7 +29978,6 @@
   ]
  },
  "log": [
-  "06.12 21:51 ERROR B5P: No market data for BZ=F: https://query2.finance.yahoo.com: HTTP 200 {\"chart\":{\"result\":[{\"meta\":{\"currency\":\"USD\",\"symbol\":\"BZ=F\",\"exchangeName\":\"NYM\",\"fullExchangeName\":\"NY Mercantile\",\"i",
   "06.12 21:54 ERROR B5P: No market data for BZ=F: https://query2.finance.yahoo.com: HTTP 200 {\"chart\":{\"result\":[{\"meta\":{\"currency\":\"USD\",\"symbol\":\"BZ=F\",\"exchangeName\":\"NYM\",\"fullExchangeName\":\"NY Mercantile\",\"i",
   "06.12 21:54 ERROR B5P: No market data for BZ=F: https://query2.finance.yahoo.com: HTTP 200 {\"chart\":{\"result\":[{\"meta\":{\"currency\":\"USD\",\"symbol\":\"BZ=F\",\"exchangeName\":\"NYM\",\"fullExchangeName\":\"NY Mercantile\",\"i",
   "06.12 21:57 ERROR B5P: No market data for BZ=F: https://query2.finance.yahoo.com: HTTP 200 {\"chart\":{\"result\":[{\"meta\":{\"currency\":\"USD\",\"symbol\":\"BZ=F\",\"exchangeName\":\"NYM\",\"fullExchangeName\":\"NY Mercantile\",\"i",
@@ -30277,7 +30276,8 @@
   "07.12 16:35 N  NEWS (10 new) score -0.20 conf 0.40: Piyasa, bu hafta faiz art\u0131r\u0131m\u0131 beklenen ve dolar\u0131n g\u00fc\u00e7lendi\u011fi bir Fed ortam\u0131na odaklan\u0131yor; bu da alt\u0131n i\u00e7in 1-4 saatlik g\u00f6r\u00fcn\u00fcmde hafif negatif. \u0130ran sava\u015f\u0131 ve yapt\u0131r\u0131m haberleri g\u00fcvenli liman talebini destekleyebilir, ancak bu haberlerin \u00e7o\u011fu bilinen ve fiyatlanm\u0131\u015f geli\u015fmeler; Trump'\u0131n faiz indirimi \u00e7a\u011fr\u0131s\u0131 ise \u00e7eli\u015fkili bir sinyal olarak g\u00fcveni d\u00fc\u015f\u00fcr\u00fcyor.",
   "07.12 16:35 N  GPT  score -0.12 conf 0.29: \u0130ran sava\u015f\u0131 ve yapt\u0131r\u0131mlara ili\u015fkin yeni ba\u015fl\u0131klar g\u00fcvenli liman talebini destekleyebilir; ancak belirgin bir t\u0131rman\u0131\u015f haberi yok. Fed toplant\u0131s\u0131 \u00f6ncesi dolar\u0131n g\u00fc\u00e7l\u00fc seyri ve alt\u0131n\u0131n yak\u0131n zamanda geri \u00e7ekilmesi k\u0131sa vadede hafif bask\u0131n g\u00f6r\u00fcn\u00fcyor.",
   "07.12 16:47 N  NEWS (16 new) score -0.10 conf 0.40: ",
-  "07.12 16:47 N  GPT  score -0.18 conf 0.36: \u00dc\u00e7 ard\u0131\u015f\u0131k Fed faiz art\u0131\u015f\u0131 beklentisi ve yakla\u015fan Fed/CPI g\u00fcndemi k\u0131sa vadede alt\u0131n i\u00e7in bask\u0131 olu\u015fturabilir; ancak bu haberler tahmin niteli\u011finde ve b\u00fcy\u00fck \u00f6l\u00e7\u00fcde beklentilere yans\u0131m\u0131\u015f olabilir. Tahvil getirilerindeki d\u00fc\u015f\u00fc\u015f, \u00c7in\u2019in alt\u0131n rezervlerindeki art\u0131\u015f haberi ve b\u00f6lgesel gerilimler a\u015fa\u011f\u0131 y\u00f6nl"
+  "07.12 16:47 N  GPT  score -0.18 conf 0.36: \u00dc\u00e7 ard\u0131\u015f\u0131k Fed faiz art\u0131\u015f\u0131 beklentisi ve yakla\u015fan Fed/CPI g\u00fcndemi k\u0131sa vadede alt\u0131n i\u00e7in bask\u0131 olu\u015fturabilir; ancak bu haberler tahmin niteli\u011finde ve b\u00fcy\u00fck \u00f6l\u00e7\u00fcde beklentilere yans\u0131m\u0131\u015f olabilir. Tahvil getirilerindeki d\u00fc\u015f\u00fc\u015f, \u00c7in\u2019in alt\u0131n rezervlerindeki art\u0131\u015f haberi ve b\u00f6lgesel gerilimler a\u015fa\u011f\u0131 y\u00f6nl",
+  "07.12 16:50 B5  CLOSE short stop: -56.01 USD"
  ],
  "gold_big": {
   "account": {
@@ -30464,10 +30464,6 @@
   },
   "equity_curve": [
    [
-    1796136186,
-    4963.78
-   ],
-   [
     1796136389,
     4963.78
    ],
@@ -42461,6 +42457,10 @@
    ],
    [
     1796651254,
+    4963.78
+   ],
+   [
+    1796651425,
     4963.78
    ]
   ],
@@ -42576,10 +42576,6 @@
   },
   "equity_curve": [
    [
-    1796136186,
-    4975.18
-   ],
-   [
     1796136389,
     4975.18
    ],
@@ -54573,6 +54569,10 @@
    ],
    [
     1796651254,
+    4975.18
+   ],
+   [
+    1796651425,
     4975.18
    ]
   ],
@@ -54658,10 +54658,6 @@
   },
   "equity_curve": [
    [
-    1796136186,
-    4993.28
-   ],
-   [
     1796136389,
     4993.28
    ],
@@ -66655,6 +66651,10 @@
    ],
    [
     1796651254,
+    4993.28
+   ],
+   [
+    1796651425,
     4993.28
    ]
   ]
@@ -66865,10 +66865,6 @@
   },
   "equity_curve": [
    [
-    1796136186,
-    4969.22
-   ],
-   [
     1796136389,
     4969.22
    ],
@@ -78863,6 +78859,10 @@
    [
     1796651254,
     4969.22
+   ],
+   [
+    1796651425,
+    4969.22
    ]
   ],
   "news_calls": {
@@ -78872,25 +78872,9 @@
  },
  "gold_consensus": {
   "account": {
-   "balance": 5366.358501477529,
+   "balance": 5310.343824589268,
    "start": 5000.0,
-   "positions": [
-    {
-     "id": "95907634",
-     "symbol": "PAXGUSDT",
-     "side": "short",
-     "qty": 6.697845921740774,
-     "entry": 3732.543312,
-     "tp": 3721.345682064,
-     "sl": 3740.0083986239997,
-     "opened_ms": 1796645408004,
-     "entry_cost": 0.0,
-     "max_hold_min": 360,
-     "margin": 2500.0,
-     "note": "news -0.32/0.50",
-     "friction": 12.0118
-    }
-   ],
+   "positions": [],
    "trades": [
     {
      "id": "f6f333ef",
@@ -82965,21 +82949,38 @@
      "gross": 69.0125,
      "costs": 0.0,
      "pnl": 69.0125
+    },
+    {
+     "id": "95907634",
+     "symbol": "PAXGUSDT",
+     "side": "short",
+     "qty": 6.697845921740774,
+     "entry": 3732.543312,
+     "tp": 3721.345682064,
+     "sl": 3740.0083986239997,
+     "opened_ms": 1796645408004,
+     "entry_cost": 0.0,
+     "max_hold_min": 360,
+     "margin": 2500.0,
+     "note": "news -0.32/0.50",
+     "friction": 12.0118,
+     "exit": 3740.9064003037247,
+     "closed_ms": 1796651340000,
+     "reason": "stop",
+     "gross": -56.0147,
+     "costs": 0.0,
+     "pnl": -56.0147
     }
    ],
    "day": {
     "date": "2026-12-07",
     "trades": 2,
-    "pnl": 69.01254643636162,
+    "pnl": 12.997869548099771,
     "stopped": false
    },
    "last_check_ms": 0
   },
   "equity_curve": [
-   [
-    1796136186,
-    5297.35
-   ],
    [
     1796136389,
     5297.35
@@ -94975,6 +94976,10 @@
    [
     1796651254,
     5331.02
+   ],
+   [
+    1796651425,
+    5310.34
    ]
   ],
   "news_calls": {
@@ -96620,10 +96625,6 @@
   },
   "equity_curve": [
    [
-    1796136186,
-    128183.18
-   ],
-   [
     1796136389,
     128183.18
    ],
@@ -108617,6 +108618,10 @@
    ],
    [
     1796651254,
+    128183.18
+   ],
+   [
+    1796651425,
     128183.18
    ]
   ],
@@ -108749,10 +108754,6 @@
   },
   "equity_curve": [
    [
-    1796136186,
-    4876.96
-   ],
-   [
     1796136389,
     4876.96
    ],
@@ -120746,6 +120747,10 @@
    ],
    [
     1796651254,
+    4876.96
+   ],
+   [
+    1796651425,
     4876.96
    ]
   ],
@@ -121004,10 +121009,6 @@
   },
   "equity_curve": [
    [
-    1796136186,
-    100
-   ],
-   [
     1796136389,
     100
    ],
@@ -133001,6 +133002,10 @@
    ],
    [
     1796651254,
+    100
+   ],
+   [
+    1796651425,
     100
    ]
   ],
@@ -133717,6 +133722,10 @@
    [
     1796651254,
     10.07
+   ],
+   [
+    1796651425,
+    9.97
    ]
   ],
   "day": {
@@ -134035,6 +134044,10 @@
    ],
    [
     1796651254,
+    10
+   ],
+   [
+    1796651425,
     10
    ]
   ],
@@ -134376,6 +134389,10 @@
    ],
    [
     1796651254,
+    8.52
+   ],
+   [
+    1796651425,
     8.52
    ]
   ],
