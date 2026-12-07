@@ -1,7 +1,7 @@
 # trade-lab — SANAL işlem denemesi
 
 > ⚠️ Bu tamamen **sanal (paper) trading**. Hiçbir borsaya emir gitmez, gerçek para yoktur.
-> Son güncelleme: 07.12.2026 21:10 (İstanbul)
+> Son güncelleme: 07.12.2026 21:12 (İstanbul)
 
 ## Bot A — Kripto 1 saatlik trend (x1)
 
@@ -12,7 +12,7 @@
 | Kazanma oranı | %0.0 | %75.0 |
 | Ödenen komisyon/spread | 0.00 $ | 6.58 $ |
 
-**Hesap değeri: 5,188.27 $** (başlangıç 5,000 $, +188.27 $ / %+3.77)
+**Hesap değeri: 5,190.09 $** (başlangıç 5,000 $, +190.09 $ / %+3.80)
 
 Açık pozisyonlar: BTCUSDT short @ 47922.73 (TP 44824.46 / SL 49471.87); ETHUSDT short @ 1491.04 (TP 1402.86 / SL 1535.13)
 
@@ -34,13 +34,13 @@ Son işlemler:
 | Kazanma oranı | %50.0 | %46.2 |
 | Ödenen komisyon/spread | 48.04 $ | 2355.20 $ |
 
-**Hesap değeri: 5,315.25 $** (başlangıç 5,000 $, +315.25 $ / %+6.31)
+**Hesap değeri: 5,327.92 $** (başlangıç 5,000 $, +327.92 $ / %+6.56)
 
 Açık pozisyonlar: PAXGUSDT short @ 3729.52 (TP 3718.34 / SL 3736.98)
 
-Son haber analizi (07.12 21:00): Claude puan **-0.30**, güven 0.40 — Piyasada Fed'in faiz artırımı beklentisi (bond yatırımcılarının artırıma hazırlandığı, "oversized hike" tartışması) ve "gold prices drop sharply" başlığı, kısa vadede altı baskılıyor; güçlü dolar ve sert faiz beklentisi altın için negatif. Buna karşılık İran savaşı ve bloke süreci gibi jeopolitik riskler güvenli liman talebini destekliyor, ancak bu haberler büyük ölçüde fiyatlanmış ve Trump'ın indirim baskısı çelişkili sinyal veriyor, bu yüzden güven düşük.
+Son haber analizi (07.12 21:12): Claude puan **-0.40**, güven 0.60 — Yeni başlıklar Fed'in faiz artırımı beklentisini öne çıkarıyor ve altın bu beklentiyle %1 düşüşe geçmiş; faiz artırımı beklentisi reel faizleri ve doları destekleyerek altın için kısa vadede baskı yaratır. İran savaşı ve PBOC alımları gibi destekleyici unsurlar olsa da, bunlar daha eski veya çelişkili olduğu için etkisi sınırlı kalıyor.
 
-GPT (gpt-6-luna): puan **-0.25**, güven 0.38 — Fed’in faiz artırabileceğine dair haberler ve altının sert düştüğü bildirimi kısa vadede baskı yaratıyor. İran savaşı ve tanker saldırısı güvenli liman talebini destekleyebilir; ancak haberlerin çoğu teyitsiz yorum veya tekrarlanan başlık olduğundan yön konusunda güven düşük.
+GPT (gpt-6-luna): puan **-0.35**, güven 0.48 — Fed’in faiz artırımı beklentisi ve altının gerilediğine dair yeni haberler kısa vadede baskı yaratıyor. PBOC alımı haberi destekleyici olsa da daha çok tahmine dayanıyor; savaş başlıklarında belirgin yeni bir tırmanış yok.
 
 Son işlemler:
 
@@ -83,7 +83,7 @@ Son işlemler:
 | Kazanma oranı | %0.0 | %52.5 |
 | Ödenen komisyon/spread | 0.00 $ | 0.00 $ |
 
-**Hesap değeri: 125,384.50 $** (başlangıç 100,000 $, +25384.50 $ / %+25.38)
+**Hesap değeri: 125,404.29 $** (başlangıç 100,000 $, +25404.29 $ / %+25.40)
 
 Açık pozisyonlar: AAPL long @ 346.66 (TP 351.84 / SL 343.17); NVDA long @ 130.49 (TP 132.51 / SL 129.24); QQQ long @ 647.15 (TP 656.99 / SL 640.81); SPY short @ 723.78 (TP 712.05 / SL 730.12)
 
@@ -158,8 +158,6 @@ Son işlemler:
 ## Son olaylar
 
 ```
-07.12 20:24 N  NEWS (9 new) score -0.15 conf 0.35: Fed'in 9 Aralık'ta faiz artırması büyük ölçüde fiyatlanmış görünüyor ve "büyük artırma" tartışmaları ile güçlenen dolar altın için baskı yaratabilir. Öte yandan İran savaşının genişlemesi ve Husi saldırıları jeopolitik talebi destekliyor; ancak ABD'nin bazı İran bağlantılı tankerleri yaptırım listesinden çıkarması ve NY Fed enflasyon beklentilerinin gerilemesi bu etkiyi sınırlıyor.
-07.12 20:24 N  GPT  score -0.15 conf 0.38: Fed faiz artırımı beklentisi ve güçlü dolar altın için baskı oluşturabilir; ancak bu beklenti büyük ölçüde fiyatlanmış görünüyor. İran çevresindeki gerilim güvenli liman talebini desteklerken, enflasyon beklentilerindeki gerileme ve haberlerin karışık niteliği yönü belirsiz kılıyor.
 07.12 20:33 B5  CLOSE short take profit: +69.01 USD
 07.12 20:33 B6  karar turu: Claude «Teknoloji ağırlıklı satış baskısı sürüyor ancak son bir saatte endeksler yatay seyrederek dengelenme arayışında.» / GPT «Endeksler günlük kayıplarının ardından yatay seyrediyor; taze şirket haberi desteği olmadığından aşağı kırılmalarda tepki yükselişi riski yüksek.»
 07.12 20:36 N  NEWS (9 new) score -0.20 conf 0.35: Piyasa 9 Aralık Fed toplantısında faiz artırımı beklentisini büyük ölçüde fiyatlamış durumda; bu, reel faizleri yükselterek altın için hafif baskılayıcı bir etki yaratır. PBOC alımları ve İran savaşına ilişkin jeopolitik gerilim altı destekleyebilir, ancak NY Fed enflasyon beklentilerinin gerilemesi ve ABD'nin bazı İran bağlantılı tankerleri yaptırım listesinden çıkarması karşıt yönde sinyaller veriyor, bu yüzden etki sınırlı ve karışık.
@@ -173,6 +171,8 @@ Son işlemler:
 07.12 21:00 N  GPT  score -0.25 conf 0.38: Fed’in faiz artırabileceğine dair haberler ve altının sert düştüğü bildirimi kısa vadede baskı yaratıyor. İran savaşı ve tanker saldırısı güvenli liman talebini destekleyebilir; ancak haberlerin çoğu teyitsiz yorum veya tekrarlanan başlık olduğundan yön konusunda güven düşük.
 07.12 21:06 AD  KAPANDI EURUSD short time limit: -0.08 USD (gölge hesap, bakiye 8.77)
 07.12 21:10 B6  karar turu: Claude «Teknoloji ağırlıklı satış baskısıyla piyasa negatif seyrediyor; endeksler gün dibinde tutunmaya çalışsa da net bir toparlanma sinyali henüz yok.» / GPT «Endekslerdeki gün içi tepkiye rağmen genel görünüm zayıf; sert düşmüş hisselerde yeni satışları kovalamak riskli.»
+07.12 21:12 N  NEWS (7 new) score -0.40 conf 0.60: Yeni başlıklar Fed'in faiz artırımı beklentisini öne çıkarıyor ve altın bu beklentiyle %1 düşüşe geçmiş; faiz artırımı beklentisi reel faizleri ve doları destekleyerek altın için kısa vadede baskı yaratır. İran savaşı ve PBOC alımları gibi destekleyici unsurlar olsa da, bunlar daha eski veya çelişkili olduğu için etkisi sınırlı kalıyor.
+07.12 21:12 N  GPT  score -0.35 conf 0.48: Fed’in faiz artırımı beklentisi ve altının gerilediğine dair yeni haberler kısa vadede baskı yaratıyor. PBOC alımı haberi destekleyici olsa da daha çok tahmine dayanıyor; savaş başlıklarında belirgin yeni bir tırmanış yok.
 ```
 
 Günlük analiz raporları: `reports/` klasörü. Ayarlar: `config.yaml`.
