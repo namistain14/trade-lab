@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated_ms": 1796657273660,
+ "updated_ms": 1796657470676,
  "start_usd": 10,
  "death_usd": 3,
  "risk_pct": 12,
@@ -23,6 +23,21 @@
      "close_by_ms": 1796670923317,
      "confidence": 0.55,
      "reason": "1 saatlik yükseliş trendinde fiyat kırılım bölgesine geri çekildi ve tanker saldırısı haberleri arz endişesini destekliyor. Stop 91.60 civarında, 1s EMA50'ye yakın ve konsolidasyon tabanının üstünde; "
+    },
+    {
+     "id": "2558660f",
+     "member": "fable",
+     "t_ms": 1796657465402,
+     "expires_ms": 1796658365402,
+     "sym": "BRENT",
+     "mt5": "BRENTCash#",
+     "side": "long",
+     "ref_price": 91.629997,
+     "stop_pct": 0.8,
+     "target_pct": 1.45,
+     "close_by_ms": 1796676300000,
+     "confidence": 0.55,
+     "reason": "Hürmüz'deki tanker saldırıları ve mayın haberi arz riskini canlı tutuyor; fiyat 1 saatlik EMA50 ile 15 dakikalık EMA200 desteğine geri çekildi. Stop 1 saatlik EMA200 ve 4 saatlik EMA50'nin altında (~9"
     }
    ]
   },
