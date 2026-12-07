@@ -1,7 +1,7 @@
 # trade-lab — SANAL işlem denemesi
 
 > ⚠️ Bu tamamen **sanal (paper) trading**. Hiçbir borsaya emir gitmez, gerçek para yoktur.
-> Son güncelleme: 07.12.2026 20:29 (İstanbul)
+> Son güncelleme: 07.12.2026 20:33 (İstanbul)
 
 ## Bot A — Kripto 1 saatlik trend (x1)
 
@@ -12,7 +12,7 @@
 | Kazanma oranı | %0.0 | %75.0 |
 | Ödenen komisyon/spread | 0.00 $ | 6.58 $ |
 
-**Hesap değeri: 5,214.89 $** (başlangıç 5,000 $, +214.89 $ / %+4.30)
+**Hesap değeri: 5,215.11 $** (başlangıç 5,000 $, +215.11 $ / %+4.30)
 
 Açık pozisyonlar: BTCUSDT short @ 47922.73 (TP 44824.46 / SL 49471.87); ETHUSDT short @ 1491.04 (TP 1402.86 / SL 1535.13)
 
@@ -29,14 +29,12 @@ Son işlemler:
 
 | | Bugün | Toplam |
 |---|---|---|
-| Net kâr/zarar | -43.02 $ | +254.33 $ |
-| İşlem sayısı | 3 | 196 |
-| Kazanma oranı | %33.3 | %45.9 |
-| Ödenen komisyon/spread | 36.03 $ | 2343.19 $ |
+| Net kâr/zarar | +25.99 $ | +323.34 $ |
+| İşlem sayısı | 4 | 197 |
+| Kazanma oranı | %50.0 | %46.2 |
+| Ödenen komisyon/spread | 48.04 $ | 2355.20 $ |
 
-**Hesap değeri: 5,325.68 $** (başlangıç 5,000 $, +325.68 $ / %+6.51)
-
-Açık pozisyonlar: PAXGUSDT short @ 3736.05 (TP 3724.84 / SL 3743.52)
+**Hesap değeri: 5,323.34 $** (başlangıç 5,000 $, +323.34 $ / %+6.47)
 
 Son haber analizi (07.12 20:24): Claude puan **-0.15**, güven 0.35 — Fed'in 9 Aralık'ta faiz artırması büyük ölçüde fiyatlanmış görünüyor ve "büyük artırma" tartışmaları ile güçlenen dolar altın için baskı yaratabilir. Öte yandan İran savaşının genişlemesi ve Husi saldırıları jeopolitik talebi destekliyor; ancak ABD'nin bazı İran bağlantılı tankerleri yaptırım listesinden çıkarması ve NY Fed enflasyon beklentilerinin gerilemesi bu etkiyi sınırlıyor.
 
@@ -46,11 +44,11 @@ Son işlemler:
 
 | Kapanış | Parite | Yön | Sonuç | Neden |
 |---|---|---|---|---|
+| 07.12 20:31 | PAXGUSDT | short | +69.01 $ | take profit |
 | 07.12 17:31 | PAXGUSDT | short | -56.02 $ | stop |
 | 07.12 16:49 | PAXGUSDT | short | -56.01 $ | stop |
 | 07.12 15:03 | PAXGUSDT | short | +69.01 $ | take profit |
 | 20.11 19:13 | PAXGUSDT | short | -56.07 $ | stop |
-| 20.11 19:02 | PAXGUSDT | short | +68.96 $ | take profit |
 
 ## Bot B5P — Brent petrol: Claude + GPT hemfikir (x10, 25.000 $ pozisyon)
 
@@ -83,7 +81,7 @@ Son işlemler:
 | Kazanma oranı | %0.0 | %52.5 |
 | Ödenen komisyon/spread | 0.00 $ | 0.00 $ |
 
-**Hesap değeri: 126,019.40 $** (başlangıç 100,000 $, +26019.40 $ / %+26.02)
+**Hesap değeri: 125,598.15 $** (başlangıç 100,000 $, +25598.15 $ / %+25.60)
 
 Açık pozisyonlar: AAPL long @ 346.66 (TP 351.84 / SL 343.17); NVDA long @ 130.49 (TP 132.51 / SL 129.24); QQQ long @ 647.15 (TP 656.99 / SL 640.81); SPY short @ 723.78 (TP 712.05 / SL 730.12)
 
@@ -159,8 +157,6 @@ Son işlemler:
 ## Son olaylar
 
 ```
-07.12 19:47 B6  AAPL emir reddedildi: Alpaca POST /v2/orders: 403 {"buying_power":"119512.19","code":40310000,"cost_basis":"129666.09","message":"insufficient buying power"}
-07.12 19:47 AF  Fable US500: işlem yok, bekle. Trend ve haberler aşağı yönlü, ama fiyat 24 saatte %1,35 düşmüş ve 15dk RSI 24 ile aşırı satımda; kırılımı dipten kovalamak kötü bir risk/öd
 07.12 19:48 N  NEWS (13 new) score -0.30 conf 0.50: Fed'in 9 Aralık'ta faiz artırması beklentisi ve güçlenen dolar altın için baskı oluşturuyor; ayrıca ABD'nin İran bağlantılı tankerleri yaptırım listesinden çıkarması jeopolitik risk primini azaltıyor. Buna karşılık Husilerin genişleyen savaşı ve Trump'ın faiz indirimi talebi gibi unsurlar çelişkili olduğu için güveni sınırlıyor.
 07.12 19:48 N  GPT  score -0.12 conf 0.40: NY Fed’in enflasyon beklentilerindeki düşüş altın için faizler kanalıyla destekleyici olsa da doların güçlenmesi ve Fed kararına ilişkin belirsizlik kısa vadede baskın. İran bağlantılı tankerlerin yaptırım listesinden çıkarılması jeopolitik risk primini bir miktar azaltabilir; haber akışı genel olar
 07.12 19:57 B6  karar turu: Claude «Piyasa gün içinde zayıf seyrediyor ancak son yarım saatte endekslerde hafif toparlanma görülüyor.» / GPT «Endeksler gün içi diplerinden toparlanıyor ancak günlük görünüm zayıf; dört kat kaldıraçta toplam riski artırırken mevcut pozisyonlarla korelasyon gözetilmeli.»
@@ -174,6 +170,8 @@ Son işlemler:
 07.12 20:21 B6  karar turu: Claude «Teknoloji ağırlıklı satış baskısı sürüyor ancak endeksler son bir saatte dengelenmiş durumda; yeni pozisyon için net bir sinyal yok.» / GPT «Endeksler gün içinde zayıf ancak son saatte yatay; mevcut veriler yeni pozisyon için belirgin bir yön avantajı göstermiyor.»
 07.12 20:24 N  NEWS (9 new) score -0.15 conf 0.35: Fed'in 9 Aralık'ta faiz artırması büyük ölçüde fiyatlanmış görünüyor ve "büyük artırma" tartışmaları ile güçlenen dolar altın için baskı yaratabilir. Öte yandan İran savaşının genişlemesi ve Husi saldırıları jeopolitik talebi destekliyor; ancak ABD'nin bazı İran bağlantılı tankerleri yaptırım listesinden çıkarması ve NY Fed enflasyon beklentilerinin gerilemesi bu etkiyi sınırlıyor.
 07.12 20:24 N  GPT  score -0.15 conf 0.38: Fed faiz artırımı beklentisi ve güçlü dolar altın için baskı oluşturabilir; ancak bu beklenti büyük ölçüde fiyatlanmış görünüyor. İran çevresindeki gerilim güvenli liman talebini desteklerken, enflasyon beklentilerindeki gerileme ve haberlerin karışık niteliği yönü belirsiz kılıyor.
+07.12 20:33 B5  CLOSE short take profit: +69.01 USD
+07.12 20:33 B6  karar turu: Claude «Teknoloji ağırlıklı satış baskısı sürüyor ancak son bir saatte endeksler yatay seyrederek dengelenme arayışında.» / GPT «Endeksler günlük kayıplarının ardından yatay seyrediyor; taze şirket haberi desteği olmadığından aşağı kırılmalarda tepki yükselişi riski yüksek.»
 ```
 
 Günlük analiz raporları: `reports/` klasörü. Ayarlar: `config.yaml`.
