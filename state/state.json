@@ -96,10 +96,6 @@
   },
   "equity_curve": [
    [
-    1796104860,
-    5145.97
-   ],
-   [
     1796105040,
     5145.97
    ],
@@ -12093,6 +12089,10 @@
    ],
    [
     1796620113,
+    5145.97
+   ],
+   [
+    1796620238,
     5145.97
    ]
   ],
@@ -15168,10 +15168,6 @@
   },
   "equity_curve": [
    [
-    1796104860,
-    4868.5
-   ],
-   [
     1796105040,
     4868.5
    ],
@@ -27165,6 +27161,10 @@
    ],
    [
     1796620113,
+    4868.5
+   ],
+   [
+    1796620238,
     4868.5
    ]
   ],
@@ -29940,7 +29940,6 @@
  },
  "log": [
   "06.12 13:48 ERROR B5P: No market data for BZ=F: https://query2.finance.yahoo.com: HTTP 200 {\"chart\":{\"result\":[{\"meta\":{\"currency\":\"USD\",\"symbol\":\"BZ=F\",\"exchangeName\":\"NYM\",\"fullExchangeName\":\"NY Mercantile\",\"i",
-  "06.12 13:48 ERROR B5P: No market data for BZ=F: https://query2.finance.yahoo.com: HTTP 200 {\"chart\":{\"result\":[{\"meta\":{\"currency\":\"USD\",\"symbol\":\"BZ=F\",\"exchangeName\":\"NYM\",\"fullExchangeName\":\"NY Mercantile\",\"i",
   "06.12 13:51 ERROR B5P: No market data for BZ=F: https://query2.finance.yahoo.com: HTTP 200 {\"chart\":{\"result\":[{\"meta\":{\"currency\":\"USD\",\"symbol\":\"BZ=F\",\"exchangeName\":\"NYM\",\"fullExchangeName\":\"NY Mercantile\",\"i",
   "06.12 13:54 ERROR B5P: No market data for BZ=F: https://query2.finance.yahoo.com: HTTP 200 {\"chart\":{\"result\":[{\"meta\":{\"currency\":\"USD\",\"symbol\":\"BZ=F\",\"exchangeName\":\"NYM\",\"fullExchangeName\":\"NY Mercantile\",\"i",
   "06.12 13:57 ERROR B5P: No market data for BZ=F: https://query2.finance.yahoo.com: HTTP 200 {\"chart\":{\"result\":[{\"meta\":{\"currency\":\"USD\",\"symbol\":\"BZ=F\",\"exchangeName\":\"NYM\",\"fullExchangeName\":\"NY Mercantile\",\"i",
@@ -30238,7 +30237,8 @@
   "07.12 08:08 S3  Fable: Claude cevap vermedi: claude-fable-5-2: 400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anth",
   "07.12 08:08 S3  GPT: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.",
   "07.12 08:08 S3  KURUL BRENT: i\u015flem yok, \u00fc\u00e7 \u00fcyeden biri cevap vermedi",
-  "07.12 08:08 ERROR B5P: No market data for BZ=F: https://query2.finance.yahoo.com: HTTP 200 {\"chart\":{\"result\":[{\"meta\":{\"currency\":\"USD\",\"symbol\":\"BZ=F\",\"exchangeName\":\"NYM\",\"fullExchangeName\":\"NY Mercantile\",\"i"
+  "07.12 08:08 ERROR B5P: No market data for BZ=F: https://query2.finance.yahoo.com: HTTP 200 {\"chart\":{\"result\":[{\"meta\":{\"currency\":\"USD\",\"symbol\":\"BZ=F\",\"exchangeName\":\"NYM\",\"fullExchangeName\":\"NY Mercantile\",\"i",
+  "07.12 08:10 B  NEWS failed: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011ChmnmJmmsYxKVb6vWdMxX, path: /v1/messages, type: invalid_request_error)"
  ],
  "gold_big": {
   "account": {
@@ -30425,10 +30425,6 @@
   },
   "equity_curve": [
    [
-    1796104860,
-    4963.78
-   ],
-   [
     1796105040,
     4963.78
    ],
@@ -42422,6 +42418,10 @@
    ],
    [
     1796620113,
+    4963.78
+   ],
+   [
+    1796620238,
     4963.78
    ]
   ],
@@ -42537,10 +42537,6 @@
   },
   "equity_curve": [
    [
-    1796104860,
-    4975.18
-   ],
-   [
     1796105040,
     4975.18
    ],
@@ -54534,6 +54530,10 @@
    ],
    [
     1796620113,
+    4975.18
+   ],
+   [
+    1796620238,
     4975.18
    ]
   ],
@@ -54619,10 +54619,6 @@
   },
   "equity_curve": [
    [
-    1796104860,
-    4993.28
-   ],
-   [
     1796105040,
     4993.28
    ],
@@ -66616,6 +66612,10 @@
    ],
    [
     1796620113,
+    4993.28
+   ],
+   [
+    1796620238,
     4993.28
    ]
   ]
@@ -66826,10 +66826,6 @@
   },
   "equity_curve": [
    [
-    1796104860,
-    4969.22
-   ],
-   [
     1796105040,
     4969.22
    ],
@@ -78823,6 +78819,10 @@
    ],
    [
     1796620113,
+    4969.22
+   ],
+   [
+    1796620238,
     4969.22
    ]
   ],
@@ -82901,10 +82901,6 @@
   },
   "equity_curve": [
    [
-    1796104860,
-    5297.35
-   ],
-   [
     1796105040,
     5297.35
    ],
@@ -94898,6 +94894,10 @@
    ],
    [
     1796620113,
+    5297.35
+   ],
+   [
+    1796620238,
     5297.35
    ]
   ],
@@ -96544,10 +96544,6 @@
   },
   "equity_curve": [
    [
-    1796104860,
-    128183.18
-   ],
-   [
     1796105040,
     128183.18
    ],
@@ -108541,6 +108537,10 @@
    ],
    [
     1796620113,
+    128183.18
+   ],
+   [
+    1796620238,
     128183.18
    ]
   ],
@@ -108725,10 +108725,6 @@
   },
   "equity_curve": [
    [
-    1796104860,
-    4876.96
-   ],
-   [
     1796105040,
     4876.96
    ],
@@ -120722,6 +120718,10 @@
    ],
    [
     1796620113,
+    4876.96
+   ],
+   [
+    1796620238,
     4876.96
    ]
   ],
@@ -120980,10 +120980,6 @@
   },
   "equity_curve": [
    [
-    1796104860,
-    100
-   ],
-   [
     1796105040,
     100
    ],
@@ -132977,6 +132973,10 @@
    ],
    [
     1796620113,
+    100
+   ],
+   [
+    1796620238,
     100
    ]
   ],
