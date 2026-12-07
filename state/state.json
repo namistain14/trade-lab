@@ -125,10 +125,6 @@
   },
   "equity_curve": [
    [
-    1796125994,
-    5145.97
-   ],
-   [
     1796126173,
     5145.97
    ],
@@ -12123,6 +12119,10 @@
    [
     1796641186,
     5163.18
+   ],
+   [
+    1796641389,
+    5169.45
    ]
   ],
   "archive": [
@@ -13977,10 +13977,10 @@
   "trend_seen": {
    "BTCUSDT": 1796626800000,
    "ETHUSDT": 1796626800000,
-   "SOLUSDT": 1796634000000,
-   "BNBUSDT": 1796634000000,
-   "XRPUSDT": 1796634000000,
-   "DOGEUSDT": 1796634000000
+   "SOLUSDT": 1796637600000,
+   "BNBUSDT": 1796637600000,
+   "XRPUSDT": 1796637600000,
+   "DOGEUSDT": 1796637600000
   }
  },
  "gold_news": {
@@ -15196,10 +15196,6 @@
    "last_check_ms": 0
   },
   "equity_curve": [
-   [
-    1796125994,
-    4868.5
-   ],
    [
     1796126173,
     4868.5
@@ -27194,6 +27190,10 @@
    ],
    [
     1796641186,
+    4868.5
+   ],
+   [
+    1796641389,
     4868.5
    ]
   ],
@@ -29968,8 +29968,6 @@
   ]
  },
  "log": [
-  "06.12 19:46 ERROR B5P: No market data for BZ=F: https://query2.finance.yahoo.com: HTTP 200 {\"chart\":{\"result\":[{\"meta\":{\"currency\":\"USD\",\"symbol\":\"BZ=F\",\"exchangeName\":\"NYM\",\"fullExchangeName\":\"NY Mercantile\",\"i",
-  "06.12 19:49 ERROR B5P: No market data for BZ=F: https://query2.finance.yahoo.com: HTTP 200 {\"chart\":{\"result\":[{\"meta\":{\"currency\":\"USD\",\"symbol\":\"BZ=F\",\"exchangeName\":\"NYM\",\"fullExchangeName\":\"NY Mercantile\",\"i",
   "06.12 19:52 ERROR B5P: No market data for BZ=F: https://query2.finance.yahoo.com: HTTP 200 {\"chart\":{\"result\":[{\"meta\":{\"currency\":\"USD\",\"symbol\":\"BZ=F\",\"exchangeName\":\"NYM\",\"fullExchangeName\":\"NY Mercantile\",\"i",
   "06.12 19:55 ERROR B5P: No market data for BZ=F: https://query2.finance.yahoo.com: HTTP 200 {\"chart\":{\"result\":[{\"meta\":{\"currency\":\"USD\",\"symbol\":\"BZ=F\",\"exchangeName\":\"NYM\",\"fullExchangeName\":\"NY Mercantile\",\"i",
   "06.12 19:58 ERROR B5P: No market data for BZ=F: https://query2.finance.yahoo.com: HTTP 200 {\"chart\":{\"result\":[{\"meta\":{\"currency\":\"USD\",\"symbol\":\"BZ=F\",\"exchangeName\":\"NYM\",\"fullExchangeName\":\"NY Mercantile\",\"i",
@@ -30267,7 +30265,9 @@
   "07.12 13:44 N  GPT news failed: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.",
   "07.12 13:44 N  NEWS (45 new) score -0.35 conf 0.50: Fed'in aral\u0131kta faiz art\u0131rmas\u0131n\u0131n beklendi\u011fi ve ilave art\u0131r\u0131mlar\u0131n gelebilece\u011fi haberleri, dolar endeksinin y\u0131l zirvelerine yak\u0131n seyretmesi ve alt\u0131n\u0131n %0,7 d\u00fc\u015ft\u00fc\u011f\u00fcne dair haber gold i\u00e7in bask\u0131 olu\u015fturuyor. \u0130ran sava\u015f\u0131 ve jeopolitik gerilim g\u00fcvenli liman talebini destekleyebilir, ancak bu etki \u015fu an fiyatlarda k\u0131smen yans\u0131m\u0131\u015f g\u00f6r\u00fcn\u00fcyor; ayr\u0131ca dolar kazan\u00e7lar\u0131n\u0131n bir k\u0131sm\u0131n\u0131n geri verilmesi ve Fed beklentisinin belirsizli\u011fi nedeniyle g\u00fcven orta seviyede tutuldu.",
   "07.12 13:56 N  GPT news failed: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.",
-  "07.12 13:56 N  NEWS (9 new) score -0.35 conf 0.50: Fed'in aral\u0131kta faiz art\u0131rmas\u0131n\u0131n beklendi\u011fi ve daha fazla art\u0131r\u0131m ihtimalinin konu\u015fulmas\u0131, g\u00fc\u00e7l\u00fc dolar ve \"alt\u0131n %0,7 d\u00fc\u015ft\u00fc\" haberi alt\u0131n\u0131 bask\u0131l\u0131yor. Hormuz'daki sava\u015f riski ise \"dost ate\u015fi\" a\u00e7\u0131klamas\u0131yla bir miktar yat\u0131\u015ft\u0131; jeopolitik g\u00fcvenli liman talebi zay\u0131f kal\u0131yor. Dolar bir miktar geri verse de Fed beklentisi belirleyici oldu\u011fundan, k\u0131sa vadeli g\u00f6r\u00fcn\u00fcm hafif negatif."
+  "07.12 13:56 N  NEWS (9 new) score -0.35 conf 0.50: Fed'in aral\u0131kta faiz art\u0131rmas\u0131n\u0131n beklendi\u011fi ve daha fazla art\u0131r\u0131m ihtimalinin konu\u015fulmas\u0131, g\u00fc\u00e7l\u00fc dolar ve \"alt\u0131n %0,7 d\u00fc\u015ft\u00fc\" haberi alt\u0131n\u0131 bask\u0131l\u0131yor. Hormuz'daki sava\u015f riski ise \"dost ate\u015fi\" a\u00e7\u0131klamas\u0131yla bir miktar yat\u0131\u015ft\u0131; jeopolitik g\u00fcvenli liman talebi zay\u0131f kal\u0131yor. Dolar bir miktar geri verse de Fed beklentisi belirleyici oldu\u011fundan, k\u0131sa vadeli g\u00f6r\u00fcn\u00fcm hafif negatif.",
+  "07.12 14:03 S3  GPT: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.",
+  "07.12 14:03 S3  KURUL BRENT: i\u015flem yok, \u00fc\u00e7 \u00fcyeden biri cevap vermedi"
  ],
  "gold_big": {
   "account": {
@@ -30454,10 +30454,6 @@
   },
   "equity_curve": [
    [
-    1796125994,
-    4963.78
-   ],
-   [
     1796126173,
     4963.78
    ],
@@ -42451,6 +42447,10 @@
    ],
    [
     1796641186,
+    4963.78
+   ],
+   [
+    1796641389,
     4963.78
    ]
   ],
@@ -42566,10 +42566,6 @@
   },
   "equity_curve": [
    [
-    1796125994,
-    4975.18
-   ],
-   [
     1796126173,
     4975.18
    ],
@@ -54563,6 +54559,10 @@
    ],
    [
     1796641186,
+    4975.18
+   ],
+   [
+    1796641389,
     4975.18
    ]
   ],
@@ -54648,10 +54648,6 @@
   },
   "equity_curve": [
    [
-    1796125994,
-    4993.28
-   ],
-   [
     1796126173,
     4993.28
    ],
@@ -66645,6 +66641,10 @@
    ],
    [
     1796641186,
+    4993.28
+   ],
+   [
+    1796641389,
     4993.28
    ]
   ]
@@ -66855,10 +66855,6 @@
   },
   "equity_curve": [
    [
-    1796125994,
-    4969.22
-   ],
-   [
     1796126173,
     4969.22
    ],
@@ -78852,6 +78848,10 @@
    ],
    [
     1796641186,
+    4969.22
+   ],
+   [
+    1796641389,
     4969.22
    ]
   ],
@@ -82930,10 +82930,6 @@
   },
   "equity_curve": [
    [
-    1796125994,
-    5297.35
-   ],
-   [
     1796126173,
     5297.35
    ],
@@ -94927,6 +94923,10 @@
    ],
    [
     1796641186,
+    5297.35
+   ],
+   [
+    1796641389,
     5297.35
    ]
   ],
@@ -96573,10 +96573,6 @@
   },
   "equity_curve": [
    [
-    1796125994,
-    128183.18
-   ],
-   [
     1796126173,
     128183.18
    ],
@@ -108570,6 +108566,10 @@
    ],
    [
     1796641186,
+    128183.18
+   ],
+   [
+    1796641389,
     128183.18
    ]
   ],
@@ -108754,10 +108754,6 @@
   },
   "equity_curve": [
    [
-    1796125994,
-    4876.96
-   ],
-   [
     1796126173,
     4876.96
    ],
@@ -120751,6 +120747,10 @@
    ],
    [
     1796641186,
+    4876.96
+   ],
+   [
+    1796641389,
     4876.96
    ]
   ],
@@ -121009,10 +121009,6 @@
   },
   "equity_curve": [
    [
-    1796125994,
-    100
-   ],
-   [
     1796126173,
     100
    ],
@@ -133006,6 +133002,10 @@
    ],
    [
     1796641186,
+    100
+   ],
+   [
+    1796641389,
     100
    ]
   ],
@@ -133388,22 +133388,31 @@
     },
     "scored": true,
     "move_pct": -0.9
+   },
+   {
+    "t": 1796641389113,
+    "sym": "BRENT",
+    "ref": 92.37000274658203,
+    "votes": {
+     "fable": "wait",
+     "deepseek": "wait"
+    }
    }
   ],
   "block_note": null,
   "day": {
    "date": "2026-12-07",
-   "councils": 4
+   "councils": 5
   },
   "seen": {
-   "NVDA": 1796639400000,
-   "AAPL": 1796639400000,
-   "TSLA": 1796639400000,
-   "BRENT": 1796639400000,
-   "WTI": 1796639400000
+   "NVDA": 1796640300000,
+   "AAPL": 1796640300000,
+   "TSLA": 1796640300000,
+   "BRENT": 1796640300000,
+   "WTI": 1796640300000
   },
   "cal": {
-   "ts": 1796607136872,
+   "ts": 1796641366585,
    "events": [
     {
      "t": 1796842800000,
@@ -133440,18 +133449,18 @@
    ],
    "ok": true
   },
-  "last_council": 1796622429719,
+  "last_council": 1796641367399,
   "last_sym": {
    "AAPL": 1796396497064,
    "TSLA": 1796408260140,
    "WTI": 1796622429719,
-   "BRENT": 1796620063749,
+   "BRENT": 1796641367399,
    "NVDA": 1796398251425
   },
   "view": {
-   "ts": 1796622459779,
-   "claude": "WTI crude oil \u2014 cevap yok",
-   "gpt": "DeepSeek: wait (0.15) 4 saatlik trend belirsiz, 1 saatlik d\u00fc\u015f\u00fc\u015f ve 15 dakikal\u0131k a\u015f\u0131r\u0131 al\u0131m haberlerle \u00e7eli\u015fiyor; fiyat yap\u0131s\u0131 net de\u011fil, i\u015flem i\u00e7in yeterli uyum yok."
+   "ts": 1796641389113,
+   "claude": "Brent crude oil \u2014 wait (0.62): 1 saatlik trend yukar\u0131 olsa da 93.43 zirvesinden sert reddedilme var, 15 dakikal\u0131kta d\u00fc\u015fen tepeler ve dipler olu\u015fuyor, fiyat EMA50 alt\u0131nda; d\u00f6n\u00fc\u015f hen\u00fcz teyit edilmedi. Haberler de kar\u0131\u015f\u0131k (tanker sald\u0131r\u0131lar\u0131 yukar\u0131, Aramco fiyat indirimi ve",
+   "gpt": "DeepSeek: wait (0.20) 4 saatlik trend belirsiz, haberler kar\u0131\u015f\u0131k ve 15 dakikal\u0131k toparlanma hen\u00fcz teyit edilmedi; bekle en do\u011frusu."
   }
  }
 }
