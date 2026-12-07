@@ -1,7 +1,7 @@
 # trade-lab — SANAL işlem denemesi
 
 > ⚠️ Bu tamamen **sanal (paper) trading**. Hiçbir borsaya emir gitmez, gerçek para yoktur.
-> Son güncelleme: 07.12.2026 09:26 (İstanbul)
+> Son güncelleme: 07.12.2026 09:29 (İstanbul)
 
 ## Bot A — Kripto 1 saatlik trend (x1)
 
@@ -103,7 +103,6 @@ Son işlemler:
 ## Son olaylar
 
 ```
-07.12 08:47 S3  KURUL WTI: işlem yok, üç üyeden biri cevap vermedi
 07.12 08:50 B  NEWS failed: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011Chmqn5Catnb8UUzHegVoE, path: /v1/messages, type: invalid_request_error)
 07.12 08:53 B  NEWS failed: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011Chmr1Bxk5w9cssCP5EY44, path: /v1/messages, type: invalid_request_error)
 07.12 08:56 B  NEWS failed: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011ChmrEV8ihmcWJ8KL56Ffr, path: /v1/messages, type: invalid_request_error)
@@ -118,6 +117,7 @@ Son işlemler:
 07.12 09:20 B  NEWS failed: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011Chmt7fB1LMMmMJUtaoxag, path: /v1/messages, type: invalid_request_error)
 07.12 09:23 B  NEWS failed: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011ChmtLvaZoqJ8qXuN1qKE8, path: /v1/messages, type: invalid_request_error)
 07.12 09:26 B  NEWS failed: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011ChmtaCUtscb1XBB6LD5aq, path: /v1/messages, type: invalid_request_error)
+07.12 09:29 B  NEWS failed: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011ChmtoVf82uGAibCUVJY7g, path: /v1/messages, type: invalid_request_error)
 ```
 
 Günlük analiz raporları: `reports/` klasörü. Ayarlar: `config.yaml`.
