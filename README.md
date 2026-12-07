@@ -1,7 +1,7 @@
 # trade-lab — SANAL işlem denemesi
 
 > ⚠️ Bu tamamen **sanal (paper) trading**. Hiçbir borsaya emir gitmez, gerçek para yoktur.
-> Son güncelleme: 07.12.2026 22:07 (İstanbul)
+> Son güncelleme: 07.12.2026 22:10 (İstanbul)
 
 ## Bot A — Kripto 1 saatlik trend (x1)
 
@@ -12,7 +12,7 @@
 | Kazanma oranı | %0.0 | %75.0 |
 | Ödenen komisyon/spread | 0.00 $ | 6.58 $ |
 
-**Hesap değeri: 5,193.42 $** (başlangıç 5,000 $, +193.42 $ / %+3.87)
+**Hesap değeri: 5,186.62 $** (başlangıç 5,000 $, +186.62 $ / %+3.73)
 
 Açık pozisyonlar: BTCUSDT short @ 47922.73 (TP 44824.46 / SL 49471.87); ETHUSDT short @ 1491.04 (TP 1402.86 / SL 1535.13)
 
@@ -34,7 +34,7 @@ Son işlemler:
 | Kazanma oranı | %40.0 | %46.0 |
 | Ödenen komisyon/spread | 60.06 $ | 2367.21 $ |
 
-**Hesap değeri: 5,245.72 $** (başlangıç 5,000 $, +245.72 $ / %+4.91)
+**Hesap değeri: 5,234.27 $** (başlangıç 5,000 $, +234.27 $ / %+4.69)
 
 Açık pozisyonlar: PAXGUSDT short @ 3734.24 (TP 3723.04 / SL 3741.71)
 
@@ -83,7 +83,7 @@ Son işlemler:
 | Kazanma oranı | %0.0 | %52.5 |
 | Ödenen komisyon/spread | 0.00 $ | 0.00 $ |
 
-**Hesap değeri: 126,032.42 $** (başlangıç 100,000 $, +26032.42 $ / %+26.03)
+**Hesap değeri: 126,057.66 $** (başlangıç 100,000 $, +26057.66 $ / %+26.06)
 
 Açık pozisyonlar: AAPL long @ 346.66 (TP 351.84 / SL 343.17); NVDA long @ 130.49 (TP 132.51 / SL 129.24); QQQ long @ 647.15 (TP 656.99 / SL 640.81); SPY short @ 723.78 (TP 712.05 / SL 730.12)
 
@@ -158,7 +158,6 @@ Son işlemler:
 ## Son olaylar
 
 ```
-07.12 21:24 B5  CLOSE short stop: -56.02 USD
 07.12 21:24 N  NEWS (7 new) score -0.25 conf 0.50: Piyasa Fed'in faiz artırımı ve yakında açıklanacak ABD TÜFE verisi nedeniyle temkinli; bu durum reel faiz ve dolar beklentilerini yukarı çekerek altı baskılıyor. Hürmüz'deki F-16 düşürme olayı ve İran savaşı güvenli liman talebini destekliyor, ancak bu etki sınırlı kalıyor; Polonya'nın 1.000 ton altın alım planı ise uzun vadeli destek sağlıyor.
 07.12 21:24 N  GPT  score +0.20 conf 0.38: İran savaşında bir F-16’nın düşürüldüğü haberi kısa vadede güvenli liman talebini destekleyebilir. Ancak Fed’in faiz artıracağı beklentisi altını baskılıyor ve altın fiyatına dair başlıklar çelişkili; bu nedenle net yön ve güven sınırlı.
 07.12 21:34 B6  karar turu: Claude «Endeksler günü ekside geçirse de son bir saatte hafif toparlanma var; teknoloji tarafında satış baskısı henüz tam dağılmış değil.» / GPT «Endekslerde sınırlı toparlanma görülse de teknoloji hisselerindeki günlük zayıflık sürüyor.»
@@ -173,6 +172,7 @@ Son işlemler:
 07.12 21:58 B6  karar turu: Claude «Piyasa gün genelinde teknoloji ağırlıklı satış baskısında ve son yarım saatte SPY/QQQ hafifçe geri çekiliyor, kapanışa doğru temkinli negatif görünüm hakim.» / GPT «Endekslerde son bölümde satış baskısı artıyor, ancak kapanışa yaklaşık bir saat kala yeni pozisyon için belirgin yön avantajı yok.»
 07.12 22:01 N  NEWS (18 new) score +0.10 conf 0.25: Yeni başlıkların çoğu genel savaş haberi ve gündelik konular; altın fiyatını doğrudan etkileyecek Fed, enflasyon, dolar veya merkez bankası alımı haberi yok. İran savaşı ve Ukrayna gerilimi sürdüğü için hafif bir güvenli liman desteği var, ancak bu haberler büyük ölçüde fiyatlanmış durumda, bu yüzden etki çok sınırlı.
 07.12 22:01 N  GPT  score +0.14 conf 0.28: Ukrayna’ya yeni füze paketi ve Rusya savaşının kışın da sürebileceği açıklaması güvenli liman talebini hafifçe destekleyebilir. Ancak bunlar doğrudan yeni bir çatışma tırmanışı değil; yaptırımların kaldırılması gibi karşıt ve belirsiz haberler de etkiyi sınırlıyor.
+07.12 22:10 B6  karar turu: Claude «Piyasa özellikle teknoloji tarafında satış baskısı altında, ancak son bir saatte endeksler yatay seyrederek dengelenme sinyali veriyor.» / GPT «Endekslerde günlük kayıplara rağmen son saatte yatay seyir ve kapanışa kalan kısa süre, yeni yönlü işlemlerin cazibesini azaltıyor.»
 ```
 
 Günlük analiz raporları: `reports/` klasörü. Ayarlar: `config.yaml`.
