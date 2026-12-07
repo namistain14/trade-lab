@@ -125,10 +125,6 @@
   },
   "equity_curve": [
    [
-    1796134376,
-    5145.97
-   ],
-   [
     1796134562,
     5145.97
    ],
@@ -12123,6 +12119,10 @@
    [
     1796649581,
     5225.12
+   ],
+   [
+    1796649772,
+    5230.62
    ]
   ],
   "archive": [
@@ -15197,10 +15197,6 @@
   },
   "equity_curve": [
    [
-    1796134376,
-    4868.5
-   ],
-   [
     1796134562,
     4868.5
    ],
@@ -27195,28 +27191,32 @@
    [
     1796649581,
     4868.5
+   ],
+   [
+    1796649772,
+    4868.5
    ]
   ],
   "news": {
-   "score": -0.1,
-   "confidence": 0.35,
-   "reason": "Piyasa, yakla\u015fan Fed toplant\u0131s\u0131 ve CPI verisi \u00f6ncesinde s\u0131k\u0131la\u015fma (faiz art\u0131r\u0131m\u0131) beklentisine odakl\u0131; bu, alt\u0131n i\u00e7in k\u0131sa vadede bask\u0131 olu\u015fturuyor. Buna kar\u015f\u0131n ABD tahvil getirilerinin d\u00fc\u015fmesi ve dolar\u0131n hafif geri \u00e7ekilmesi alt\u0131n\u0131 destekliyor, bu y\u00fczden etki s\u0131n\u0131rl\u0131 ve y\u00f6n belirsiz.",
+   "score": 0.15,
+   "confidence": 0.45,
+   "reason": "Zay\u0131f ABD istihdam verisi sonras\u0131 alt\u0131n y\u00fckseldi, dolar geriledi ve ABD tahvil getirileri d\u00fc\u015ft\u00fc; \u00c7in'in resmi alt\u0131n rezervlerini art\u0131rmas\u0131 yap\u0131sal olarak destekleyici. Buna kar\u015f\u0131n Fed'in bu hafta faiz art\u0131rmas\u0131 beklentisi ve Warsh'un s\u0131k\u0131la\u015ft\u0131rma y\u00f6nl\u00fc beklentileri alt\u0131na bask\u0131 yapabilir; bu beklentiler b\u00fcy\u00fck \u00f6l\u00e7\u00fcde fiyatlanm\u0131\u015f oldu\u011fu i\u00e7in net etki s\u0131n\u0131rl\u0131 ve y\u00f6n belirsiz kal\u0131yor.",
    "n": 45,
-   "ts": 1796649044495,
-   "new_headlines": 12,
+   "ts": 1796649763683,
+   "new_headlines": 4,
    "key_events": [
     "Gold falls 0.7% as investors assess Fed rate outlook (10:41 UTC)",
     "Jobs report may resurface Fed debate but won't stop rate hike (11:23 UTC)",
     "UAE gold prices fall ahead of Fed decision (11:26 UTC)"
    ],
    "gpt": {
-    "score": 0.24,
-    "confidence": 0.38,
-    "reason": "ABD dolar\u0131ndaki geri \u00e7ekilme ve Hazine tahvil getirilerindeki d\u00fc\u015f\u00fc\u015f k\u0131sa vadede alt\u0131n\u0131 destekliyor; Rusya\u2019n\u0131n sava\u015f\u0131 yak\u0131n zamanda bitirmesinin beklenmemesi de g\u00fcvenli liman talebine katk\u0131 sa\u011flayabilir. Ancak Fed ve enflasyon verisi \u00f6ncesindeki belirsizlik ile olas\u0131 s\u0131k\u0131la\u015fma beklentileri y\u00fckseli\u015fi ",
+    "score": 0.12,
+    "confidence": 0.34,
+    "reason": "Dolar\u0131n geri \u00e7ekilmesi ve tahvil getirilerindeki d\u00fc\u015f\u00fc\u015f k\u0131sa vadede alt\u0131na hafif destek sa\u011fl\u0131yor; \u00c7in\u2019in resmi alt\u0131n rezervlerinde y\u00fckseli\u015f haberi de olumlu, ancak etkisi daha \u00e7ok uzun vadeli. Fed\u2019in faiz art\u0131r\u0131m\u0131 beklentisi ve yakla\u015fan enflasyon verileri bu deste\u011fi s\u0131n\u0131rl\u0131yor.",
     "key_events": [
-     "ABD tahvil getirileri geriledi",
-     "ABD dolar\u0131 geri \u00e7ekildi",
-     "Rusya-Ukrayna sava\u015f\u0131n\u0131n s\u00fcrmesi bekleniyor"
+     "Dolar geri \u00e7ekildi, tahvil getirileri d\u00fc\u015ft\u00fc",
+     "\u00c7in\u2019in resmi alt\u0131n rezervlerinde y\u00fckseli\u015f beklentisi",
+     "Fed faiz art\u0131r\u0131m\u0131 ve enflasyon verisi belirsizli\u011fi"
     ],
     "model": "gpt-6-luna"
    },
@@ -27224,15 +27224,6 @@
    "score_note": "none"
   },
   "news_history": [
-   {
-    "ts": 1796020107338,
-    "score": -0.3,
-    "confidence": 0.5,
-    "reason": "Fed faiz art\u0131r\u0131m\u0131 beklentileri ve 20 ayl\u0131k zirveye yak\u0131n seyreden dolar, alt\u0131n i\u00e7in bask\u0131 olu\u015fturuyor; alt\u0131n 3.650-3.700 dolar band\u0131nda \u00fc\u00e7\u00fcnc\u00fc ayl\u0131k d\u00fc\u015f\u00fc\u015fe i\u015faret ediyor. Buna kar\u015f\u0131n k\u00fcresel hisse y\u00fckseli\u015fi ve jeopolitik risklerin s\u00fcrmesi k\u0131sa vadede s\u0131n\u0131rl\u0131 bir destek sa\u011flayabilir, ayr\u0131ca bekleyen ABD istihdam raporu volatiliteyi art\u0131rabilir; bu nedenle sinyal orta d\u00fczeyde ve \u00e7eli\u015fkili.",
-    "new": 13,
-    "gpt_score": null,
-    "gpt_confidence": null
-   },
    {
     "ts": 1796020828286,
     "score": -0.4,
@@ -29923,16 +29914,29 @@
     "new": 12,
     "gpt_score": 0.24,
     "gpt_confidence": 0.38
+   },
+   {
+    "ts": 1796649763683,
+    "score": 0.15,
+    "confidence": 0.45,
+    "reason": "Zay\u0131f ABD istihdam verisi sonras\u0131 alt\u0131n y\u00fckseldi, dolar geriledi ve ABD tahvil getirileri d\u00fc\u015ft\u00fc; \u00c7in'in resmi alt\u0131n rezervlerini art\u0131rmas\u0131 yap\u0131sal olarak destekleyici. Buna kar\u015f\u0131n Fed'in bu hafta faiz art\u0131rmas\u0131 beklentisi ve Warsh'un s\u0131k\u0131la\u015ft\u0131rma y\u00f6nl\u00fc beklentileri alt\u0131na bask\u0131 yapabilir; bu beklentiler b\u00fcy\u00fck \u00f6l\u00e7\u00fcde fiyatlanm\u0131\u015f oldu\u011fu i\u00e7in net etki s\u0131n\u0131rl\u0131 ve y\u00f6n belirsiz kal\u0131yor.",
+    "new": 4,
+    "gpt_score": 0.12,
+    "gpt_confidence": 0.34
    }
   ],
   "news_calls": {
    "date": "2026-12-07",
-   "n": 13
+   "n": 14
   },
   "news_seen": [
+   "Glencore trims copper outlook but eyes output rebound - Mining.com",
+   "What this remote location reveals about your energy bills",
+   "One of last surviving second world war Navajo code talkers dies aged (about) 101 - The Guardian",
    "Elon Musk's Tesla and SpaceX call off talks over mega-merger",
    "Japanese Yen finds some breathing room as US Dollar retreats - FXStreet",
    "Italian president calls for sanctions over violations of international humanitarian law - Anadolu Ajans\u0131",
+   "China set to become third-largest country holder of official gold reserves - Reuters",
    "U.S. Treasury, Eurozone Government Bond Yields Turn Lower - WSJ",
    "CIA director says Russia unlikely to end war with Ukraine this winter - WPLG Local 10",
    "Wall Street Federal Reserve Data Critique: Waller Sees January Follow-Up - \u0634\u0628\u0643\u0629 \u062a\u0648\u0627\u0635\u0644 \u0627\u0644\u0625\u062e\u0628\u0627\u0631\u064a\u0629",
@@ -29968,18 +29972,12 @@
    "US Dollar to retain appeal as Fed tightens - Societe Generale - www.tmgm.com",
    "My Death By Audio Mini Fuzz War has landed - and yes it's exactly that same mighty Big Muff on steroids sound we all known and love - just in a tiny package! - Guitar Pedal X",
    "Trump Administration Shines a Light on an \u2018Intriguing\u2019 Fed-Treasury Idea - Bloomberg",
+   "The Fed is set to raise rates this week. Its next move is less clear. - Yahoo Finance",
    "Museum\u2019s \u2018War of the Worlds\u2019 Jan. 7, 2027 - Cleveland Jewish News",
-   "Trump insists Americans face no inflation and that the Fed killed the housing market\u2014calling for a \u2018giant\u2019 cut when Wall Street expects Warsh to hike - Fortune",
-   "New 23-hour-a-day Wall Street trading kicks off",
-   "Allied Gold Corporation (AAUC.TO) Stock Price, News, Quote & History - Yahoo! Finance Canada",
-   "Gold Rate Today, Dec 7: Yellow Metal Trades Higher While Silver - APAC Media",
-   "One of last surviving second world war Navajo code talkers dies aged (about) 101 - The Guardian",
-   "Nigeria declared free of Ebola after 42-day monitoring period"
+   "Trump insists Americans face no inflation and that the Fed killed the housing market\u2014calling for a \u2018giant\u2019 cut when Wall Street expects Warsh to hike - Fortune"
   ]
  },
  "log": [
-  "06.12 21:30 ERROR B5P: No market data for BZ=F: https://query2.finance.yahoo.com: HTTP 200 {\"chart\":{\"result\":[{\"meta\":{\"currency\":\"USD\",\"symbol\":\"BZ=F\",\"exchangeName\":\"NYM\",\"fullExchangeName\":\"NY Mercantile\",\"i",
-  "06.12 21:33 ERROR B5P: No market data for BZ=F: https://query2.finance.yahoo.com: HTTP 200 {\"chart\":{\"result\":[{\"meta\":{\"currency\":\"USD\",\"symbol\":\"BZ=F\",\"exchangeName\":\"NYM\",\"fullExchangeName\":\"NY Mercantile\",\"i",
   "06.12 21:36 ERROR B5P: No market data for BZ=F: https://query2.finance.yahoo.com: HTTP 200 {\"chart\":{\"result\":[{\"meta\":{\"currency\":\"USD\",\"symbol\":\"BZ=F\",\"exchangeName\":\"NYM\",\"fullExchangeName\":\"NY Mercantile\",\"i",
   "06.12 21:39 ERROR B5P: No market data for BZ=F: https://query2.finance.yahoo.com: HTTP 200 {\"chart\":{\"result\":[{\"meta\":{\"currency\":\"USD\",\"symbol\":\"BZ=F\",\"exchangeName\":\"NYM\",\"fullExchangeName\":\"NY Mercantile\",\"i",
   "06.12 21:42 ERROR B5P: No market data for BZ=F: https://query2.finance.yahoo.com: HTTP 200 {\"chart\":{\"result\":[{\"meta\":{\"currency\":\"USD\",\"symbol\":\"BZ=F\",\"exchangeName\":\"NYM\",\"fullExchangeName\":\"NY Mercantile\",\"i",
@@ -30277,7 +30275,9 @@
   "07.12 15:58 N  GPT  score +0.05 conf 0.34: \u0130ran sava\u015f\u0131 kaynakl\u0131 enerji bask\u0131s\u0131 ve Rusya\u2019ya yapt\u0131r\u0131mlar\u0131n s\u00fcrece\u011fi mesaj\u0131 g\u00fcvenli liman talebini destekleyebilir; ancak dolar\u0131n Fed ve enflasyon verileri \u00f6ncesinde g\u00fc\u00e7l\u00fc seyri alt\u0131n\u0131 s\u0131n\u0131rl\u0131yor. Yeni ba\u015fl\u0131klar k\u0131sa vadeli y\u00f6n i\u00e7in net bir kataliz\u00f6r sunmad\u0131\u011f\u0131ndan etki b\u00fcy\u00fck olas\u0131l\u0131kla hafif ve ka",
   "07.12 16:10 N  NEWS (12 new) score -0.10 conf 0.35: Piyasa, yakla\u015fan Fed toplant\u0131s\u0131 ve CPI verisi \u00f6ncesinde s\u0131k\u0131la\u015fma (faiz art\u0131r\u0131m\u0131) beklentisine odakl\u0131; bu, alt\u0131n i\u00e7in k\u0131sa vadede bask\u0131 olu\u015fturuyor. Buna kar\u015f\u0131n ABD tahvil getirilerinin d\u00fc\u015fmesi ve dolar\u0131n hafif geri \u00e7ekilmesi alt\u0131n\u0131 destekliyor, bu y\u00fczden etki s\u0131n\u0131rl\u0131 ve y\u00f6n belirsiz.",
   "07.12 16:10 N  GPT  score +0.24 conf 0.38: ABD dolar\u0131ndaki geri \u00e7ekilme ve Hazine tahvil getirilerindeki d\u00fc\u015f\u00fc\u015f k\u0131sa vadede alt\u0131n\u0131 destekliyor; Rusya\u2019n\u0131n sava\u015f\u0131 yak\u0131n zamanda bitirmesinin beklenmemesi de g\u00fcvenli liman talebine katk\u0131 sa\u011flayabilir. Ancak Fed ve enflasyon verisi \u00f6ncesindeki belirsizlik ile olas\u0131 s\u0131k\u0131la\u015fma beklentileri y\u00fckseli\u015fi ",
-  "07.12 16:16 AG  GPT SILVER: i\u015flem yok, bekle. Saatlik trend etiketi yukar\u0131 olsa da fiyat hem saatlik EMA50'nin hem de 15 dakikal\u0131k ortalamalar\u0131n alt\u0131nda; d\u00fc\u015fen kapan\u0131\u015flar kar\u015f\u0131s\u0131nda RSI'"
+  "07.12 16:16 AG  GPT SILVER: i\u015flem yok, bekle. Saatlik trend etiketi yukar\u0131 olsa da fiyat hem saatlik EMA50'nin hem de 15 dakikal\u0131k ortalamalar\u0131n alt\u0131nda; d\u00fc\u015fen kapan\u0131\u015flar kar\u015f\u0131s\u0131nda RSI'",
+  "07.12 16:22 N  NEWS (4 new) score +0.15 conf 0.45: Zay\u0131f ABD istihdam verisi sonras\u0131 alt\u0131n y\u00fckseldi, dolar geriledi ve ABD tahvil getirileri d\u00fc\u015ft\u00fc; \u00c7in'in resmi alt\u0131n rezervlerini art\u0131rmas\u0131 yap\u0131sal olarak destekleyici. Buna kar\u015f\u0131n Fed'in bu hafta faiz art\u0131rmas\u0131 beklentisi ve Warsh'un s\u0131k\u0131la\u015ft\u0131rma y\u00f6nl\u00fc beklentileri alt\u0131na bask\u0131 yapabilir; bu beklentiler b\u00fcy\u00fck \u00f6l\u00e7\u00fcde fiyatlanm\u0131\u015f oldu\u011fu i\u00e7in net etki s\u0131n\u0131rl\u0131 ve y\u00f6n belirsiz kal\u0131yor.",
+  "07.12 16:22 N  GPT  score +0.12 conf 0.34: Dolar\u0131n geri \u00e7ekilmesi ve tahvil getirilerindeki d\u00fc\u015f\u00fc\u015f k\u0131sa vadede alt\u0131na hafif destek sa\u011fl\u0131yor; \u00c7in\u2019in resmi alt\u0131n rezervlerinde y\u00fckseli\u015f haberi de olumlu, ancak etkisi daha \u00e7ok uzun vadeli. Fed\u2019in faiz art\u0131r\u0131m\u0131 beklentisi ve yakla\u015fan enflasyon verileri bu deste\u011fi s\u0131n\u0131rl\u0131yor."
  ],
  "gold_big": {
   "account": {
@@ -30464,10 +30464,6 @@
   },
   "equity_curve": [
    [
-    1796134376,
-    4963.78
-   ],
-   [
     1796134562,
     4963.78
    ],
@@ -42461,6 +42457,10 @@
    ],
    [
     1796649581,
+    4963.78
+   ],
+   [
+    1796649772,
     4963.78
    ]
   ],
@@ -42576,10 +42576,6 @@
   },
   "equity_curve": [
    [
-    1796134376,
-    4975.18
-   ],
-   [
     1796134562,
     4975.18
    ],
@@ -54573,6 +54569,10 @@
    ],
    [
     1796649581,
+    4975.18
+   ],
+   [
+    1796649772,
     4975.18
    ]
   ],
@@ -54658,10 +54658,6 @@
   },
   "equity_curve": [
    [
-    1796134376,
-    4993.28
-   ],
-   [
     1796134562,
     4993.28
    ],
@@ -66655,6 +66651,10 @@
    ],
    [
     1796649581,
+    4993.28
+   ],
+   [
+    1796649772,
     4993.28
    ]
   ]
@@ -66865,10 +66865,6 @@
   },
   "equity_curve": [
    [
-    1796134376,
-    4969.22
-   ],
-   [
     1796134562,
     4969.22
    ],
@@ -78862,6 +78858,10 @@
    ],
    [
     1796649581,
+    4969.22
+   ],
+   [
+    1796649772,
     4969.22
    ]
   ],
@@ -82976,10 +82976,6 @@
    "last_check_ms": 0
   },
   "equity_curve": [
-   [
-    1796134376,
-    5297.35
-   ],
    [
     1796134562,
     5297.35
@@ -94975,6 +94971,10 @@
    [
     1796649581,
     5376.23
+   ],
+   [
+    1796649772,
+    5363.57
    ]
   ],
   "news_calls": {
@@ -96620,10 +96620,6 @@
   },
   "equity_curve": [
    [
-    1796134376,
-    128183.18
-   ],
-   [
     1796134562,
     128183.18
    ],
@@ -108617,6 +108613,10 @@
    ],
    [
     1796649581,
+    128183.18
+   ],
+   [
+    1796649772,
     128183.18
    ]
   ],
@@ -108801,10 +108801,6 @@
   },
   "equity_curve": [
    [
-    1796134376,
-    4876.96
-   ],
-   [
     1796134562,
     4876.96
    ],
@@ -120798,6 +120794,10 @@
    ],
    [
     1796649581,
+    4876.96
+   ],
+   [
+    1796649772,
     4876.96
    ]
   ],
@@ -121056,10 +121056,6 @@
   },
   "equity_curve": [
    [
-    1796134376,
-    100
-   ],
-   [
     1796134562,
     100
    ],
@@ -133053,6 +133049,10 @@
    ],
    [
     1796649581,
+    100
+   ],
+   [
+    1796649772,
     100
    ]
   ],
@@ -133729,6 +133729,10 @@
    [
     1796649581,
     9.7
+   ],
+   [
+    1796649772,
+    9.77
    ]
   ],
   "day": {
@@ -134007,6 +134011,10 @@
    ],
    [
     1796649581,
+    10
+   ],
+   [
+    1796649772,
     10
    ]
   ],
@@ -134309,6 +134317,10 @@
    [
     1796649581,
     8.9
+   ],
+   [
+    1796649772,
+    8.81
    ]
   ],
   "day": {
