@@ -96,10 +96,6 @@
   },
   "equity_curve": [
    [
-    1796107201,
-    5145.97
-   ],
-   [
     1796107239,
     5145.97
    ],
@@ -12093,6 +12089,10 @@
    ],
    [
     1796622248,
+    5145.97
+   ],
+   [
+    1796622459,
     5145.97
    ]
   ],
@@ -15168,10 +15168,6 @@
   },
   "equity_curve": [
    [
-    1796107201,
-    4868.5
-   ],
-   [
     1796107239,
     4868.5
    ],
@@ -27165,6 +27161,10 @@
    ],
    [
     1796622248,
+    4868.5
+   ],
+   [
+    1796622459,
     4868.5
    ]
   ],
@@ -29939,10 +29939,6 @@
   ]
  },
  "log": [
-  "06.12 14:24 ERROR B5P: No market data for BZ=F: https://query2.finance.yahoo.com: HTTP 200 {\"chart\":{\"result\":[{\"meta\":{\"currency\":\"USD\",\"symbol\":\"BZ=F\",\"exchangeName\":\"NYM\",\"fullExchangeName\":\"NY Mercantile\",\"i",
-  "06.12 14:27 ERROR B5P: No market data for BZ=F: https://query2.finance.yahoo.com: HTTP 200 {\"chart\":{\"result\":[{\"meta\":{\"currency\":\"USD\",\"symbol\":\"BZ=F\",\"exchangeName\":\"NYM\",\"fullExchangeName\":\"NY Mercantile\",\"i",
-  "06.12 14:30 ERROR B5P: No market data for BZ=F: https://query2.finance.yahoo.com: HTTP 200 {\"chart\":{\"result\":[{\"meta\":{\"currency\":\"USD\",\"symbol\":\"BZ=F\",\"exchangeName\":\"NYM\",\"fullExchangeName\":\"NY Mercantile\",\"i",
-  "06.12 14:33 ERROR B5P: No market data for BZ=F: https://query2.finance.yahoo.com: HTTP 200 {\"chart\":{\"result\":[{\"meta\":{\"currency\":\"USD\",\"symbol\":\"BZ=F\",\"exchangeName\":\"NYM\",\"fullExchangeName\":\"NY Mercantile\",\"i",
   "06.12 14:36 ERROR B5P: No market data for BZ=F: https://query2.finance.yahoo.com: HTTP 200 {\"chart\":{\"result\":[{\"meta\":{\"currency\":\"USD\",\"symbol\":\"BZ=F\",\"exchangeName\":\"NYM\",\"fullExchangeName\":\"NY Mercantile\",\"i",
   "06.12 14:37 ERROR B5P: No market data for BZ=F: https://query2.finance.yahoo.com: HTTP 200 {\"chart\":{\"result\":[{\"meta\":{\"currency\":\"USD\",\"symbol\":\"BZ=F\",\"exchangeName\":\"NYM\",\"fullExchangeName\":\"NY Mercantile\",\"i",
   "06.12 14:40 ERROR B5P: No market data for BZ=F: https://query2.finance.yahoo.com: HTTP 200 {\"chart\":{\"result\":[{\"meta\":{\"currency\":\"USD\",\"symbol\":\"BZ=F\",\"exchangeName\":\"NYM\",\"fullExchangeName\":\"NY Mercantile\",\"i",
@@ -30238,7 +30234,11 @@
   "07.12 08:35 B  NEWS failed: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011Chmpdi12syVXtZRZDCv8F, path: /v1/messages, type: invalid_request_error)",
   "07.12 08:38 B  NEWS failed: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011Chmprx6DvS7kxGxfheify, path: /v1/messages, type: invalid_request_error)",
   "07.12 08:41 B  NEWS failed: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011Chmq68gZtTm48C2AWMbyr, path: /v1/messages, type: invalid_request_error)",
-  "07.12 08:44 B  NEWS failed: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011ChmqKSXUgaBMsJ228PKbL, path: /v1/messages, type: invalid_request_error)"
+  "07.12 08:44 B  NEWS failed: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011ChmqKSXUgaBMsJ228PKbL, path: /v1/messages, type: invalid_request_error)",
+  "07.12 08:47 B  NEWS failed: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011ChmqYhWzQRbW6EBqGH1Hi, path: /v1/messages, type: invalid_request_error)",
+  "07.12 08:47 S3  Fable: Claude cevap vermedi: claude-fable-5-2: 400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anth",
+  "07.12 08:47 S3  GPT: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.",
+  "07.12 08:47 S3  KURUL WTI: i\u015flem yok, \u00fc\u00e7 \u00fcyeden biri cevap vermedi"
  ],
  "gold_big": {
   "account": {
@@ -30425,10 +30425,6 @@
   },
   "equity_curve": [
    [
-    1796107201,
-    4963.78
-   ],
-   [
     1796107239,
     4963.78
    ],
@@ -42422,6 +42418,10 @@
    ],
    [
     1796622248,
+    4963.78
+   ],
+   [
+    1796622459,
     4963.78
    ]
   ],
@@ -42537,10 +42537,6 @@
   },
   "equity_curve": [
    [
-    1796107201,
-    4975.18
-   ],
-   [
     1796107239,
     4975.18
    ],
@@ -54534,6 +54530,10 @@
    ],
    [
     1796622248,
+    4975.18
+   ],
+   [
+    1796622459,
     4975.18
    ]
   ],
@@ -54619,10 +54619,6 @@
   },
   "equity_curve": [
    [
-    1796107201,
-    4993.28
-   ],
-   [
     1796107239,
     4993.28
    ],
@@ -66616,6 +66612,10 @@
    ],
    [
     1796622248,
+    4993.28
+   ],
+   [
+    1796622459,
     4993.28
    ]
   ]
@@ -66826,10 +66826,6 @@
   },
   "equity_curve": [
    [
-    1796107201,
-    4969.22
-   ],
-   [
     1796107239,
     4969.22
    ],
@@ -78823,6 +78819,10 @@
    ],
    [
     1796622248,
+    4969.22
+   ],
+   [
+    1796622459,
     4969.22
    ]
   ],
@@ -82901,10 +82901,6 @@
   },
   "equity_curve": [
    [
-    1796107201,
-    5297.35
-   ],
-   [
     1796107239,
     5297.35
    ],
@@ -94898,6 +94894,10 @@
    ],
    [
     1796622248,
+    5297.35
+   ],
+   [
+    1796622459,
     5297.35
    ]
   ],
@@ -96544,10 +96544,6 @@
   },
   "equity_curve": [
    [
-    1796107201,
-    128183.18
-   ],
-   [
     1796107239,
     128183.18
    ],
@@ -108541,6 +108537,10 @@
    ],
    [
     1796622248,
+    128183.18
+   ],
+   [
+    1796622459,
     128183.18
    ]
   ],
@@ -108725,10 +108725,6 @@
   },
   "equity_curve": [
    [
-    1796107201,
-    4876.96
-   ],
-   [
     1796107239,
     4876.96
    ],
@@ -120722,6 +120718,10 @@
    ],
    [
     1796622248,
+    4876.96
+   ],
+   [
+    1796622459,
     4876.96
    ]
   ],
@@ -120980,10 +120980,6 @@
   },
   "equity_curve": [
    [
-    1796107201,
-    100
-   ],
-   [
     1796107239,
     100
    ],
@@ -132977,6 +132973,10 @@
    ],
    [
     1796622248,
+    100
+   ],
+   [
+    1796622459,
     100
    ]
   ],
@@ -133345,19 +133345,27 @@
     "votes": {
      "deepseek": "wait"
     }
+   },
+   {
+    "t": 1796622459779,
+    "sym": "WTI",
+    "ref": 84.30999755859375,
+    "votes": {
+     "deepseek": "wait"
+    }
    }
   ],
   "block_note": null,
   "day": {
    "date": "2026-12-07",
-   "councils": 3
+   "councils": 4
   },
   "seen": {
    "NVDA": 1796432399000,
    "AAPL": 1796432300000,
    "TSLA": 1796432396000,
-   "BRENT": 1796620500000,
-   "WTI": 1796620500000
+   "BRENT": 1796621400000,
+   "WTI": 1796621400000
   },
   "cal": {
    "ts": 1796607136872,
@@ -133397,18 +133405,18 @@
    ],
    "ok": true
   },
-  "last_council": 1796620063749,
+  "last_council": 1796622429719,
   "last_sym": {
    "AAPL": 1796396497064,
    "TSLA": 1796408260140,
-   "WTI": 1796608937687,
+   "WTI": 1796622429719,
    "BRENT": 1796620063749,
    "NVDA": 1796398251425
   },
   "view": {
-   "ts": 1796620113232,
-   "claude": "Brent crude oil \u2014 cevap yok",
-   "gpt": "DeepSeek: wait (0.75) 4 saatlik trend belirsiz, haber ak\u0131\u015f\u0131 kar\u0131\u015f\u0131k ve 15 dakikal\u0131k RSI 77 a\u015f\u0131r\u0131 al\u0131m b\u00f6lgesinde. Fiyat 12 saatlik zirvede tak\u0131l\u0131 kald\u0131\u011f\u0131 i\u00e7in t\u00fcm ko\u015fullar ayn\u0131 hizada de\u011fil, beklemek en do\u011frusu."
+   "ts": 1796622459779,
+   "claude": "WTI crude oil \u2014 cevap yok",
+   "gpt": "DeepSeek: wait (0.15) 4 saatlik trend belirsiz, 1 saatlik d\u00fc\u015f\u00fc\u015f ve 15 dakikal\u0131k a\u015f\u0131r\u0131 al\u0131m haberlerle \u00e7eli\u015fiyor; fiyat yap\u0131s\u0131 net de\u011fil, i\u015flem i\u00e7in yeterli uyum yok."
   }
  }
 }
