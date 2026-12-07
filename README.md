@@ -1,7 +1,7 @@
 # trade-lab — SANAL işlem denemesi
 
 > ⚠️ Bu tamamen **sanal (paper) trading**. Hiçbir borsaya emir gitmez, gerçek para yoktur.
-> Son güncelleme: 07.12.2026 14:18 (İstanbul)
+> Son güncelleme: 07.12.2026 14:21 (İstanbul)
 
 ## Bot A — Kripto 1 saatlik trend (x1)
 
@@ -12,7 +12,7 @@
 | Kazanma oranı | %0.0 | %75.0 |
 | Ödenen komisyon/spread | 0.00 $ | 6.58 $ |
 
-**Hesap değeri: 5,164.03 $** (başlangıç 5,000 $, +164.03 $ / %+3.28)
+**Hesap değeri: 5,170.34 $** (başlangıç 5,000 $, +170.34 $ / %+3.41)
 
 Açık pozisyonlar: BTCUSDT short @ 47922.73 (TP 44824.46 / SL 49471.87); ETHUSDT short @ 1491.04 (TP 1402.86 / SL 1535.13)
 
@@ -34,11 +34,13 @@ Son işlemler:
 | Kazanma oranı | %0.0 | %46.1 |
 | Ödenen komisyon/spread | 0.00 $ | 2307.16 $ |
 
-**Hesap değeri: 5,297.35 $** (başlangıç 5,000 $, +297.35 $ / %+5.95)
+**Hesap değeri: 5,291.34 $** (başlangıç 5,000 $, +291.34 $ / %+5.83)
 
-Son haber analizi (07.12 14:09): Claude puan **-0.30**, güven 0.40 — Fed'in Aralık'ta faiz artırması beklentisi ve yaklaşan enflasyon verisi, reel faiz ve dolar tarafında altın için baskı yaratıyor; altın da iki haftalık zirveden geri çekildi. İran savaşı ve jeopolitik gerilim sınırlı bir güvenli liman desteği sağlasa da, bu risk zaten fiyatlanmış görünüyor ve haberler çelişkili olduğu için güven düşük tutuldu.
+Açık pozisyonlar: PAXGUSDT short @ 3740.82 (TP 3729.60 / SL 3748.30)
 
-GPT (gpt-6-luna): puan **-0.18**, güven 0.30 — Altın fiyatındaki düşüş ve güçlü dolar haberleri kısa vadede baskıya işaret ediyor; ancak doların Fed öncesinde kazanımlarının bir kısmını geri vermesi bu etkiyi sınırlıyor. Fed kararı ve enflasyon verileri henüz açıklanmadığından yön konusunda belirsizlik yüksek.
+Son haber analizi (07.12 14:21): Claude puan **-0.20**, güven 0.35 — Fed kararı ve ABD enflasyon verisi öncesinde haberlerin çoğu faiz artırımı beklentisini ve güçlü doları öne çıkarıyor; bu altın için baskılayıcı. Öte yandan istihdam verisindeki sürpriz zayıflık ve doların aşırı alımının sorgulanması kısmen destekleyici olabilir, İran savaşı ise jeopolitik talebi canlı tutuyor ancak büyük ölçüde fiyatlanmış durumda. Net görünüm hafif negatif, ancak Fed açıklaması belirleyici olacağı için güven düşük.
+
+GPT (gpt-6-luna): puan **-0.20**, güven 0.36 — Fed sıkılaşmasının doların cazibesini destekleyebileceği yönündeki haberler ve altındaki son düşüş kısa vadede baskı yaratıyor. Ancak doların Fed öncesi geri çekilmesi ve istihdam verisinin görünümü değiştirebileceği beklentisi yön sinyalini zayıflatıyor.
 
 Son işlemler:
 
@@ -113,7 +115,7 @@ Son işlemler:
 | Kazanma oranı | %0.0 | %0.0 |
 | Ödenen komisyon/spread | 0.00 $ | 0.00 $ |
 
-**Hesap değeri: 10.02 $** (başlangıç 10 $, +0.02 $ / %+0.15)
+**Hesap değeri: 9.99 $** (başlangıç 10 $, -0.01 $ / %-0.15)
 
 Açık pozisyonlar: BRENT long @ 92.30 (TP 93.46 / SL 91.61)
 
@@ -137,16 +139,13 @@ Açık pozisyonlar: BRENT long @ 92.30 (TP 93.46 / SL 91.61)
 | Kazanma oranı | %0.0 | %0.0 |
 | Ödenen komisyon/spread | 0.00 $ | 0.00 $ |
 
-**Hesap değeri: 10.05 $** (başlangıç 10 $, +0.05 $ / %+0.46)
+**Hesap değeri: 9.96 $** (başlangıç 10 $, -0.04 $ / %-0.44)
 
 Açık pozisyonlar: BRENT long @ 92.30 (TP 92.95 / SL 91.94)
 
 ## Son olaylar
 
 ```
-07.12 13:32 B  NEWS failed: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011ChnDLDT1d2PDotUxhFWQp, path: /v1/messages, type: invalid_request_error)
-07.12 13:35 B  NEWS failed: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011ChnDZSCqHjHtSKPL15x35, path: /v1/messages, type: invalid_request_error)
-07.12 13:38 B  NEWS failed: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011ChnDnkSoYEcxPTMQp5T1n, path: /v1/messages, type: invalid_request_error)
 07.12 13:41 B  NEWS failed: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011ChnE21TZ7nFdu2AFL3Sfn, path: /v1/messages, type: invalid_request_error)
 07.12 13:44 N  GPT news failed: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.
 07.12 13:44 N  NEWS (45 new) score -0.35 conf 0.50: Fed'in aralıkta faiz artırmasının beklendiği ve ilave artırımların gelebileceği haberleri, dolar endeksinin yıl zirvelerine yakın seyretmesi ve altının %0,7 düştüğüne dair haber gold için baskı oluşturuyor. İran savaşı ve jeopolitik gerilim güvenli liman talebini destekleyebilir, ancak bu etki şu an fiyatlarda kısmen yansımış görünüyor; ayrıca dolar kazançlarının bir kısmının geri verilmesi ve Fed beklentisinin belirsizliği nedeniyle güven orta seviyede tutuldu.
@@ -159,6 +158,9 @@ Açık pozisyonlar: BRENT long @ 92.30 (TP 92.95 / SL 91.94)
 07.12 14:16 AF  Fable SİNYAL BRENT ALIŞ @ 92.3048 (stop %0.75, hedef %1.25, güven 0.55, risk 0.69 USD): 1 saatlik yükseliş trendinde fiyat kırılım bölgesine geri çekildi ve tanker saldırısı haberleri arz endişesini destekliyor. Stop 91.60 civar
 07.12 14:16 AG  GPT BRENT: işlem yok, bekle. Saatlik trend yukarı olsa da fiyat 15 dakikalık EMA50 altında; RSI'ın 41'e toparlanması ve son küçük yükseliş, düşen kısa vadeli yapının kır
 07.12 14:16 AD  DeepSeek SİNYAL BRENT ALIŞ @ 92.3048 (stop %0.4, hedef %0.7, güven 0.62, risk 1.11 USD): 1 saatlik yükseliş trendi ve tanker saldırıları arz endişesi destekliyor; 15 dakikalık geri çekilme RSI 39'dan 41'e dönüyor. Stop son dip 92
+07.12 14:21 N  NEWS (12 new) score -0.20 conf 0.35: Fed kararı ve ABD enflasyon verisi öncesinde haberlerin çoğu faiz artırımı beklentisini ve güçlü doları öne çıkarıyor; bu altın için baskılayıcı. Öte yandan istihdam verisindeki sürpriz zayıflık ve doların aşırı alımının sorgulanması kısmen destekleyici olabilir, İran savaşı ise jeopolitik talebi canlı tutuyor ancak büyük ölçüde fiyatlanmış durumda. Net görünüm hafif negatif, ancak Fed açıklaması belirleyici olacağı için güven düşük.
+07.12 14:21 N  GPT  score -0.20 conf 0.36: Fed sıkılaşmasının doların cazibesini destekleyebileceği yönündeki haberler ve altındaki son düşüş kısa vadede baskı yaratıyor. Ancak doların Fed öncesi geri çekilmesi ve istihdam verisinin görünümü değiştirebileceği beklentisi yön sinyalini zayıflatıyor.
+07.12 14:21 B5  SHORT gold 25000 USD x10 @ 3740.82 (TP 3729.60, SL 3748.30; news -0.20)
 ```
 
 Günlük analiz raporları: `reports/` klasörü. Ayarlar: `config.yaml`.
