@@ -96,10 +96,6 @@
   },
   "equity_curve": [
    [
-    1796091889,
-    5145.97
-   ],
-   [
     1796092069,
     5145.97
    ],
@@ -12093,6 +12089,10 @@
    ],
    [
     1796606957,
+    5145.97
+   ],
+   [
+    1796607172,
     5145.97
    ]
   ],
@@ -15168,10 +15168,6 @@
   },
   "equity_curve": [
    [
-    1796091889,
-    4868.5
-   ],
-   [
     1796092069,
     4868.5
    ],
@@ -27165,6 +27161,10 @@
    ],
    [
     1796606957,
+    4868.5
+   ],
+   [
+    1796607172,
     4868.5
    ]
   ],
@@ -29939,9 +29939,6 @@
   ]
  },
  "log": [
-  "06.12 12:04 ERROR B5P: No market data for BZ=F: https://query2.finance.yahoo.com: HTTP 200 {\"chart\":{\"result\":[{\"meta\":{\"currency\":\"USD\",\"symbol\":\"BZ=F\",\"exchangeName\":\"NYM\",\"fullExchangeName\":\"NY Mercantile\",\"i",
-  "06.12 12:07 ERROR B5P: No market data for BZ=F: https://query2.finance.yahoo.com: HTTP 200 {\"chart\":{\"result\":[{\"meta\":{\"currency\":\"USD\",\"symbol\":\"BZ=F\",\"exchangeName\":\"NYM\",\"fullExchangeName\":\"NY Mercantile\",\"i",
-  "06.12 12:10 ERROR B5P: No market data for BZ=F: https://query2.finance.yahoo.com: HTTP 200 {\"chart\":{\"result\":[{\"meta\":{\"currency\":\"USD\",\"symbol\":\"BZ=F\",\"exchangeName\":\"NYM\",\"fullExchangeName\":\"NY Mercantile\",\"i",
   "06.12 12:11 ERROR B5P: No market data for BZ=F: https://query2.finance.yahoo.com: HTTP 200 {\"chart\":{\"result\":[{\"meta\":{\"currency\":\"USD\",\"symbol\":\"BZ=F\",\"exchangeName\":\"NYM\",\"fullExchangeName\":\"NY Mercantile\",\"i",
   "06.12 12:14 ERROR B5P: No market data for BZ=F: https://query2.finance.yahoo.com: HTTP 200 {\"chart\":{\"result\":[{\"meta\":{\"currency\":\"USD\",\"symbol\":\"BZ=F\",\"exchangeName\":\"NYM\",\"fullExchangeName\":\"NY Mercantile\",\"i",
   "06.12 12:17 ERROR B5P: No market data for BZ=F: https://query2.finance.yahoo.com: HTTP 200 {\"chart\":{\"result\":[{\"meta\":{\"currency\":\"USD\",\"symbol\":\"BZ=F\",\"exchangeName\":\"NYM\",\"fullExchangeName\":\"NY Mercantile\",\"i",
@@ -30238,7 +30235,10 @@
   "07.12 02:09 ERROR B5P: No market data for BZ=F: https://query2.finance.yahoo.com: HTTP 200 {\"chart\":{\"result\":[{\"meta\":{\"currency\":\"USD\",\"symbol\":\"BZ=F\",\"exchangeName\":\"NYM\",\"fullExchangeName\":\"NY Mercantile\",\"i",
   "07.12 02:12 ERROR B5P: No market data for BZ=F: https://query2.finance.yahoo.com: HTTP 200 {\"chart\":{\"result\":[{\"meta\":{\"currency\":\"USD\",\"symbol\":\"BZ=F\",\"exchangeName\":\"NYM\",\"fullExchangeName\":\"NY Mercantile\",\"i",
   "07.12 02:15 ERROR B5P: No market data for BZ=F: https://query2.finance.yahoo.com: HTTP 200 {\"chart\":{\"result\":[{\"meta\":{\"currency\":\"USD\",\"symbol\":\"BZ=F\",\"exchangeName\":\"NYM\",\"fullExchangeName\":\"NY Mercantile\",\"i",
-  "07.12 02:18 ERROR B5P: No market data for BZ=F: https://query2.finance.yahoo.com: HTTP 200 {\"chart\":{\"result\":[{\"meta\":{\"currency\":\"USD\",\"symbol\":\"BZ=F\",\"exchangeName\":\"NYM\",\"fullExchangeName\":\"NY Mercantile\",\"i"
+  "07.12 02:18 ERROR B5P: No market data for BZ=F: https://query2.finance.yahoo.com: HTTP 200 {\"chart\":{\"result\":[{\"meta\":{\"currency\":\"USD\",\"symbol\":\"BZ=F\",\"exchangeName\":\"NYM\",\"fullExchangeName\":\"NY Mercantile\",\"i",
+  "07.12 04:32 S3  Fable: Claude cevap vermedi: claude-fable-5-2: 400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anth",
+  "07.12 04:32 S3  GPT: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.",
+  "07.12 04:32 S3  KURUL BRENT: i\u015flem yok, \u00fc\u00e7 \u00fcyeden biri cevap vermedi"
  ],
  "gold_big": {
   "account": {
@@ -30425,10 +30425,6 @@
   },
   "equity_curve": [
    [
-    1796091889,
-    4963.78
-   ],
-   [
     1796092069,
     4963.78
    ],
@@ -42422,6 +42418,10 @@
    ],
    [
     1796606957,
+    4963.78
+   ],
+   [
+    1796607172,
     4963.78
    ]
   ],
@@ -42537,10 +42537,6 @@
   },
   "equity_curve": [
    [
-    1796091889,
-    4975.18
-   ],
-   [
     1796092069,
     4975.18
    ],
@@ -54534,6 +54530,10 @@
    ],
    [
     1796606957,
+    4975.18
+   ],
+   [
+    1796607172,
     4975.18
    ]
   ],
@@ -54619,10 +54619,6 @@
   },
   "equity_curve": [
    [
-    1796091889,
-    4993.28
-   ],
-   [
     1796092069,
     4993.28
    ],
@@ -66616,6 +66612,10 @@
    ],
    [
     1796606957,
+    4993.28
+   ],
+   [
+    1796607172,
     4993.28
    ]
   ]
@@ -66826,10 +66826,6 @@
   },
   "equity_curve": [
    [
-    1796091889,
-    4969.22
-   ],
-   [
     1796092069,
     4969.22
    ],
@@ -78823,6 +78819,10 @@
    ],
    [
     1796606957,
+    4969.22
+   ],
+   [
+    1796607172,
     4969.22
    ]
   ],
@@ -82901,10 +82901,6 @@
   },
   "equity_curve": [
    [
-    1796091889,
-    5297.35
-   ],
-   [
     1796092069,
     5297.35
    ],
@@ -94898,6 +94894,10 @@
    ],
    [
     1796606957,
+    5297.35
+   ],
+   [
+    1796607172,
     5297.35
    ]
   ],
@@ -96544,10 +96544,6 @@
   },
   "equity_curve": [
    [
-    1796091889,
-    128183.18
-   ],
-   [
     1796092069,
     128183.18
    ],
@@ -108541,6 +108537,10 @@
    ],
    [
     1796606957,
+    128183.18
+   ],
+   [
+    1796607172,
     128183.18
    ]
   ],
@@ -108725,10 +108725,6 @@
   },
   "equity_curve": [
    [
-    1796091889,
-    4876.96
-   ],
-   [
     1796092069,
     4876.96
    ],
@@ -120722,6 +120718,10 @@
    ],
    [
     1796606957,
+    4876.96
+   ],
+   [
+    1796607172,
     4876.96
    ]
   ],
@@ -120980,10 +120980,6 @@
   },
   "equity_curve": [
    [
-    1796091889,
-    100
-   ],
-   [
     1796092069,
     100
    ],
@@ -132977,6 +132973,10 @@
    ],
    [
     1796606957,
+    100
+   ],
+   [
+    1796607172,
     100
    ]
   ],
@@ -133319,50 +133319,78 @@
     },
     "scored": true,
     "move_pct": 0.25
+   },
+   {
+    "t": 1796607172688,
+    "sym": "BRENT",
+    "ref": 92.3499984741211,
+    "votes": {
+     "deepseek": "wait"
+    }
    }
   ],
   "block_note": null,
   "day": {
    "date": "2026-12-07",
-   "councils": 0
+   "councils": 1
   },
   "seen": {
    "NVDA": 1796432399000,
    "AAPL": 1796432300000,
    "TSLA": 1796432396000,
-   "BRENT": 1796605200000,
-   "WTI": 1796605200000
+   "BRENT": 1796606100000,
+   "WTI": 1796606100000
   },
   "cal": {
-   "ts": 1796396496346,
+   "ts": 1796607136872,
    "events": [
     {
-     "t": 1796391000000,
-     "title": "Average Hourly Earnings m/m"
+     "t": 1796842800000,
+     "title": "Federal Funds Rate"
     },
     {
-     "t": 1796391000000,
-     "title": "Non-Farm Employment Change"
+     "t": 1796842800000,
+     "title": "FOMC Economic Projections"
     },
     {
-     "t": 1796391000000,
-     "title": "Unemployment Rate"
+     "t": 1796842800000,
+     "title": "FOMC Statement"
+    },
+    {
+     "t": 1796844600000,
+     "title": "FOMC Press Conference"
+    },
+    {
+     "t": 1796909400000,
+     "title": "Core CPI m/m"
+    },
+    {
+     "t": 1796909400000,
+     "title": "Core CPI y/y"
+    },
+    {
+     "t": 1796909400000,
+     "title": "CPI m/m"
+    },
+    {
+     "t": 1796909400000,
+     "title": "CPI y/y"
     }
    ],
    "ok": true
   },
-  "last_council": 1796408260140,
+  "last_council": 1796607137865,
   "last_sym": {
    "AAPL": 1796396497064,
    "TSLA": 1796408260140,
    "WTI": 1796295620686,
-   "BRENT": 1796300204922,
+   "BRENT": 1796607137865,
    "NVDA": 1796398251425
   },
   "view": {
-   "ts": 1796408273063,
-   "claude": "Tesla shares \u2014 cevap yok",
-   "gpt": "DeepSeek: wait (0.75) Daha y\u00fcksek zaman dilimi trendi belirsiz, 15 dakikal\u0131k d\u00fc\u015f\u00fc\u015f s\u00fcr\u00fcyor ve haber ak\u0131\u015f\u0131 Tesla i\u00e7in olumsuz; onaylanm\u0131\u015f bir d\u00f6n\u00fc\u015f olmad\u0131\u011f\u0131 i\u00e7in beklemek do\u011fru."
+   "ts": 1796607172688,
+   "claude": "Brent crude oil \u2014 cevap yok",
+   "gpt": "DeepSeek: wait (0.85) 4 saatlik trend belirsiz ve haberler kar\u0131\u015f\u0131k; 15 dakikal\u0131k RSI 70 ile a\u015f\u0131r\u0131 al\u0131m b\u00f6lgesinde. Y\u00fcksek zaman dilimi onay\u0131 olmadan i\u015flem yok, beklemek en do\u011frusu."
   }
  }
 }
