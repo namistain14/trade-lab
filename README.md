@@ -1,7 +1,7 @@
 # trade-lab — SANAL işlem denemesi
 
 > ⚠️ Bu tamamen **sanal (paper) trading**. Hiçbir borsaya emir gitmez, gerçek para yoktur.
-> Son güncelleme: 07.12.2026 14:12 (İstanbul)
+> Son güncelleme: 07.12.2026 14:16 (İstanbul)
 
 ## Bot A — Kripto 1 saatlik trend (x1)
 
@@ -12,7 +12,7 @@
 | Kazanma oranı | %0.0 | %75.0 |
 | Ödenen komisyon/spread | 0.00 $ | 6.58 $ |
 
-**Hesap değeri: 5,164.39 $** (başlangıç 5,000 $, +164.39 $ / %+3.29)
+**Hesap değeri: 5,165.97 $** (başlangıç 5,000 $, +165.97 $ / %+3.32)
 
 Açık pozisyonlar: BTCUSDT short @ 47922.73 (TP 44824.46 / SL 49471.87); ETHUSDT short @ 1491.04 (TP 1402.86 / SL 1535.13)
 
@@ -113,7 +113,9 @@ Son işlemler:
 | Kazanma oranı | %0.0 | %0.0 |
 | Ödenen komisyon/spread | 0.00 $ | 0.00 $ |
 
-**Hesap değeri: 10.00 $** (başlangıç 10 $, +0.00 $ / %+0.00)
+**Hesap değeri: 9.99 $** (başlangıç 10 $, -0.01 $ / %-0.15)
+
+Açık pozisyonlar: BRENT long @ 92.30 (TP 93.46 / SL 91.61)
 
 ## Arena — GPT-6 Astra (kendi 10 $'ı, tek başına karar)
 
@@ -135,14 +137,13 @@ Son işlemler:
 | Kazanma oranı | %0.0 | %0.0 |
 | Ödenen komisyon/spread | 0.00 $ | 0.00 $ |
 
-**Hesap değeri: 10.00 $** (başlangıç 10 $, +0.00 $ / %+0.00)
+**Hesap değeri: 9.96 $** (başlangıç 10 $, -0.04 $ / %-0.44)
+
+Açık pozisyonlar: BRENT long @ 92.30 (TP 92.95 / SL 91.94)
 
 ## Son olaylar
 
 ```
-07.12 13:23 B  NEWS failed: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011ChnCeRWBwvEUGZQztMFEu, path: /v1/messages, type: invalid_request_error)
-07.12 13:26 B  NEWS failed: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011ChnCshGLDKHC93Cf1WGt9, path: /v1/messages, type: invalid_request_error)
-07.12 13:29 B  NEWS failed: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011ChnD6tE1V5z7eEC2oJi19, path: /v1/messages, type: invalid_request_error)
 07.12 13:32 B  NEWS failed: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011ChnDLDT1d2PDotUxhFWQp, path: /v1/messages, type: invalid_request_error)
 07.12 13:35 B  NEWS failed: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011ChnDZSCqHjHtSKPL15x35, path: /v1/messages, type: invalid_request_error)
 07.12 13:38 B  NEWS failed: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011ChnDnkSoYEcxPTMQp5T1n, path: /v1/messages, type: invalid_request_error)
@@ -155,6 +156,9 @@ Son işlemler:
 07.12 14:03 S3  KURUL BRENT: işlem yok, üç üyeden biri cevap vermedi
 07.12 14:09 N  NEWS (14 new) score -0.30 conf 0.40: Fed'in Aralık'ta faiz artırması beklentisi ve yaklaşan enflasyon verisi, reel faiz ve dolar tarafında altın için baskı yaratıyor; altın da iki haftalık zirveden geri çekildi. İran savaşı ve jeopolitik gerilim sınırlı bir güvenli liman desteği sağlasa da, bu risk zaten fiyatlanmış görünüyor ve haberler çelişkili olduğu için güven düşük tutuldu.
 07.12 14:09 N  GPT  score -0.18 conf 0.30: Altın fiyatındaki düşüş ve güçlü dolar haberleri kısa vadede baskıya işaret ediyor; ancak doların Fed öncesinde kazanımlarının bir kısmını geri vermesi bu etkiyi sınırlıyor. Fed kararı ve enflasyon verileri henüz açıklanmadığından yön konusunda belirsizlik yüksek.
+07.12 14:16 AF  Fable SİNYAL BRENT ALIŞ @ 92.3048 (stop %0.75, hedef %1.25, güven 0.55, risk 0.69 USD): 1 saatlik yükseliş trendinde fiyat kırılım bölgesine geri çekildi ve tanker saldırısı haberleri arz endişesini destekliyor. Stop 91.60 civar
+07.12 14:16 AG  GPT BRENT: işlem yok, bekle. Saatlik trend yukarı olsa da fiyat 15 dakikalık EMA50 altında; RSI'ın 41'e toparlanması ve son küçük yükseliş, düşen kısa vadeli yapının kır
+07.12 14:16 AD  DeepSeek SİNYAL BRENT ALIŞ @ 92.3048 (stop %0.4, hedef %0.7, güven 0.62, risk 1.11 USD): 1 saatlik yükseliş trendi ve tanker saldırıları arz endişesi destekliyor; 15 dakikalık geri çekilme RSI 39'dan 41'e dönüyor. Stop son dip 92
 ```
 
 Günlük analiz raporları: `reports/` klasörü. Ayarlar: `config.yaml`.

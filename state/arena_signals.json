@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated_ms": 1796641944964,
+ "updated_ms": 1796642188433,
  "start_usd": 10,
  "death_usd": 3,
  "risk_pct": 12,
@@ -8,7 +8,23 @@
  "members": {
   "fable": {
    "dead": false,
-   "signals": []
+   "signals": [
+    {
+     "id": "2e69c3cf",
+     "member": "fable",
+     "t_ms": 1796642135513,
+     "expires_ms": 1796643035513,
+     "sym": "BRENT",
+     "mt5": "BRENTCash#",
+     "side": "long",
+     "ref_price": 92.290001,
+     "stop_pct": 0.75,
+     "target_pct": 1.25,
+     "close_by_ms": 1796670923317,
+     "confidence": 0.55,
+     "reason": "1 saatlik yükseliş trendinde fiyat kırılım bölgesine geri çekildi ve tanker saldırısı haberleri arz endişesini destekliyor. Stop 91.60 civarında, 1s EMA50'ye yakın ve konsolidasyon tabanının üstünde; "
+    }
+   ]
   },
   "gpt": {
    "dead": false,
@@ -16,7 +32,23 @@
   },
   "deepseek": {
    "dead": false,
-   "signals": []
+   "signals": [
+    {
+     "id": "5a118a62",
+     "member": "deepseek",
+     "t_ms": 1796642188433,
+     "expires_ms": 1796643088433,
+     "sym": "BRENT",
+     "mt5": "BRENTCash#",
+     "side": "long",
+     "ref_price": 92.290001,
+     "stop_pct": 0.4,
+     "target_pct": 0.7,
+     "close_by_ms": 1796663742624,
+     "confidence": 0.62,
+     "reason": "1 saatlik yükseliş trendi ve tanker saldırıları arz endişesi destekliyor; 15 dakikalık geri çekilme RSI 39'dan 41'e dönüyor. Stop son dip 92.19 altında, hedef son zirveye doğru."
+    }
+   ]
   }
  }
 }

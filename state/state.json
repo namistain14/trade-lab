@@ -125,10 +125,6 @@
   },
   "equity_curve": [
    [
-    1796126894,
-    5145.97
-   ],
-   [
     1796127074,
     5145.97
    ],
@@ -12123,6 +12119,10 @@
    [
     1796641944,
     5164.39
+   ],
+   [
+    1796642188,
+    5165.97
    ]
   ],
   "archive": [
@@ -15197,10 +15197,6 @@
   },
   "equity_curve": [
    [
-    1796126894,
-    4868.5
-   ],
-   [
     1796127074,
     4868.5
    ],
@@ -27194,6 +27190,10 @@
    ],
    [
     1796641944,
+    4868.5
+   ],
+   [
+    1796642188,
     4868.5
    ]
   ],
@@ -29978,9 +29978,6 @@
   ]
  },
  "log": [
-  "06.12 19:58 ERROR B5P: No market data for BZ=F: https://query2.finance.yahoo.com: HTTP 200 {\"chart\":{\"result\":[{\"meta\":{\"currency\":\"USD\",\"symbol\":\"BZ=F\",\"exchangeName\":\"NYM\",\"fullExchangeName\":\"NY Mercantile\",\"i",
-  "06.12 20:01 ERROR B5P: No market data for BZ=F: https://query2.finance.yahoo.com: HTTP 200 {\"chart\":{\"result\":[{\"meta\":{\"currency\":\"USD\",\"symbol\":\"BZ=F\",\"exchangeName\":\"NYM\",\"fullExchangeName\":\"NY Mercantile\",\"i",
-  "06.12 20:04 ERROR B5P: No market data for BZ=F: https://query2.finance.yahoo.com: HTTP 200 {\"chart\":{\"result\":[{\"meta\":{\"currency\":\"USD\",\"symbol\":\"BZ=F\",\"exchangeName\":\"NYM\",\"fullExchangeName\":\"NY Mercantile\",\"i",
   "06.12 20:07 ERROR B5P: No market data for BZ=F: https://query2.finance.yahoo.com: HTTP 200 {\"chart\":{\"result\":[{\"meta\":{\"currency\":\"USD\",\"symbol\":\"BZ=F\",\"exchangeName\":\"NYM\",\"fullExchangeName\":\"NY Mercantile\",\"i",
   "06.12 20:10 ERROR B5P: No market data for BZ=F: https://query2.finance.yahoo.com: HTTP 200 {\"chart\":{\"result\":[{\"meta\":{\"currency\":\"USD\",\"symbol\":\"BZ=F\",\"exchangeName\":\"NYM\",\"fullExchangeName\":\"NY Mercantile\",\"i",
   "06.12 20:13 ERROR B5P: No market data for BZ=F: https://query2.finance.yahoo.com: HTTP 200 {\"chart\":{\"result\":[{\"meta\":{\"currency\":\"USD\",\"symbol\":\"BZ=F\",\"exchangeName\":\"NYM\",\"fullExchangeName\":\"NY Mercantile\",\"i",
@@ -30277,7 +30274,10 @@
   "07.12 14:03 S3  GPT: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.",
   "07.12 14:03 S3  KURUL BRENT: i\u015flem yok, \u00fc\u00e7 \u00fcyeden biri cevap vermedi",
   "07.12 14:09 N  NEWS (14 new) score -0.30 conf 0.40: Fed'in Aral\u0131k'ta faiz art\u0131rmas\u0131 beklentisi ve yakla\u015fan enflasyon verisi, reel faiz ve dolar taraf\u0131nda alt\u0131n i\u00e7in bask\u0131 yarat\u0131yor; alt\u0131n da iki haftal\u0131k zirveden geri \u00e7ekildi. \u0130ran sava\u015f\u0131 ve jeopolitik gerilim s\u0131n\u0131rl\u0131 bir g\u00fcvenli liman deste\u011fi sa\u011flasa da, bu risk zaten fiyatlanm\u0131\u015f g\u00f6r\u00fcn\u00fcyor ve haberler \u00e7eli\u015fkili oldu\u011fu i\u00e7in g\u00fcven d\u00fc\u015f\u00fck tutuldu.",
-  "07.12 14:09 N  GPT  score -0.18 conf 0.30: Alt\u0131n fiyat\u0131ndaki d\u00fc\u015f\u00fc\u015f ve g\u00fc\u00e7l\u00fc dolar haberleri k\u0131sa vadede bask\u0131ya i\u015faret ediyor; ancak dolar\u0131n Fed \u00f6ncesinde kazan\u0131mlar\u0131n\u0131n bir k\u0131sm\u0131n\u0131 geri vermesi bu etkiyi s\u0131n\u0131rl\u0131yor. Fed karar\u0131 ve enflasyon verileri hen\u00fcz a\u00e7\u0131klanmad\u0131\u011f\u0131ndan y\u00f6n konusunda belirsizlik y\u00fcksek."
+  "07.12 14:09 N  GPT  score -0.18 conf 0.30: Alt\u0131n fiyat\u0131ndaki d\u00fc\u015f\u00fc\u015f ve g\u00fc\u00e7l\u00fc dolar haberleri k\u0131sa vadede bask\u0131ya i\u015faret ediyor; ancak dolar\u0131n Fed \u00f6ncesinde kazan\u0131mlar\u0131n\u0131n bir k\u0131sm\u0131n\u0131 geri vermesi bu etkiyi s\u0131n\u0131rl\u0131yor. Fed karar\u0131 ve enflasyon verileri hen\u00fcz a\u00e7\u0131klanmad\u0131\u011f\u0131ndan y\u00f6n konusunda belirsizlik y\u00fcksek.",
+  "07.12 14:16 AF  Fable S\u0130NYAL BRENT ALI\u015e @ 92.3048 (stop %0.75, hedef %1.25, g\u00fcven 0.55, risk 0.69 USD): 1 saatlik y\u00fckseli\u015f trendinde fiyat k\u0131r\u0131l\u0131m b\u00f6lgesine geri \u00e7ekildi ve tanker sald\u0131r\u0131s\u0131 haberleri arz endi\u015fesini destekliyor. Stop 91.60 civar",
+  "07.12 14:16 AG  GPT BRENT: i\u015flem yok, bekle. Saatlik trend yukar\u0131 olsa da fiyat 15 dakikal\u0131k EMA50 alt\u0131nda; RSI'\u0131n 41'e toparlanmas\u0131 ve son k\u00fc\u00e7\u00fck y\u00fckseli\u015f, d\u00fc\u015fen k\u0131sa vadeli yap\u0131n\u0131n k\u0131r",
+  "07.12 14:16 AD  DeepSeek S\u0130NYAL BRENT ALI\u015e @ 92.3048 (stop %0.4, hedef %0.7, g\u00fcven 0.62, risk 1.11 USD): 1 saatlik y\u00fckseli\u015f trendi ve tanker sald\u0131r\u0131lar\u0131 arz endi\u015fesi destekliyor; 15 dakikal\u0131k geri \u00e7ekilme RSI 39'dan 41'e d\u00f6n\u00fcyor. Stop son dip 92"
  ],
  "gold_big": {
   "account": {
@@ -30464,10 +30464,6 @@
   },
   "equity_curve": [
    [
-    1796126894,
-    4963.78
-   ],
-   [
     1796127074,
     4963.78
    ],
@@ -42461,6 +42457,10 @@
    ],
    [
     1796641944,
+    4963.78
+   ],
+   [
+    1796642188,
     4963.78
    ]
   ],
@@ -42576,10 +42576,6 @@
   },
   "equity_curve": [
    [
-    1796126894,
-    4975.18
-   ],
-   [
     1796127074,
     4975.18
    ],
@@ -54573,6 +54569,10 @@
    ],
    [
     1796641944,
+    4975.18
+   ],
+   [
+    1796642188,
     4975.18
    ]
   ],
@@ -54658,10 +54658,6 @@
   },
   "equity_curve": [
    [
-    1796126894,
-    4993.28
-   ],
-   [
     1796127074,
     4993.28
    ],
@@ -66655,6 +66651,10 @@
    ],
    [
     1796641944,
+    4993.28
+   ],
+   [
+    1796642188,
     4993.28
    ]
   ]
@@ -66865,10 +66865,6 @@
   },
   "equity_curve": [
    [
-    1796126894,
-    4969.22
-   ],
-   [
     1796127074,
     4969.22
    ],
@@ -78862,6 +78858,10 @@
    ],
    [
     1796641944,
+    4969.22
+   ],
+   [
+    1796642188,
     4969.22
    ]
   ],
@@ -82940,10 +82940,6 @@
   },
   "equity_curve": [
    [
-    1796126894,
-    5297.35
-   ],
-   [
     1796127074,
     5297.35
    ],
@@ -94937,6 +94933,10 @@
    ],
    [
     1796641944,
+    5297.35
+   ],
+   [
+    1796642188,
     5297.35
    ]
   ],
@@ -96583,10 +96583,6 @@
   },
   "equity_curve": [
    [
-    1796126894,
-    128183.18
-   ],
-   [
     1796127074,
     128183.18
    ],
@@ -108580,6 +108576,10 @@
    ],
    [
     1796641944,
+    128183.18
+   ],
+   [
+    1796642188,
     128183.18
    ]
   ],
@@ -108764,10 +108764,6 @@
   },
   "equity_curve": [
    [
-    1796126894,
-    4876.96
-   ],
-   [
     1796127074,
     4876.96
    ],
@@ -120761,6 +120757,10 @@
    ],
    [
     1796641944,
+    4876.96
+   ],
+   [
+    1796642188,
     4876.96
    ]
   ],
@@ -121019,10 +121019,6 @@
   },
   "equity_curve": [
    [
-    1796126894,
-    100
-   ],
-   [
     1796127074,
     100
    ],
@@ -133016,6 +133012,10 @@
    ],
    [
     1796641944,
+    100
+   ],
+   [
+    1796642188,
     100
    ]
   ],
@@ -133415,11 +133415,11 @@
    "councils": 5
   },
   "seen": {
-   "NVDA": 1796640300000,
-   "AAPL": 1796640300000,
-   "TSLA": 1796640300000,
-   "BRENT": 1796640300000,
-   "WTI": 1796640300000
+   "NVDA": 1796641200000,
+   "AAPL": 1796641200000,
+   "TSLA": 1796641200000,
+   "BRENT": 1796641200000,
+   "WTI": 1796641200000
   },
   "cal": {
    "ts": 1796641366585,
@@ -133477,11 +133477,26 @@
   "account": {
    "balance": 10,
    "start": 10,
-   "positions": [],
+   "positions": [
+    {
+     "id": "16375211",
+     "symbol": "BRENT",
+     "side": "long",
+     "qty": 1,
+     "entry": 92.30476731567383,
+     "tp": 93.45857690711975,
+     "sl": 91.61248156080627,
+     "opened_ms": 1796642135513,
+     "entry_cost": 0.0,
+     "max_hold_min": 480,
+     "margin": 0.9230476731567383,
+     "note": "1 saatlik y\u00fckseli\u015f trendinde fiyat k\u0131r\u0131l\u0131m b\u00f6lgesine geri \u00e7ekildi ve tanker sald\u0131r\u0131s\u0131 haberleri arz endi\u015fesini destekliyor. Stop 91.60 civar\u0131nda, 1s EMA50'ye yak\u0131n ve konsolidasyon taban\u0131n\u0131n \u00fcst\u00fcnde; hedef 93.44 ile g\u00fcn i\u00e7i zirvenin yeniden"
+    }
+   ],
    "trades": [],
    "day": {
     "date": "2026-12-07",
-    "trades": 0,
+    "trades": 1,
     "pnl": 0.0,
     "stopped": false
    },
@@ -133491,27 +133506,94 @@
    [
     1796641944,
     10
+   ],
+   [
+    1796642188,
+    9.99
    ]
   ],
   "day": {
    "date": "2026-12-07",
-   "asks": 0
+   "asks": 1
   },
   "seen": {
-   "GOLD": 1796640300000,
-   "SILVER": 1796640300000,
-   "EURUSD": 1796640300000,
-   "GBPUSD": 1796640300000,
-   "BRENT": 1796640300000,
-   "WTI": 1796640300000,
-   "US500": 1796640300000,
-   "BTC": 1796640300000,
-   "ETH": 1796640300000,
-   "NVDA": 1796640300000,
-   "AAPL": 1796640300000,
-   "TSLA": 1796640300000
+   "GOLD": 1796641200000,
+   "SILVER": 1796641200000,
+   "EURUSD": 1796641200000,
+   "GBPUSD": 1796641200000,
+   "BRENT": 1796641200000,
+   "WTI": 1796641200000,
+   "US500": 1796641200000,
+   "BTC": 1796641200000,
+   "ETH": 1796641200000,
+   "NVDA": 1796641200000,
+   "AAPL": 1796641200000,
+   "TSLA": 1796641200000
   },
-  "last_sym": {}
+  "last_sym": {
+   "BRENT": 1796642126506
+  },
+  "cal": {
+   "ts": 1796642125549,
+   "events": [
+    {
+     "t": 1796842800000,
+     "title": "Federal Funds Rate"
+    },
+    {
+     "t": 1796842800000,
+     "title": "FOMC Economic Projections"
+    },
+    {
+     "t": 1796842800000,
+     "title": "FOMC Statement"
+    },
+    {
+     "t": 1796844600000,
+     "title": "FOMC Press Conference"
+    },
+    {
+     "t": 1796909400000,
+     "title": "Core CPI m/m"
+    },
+    {
+     "t": 1796909400000,
+     "title": "Core CPI y/y"
+    },
+    {
+     "t": 1796909400000,
+     "title": "CPI m/m"
+    },
+    {
+     "t": 1796909400000,
+     "title": "CPI y/y"
+    }
+   ],
+   "ok": true
+  },
+  "last_ask": 1796642126506,
+  "view": {
+   "ts": 1796642135512,
+   "claude": "Brent crude oil \u2014 long (0.55): 1 saatlik y\u00fckseli\u015f trendinde fiyat k\u0131r\u0131l\u0131m b\u00f6lgesine geri \u00e7ekildi ve tanker sald\u0131r\u0131s\u0131 haberleri arz endi\u015fesini destekliyor. Stop 91.60 civar\u0131nda, 1s EMA50'ye yak\u0131n ve konsolidasyon taban\u0131n\u0131n \u00fcst\u00fcnde; hedef 93.44 ile g\u00fcn i\u00e7i zirvenin yeniden",
+   "gpt": "claude-fable-5-2"
+  },
+  "signals": [
+   {
+    "id": "2e69c3cf",
+    "member": "fable",
+    "t_ms": 1796642135513,
+    "expires_ms": 1796643035513,
+    "sym": "BRENT",
+    "mt5": "BRENTCash#",
+    "side": "long",
+    "ref_price": 92.290001,
+    "stop_pct": 0.75,
+    "target_pct": 1.25,
+    "close_by_ms": 1796670923317,
+    "confidence": 0.55,
+    "reason": "1 saatlik y\u00fckseli\u015f trendinde fiyat k\u0131r\u0131l\u0131m b\u00f6lgesine geri \u00e7ekildi ve tanker sald\u0131r\u0131s\u0131 haberleri arz endi\u015fesini destekliyor. Stop 91.60 civar\u0131nda, 1s EMA50'ye yak\u0131n ve konsolidasyon taban\u0131n\u0131n \u00fcst\u00fcnde; "
+   }
+  ]
  },
  "arena_gpt": {
   "account": {
@@ -133531,37 +133613,102 @@
    [
     1796641944,
     10
+   ],
+   [
+    1796642188,
+    10
    ]
   ],
   "day": {
    "date": "2026-12-07",
-   "asks": 0
+   "asks": 1
   },
   "seen": {
-   "GOLD": 1796640300000,
-   "SILVER": 1796640300000,
-   "EURUSD": 1796640300000,
-   "GBPUSD": 1796640300000,
-   "BRENT": 1796640300000,
-   "WTI": 1796640300000,
-   "US500": 1796640300000,
-   "BTC": 1796640300000,
-   "ETH": 1796640300000,
-   "NVDA": 1796640300000,
-   "AAPL": 1796640300000,
-   "TSLA": 1796640300000
+   "GOLD": 1796641200000,
+   "SILVER": 1796641200000,
+   "EURUSD": 1796641200000,
+   "GBPUSD": 1796641200000,
+   "BRENT": 1796641200000,
+   "WTI": 1796641200000,
+   "US500": 1796641200000,
+   "BTC": 1796641200000,
+   "ETH": 1796641200000,
+   "NVDA": 1796641200000,
+   "AAPL": 1796641200000,
+   "TSLA": 1796641200000
   },
-  "last_sym": {}
+  "last_sym": {
+   "BRENT": 1796642135667
+  },
+  "cal": {
+   "ts": 1796642135562,
+   "events": [
+    {
+     "t": 1796842800000,
+     "title": "Federal Funds Rate"
+    },
+    {
+     "t": 1796842800000,
+     "title": "FOMC Economic Projections"
+    },
+    {
+     "t": 1796842800000,
+     "title": "FOMC Statement"
+    },
+    {
+     "t": 1796844600000,
+     "title": "FOMC Press Conference"
+    },
+    {
+     "t": 1796909400000,
+     "title": "Core CPI m/m"
+    },
+    {
+     "t": 1796909400000,
+     "title": "Core CPI y/y"
+    },
+    {
+     "t": 1796909400000,
+     "title": "CPI m/m"
+    },
+    {
+     "t": 1796909400000,
+     "title": "CPI y/y"
+    }
+   ],
+   "ok": true
+  },
+  "last_ask": 1796642135667,
+  "view": {
+   "ts": 1796642142624,
+   "claude": "Brent crude oil \u2014 wait (0.80): Saatlik trend yukar\u0131 olsa da fiyat 15 dakikal\u0131k EMA50 alt\u0131nda; RSI'\u0131n 41'e toparlanmas\u0131 ve son k\u00fc\u00e7\u00fck y\u00fckseli\u015f, d\u00fc\u015fen k\u0131sa vadeli yap\u0131n\u0131n k\u0131r\u0131ld\u0131\u011f\u0131n\u0131 do\u011frulam\u0131yor. Tanker sald\u0131r\u0131s\u0131 haberlerine ra\u011fmen y\u00fckseli\u015fin korunamamas\u0131 ve d\u00f6rt saatlik t",
+   "gpt": "gpt-6-astra"
+  }
  },
  "arena_deepseek": {
   "account": {
    "balance": 10,
    "start": 10,
-   "positions": [],
+   "positions": [
+    {
+     "id": "93c6d084",
+     "symbol": "BRENT",
+     "side": "long",
+     "qty": 3,
+     "entry": 92.30476731567383,
+     "tp": 92.95090068688353,
+     "sl": 91.93554824641113,
+     "opened_ms": 1796642188433,
+     "entry_cost": 0.0,
+     "max_hold_min": 360,
+     "margin": 2.769143019470215,
+     "note": "1 saatlik y\u00fckseli\u015f trendi ve tanker sald\u0131r\u0131lar\u0131 arz endi\u015fesi destekliyor; 15 dakikal\u0131k geri \u00e7ekilme RSI 39'dan 41'e d\u00f6n\u00fcyor. Stop son dip 92.19 alt\u0131nda, hedef son zirveye do\u011fru."
+    }
+   ],
    "trades": [],
    "day": {
     "date": "2026-12-07",
-    "trades": 0,
+    "trades": 1,
     "pnl": 0.0,
     "stopped": false
    },
@@ -133571,26 +133718,60 @@
    [
     1796641944,
     10
+   ],
+   [
+    1796642188,
+    9.96
    ]
   ],
   "day": {
    "date": "2026-12-07",
-   "asks": 0
+   "asks": 1
   },
   "seen": {
-   "GOLD": 1796640300000,
-   "SILVER": 1796640300000,
-   "EURUSD": 1796640300000,
-   "GBPUSD": 1796640300000,
-   "BRENT": 1796640300000,
-   "WTI": 1796640300000,
-   "US500": 1796640300000,
-   "BTC": 1796640300000,
-   "ETH": 1796640300000,
-   "NVDA": 1796640300000,
-   "AAPL": 1796640300000,
-   "TSLA": 1796640300000
+   "GOLD": 1796641200000,
+   "SILVER": 1796641200000,
+   "EURUSD": 1796641200000,
+   "GBPUSD": 1796641200000,
+   "BRENT": 1796641200000,
+   "WTI": 1796641200000,
+   "US500": 1796641200000,
+   "BTC": 1796641200000,
+   "ETH": 1796641200000,
+   "NVDA": 1796641200000,
+   "AAPL": 1796641200000,
+   "TSLA": 1796641200000
   },
-  "last_sym": {}
+  "last_sym": {
+   "BRENT": 1796642142775
+  },
+  "cal": {
+   "ts": 1796642142672,
+   "events": [],
+   "ok": false
+  },
+  "last_ask": 1796642142775,
+  "view": {
+   "ts": 1796642188432,
+   "claude": "Brent crude oil \u2014 long (0.62): 1 saatlik y\u00fckseli\u015f trendi ve tanker sald\u0131r\u0131lar\u0131 arz endi\u015fesi destekliyor; 15 dakikal\u0131k geri \u00e7ekilme RSI 39'dan 41'e d\u00f6n\u00fcyor. Stop son dip 92.19 alt\u0131nda, hedef son zirveye do\u011fru.",
+   "gpt": "deepseek-v4-pro"
+  },
+  "signals": [
+   {
+    "id": "5a118a62",
+    "member": "deepseek",
+    "t_ms": 1796642188433,
+    "expires_ms": 1796643088433,
+    "sym": "BRENT",
+    "mt5": "BRENTCash#",
+    "side": "long",
+    "ref_price": 92.290001,
+    "stop_pct": 0.4,
+    "target_pct": 0.7,
+    "close_by_ms": 1796663742624,
+    "confidence": 0.62,
+    "reason": "1 saatlik y\u00fckseli\u015f trendi ve tanker sald\u0131r\u0131lar\u0131 arz endi\u015fesi destekliyor; 15 dakikal\u0131k geri \u00e7ekilme RSI 39'dan 41'e d\u00f6n\u00fcyor. Stop son dip 92.19 alt\u0131nda, hedef son zirveye do\u011fru."
+   }
+  ]
  }
 }
