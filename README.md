@@ -1,7 +1,7 @@
 # trade-lab — SANAL işlem denemesi
 
 > ⚠️ Bu tamamen **sanal (paper) trading**. Hiçbir borsaya emir gitmez, gerçek para yoktur.
-> Son güncelleme: 07.12.2026 17:42 (İstanbul)
+> Son güncelleme: 07.12.2026 17:45 (İstanbul)
 
 ## Bot A — Kripto 1 saatlik trend (x1)
 
@@ -12,7 +12,7 @@
 | Kazanma oranı | %0.0 | %75.0 |
 | Ödenen komisyon/spread | 0.00 $ | 6.58 $ |
 
-**Hesap değeri: 5,228.64 $** (başlangıç 5,000 $, +228.64 $ / %+4.57)
+**Hesap değeri: 5,231.27 $** (başlangıç 5,000 $, +231.27 $ / %+4.63)
 
 Açık pozisyonlar: BTCUSDT short @ 47922.73 (TP 44824.46 / SL 49471.87); ETHUSDT short @ 1491.04 (TP 1402.86 / SL 1535.13)
 
@@ -81,7 +81,7 @@ Son işlemler:
 | Kazanma oranı | %0.0 | %53.2 |
 | Ödenen komisyon/spread | 0.00 $ | 0.00 $ |
 
-**Hesap değeri: 127,332.18 $** (başlangıç 100,000 $, +27332.18 $ / %+27.33)
+**Hesap değeri: 128,209.31 $** (başlangıç 100,000 $, +28209.31 $ / %+28.21)
 
 Açık pozisyonlar: AAPL long @ 351.28 (TP 354.43 / SL 345.70)
 
@@ -115,7 +115,7 @@ Son işlemler:
 | Kazanma oranı | %0.0 | %0.0 |
 | Ödenen komisyon/spread | 0.00 $ | 0.00 $ |
 
-**Hesap değeri: 9.85 $** (başlangıç 10 $, -0.15 $ / %-1.55)
+**Hesap değeri: 9.67 $** (başlangıç 10 $, -0.33 $ / %-3.35)
 
 Açık pozisyonlar: BRENT long @ 92.30 (TP 93.46 / SL 91.61)
 
@@ -139,7 +139,7 @@ Açık pozisyonlar: BRENT long @ 92.30 (TP 93.46 / SL 91.61)
 | Kazanma oranı | %0.0 | %0.0 |
 | Ödenen komisyon/spread | 0.00 $ | 0.00 $ |
 
-**Hesap değeri: 9.29 $** (başlangıç 10 $, -0.71 $ / %-7.14)
+**Hesap değeri: 9.09 $** (başlangıç 10 $, -0.91 $ / %-9.05)
 
 Açık pozisyonlar: EURUSD short @ 1.09 (TP 1.08 / SL 1.09)
 
@@ -152,8 +152,6 @@ Son işlemler:
 ## Son olaylar
 
 ```
-07.12 16:47 N  GPT  score -0.18 conf 0.36: Üç ardışık Fed faiz artışı beklentisi ve yaklaşan Fed/CPI gündemi kısa vadede altın için baskı oluşturabilir; ancak bu haberler tahmin niteliğinde ve büyük ölçüde beklentilere yansımış olabilir. Tahvil getirilerindeki düşüş, Çin’in altın rezervlerindeki artış haberi ve bölgesel gerilimler aşağı yönl
-07.12 16:50 B5  CLOSE short stop: -56.01 USD
 07.12 16:59 N  NEWS (9 new) score -0.30 conf 0.40: 
 07.12 16:59 N  GPT  score -0.35 conf 0.48: Altın fiyatının güçlü dolar ve Fed’in art arda faiz artırabileceği beklentisiyle gerilediği haberi kısa vadede baskı yaratıyor. Jeopolitik riskler destekleyici olsa da başlıklar çelişkili ve çoğu yeni bir tırmanış değil; bu nedenle düşüş eğilimi sınırlı güven taşıyor.
 07.12 16:59 B5  SHORT gold 25000 USD x10 @ 3729.60 (TP 3718.42, SL 3737.06; news -0.32)
@@ -167,6 +165,8 @@ Son işlemler:
 07.12 17:33 B6  ALIŞ AAPL 367 adet ≈ 128,153 $ (1:4) @ 349.19 (TP 354.43, SL 345.7; ikisi de hemfikir, güven 0.55)
 07.12 17:36 N  NEWS (12 new) score -0.10 conf 0.40: Altın iki haftalık zirveden geri çekildi ve piyasa Fed'in faiz artırımını fiyatlıyor (TD: üst üste üç artırım bekleniyor), bu da kısa vadede altın için baskılayıcı. Buna karşın ABD tarım dışı istihdamının beklenmedik şekilde düşmesi, Çin Merkez Bankası'nın altın alımı ve Ortadoğu'daki gerilim gibi destekleyici unsurlar mevcut; sonuç olarak sinyaller karışık ve Fed kararı belirleyici olacak.
 07.12 17:36 N  GPT  score -0.20 conf 0.35: Fed öncesi altının iki haftalık zirveden geri çekilmesi ve faiz sıkılaştırmasının fiyatlanmış olması kısa vadede baskı yaratabilir. Zayıf istihdam verisi ile doların kazanımlarını geri vermesi ve Çin merkez bankasının altın alımı bu görünümü dengeliyor.
+07.12 17:45 B6  karar turu: Claude «Teknoloji ağırlıklı sert satış piyasayı aşağı çekiyor ve endekslerde zayıflık sürüyor; ancak büyük düşüşler gerçekleşmiş olduğundan seçici davranmak gerekiyor.» / GPT «Genel eğilim aşağı olsa da sert düşen hisselerde tepki riski yüksek; yeni işlem için daha sınırlı gerileyen SPY'da satış tarafını tercih ediyorum.»
+07.12 17:45 B6  AÇIĞA SATIŞ SPY 177 adet ≈ 127,952 $ (1:4) @ 722.89 (TP 712.05, SL 730.12; ikisi de hemfikir, güven 0.52)
 ```
 
 Günlük analiz raporları: `reports/` klasörü. Ayarlar: `config.yaml`.

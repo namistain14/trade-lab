@@ -125,10 +125,6 @@
   },
   "equity_curve": [
    [
-    1796139344,
-    5145.97
-   ],
-   [
     1796139528,
     5145.97
    ],
@@ -12123,6 +12119,10 @@
    [
     1796654520,
     5228.64
+   ],
+   [
+    1796654721,
+    5231.27
    ]
   ],
   "archive": [
@@ -15197,10 +15197,6 @@
   },
   "equity_curve": [
    [
-    1796139344,
-    4868.5
-   ],
-   [
     1796139528,
     4868.5
    ],
@@ -27194,6 +27190,10 @@
    ],
    [
     1796654520,
+    4868.5
+   ],
+   [
+    1796654721,
     4868.5
    ]
   ],
@@ -29978,8 +29978,6 @@
   ]
  },
  "log": [
-  "06.12 22:30 ERROR B5P: No market data for BZ=F: https://query2.finance.yahoo.com: HTTP 200 {\"chart\":{\"result\":[{\"meta\":{\"currency\":\"USD\",\"symbol\":\"BZ=F\",\"exchangeName\":\"NYM\",\"fullExchangeName\":\"NY Mercantile\",\"i",
-  "06.12 22:33 ERROR B5P: No market data for BZ=F: https://query2.finance.yahoo.com: HTTP 200 {\"chart\":{\"result\":[{\"meta\":{\"currency\":\"USD\",\"symbol\":\"BZ=F\",\"exchangeName\":\"NYM\",\"fullExchangeName\":\"NY Mercantile\",\"i",
   "06.12 22:36 ERROR B5P: No market data for BZ=F: https://query2.finance.yahoo.com: HTTP 200 {\"chart\":{\"result\":[{\"meta\":{\"currency\":\"USD\",\"symbol\":\"BZ=F\",\"exchangeName\":\"NYM\",\"fullExchangeName\":\"NY Mercantile\",\"i",
   "06.12 22:39 ERROR B5P: No market data for BZ=F: https://query2.finance.yahoo.com: HTTP 200 {\"chart\":{\"result\":[{\"meta\":{\"currency\":\"USD\",\"symbol\":\"BZ=F\",\"exchangeName\":\"NYM\",\"fullExchangeName\":\"NY Mercantile\",\"i",
   "06.12 22:42 ERROR B5P: No market data for BZ=F: https://query2.finance.yahoo.com: HTTP 200 {\"chart\":{\"result\":[{\"meta\":{\"currency\":\"USD\",\"symbol\":\"BZ=F\",\"exchangeName\":\"NYM\",\"fullExchangeName\":\"NY Mercantile\",\"i",
@@ -30277,7 +30275,9 @@
   "07.12 17:33 B6  karar turu: Claude \u00abPiyasa NVDA ve TSLA \u00f6nc\u00fcl\u00fc\u011f\u00fcnde teknoloji a\u011f\u0131rl\u0131kl\u0131 sat\u0131\u015f bask\u0131s\u0131 alt\u0131nda; g\u00f6reli g\u00fc\u00e7l\u00fc kalan AAPL d\u0131\u015f\u0131nda yeni pozisyon i\u00e7in kovalamaktan ka\u00e7\u0131nmak mant\u0131kl\u0131.\u00bb / GPT \u00abPiyasa genelinde savunmac\u0131 g\u00f6r\u00fcn\u00fcm bask\u0131n; d\u00f6rt kat kald\u0131ra\u00e7ta uzam\u0131\u015f d\u00fc\u015f\u00fc\u015fleri kovalamadan se\u00e7ici i\u015flem tercih ediyorum.\u00bb",
   "07.12 17:33 B6  ALI\u015e AAPL 367 adet \u2248 128,153 $ (1:4) @ 349.19 (TP 354.43, SL 345.7; ikisi de hemfikir, g\u00fcven 0.55)",
   "07.12 17:36 N  NEWS (12 new) score -0.10 conf 0.40: Alt\u0131n iki haftal\u0131k zirveden geri \u00e7ekildi ve piyasa Fed'in faiz art\u0131r\u0131m\u0131n\u0131 fiyatl\u0131yor (TD: \u00fcst \u00fcste \u00fc\u00e7 art\u0131r\u0131m bekleniyor), bu da k\u0131sa vadede alt\u0131n i\u00e7in bask\u0131lay\u0131c\u0131. Buna kar\u015f\u0131n ABD tar\u0131m d\u0131\u015f\u0131 istihdam\u0131n\u0131n beklenmedik \u015fekilde d\u00fc\u015fmesi, \u00c7in Merkez Bankas\u0131'n\u0131n alt\u0131n al\u0131m\u0131 ve Ortado\u011fu'daki gerilim gibi destekleyici unsurlar mevcut; sonu\u00e7 olarak sinyaller kar\u0131\u015f\u0131k ve Fed karar\u0131 belirleyici olacak.",
-  "07.12 17:36 N  GPT  score -0.20 conf 0.35: Fed \u00f6ncesi alt\u0131n\u0131n iki haftal\u0131k zirveden geri \u00e7ekilmesi ve faiz s\u0131k\u0131la\u015ft\u0131rmas\u0131n\u0131n fiyatlanm\u0131\u015f olmas\u0131 k\u0131sa vadede bask\u0131 yaratabilir. Zay\u0131f istihdam verisi ile dolar\u0131n kazan\u0131mlar\u0131n\u0131 geri vermesi ve \u00c7in merkez bankas\u0131n\u0131n alt\u0131n al\u0131m\u0131 bu g\u00f6r\u00fcn\u00fcm\u00fc dengeliyor."
+  "07.12 17:36 N  GPT  score -0.20 conf 0.35: Fed \u00f6ncesi alt\u0131n\u0131n iki haftal\u0131k zirveden geri \u00e7ekilmesi ve faiz s\u0131k\u0131la\u015ft\u0131rmas\u0131n\u0131n fiyatlanm\u0131\u015f olmas\u0131 k\u0131sa vadede bask\u0131 yaratabilir. Zay\u0131f istihdam verisi ile dolar\u0131n kazan\u0131mlar\u0131n\u0131 geri vermesi ve \u00c7in merkez bankas\u0131n\u0131n alt\u0131n al\u0131m\u0131 bu g\u00f6r\u00fcn\u00fcm\u00fc dengeliyor.",
+  "07.12 17:45 B6  karar turu: Claude \u00abTeknoloji a\u011f\u0131rl\u0131kl\u0131 sert sat\u0131\u015f piyasay\u0131 a\u015fa\u011f\u0131 \u00e7ekiyor ve endekslerde zay\u0131fl\u0131k s\u00fcr\u00fcyor; ancak b\u00fcy\u00fck d\u00fc\u015f\u00fc\u015fler ger\u00e7ekle\u015fmi\u015f oldu\u011fundan se\u00e7ici davranmak gerekiyor.\u00bb / GPT \u00abGenel e\u011filim a\u015fa\u011f\u0131 olsa da sert d\u00fc\u015fen hisselerde tepki riski y\u00fcksek; yeni i\u015flem i\u00e7in daha s\u0131n\u0131rl\u0131 gerileyen SPY'da sat\u0131\u015f taraf\u0131n\u0131 tercih ediyorum.\u00bb",
+  "07.12 17:45 B6  A\u00c7I\u011eA SATI\u015e SPY 177 adet \u2248 127,952 $ (1:4) @ 722.89 (TP 712.05, SL 730.12; ikisi de hemfikir, g\u00fcven 0.52)"
  ],
  "gold_big": {
   "account": {
@@ -30464,10 +30464,6 @@
   },
   "equity_curve": [
    [
-    1796139344,
-    4963.78
-   ],
-   [
     1796139528,
     4963.78
    ],
@@ -42461,6 +42457,10 @@
    ],
    [
     1796654520,
+    4963.78
+   ],
+   [
+    1796654721,
     4963.78
    ]
   ],
@@ -42576,10 +42576,6 @@
   },
   "equity_curve": [
    [
-    1796139344,
-    4975.18
-   ],
-   [
     1796139528,
     4975.18
    ],
@@ -54573,6 +54569,10 @@
    ],
    [
     1796654520,
+    4975.18
+   ],
+   [
+    1796654721,
     4975.18
    ]
   ],
@@ -54658,10 +54658,6 @@
   },
   "equity_curve": [
    [
-    1796139344,
-    4993.28
-   ],
-   [
     1796139528,
     4993.28
    ],
@@ -66655,6 +66651,10 @@
    ],
    [
     1796654520,
+    4993.28
+   ],
+   [
+    1796654721,
     4993.28
    ]
   ]
@@ -66865,10 +66865,6 @@
   },
   "equity_curve": [
    [
-    1796139344,
-    4969.22
-   ],
-   [
     1796139528,
     4969.22
    ],
@@ -78862,6 +78858,10 @@
    ],
    [
     1796654520,
+    4969.22
+   ],
+   [
+    1796654721,
     4969.22
    ]
   ],
@@ -83002,10 +83002,6 @@
    "last_check_ms": 0
   },
   "equity_curve": [
-   [
-    1796139344,
-    5297.35
-   ],
    [
     1796139528,
     5297.35
@@ -95001,6 +94997,10 @@
    [
     1796654520,
     5254.33
+   ],
+   [
+    1796654721,
+    5254.33
    ]
   ],
   "news_calls": {
@@ -95208,7 +95208,7 @@
  },
  "stocks_ai": {
   "account": {
-   "balance": 128183.17996699997,
+   "balance": 128183.178267,
    "start": 100000.0,
    "positions": [
     {
@@ -95223,7 +95223,7 @@
      "entry_cost": 0.0,
      "friction": 0.0,
      "note": "Claude 0.55: Zay\u0131f piyasada g\u00f6reli g\u00fc\u00e7 g\u00f6steriyor ve AI ajan uygulama ma\u011fazas\u0131 haberi taze bir olumlu kataliz\u00f6r. | GPT 0.64: Zay\u0131f piyasaya kar\u015f\u0131 g\u00fcnl\u00fck ve saatlik g\u00fc\u00e7 ile AI ajan ma\u011fazas\u0131 haberi uzun pozisyonu destekliyor.",
-     "cur": 351.29
+     "cur": 351.2051
     }
    ],
    "trades": [
@@ -96652,18 +96652,14 @@
    ],
    "day": {
     "date": "2026-12-07",
-    "pnl": 4.11,
+    "pnl": -27.05,
     "trades": 0,
     "stopped": false
    },
    "last_check_ms": 0,
-   "equity": 128187.29
+   "equity": 128156.13
   },
   "equity_curve": [
-   [
-    1796139344,
-    128183.18
-   ],
    [
     1796139528,
     128183.18
@@ -108659,6 +108655,10 @@
    [
     1796654520,
     127332.18
+   ],
+   [
+    1796654721,
+    128209.31
    ]
   ],
   "open": {
@@ -108672,66 +108672,77 @@
     "sl": 345.7,
     "opened_ms": 1796653973586,
     "note": "Claude 0.55: Zay\u0131f piyasada g\u00f6reli g\u00fc\u00e7 g\u00f6steriyor ve AI ajan uygulama ma\u011fazas\u0131 haberi taze bir olumlu kataliz\u00f6r. | GPT 0.64: Zay\u0131f piyasaya kar\u015f\u0131 g\u00fcnl\u00fck ve saatlik g\u00fc\u00e7 ile AI ajan ma\u011fazas\u0131 haberi uzun pozisyonu destekliyor."
+   },
+   "SPY": {
+    "order_id": "e493cba3-bbd9-4515-9d38-64e39fcb9e47",
+    "symbol": "SPY",
+    "side": "short",
+    "qty": 177,
+    "entry": 722.89,
+    "tp": 712.05,
+    "sl": 730.12,
+    "opened_ms": 1796654692138,
+    "note": "Claude 0.52: Endeks g\u00fcn i\u00e7inde d\u00fc\u015f\u00fck tepeler yap\u0131yor ve son bir saatte zay\u0131fl\u0131k s\u00fcr\u00fcyor; trend y\u00f6n\u00fcnde \u0131l\u0131ml\u0131 bir k\u0131sa pozisyon. | GPT 0.6: Son kapan\u0131\u015flardaki a\u015fa\u011f\u0131 y\u00f6nl\u00fc yap\u0131 ve zay\u0131f tepki, s\u0131n\u0131rl\u0131 d\u00fc\u015f\u00fc\u015fe ra\u011fmen sat\u0131\u015f devam\u0131 lehine \u0131l\u0131ml\u0131 avantaj sunuyor."
    }
   },
   "started": "2026-10-23T14:50:15+00:00",
   "market_open": true,
-  "last_decision_ms": 1796653973586,
+  "last_decision_ms": 1796654692138,
   "view": {
-   "ts": 1796653973586,
-   "claude": "Piyasa NVDA ve TSLA \u00f6nc\u00fcl\u00fc\u011f\u00fcnde teknoloji a\u011f\u0131rl\u0131kl\u0131 sat\u0131\u015f bask\u0131s\u0131 alt\u0131nda; g\u00f6reli g\u00fc\u00e7l\u00fc kalan AAPL d\u0131\u015f\u0131nda yeni pozisyon i\u00e7in kovalamaktan ka\u00e7\u0131nmak mant\u0131kl\u0131.",
-   "gpt": "Piyasa genelinde savunmac\u0131 g\u00f6r\u00fcn\u00fcm bask\u0131n; d\u00f6rt kat kald\u0131ra\u00e7ta uzam\u0131\u015f d\u00fc\u015f\u00fc\u015fleri kovalamadan se\u00e7ici i\u015flem tercih ediyorum.",
+   "ts": 1796654692138,
+   "claude": "Teknoloji a\u011f\u0131rl\u0131kl\u0131 sert sat\u0131\u015f piyasay\u0131 a\u015fa\u011f\u0131 \u00e7ekiyor ve endekslerde zay\u0131fl\u0131k s\u00fcr\u00fcyor; ancak b\u00fcy\u00fck d\u00fc\u015f\u00fc\u015fler ger\u00e7ekle\u015fmi\u015f oldu\u011fundan se\u00e7ici davranmak gerekiyor.",
+   "gpt": "Genel e\u011filim a\u015fa\u011f\u0131 olsa da sert d\u00fc\u015fen hisselerde tepki riski y\u00fcksek; yeni i\u015flem i\u00e7in daha s\u0131n\u0131rl\u0131 gerileyen SPY'da sat\u0131\u015f taraf\u0131n\u0131 tercih ediyorum.",
    "gpt_model": "gpt-6.1-sol",
    "claude_model": "claude-opus-5-5",
    "picks": {
     "SPY": {
      "claude": [
-      "none",
-      0.25
+      "short",
+      0.52
      ],
      "gpt": [
       "short",
-      0.55
+      0.6
      ]
     },
     "QQQ": {
      "claude": [
       "none",
-      0.25
+      0.4
      ],
      "gpt": [
       "none",
-      0.62
+      0.64
      ]
     },
     "NVDA": {
      "claude": [
       "none",
-      0.35
+      0.45
      ],
      "gpt": [
       "none",
-      0.72
+      0.76
      ]
     },
     "AAPL": {
      "claude": [
-      "long",
-      0.55
+      null,
+      null
      ],
      "gpt": [
-      "long",
-      0.64
+      null,
+      null
      ]
     },
     "TSLA": {
      "claude": [
       "none",
-      0.3
+      0.42
      ],
      "gpt": [
       "none",
-      0.79
+      0.8
      ]
     }
    }
@@ -108741,7 +108752,7 @@
   "premarket_day": "2026-12-07",
   "alpaca": {
    "multiplier": "4",
-   "buying_power": "358041.04",
+   "buying_power": "357953.8",
    "daytrading_buying_power": null
   },
   "rebuilt": "v2"
@@ -108853,10 +108864,6 @@
    "last_check_ms": 0
   },
   "equity_curve": [
-   [
-    1796139344,
-    4876.96
-   ],
    [
     1796139528,
     4876.96
@@ -120851,6 +120858,10 @@
    ],
    [
     1796654520,
+    4876.96
+   ],
+   [
+    1796654721,
     4876.96
    ]
   ],
@@ -121109,10 +121120,6 @@
   },
   "equity_curve": [
    [
-    1796139344,
-    100
-   ],
-   [
     1796139528,
     100
    ],
@@ -133106,6 +133113,10 @@
    ],
    [
     1796654520,
+    100
+   ],
+   [
+    1796654721,
     100
    ]
   ],
@@ -133515,11 +133526,11 @@
    "councils": 6
   },
   "seen": {
-   "NVDA": 1796652900000,
-   "AAPL": 1796652900000,
-   "TSLA": 1796652900000,
-   "BRENT": 1796652900000,
-   "WTI": 1796652900000
+   "NVDA": 1796653800000,
+   "AAPL": 1796653800000,
+   "TSLA": 1796653800000,
+   "BRENT": 1796653800000,
+   "WTI": 1796653800000
   },
   "cal": {
    "ts": 1796641366585,
@@ -133898,6 +133909,10 @@
    [
     1796654520,
     9.85
+   ],
+   [
+    1796654721,
+    9.67
    ]
   ],
   "day": {
@@ -133905,18 +133920,18 @@
    "asks": 1
   },
   "seen": {
-   "GOLD": 1796652900000,
-   "SILVER": 1796652900000,
-   "EURUSD": 1796652900000,
-   "GBPUSD": 1796652900000,
-   "BRENT": 1796652900000,
-   "WTI": 1796652900000,
-   "US500": 1796652900000,
-   "BTC": 1796652900000,
-   "ETH": 1796652900000,
-   "NVDA": 1796652900000,
-   "AAPL": 1796652900000,
-   "TSLA": 1796652900000
+   "GOLD": 1796653800000,
+   "SILVER": 1796653800000,
+   "EURUSD": 1796653800000,
+   "GBPUSD": 1796653800000,
+   "BRENT": 1796653800000,
+   "WTI": 1796653800000,
+   "US500": 1796653800000,
+   "BTC": 1796653800000,
+   "ETH": 1796653800000,
+   "NVDA": 1796653800000,
+   "AAPL": 1796653800000,
+   "TSLA": 1796653800000
   },
   "last_sym": {
    "BRENT": 1796642126506
@@ -134293,6 +134308,10 @@
    [
     1796654520,
     10
+   ],
+   [
+    1796654721,
+    10
    ]
   ],
   "day": {
@@ -134300,18 +134319,18 @@
    "asks": 5
   },
   "seen": {
-   "GOLD": 1796652900000,
-   "SILVER": 1796652900000,
-   "EURUSD": 1796652900000,
-   "GBPUSD": 1796652900000,
-   "BRENT": 1796652900000,
-   "WTI": 1796652900000,
-   "US500": 1796652900000,
-   "BTC": 1796652900000,
-   "ETH": 1796652900000,
-   "NVDA": 1796652900000,
-   "AAPL": 1796652900000,
-   "TSLA": 1796652900000
+   "GOLD": 1796653800000,
+   "SILVER": 1796653800000,
+   "EURUSD": 1796653800000,
+   "GBPUSD": 1796653800000,
+   "BRENT": 1796653800000,
+   "WTI": 1796653800000,
+   "US500": 1796653800000,
+   "BTC": 1796653800000,
+   "ETH": 1796653800000,
+   "NVDA": 1796653800000,
+   "AAPL": 1796653800000,
+   "TSLA": 1796653800000
   },
   "last_sym": {
    "BRENT": 1796642135667,
@@ -134710,6 +134729,10 @@
    [
     1796654520,
     9.29
+   ],
+   [
+    1796654721,
+    9.09
    ]
   ],
   "day": {
@@ -134717,18 +134740,18 @@
    "asks": 2
   },
   "seen": {
-   "GOLD": 1796652900000,
-   "SILVER": 1796652900000,
-   "EURUSD": 1796652900000,
-   "GBPUSD": 1796652900000,
-   "BRENT": 1796652900000,
-   "WTI": 1796652900000,
-   "US500": 1796652900000,
-   "BTC": 1796652900000,
-   "ETH": 1796652900000,
-   "NVDA": 1796652900000,
-   "AAPL": 1796652900000,
-   "TSLA": 1796652900000
+   "GOLD": 1796653800000,
+   "SILVER": 1796653800000,
+   "EURUSD": 1796653800000,
+   "GBPUSD": 1796653800000,
+   "BRENT": 1796653800000,
+   "WTI": 1796653800000,
+   "US500": 1796653800000,
+   "BTC": 1796653800000,
+   "ETH": 1796653800000,
+   "NVDA": 1796653800000,
+   "AAPL": 1796653800000,
+   "TSLA": 1796653800000
   },
   "last_sym": {
    "BRENT": 1796642142775,
