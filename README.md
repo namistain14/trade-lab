@@ -1,7 +1,7 @@
 # trade-lab — SANAL işlem denemesi
 
 > ⚠️ Bu tamamen **sanal (paper) trading**. Hiçbir borsaya emir gitmez, gerçek para yoktur.
-> Son güncelleme: 07.12.2026 19:40 (İstanbul)
+> Son güncelleme: 07.12.2026 19:43 (İstanbul)
 
 ## Bot A — Kripto 1 saatlik trend (x1)
 
@@ -12,7 +12,7 @@
 | Kazanma oranı | %0.0 | %75.0 |
 | Ödenen komisyon/spread | 0.00 $ | 6.58 $ |
 
-**Hesap değeri: 5,206.44 $** (başlangıç 5,000 $, +206.44 $ / %+4.13)
+**Hesap değeri: 5,206.52 $** (başlangıç 5,000 $, +206.52 $ / %+4.13)
 
 Açık pozisyonlar: BTCUSDT short @ 47922.73 (TP 44824.46 / SL 49471.87); ETHUSDT short @ 1491.04 (TP 1402.86 / SL 1535.13)
 
@@ -34,7 +34,7 @@ Son işlemler:
 | Kazanma oranı | %33.3 | %45.9 |
 | Ödenen komisyon/spread | 36.03 $ | 2343.19 $ |
 
-**Hesap değeri: 5,252.74 $** (başlangıç 5,000 $, +252.74 $ / %+5.05)
+**Hesap değeri: 5,237.48 $** (başlangıç 5,000 $, +237.48 $ / %+4.75)
 
 Açık pozisyonlar: PAXGUSDT short @ 3736.05 (TP 3724.84 / SL 3743.52)
 
@@ -78,24 +78,24 @@ Son işlemler:
 
 | | Bugün | Toplam |
 |---|---|---|
-| Net kâr/zarar | +0.00 $ | +25414.95 $ |
-| İşlem sayısı | 0 | 79 |
-| Kazanma oranı | %0.0 | %53.2 |
+| Net kâr/zarar | -1284.50 $ | +24130.45 $ |
+| İşlem sayısı | 1 | 80 |
+| Kazanma oranı | %0.0 | %52.5 |
 | Ödenen komisyon/spread | 0.00 $ | 0.00 $ |
 
-**Hesap değeri: 126,282.37 $** (başlangıç 100,000 $, +26282.37 $ / %+26.28)
+**Hesap değeri: 125,787.91 $** (başlangıç 100,000 $, +25787.91 $ / %+25.79)
 
-Açık pozisyonlar: AAPL long @ 351.28 (TP 354.43 / SL 345.70); NVDA long @ 130.49 (TP 132.51 / SL 129.24); QQQ long @ 647.15 (TP 656.99 / SL 640.81); SPY short @ 723.78 (TP 712.05 / SL 730.12)
+Açık pozisyonlar: NVDA long @ 130.49 (TP 132.51 / SL 129.24); QQQ long @ 647.15 (TP 656.99 / SL 640.81); SPY short @ 723.78 (TP 712.05 / SL 730.12)
 
 Son işlemler:
 
 | Kapanış | Parite | Yön | Sonuç | Neden |
 |---|---|---|---|---|
+| 07.12 19:43 | AAPL | long | -1284.50 $ | stop |
 | 20.11 23:45 | AAPL | short | +1408.47 $ | seans sonu |
 | 20.11 23:32 | SPY | short | +1844.50 $ | take profit |
 | 20.11 23:26 | QQQ | short | +1847.34 $ | take profit |
 | 20.11 20:02 | QQQ | short | +1793.08 $ | take profit |
-| 20.11 19:32 | TSLA | short | +1798.50 $ | take profit |
 
 ## Bot S3 — Hayatta Kalan: Fable 5.2 + GPT-6 Astra + DeepSeek oybirliği (sinyal)
 
@@ -112,19 +112,18 @@ Son işlemler:
 
 | | Bugün | Toplam |
 |---|---|---|
-| Net kâr/zarar | -0.71 $ | -0.71 $ |
-| İşlem sayısı | 1 | 1 |
+| Net kâr/zarar | -1.45 $ | -1.45 $ |
+| İşlem sayısı | 2 | 2 |
 | Kazanma oranı | %0.0 | %0.0 |
 | Ödenen komisyon/spread | 0.00 $ | 0.00 $ |
 
-**Hesap değeri: 8.74 $** (başlangıç 10 $, -1.26 $ / %-12.62)
-
-Açık pozisyonlar: BRENT long @ 91.64 (TP 92.97 / SL 90.91)
+**Hesap değeri: 8.55 $** (başlangıç 10 $, -1.45 $ / %-14.55)
 
 Son işlemler:
 
 | Kapanış | Parite | Yön | Sonuç | Neden |
 |---|---|---|---|---|
+| 07.12 19:33 | BRENT | long | -0.75 $ | stop |
 | 07.12 18:10 | BRENT | long | -0.71 $ | stop |
 
 ## Arena — GPT-6 Astra (kendi 10 $'ı, tek başına karar)
@@ -160,8 +159,6 @@ Son işlemler:
 ## Son olaylar
 
 ```
-07.12 18:49 N  NEWS (11 new) score -0.20 conf 0.40: Piyasalar bu hafta Fed faiz artırımı bekliyor ve enflasyon baskısı güçleniyor; bu, altın için kısa vadede baskılayıcı bir faktör. Jeopolitik riskler (Ukrayna'da uzayan savaş, İran'ın ABD deniz ablukası) güvenli liman talebini destekleyebilir, ancak bunlar büyük ölçüde fiyatlanmış durumda ve dolar zayıflamasına rağmen altın geri kalıyor.
-07.12 18:49 N  GPT  score -0.08 conf 0.28: Fed faiz artırımı beklentisi ve enflasyon baskısı altın için hafif negatif; doların gevşemesi ve Ukrayna savaşının süreceğine dair haberler bunu kısmen dengeliyor. Haberlerin çoğu yeni bir gelişmeden ziyade beklenti veya tekrar niteliğinde olduğundan kısa vadeli yön sinyali zayıf.
 07.12 18:58 B6  karar turu: Claude «Endeksler teknoloji ağırlıklı satışla ekside ama son bir saatte yatay seyrediyor; sert düşen isimlerde kısa vadeli tepki alımları öne çıkıyor.» / GPT «Endekslerde gün içi zayıflık sürerken son saatte yataylaşma görülüyor; yüksek kaldıraç ve haberlerin güncelliğini yitirmesi temkin gerektiriyor.»
 07.12 19:02 N  NEWS (11 new) score -0.20 conf 0.40: Piyasalar bu hafta bir Fed faiz artırımını fiyatlıyor ve bu, reel faiz beklentilerini yükselterek altın için kısa vadede baskı oluşturuyor. Dolar ise bazı haberlerde zayıf seyrediyor ve İran-ABD savaşı gibi jeopolitik gerilimler sınırlı bir güvenli liman talebi yaratabilir; ancak bu unsurlar büyük ölçüde fiyatlanmış durumda olduğundan etkisi sınırlı kalacaktır.
 07.12 19:02 N  GPT  score +0.08 conf 0.30: Trump’ın Fed’den faiz indirimi istemesi altın için hafif destekleyici olsa da bu, Fed politikasında somut bir değişiklik değil. Enflasyon baskısı ve güçlü perakende satışlarına ilişkin haberler bu etkiyi dengeliyor; kısa vadeli görünüm belirsiz.
@@ -175,6 +172,8 @@ Son işlemler:
 07.12 19:35 B6  karar turu: Claude «Endeksler teknoloji ağırlıklı satışla gün içi düşük seviyelerine yakın, risk iştahı zayıf ve dipten alım için henüz net bir dönüş sinyali yok.» / GPT «Endekslerdeki düşüş risk iştahını baskılarken TSLA'da mevcut hareketi kovalamak veya kaldıraçlı tepki alımı yapmak için yeterli avantaj görünmüyor.»
 07.12 19:37 N  NEWS (13 new) score -0.15 conf 0.40: Fed'in Aralık'ta faiz artırabileceği beklentisi ve güçlenen dolar altın için baskı yaratıyor; NY Fed enflasyon beklentilerinin gerilemesi ise sınırlı bir destek. Houthi genişlemesi ve Ukrayna savaşı güvenli liman talebini hafifçe artırsa da etkisi fiyatlanmış ve sınırlı görünüyor; bu çelişkili sinyaller güveni düşürüyor.
 07.12 19:37 N  GPT  score +0.18 conf 0.36: NY Fed anketinde enflasyon beklentilerinin gerilemesi ve krediye erişimin sıkılaşması, faiz beklentileri ve büyüme kaygıları üzerinden altını sınırlı destekleyebilir; Babü’l Mendep çevresindeki Husi tırmanışı da güvenli liman talebini artırabilir. Ancak beklenen Fed faiz artışı ve doların güçlenmesi
+07.12 19:43 B6  CLOSE long AAPL stop: -1284.50 USD
+07.12 19:43 AF  KAPANDI BRENT long stop: -0.75 USD (gölge hesap, bakiye 8.55)
 ```
 
 Günlük analiz raporları: `reports/` klasörü. Ayarlar: `config.yaml`.

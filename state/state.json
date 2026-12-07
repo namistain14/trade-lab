@@ -125,10 +125,6 @@
   },
   "equity_curve": [
    [
-    1796146438,
-    5145.97
-   ],
-   [
     1796146618,
     5145.97
    ],
@@ -12123,6 +12119,10 @@
    [
     1796661645,
     5206.44
+   ],
+   [
+    1796661825,
+    5206.52
    ]
   ],
   "archive": [
@@ -15197,10 +15197,6 @@
   },
   "equity_curve": [
    [
-    1796146438,
-    4868.5
-   ],
-   [
     1796146618,
     4868.5
    ],
@@ -27194,6 +27190,10 @@
    ],
    [
     1796661645,
+    4868.5
+   ],
+   [
+    1796661825,
     4868.5
    ]
   ],
@@ -29978,8 +29978,6 @@
   ]
  },
  "log": [
-  "07.12 00:23 ERROR B5P: No market data for BZ=F: https://query2.finance.yahoo.com: HTTP 200 {\"chart\":{\"result\":[{\"meta\":{\"currency\":\"USD\",\"symbol\":\"BZ=F\",\"exchangeName\":\"NYM\",\"fullExchangeName\":\"NY Mercantile\",\"i",
-  "07.12 00:26 ERROR B5P: No market data for BZ=F: https://query2.finance.yahoo.com: HTTP 200 {\"chart\":{\"result\":[{\"meta\":{\"currency\":\"USD\",\"symbol\":\"BZ=F\",\"exchangeName\":\"NYM\",\"fullExchangeName\":\"NY Mercantile\",\"i",
   "07.12 00:29 ERROR B5P: No market data for BZ=F: https://query2.finance.yahoo.com: HTTP 200 {\"chart\":{\"result\":[{\"meta\":{\"currency\":\"USD\",\"symbol\":\"BZ=F\",\"exchangeName\":\"NYM\",\"fullExchangeName\":\"NY Mercantile\",\"i",
   "07.12 00:32 ERROR B5P: No market data for BZ=F: https://query2.finance.yahoo.com: HTTP 200 {\"chart\":{\"result\":[{\"meta\":{\"currency\":\"USD\",\"symbol\":\"BZ=F\",\"exchangeName\":\"NYM\",\"fullExchangeName\":\"NY Mercantile\",\"i",
   "07.12 00:35 ERROR B5P: No market data for BZ=F: https://query2.finance.yahoo.com: HTTP 200 {\"chart\":{\"result\":[{\"meta\":{\"currency\":\"USD\",\"symbol\":\"BZ=F\",\"exchangeName\":\"NYM\",\"fullExchangeName\":\"NY Mercantile\",\"i",
@@ -30277,7 +30275,9 @@
   "07.12 19:25 N  GPT  score -0.12 conf 0.35: Dolar\u0131n g\u00fc\u00e7lenmesi ve alt\u0131n\u0131n geri \u00e7ekildi\u011fine dair haber k\u0131sa vadede bask\u0131 yarat\u0131yor. New York Fed anketinde enflasyon beklentilerinin gerilemesi alt\u0131n i\u00e7in destekleyici olsa da sava\u015f ba\u015fl\u0131klar\u0131 belirgin bir t\u0131rman\u0131\u015fa i\u015faret etmiyor; sinyaller kar\u0131\u015f\u0131k.",
   "07.12 19:35 B6  karar turu: Claude \u00abEndeksler teknoloji a\u011f\u0131rl\u0131kl\u0131 sat\u0131\u015fla g\u00fcn i\u00e7i d\u00fc\u015f\u00fck seviyelerine yak\u0131n, risk i\u015ftah\u0131 zay\u0131f ve dipten al\u0131m i\u00e7in hen\u00fcz net bir d\u00f6n\u00fc\u015f sinyali yok.\u00bb / GPT \u00abEndekslerdeki d\u00fc\u015f\u00fc\u015f risk i\u015ftah\u0131n\u0131 bask\u0131larken TSLA'da mevcut hareketi kovalamak veya kald\u0131ra\u00e7l\u0131 tepki al\u0131m\u0131 yapmak i\u00e7in yeterli avantaj g\u00f6r\u00fcnm\u00fcyor.\u00bb",
   "07.12 19:37 N  NEWS (13 new) score -0.15 conf 0.40: Fed'in Aral\u0131k'ta faiz art\u0131rabilece\u011fi beklentisi ve g\u00fc\u00e7lenen dolar alt\u0131n i\u00e7in bask\u0131 yarat\u0131yor; NY Fed enflasyon beklentilerinin gerilemesi ise s\u0131n\u0131rl\u0131 bir destek. Houthi geni\u015flemesi ve Ukrayna sava\u015f\u0131 g\u00fcvenli liman talebini hafif\u00e7e art\u0131rsa da etkisi fiyatlanm\u0131\u015f ve s\u0131n\u0131rl\u0131 g\u00f6r\u00fcn\u00fcyor; bu \u00e7eli\u015fkili sinyaller g\u00fcveni d\u00fc\u015f\u00fcr\u00fcyor.",
-  "07.12 19:37 N  GPT  score +0.18 conf 0.36: NY Fed anketinde enflasyon beklentilerinin gerilemesi ve krediye eri\u015fimin s\u0131k\u0131la\u015fmas\u0131, faiz beklentileri ve b\u00fcy\u00fcme kayg\u0131lar\u0131 \u00fczerinden alt\u0131n\u0131 s\u0131n\u0131rl\u0131 destekleyebilir; Bab\u00fc\u2019l Mendep \u00e7evresindeki Husi t\u0131rman\u0131\u015f\u0131 da g\u00fcvenli liman talebini art\u0131rabilir. Ancak beklenen Fed faiz art\u0131\u015f\u0131 ve dolar\u0131n g\u00fc\u00e7lenmesi"
+  "07.12 19:37 N  GPT  score +0.18 conf 0.36: NY Fed anketinde enflasyon beklentilerinin gerilemesi ve krediye eri\u015fimin s\u0131k\u0131la\u015fmas\u0131, faiz beklentileri ve b\u00fcy\u00fcme kayg\u0131lar\u0131 \u00fczerinden alt\u0131n\u0131 s\u0131n\u0131rl\u0131 destekleyebilir; Bab\u00fc\u2019l Mendep \u00e7evresindeki Husi t\u0131rman\u0131\u015f\u0131 da g\u00fcvenli liman talebini art\u0131rabilir. Ancak beklenen Fed faiz art\u0131\u015f\u0131 ve dolar\u0131n g\u00fc\u00e7lenmesi",
+  "07.12 19:43 B6  CLOSE long AAPL stop: -1284.50 USD",
+  "07.12 19:43 AF  KAPANDI BRENT long stop: -0.75 USD (g\u00f6lge hesap, bakiye 8.55)"
  ],
  "gold_big": {
   "account": {
@@ -30464,10 +30464,6 @@
   },
   "equity_curve": [
    [
-    1796146438,
-    4963.78
-   ],
-   [
     1796146618,
     4963.78
    ],
@@ -42461,6 +42457,10 @@
    ],
    [
     1796661645,
+    4963.78
+   ],
+   [
+    1796661825,
     4963.78
    ]
   ],
@@ -42576,10 +42576,6 @@
   },
   "equity_curve": [
    [
-    1796146438,
-    4975.18
-   ],
-   [
     1796146618,
     4975.18
    ],
@@ -54573,6 +54569,10 @@
    ],
    [
     1796661645,
+    4975.18
+   ],
+   [
+    1796661825,
     4975.18
    ]
   ],
@@ -54658,10 +54658,6 @@
   },
   "equity_curve": [
    [
-    1796146438,
-    4993.28
-   ],
-   [
     1796146618,
     4993.28
    ],
@@ -66655,6 +66651,10 @@
    ],
    [
     1796661645,
+    4993.28
+   ],
+   [
+    1796661825,
     4993.28
    ]
   ]
@@ -66865,10 +66865,6 @@
   },
   "equity_curve": [
    [
-    1796146438,
-    4969.22
-   ],
-   [
     1796146618,
     4969.22
    ],
@@ -78862,6 +78858,10 @@
    ],
    [
     1796661645,
+    4969.22
+   ],
+   [
+    1796661825,
     4969.22
    ]
   ],
@@ -83018,10 +83018,6 @@
    "last_check_ms": 0
   },
   "equity_curve": [
-   [
-    1796146438,
-    5297.35
-   ],
    [
     1796146618,
     5297.35
@@ -95017,6 +95013,10 @@
    [
     1796661645,
     5252.74
+   ],
+   [
+    1796661825,
+    5237.48
    ]
   ],
   "news_calls": {
@@ -95224,23 +95224,9 @@
  },
  "stocks_ai": {
   "account": {
-   "balance": 128183.17998100002,
+   "balance": 126118.75501400001,
    "start": 100000.0,
    "positions": [
-    {
-     "id": "2000c0b9-c543-4720-b68d-ca4fa0fa1f86",
-     "symbol": "AAPL",
-     "side": "long",
-     "qty": 367.0,
-     "entry": 351.278801,
-     "tp": 354.43,
-     "sl": 345.7,
-     "opened_ms": 1796653973586,
-     "entry_cost": 0.0,
-     "friction": 0.0,
-     "note": "Claude 0.55: Zay\u0131f piyasada g\u00f6reli g\u00fc\u00e7 g\u00f6steriyor ve AI ajan uygulama ma\u011fazas\u0131 haberi taze bir olumlu kataliz\u00f6r. | GPT 0.64: Zay\u0131f piyasaya kar\u015f\u0131 g\u00fcnl\u00fck ve saatlik g\u00fc\u00e7 ile AI ajan ma\u011fazas\u0131 haberi uzun pozisyonu destekliyor.",
-     "cur": 346.27
-    },
     {
      "id": "2f1d3f9c-cbd9-4102-b83d-cd80bc5c1c3b",
      "symbol": "NVDA",
@@ -95253,7 +95239,7 @@
      "entry_cost": 0.0,
      "friction": 0.0,
      "note": "Claude 0.55: Sert d\u00fc\u015f\u00fc\u015f\u00fcn ard\u0131ndan 127.5 dibinden y\u00fckselen diplerle toparlan\u0131yor; QQQ'nun son saatteki g\u00fcc\u00fc k\u0131sa vadeli tepki al\u0131m\u0131n\u0131 destekliyor. | GPT 0.63: Y\u00fckselen dipler ve QQQ\u2019daki toparlanma k\u0131sa vadeli al\u0131m\u0131 destekliyor, ancak haber g\u00fc\u00e7l\u00fc bir kataliz\u00f6r de\u011fil.",
-     "cur": 130.48
+     "cur": 130.77
     },
     {
      "id": "753bdc75-9264-4823-9164-80a69ef97397",
@@ -95267,7 +95253,7 @@
      "entry_cost": 0.0,
      "friction": 0.0,
      "note": "Claude 0.55: G\u00fcn\u00fcn d\u00fc\u015f\u00fc\u015f\u00fcne ra\u011fmen son bir saatte toparlanma ve y\u00fckselen dipler k\u0131sa vadeli bir tepki al\u0131m\u0131na i\u015faret ediyor. | GPT 0.6: Son saatteki y\u00fckseli\u015f ve toparlanan kapan\u0131\u015flar k\u0131sa vadeli tepki al\u0131m\u0131n\u0131 destekliyor.",
-     "cur": 642.61
+     "cur": 643.13
     },
     {
      "id": "e493cba3-bbd9-4515-9d38-64e39fcb9e47",
@@ -95281,7 +95267,7 @@
      "entry_cost": 0.0,
      "friction": 0.0,
      "note": "Claude 0.52: Endeks g\u00fcn i\u00e7inde d\u00fc\u015f\u00fck tepeler yap\u0131yor ve son bir saatte zay\u0131fl\u0131k s\u00fcr\u00fcyor; trend y\u00f6n\u00fcnde \u0131l\u0131ml\u0131 bir k\u0131sa pozisyon. | GPT 0.6: Son kapan\u0131\u015flardaki a\u015fa\u011f\u0131 y\u00f6nl\u00fc yap\u0131 ve zay\u0131f tepki, s\u0131n\u0131rl\u0131 d\u00fc\u015f\u00fc\u015fe ra\u011fmen sat\u0131\u015f devam\u0131 lehine \u0131l\u0131ml\u0131 avantaj sunuyor.",
-     "cur": 719.87
+     "cur": 720.385
     }
    ],
    "trades": [
@@ -96706,22 +96692,36 @@
      "costs": 0.0,
      "pnl": 1408.47,
      "entry_cost": 0.0
+    },
+    {
+     "id": "2000c0b9-c543-4720-b68d-ca4fa0fa1f86",
+     "symbol": "AAPL",
+     "side": "long",
+     "qty": 367,
+     "entry": 349.19,
+     "tp": 354.43,
+     "sl": 345.7,
+     "opened_ms": 1796653973586,
+     "note": "Claude 0.55: Zay\u0131f piyasada g\u00f6reli g\u00fc\u00e7 g\u00f6steriyor ve AI ajan uygulama ma\u011fazas\u0131 haberi taze bir olumlu kataliz\u00f6r. | GPT 0.64: Zay\u0131f piyasaya kar\u015f\u0131 g\u00fcnl\u00fck ve saatlik g\u00fc\u00e7 ile AI ajan ma\u011fazas\u0131 haberi uzun pozisyonu destekliyor.",
+     "exit": 345.69,
+     "closed_ms": 1796661818877,
+     "reason": "stop",
+     "gross": -1284.5,
+     "costs": 0.0,
+     "pnl": -1284.5,
+     "entry_cost": 0.0
     }
    ],
    "day": {
     "date": "2026-12-07",
-    "pnl": -2038.24,
-    "trades": 0,
+    "pnl": -2151.01,
+    "trades": 1,
     "stopped": false
    },
    "last_check_ms": 0,
-   "equity": 126144.94
+   "equity": 126032.17
   },
   "equity_curve": [
-   [
-    1796146438,
-    128183.18
-   ],
    [
     1796146618,
     128183.18
@@ -108717,20 +108717,13 @@
    [
     1796661645,
     126282.37
+   ],
+   [
+    1796661825,
+    125787.91
    ]
   ],
   "open": {
-   "AAPL": {
-    "order_id": "2000c0b9-c543-4720-b68d-ca4fa0fa1f86",
-    "symbol": "AAPL",
-    "side": "long",
-    "qty": 367,
-    "entry": 349.19,
-    "tp": 354.43,
-    "sl": 345.7,
-    "opened_ms": 1796653973586,
-    "note": "Claude 0.55: Zay\u0131f piyasada g\u00f6reli g\u00fc\u00e7 g\u00f6steriyor ve AI ajan uygulama ma\u011fazas\u0131 haberi taze bir olumlu kataliz\u00f6r. | GPT 0.64: Zay\u0131f piyasaya kar\u015f\u0131 g\u00fcnl\u00fck ve saatlik g\u00fc\u00e7 ile AI ajan ma\u011fazas\u0131 haberi uzun pozisyonu destekliyor."
-   },
    "SPY": {
     "order_id": "e493cba3-bbd9-4515-9d38-64e39fcb9e47",
     "symbol": "SPY",
@@ -108832,7 +108825,7 @@
   "premarket_day": "2026-12-07",
   "alpaca": {
    "multiplier": "4",
-   "buying_power": "0",
+   "buying_power": "144319.62",
    "daytrading_buying_power": null
   },
   "rebuilt": "v2"
@@ -108944,10 +108937,6 @@
    "last_check_ms": 0
   },
   "equity_curve": [
-   [
-    1796146438,
-    4876.96
-   ],
    [
     1796146618,
     4876.96
@@ -120942,6 +120931,10 @@
    ],
    [
     1796661645,
+    4876.96
+   ],
+   [
+    1796661825,
     4876.96
    ]
   ],
@@ -121200,10 +121193,6 @@
   },
   "equity_curve": [
    [
-    1796146438,
-    100
-   ],
-   [
     1796146618,
     100
    ],
@@ -133197,6 +133186,10 @@
    ],
    [
     1796661645,
+    100
+   ],
+   [
+    1796661825,
     100
    ]
   ],
@@ -133668,24 +133661,9 @@
  },
  "arena_fable": {
   "account": {
-   "balance": 9.293056248082706,
+   "balance": 8.545353143532708,
    "start": 10,
-   "positions": [
-    {
-     "id": "8e398683",
-     "symbol": "BRENT",
-     "side": "long",
-     "qty": 1,
-     "entry": 91.64465805297851,
-     "tp": 92.9735055947467,
-     "sl": 90.91150078855469,
-     "opened_ms": 1796657465402,
-     "entry_cost": 0.0,
-     "max_hold_min": 314,
-     "margin": 0.9164465805297851,
-     "note": "H\u00fcrm\u00fcz'deki tanker sald\u0131r\u0131lar\u0131 ve may\u0131n haberi arz riskini canl\u0131 tutuyor; fiyat 1 saatlik EMA50 ile 15 dakikal\u0131k EMA200 deste\u011fine geri \u00e7ekildi. Stop 1 saatlik EMA200 ve 4 saatlik EMA50'nin alt\u0131nda (~90.90), hedef 93.0 direncinin hemen alt\u0131n"
-    }
-   ],
+   "positions": [],
    "trades": [
     {
      "id": "16375211",
@@ -133706,12 +133684,32 @@
      "gross": -0.7069,
      "costs": 0.0,
      "pnl": -0.7069
+    },
+    {
+     "id": "8e398683",
+     "symbol": "BRENT",
+     "side": "long",
+     "qty": 1,
+     "entry": 91.64465805297851,
+     "tp": 92.9735055947467,
+     "sl": 90.91150078855469,
+     "opened_ms": 1796657465402,
+     "entry_cost": 0.0,
+     "max_hold_min": 314,
+     "margin": 0.9164465805297851,
+     "note": "H\u00fcrm\u00fcz'deki tanker sald\u0131r\u0131lar\u0131 ve may\u0131n haberi arz riskini canl\u0131 tutuyor; fiyat 1 saatlik EMA50 ile 15 dakikal\u0131k EMA200 deste\u011fine geri \u00e7ekildi. Stop 1 saatlik EMA200 ve 4 saatlik EMA50'nin alt\u0131nda (~90.90), hedef 93.0 direncinin hemen alt\u0131n",
+     "exit": 90.89695494842852,
+     "closed_ms": 1796661180000,
+     "reason": "stop",
+     "gross": -0.7477,
+     "costs": 0.0,
+     "pnl": -0.7477
     }
    ],
    "day": {
     "date": "2026-12-07",
     "trades": 2,
-    "pnl": -0.7069437519172936,
+    "pnl": -1.454646856467292,
     "stopped": false
    },
    "last_check_ms": 0
@@ -134176,6 +134174,10 @@
    [
     1796661645,
     8.74
+   ],
+   [
+    1796661825,
+    8.55
    ]
   ],
   "day": {
@@ -134749,6 +134751,10 @@
    ],
    [
     1796661645,
+    10
+   ],
+   [
+    1796661825,
     10
    ]
   ],
@@ -135332,6 +135338,10 @@
    ],
    [
     1796661645,
+    9.0
+   ],
+   [
+    1796661825,
     9.0
    ]
   ],
