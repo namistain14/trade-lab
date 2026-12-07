@@ -1,7 +1,7 @@
 # trade-lab — SANAL işlem denemesi
 
 > ⚠️ Bu tamamen **sanal (paper) trading**. Hiçbir borsaya emir gitmez, gerçek para yoktur.
-> Son güncelleme: 07.12.2026 18:06 (İstanbul)
+> Son güncelleme: 07.12.2026 18:09 (İstanbul)
 
 ## Bot A — Kripto 1 saatlik trend (x1)
 
@@ -12,7 +12,7 @@
 | Kazanma oranı | %0.0 | %75.0 |
 | Ödenen komisyon/spread | 0.00 $ | 6.58 $ |
 
-**Hesap değeri: 5,209.22 $** (başlangıç 5,000 $, +209.22 $ / %+4.18)
+**Hesap değeri: 5,228.33 $** (başlangıç 5,000 $, +228.33 $ / %+4.57)
 
 Açık pozisyonlar: BTCUSDT short @ 47922.73 (TP 44824.46 / SL 49471.87); ETHUSDT short @ 1491.04 (TP 1402.86 / SL 1535.13)
 
@@ -81,7 +81,7 @@ Son işlemler:
 | Kazanma oranı | %0.0 | %53.2 |
 | Ödenen komisyon/spread | 0.00 $ | 0.00 $ |
 
-**Hesap değeri: 128,018.42 $** (başlangıç 100,000 $, +28018.42 $ / %+28.02)
+**Hesap değeri: 127,900.82 $** (başlangıç 100,000 $, +27900.82 $ / %+27.90)
 
 Açık pozisyonlar: AAPL long @ 351.28 (TP 354.43 / SL 345.70); SPY short @ 723.78 (TP 712.05 / SL 730.12)
 
@@ -115,7 +115,7 @@ Son işlemler:
 | Kazanma oranı | %0.0 | %0.0 |
 | Ödenen komisyon/spread | 0.00 $ | 0.00 $ |
 
-**Hesap değeri: 9.76 $** (başlangıç 10 $, -0.24 $ / %-2.45)
+**Hesap değeri: 9.58 $** (başlangıç 10 $, -0.42 $ / %-4.25)
 
 Açık pozisyonlar: BRENT long @ 92.30 (TP 93.46 / SL 91.61)
 
@@ -139,7 +139,7 @@ Açık pozisyonlar: BRENT long @ 92.30 (TP 93.46 / SL 91.61)
 | Kazanma oranı | %0.0 | %0.0 |
 | Ödenen komisyon/spread | 0.00 $ | 0.00 $ |
 
-**Hesap değeri: 9.48 $** (başlangıç 10 $, -0.52 $ / %-5.23)
+**Hesap değeri: 9.67 $** (başlangıç 10 $, -0.33 $ / %-3.31)
 
 Açık pozisyonlar: EURUSD short @ 1.09 (TP 1.08 / SL 1.09)
 
@@ -152,9 +152,6 @@ Son işlemler:
 ## Son olaylar
 
 ```
-07.12 17:24 N  NEWS (18 new) score -0.30 conf 0.50: Fed'in sıkılaştırma (faiz artırımı) beklentisi, güçlü doların sınırlı kalması ve reel faiz baskısı altın için olumsuz; ABD tarım dışı istihdamının beklenmedik şekilde gerilemesi ve Fed kararı öncesi belirsizlik ise zıt yönde etki yaratabileceğinden güven orta düzeyde tutuldu. Orta Doğu ve Ukrayna'daki jeopolitik haberler ise yeni bir güvenli liman talebi sinyali vermiyor.
-07.12 17:24 N  GPT  score -0.15 conf 0.35: Fed’in art arda faiz artıracağı beklentisi ve yüksek reel getiriler altın için kısa vadede baskı oluşturuyor; ancak bu beklentilerin büyük ölçüde fiyatlanmış olması ve doların kazançlarının bir kısmını geri vermesi düşüşü sınırlıyor. Ukrayna kaynaklı riskler destekleyici olsa da başlıklar yeni ve be
-07.12 17:33 B5  CLOSE short stop: -56.02 USD
 07.12 17:33 B6  karar turu: Claude «Piyasa NVDA ve TSLA öncülüğünde teknoloji ağırlıklı satış baskısı altında; göreli güçlü kalan AAPL dışında yeni pozisyon için kovalamaktan kaçınmak mantıklı.» / GPT «Piyasa genelinde savunmacı görünüm baskın; dört kat kaldıraçta uzamış düşüşleri kovalamadan seçici işlem tercih ediyorum.»
 07.12 17:33 B6  ALIŞ AAPL 367 adet ≈ 128,153 $ (1:4) @ 349.19 (TP 354.43, SL 345.7; ikisi de hemfikir, güven 0.55)
 07.12 17:36 N  NEWS (12 new) score -0.10 conf 0.40: Altın iki haftalık zirveden geri çekildi ve piyasa Fed'in faiz artırımını fiyatlıyor (TD: üst üste üç artırım bekleniyor), bu da kısa vadede altın için baskılayıcı. Buna karşın ABD tarım dışı istihdamının beklenmedik şekilde düşmesi, Çin Merkez Bankası'nın altın alımı ve Ortadoğu'daki gerilim gibi destekleyici unsurlar mevcut; sonuç olarak sinyaller karışık ve Fed kararı belirleyici olacak.
@@ -167,6 +164,9 @@ Son işlemler:
 07.12 18:00 N  NEWS (18 new) score -0.20 conf 0.40: Piyasalar Fed'in faiz artırımı beklediğini ve enflasyon baskısının arttığını fiyatlıyor; bu da altın için kısa vadede baskı yaratıyor ve altın Fed kararı öncesi geri çekiliyor. Buna karşın tarım dışı istihdamın beklenmedik şekilde gerilemesi ve Rabobank'ın Fed'in fiyatlamanın altında kalabileceği yorumu daha yumuşak bir ihtimale işaret ediyor; jeopolitik haberler ise ağırlıklı olarak eski ve güvenli liman talebini artıracak yeni bir kriz içermiyor. Bu çelişkiler nedeniyle güven düşük tutuldu.
 07.12 18:00 N  GPT  score -0.20 conf 0.38: Fed’in faiz artıracağı beklentisi ve altının karar öncesi geri çekilmesi kısa vadede baskı yaratıyor; ancak faiz patikasına dair haberler çelişkili ve yeni jeopolitik başlıklar belirgin bir tırmanış göstermiyor. Bu nedenle yön eğilimi hafif aşağı, güven düşük.
 07.12 18:00 AG  GPT AAPL: işlem yok, bekle. 1 saatlik düşüş etiketiyle fiyatın önemli ortalamaların üzerine çıkması çelişiyor; 4 saatlik yön belirsiz ve olumlu haberler kısa pozisyonu 
+07.12 18:09 B6  karar turu: Claude «Piyasa gün içinde ekside ama teknoloji ağırlıklı endekslerde son bir saatte toparlanma var; seçici ve kısa vadeli tepki alımları öne çıkıyor.» / GPT «Genel piyasa zayıf kalırken teknoloji hisselerindeki toparlanma seçici tepki alımlarını destekliyor; dört kat kaldıraç nedeniyle pozisyon büyüklüğü sınırlı tutulmalı.»
+07.12 18:09 B6  ALIŞ QQQ 196 adet ≈ 126,867 $ (1:4) @ 647.28 (TP 656.99, SL 640.81; ikisi de hemfikir, güven 0.55)
+07.12 18:09 B6  NVDA emir reddedildi: Alpaca POST /v2/orders: 403 {"buying_power":"75334.04","code":40310000,"cost_basis":"127521.43","message":"insufficient buying power"}
 ```
 
 Günlük analiz raporları: `reports/` klasörü. Ayarlar: `config.yaml`.
