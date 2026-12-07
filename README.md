@@ -1,7 +1,7 @@
 # trade-lab — SANAL işlem denemesi
 
 > ⚠️ Bu tamamen **sanal (paper) trading**. Hiçbir borsaya emir gitmez, gerçek para yoktur.
-> Son güncelleme: 07.12.2026 20:58 (İstanbul)
+> Son güncelleme: 07.12.2026 21:00 (İstanbul)
 
 ## Bot A — Kripto 1 saatlik trend (x1)
 
@@ -12,7 +12,7 @@
 | Kazanma oranı | %0.0 | %75.0 |
 | Ödenen komisyon/spread | 0.00 $ | 6.58 $ |
 
-**Hesap değeri: 5,209.44 $** (başlangıç 5,000 $, +209.44 $ / %+4.19)
+**Hesap değeri: 5,209.34 $** (başlangıç 5,000 $, +209.34 $ / %+4.19)
 
 Açık pozisyonlar: BTCUSDT short @ 47922.73 (TP 44824.46 / SL 49471.87); ETHUSDT short @ 1491.04 (TP 1402.86 / SL 1535.13)
 
@@ -34,13 +34,13 @@ Son işlemler:
 | Kazanma oranı | %50.0 | %46.2 |
 | Ödenen komisyon/spread | 48.04 $ | 2355.20 $ |
 
-**Hesap değeri: 5,333.09 $** (başlangıç 5,000 $, +333.09 $ / %+6.66)
+**Hesap değeri: 5,331.07 $** (başlangıç 5,000 $, +331.07 $ / %+6.62)
 
 Açık pozisyonlar: PAXGUSDT short @ 3729.52 (TP 3718.34 / SL 3736.98)
 
-Son haber analizi (07.12 20:48): Claude puan **-0.30**, güven 0.40 — Piyasada Fed'in faiz artırımı beklentisi (şahin tutum), güçlenen dolar ve "gold prices drop sharply" başlığı altın için olumsuz. İran savaşına ilişkin jeopolitik gerilim güvenli liman talebini bir miktar destekleyebilir, ancak Tehran'ın barış çağrısı ve ABD'nin İran bağlantılı tankerleri yaptırım listesinden çıkarması bu etkiyi zayıflatıyor. Fed ve CPI gibi olaylar henüz gerçekleşmediği için sinyal orta düzeyde güvenilir.
+Son haber analizi (07.12 21:00): Claude puan **-0.30**, güven 0.40 — Piyasada Fed'in faiz artırımı beklentisi (bond yatırımcılarının artırıma hazırlandığı, "oversized hike" tartışması) ve "gold prices drop sharply" başlığı, kısa vadede altı baskılıyor; güçlü dolar ve sert faiz beklentisi altın için negatif. Buna karşılık İran savaşı ve bloke süreci gibi jeopolitik riskler güvenli liman talebini destekliyor, ancak bu haberler büyük ölçüde fiyatlanmış ve Trump'ın indirim baskısı çelişkili sinyal veriyor, bu yüzden güven düşük.
 
-GPT (gpt-6-luna): puan **-0.30**, güven 0.42 — Altın fiyatlarının sert düştüğüne dair yeni haber ve Fed’in faiz artırımı beklentileri kısa vadede baskı yaratıyor. İran çevresindeki jeopolitik riskler güvenli liman talebini destekleyebilir; haber akışı gürültülü ve etkiler çelişkili olduğundan güven sınırlı.
+GPT (gpt-6-luna): puan **-0.25**, güven 0.38 — Fed’in faiz artırabileceğine dair haberler ve altının sert düştüğü bildirimi kısa vadede baskı yaratıyor. İran savaşı ve tanker saldırısı güvenli liman talebini destekleyebilir; ancak haberlerin çoğu teyitsiz yorum veya tekrarlanan başlık olduğundan yön konusunda güven düşük.
 
 Son işlemler:
 
@@ -83,7 +83,7 @@ Son işlemler:
 | Kazanma oranı | %0.0 | %52.5 |
 | Ödenen komisyon/spread | 0.00 $ | 0.00 $ |
 
-**Hesap değeri: 125,642.38 $** (başlangıç 100,000 $, +25642.38 $ / %+25.64)
+**Hesap değeri: 125,350.46 $** (başlangıç 100,000 $, +25350.46 $ / %+25.35)
 
 Açık pozisyonlar: AAPL long @ 346.66 (TP 351.84 / SL 343.17); NVDA long @ 130.49 (TP 132.51 / SL 129.24); QQQ long @ 647.15 (TP 656.99 / SL 640.81); SPY short @ 723.78 (TP 712.05 / SL 730.12)
 
@@ -146,7 +146,7 @@ Son işlemler:
 | Kazanma oranı | %0.0 | %0.0 |
 | Ödenen komisyon/spread | 0.00 $ | 0.00 $ |
 
-**Hesap değeri: 8.62 $** (başlangıç 10 $, -1.38 $ / %-13.84)
+**Hesap değeri: 8.71 $** (başlangıç 10 $, -1.29 $ / %-12.88)
 
 Açık pozisyonlar: EURUSD short @ 1.09 (TP 1.08 / SL 1.09)
 
@@ -159,8 +159,6 @@ Son işlemler:
 ## Son olaylar
 
 ```
-07.12 20:12 N  NEWS (14 new) score -0.30 conf 0.50: Piyasa 9 Aralık'ta Fed faiz artırımı bekliyor ve enflasyon yaklaşık %4 seviyesinde; bu, reel faizler ve dolar açısından altı baskılayan sıkılaştırıcı bir tablo. Öte yandan Trump'ın agresif indirim talebi, İran ve Husi kaynaklı çatışmaların genişlemesi ve güçlenen dolar haberleri birbiriyle çelişiyor; bu nedenle güven orta düzeyde tutuldu.
-07.12 20:12 N  GPT  score -0.25 conf 0.44: Fed faiz artırımı beklentisinin güçlenmesi ve doların kuvvetli seyri altın üzerinde kısa vadeli baskı yaratabilir. İran çevresindeki gerilim güvenli liman talebini desteklese de haberler karışık ve Fed kararı henüz gerçekleşmiş değil.
 07.12 20:18 AF  Fable SILVER: işlem yok, bekle. 1 saatlik yapı düşen tepeler ve dipler yapıyor, fiyat EMA50'lerin altında ve 12 saatlik dipte; Fed faiz artırımı beklentisi ve güçlü dolar g
 07.12 20:21 B6  karar turu: Claude «Teknoloji ağırlıklı satış baskısı sürüyor ancak endeksler son bir saatte dengelenmiş durumda; yeni pozisyon için net bir sinyal yok.» / GPT «Endeksler gün içinde zayıf ancak son saatte yatay; mevcut veriler yeni pozisyon için belirgin bir yön avantajı göstermiyor.»
 07.12 20:24 N  NEWS (9 new) score -0.15 conf 0.35: Fed'in 9 Aralık'ta faiz artırması büyük ölçüde fiyatlanmış görünüyor ve "büyük artırma" tartışmaları ile güçlenen dolar altın için baskı yaratabilir. Öte yandan İran savaşının genişlemesi ve Husi saldırıları jeopolitik talebi destekliyor; ancak ABD'nin bazı İran bağlantılı tankerleri yaptırım listesinden çıkarması ve NY Fed enflasyon beklentilerinin gerilemesi bu etkiyi sınırlıyor.
@@ -174,6 +172,8 @@ Son işlemler:
 07.12 20:48 N  GPT  score -0.30 conf 0.42: Altın fiyatlarının sert düştüğüne dair yeni haber ve Fed’in faiz artırımı beklentileri kısa vadede baskı yaratıyor. İran çevresindeki jeopolitik riskler güvenli liman talebini destekleyebilir; haber akışı gürültülü ve etkiler çelişkili olduğundan güven sınırlı.
 07.12 20:48 B5  SHORT gold 25000 USD x10 @ 3729.52 (TP 3718.34, SL 3736.98; news -0.30)
 07.12 20:58 B6  karar turu: Claude «Teknoloji ağırlıklı satış baskısıyla piyasa negatif seyrediyor; QQQ %2 ve NVDA %6,6 düşüşte, son saatte de hafif zayıflık sürüyor.» / GPT «Endekslerde satış baskısı sürüyor ancak TSLA'nın yataylaşması mevcut seviyeden yeni pozisyon için yeterli yönsel avantaj sağlamıyor.»
+07.12 21:00 N  NEWS (16 new) score -0.30 conf 0.40: Piyasada Fed'in faiz artırımı beklentisi (bond yatırımcılarının artırıma hazırlandığı, "oversized hike" tartışması) ve "gold prices drop sharply" başlığı, kısa vadede altı baskılıyor; güçlü dolar ve sert faiz beklentisi altın için negatif. Buna karşılık İran savaşı ve bloke süreci gibi jeopolitik riskler güvenli liman talebini destekliyor, ancak bu haberler büyük ölçüde fiyatlanmış ve Trump'ın indirim baskısı çelişkili sinyal veriyor, bu yüzden güven düşük.
+07.12 21:00 N  GPT  score -0.25 conf 0.38: Fed’in faiz artırabileceğine dair haberler ve altının sert düştüğü bildirimi kısa vadede baskı yaratıyor. İran savaşı ve tanker saldırısı güvenli liman talebini destekleyebilir; ancak haberlerin çoğu teyitsiz yorum veya tekrarlanan başlık olduğundan yön konusunda güven düşük.
 ```
 
 Günlük analiz raporları: `reports/` klasörü. Ayarlar: `config.yaml`.
