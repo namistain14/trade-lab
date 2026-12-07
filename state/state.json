@@ -125,10 +125,6 @@
   },
   "equity_curve": [
    [
-    1796152102,
-    5145.97
-   ],
-   [
     1796152270,
     5145.97
    ],
@@ -12123,6 +12119,10 @@
    [
     1796667396,
     5179.02
+   ],
+   [
+    1796667530,
+    5164.69
    ]
   ],
   "archive": [
@@ -15196,10 +15196,6 @@
    "last_check_ms": 0
   },
   "equity_curve": [
-   [
-    1796152102,
-    4868.5
-   ],
    [
     1796152270,
     4868.5
@@ -27194,6 +27190,10 @@
    ],
    [
     1796667396,
+    4868.5
+   ],
+   [
+    1796667530,
     4868.5
    ]
   ],
@@ -30464,10 +30464,6 @@
   },
   "equity_curve": [
    [
-    1796152102,
-    4963.78
-   ],
-   [
     1796152270,
     4963.78
    ],
@@ -42461,6 +42457,10 @@
    ],
    [
     1796667396,
+    4963.78
+   ],
+   [
+    1796667530,
     4963.78
    ]
   ],
@@ -42576,10 +42576,6 @@
   },
   "equity_curve": [
    [
-    1796152102,
-    4975.18
-   ],
-   [
     1796152270,
     4975.18
    ],
@@ -54573,6 +54569,10 @@
    ],
    [
     1796667396,
+    4975.18
+   ],
+   [
+    1796667530,
     4975.18
    ]
   ],
@@ -54658,10 +54658,6 @@
   },
   "equity_curve": [
    [
-    1796152102,
-    4993.28
-   ],
-   [
     1796152270,
     4993.28
    ],
@@ -66655,6 +66651,10 @@
    ],
    [
     1796667396,
+    4993.28
+   ],
+   [
+    1796667530,
     4993.28
    ]
   ]
@@ -66865,10 +66865,6 @@
   },
   "equity_curve": [
    [
-    1796152102,
-    4969.22
-   ],
-   [
     1796152270,
     4969.22
    ],
@@ -78862,6 +78858,10 @@
    ],
    [
     1796667396,
+    4969.22
+   ],
+   [
+    1796667530,
     4969.22
    ]
   ],
@@ -83039,10 +83039,6 @@
    "last_check_ms": 0
   },
   "equity_curve": [
-   [
-    1796152102,
-    5297.35
-   ],
    [
     1796152270,
     5297.35
@@ -95038,6 +95034,10 @@
    [
     1796667396,
     5312.44
+   ],
+   [
+    1796667530,
+    5276.11
    ]
   ],
   "news_calls": {
@@ -95245,7 +95245,7 @@
  },
  "stocks_ai": {
   "account": {
-   "balance": 126139.17011300001,
+   "balance": 126132.088113,
    "start": 100000.0,
    "positions": [
     {
@@ -95260,7 +95260,7 @@
      "entry_cost": 0.0,
      "friction": 0.0,
      "note": "Claude 0.55: Piyasa d\u00fc\u015ferken g\u00f6receli g\u00fc\u00e7 g\u00f6steriyor ve AI ajan App Store haberi olumlu kataliz\u00f6r sa\u011fl\u0131yor. | GPT 0.56: Zay\u0131f endekslere kar\u015f\u0131 pozitif ayr\u0131\u015fma ve saat i\u00e7i diplerden toparlanma, s\u0131n\u0131rl\u0131 bir al\u0131m avantaj\u0131 sa\u011fl\u0131yor.",
-     "cur": 346.96
+     "cur": 347.185
     },
     {
      "id": "2f1d3f9c-cbd9-4102-b83d-cd80bc5c1c3b",
@@ -95274,7 +95274,7 @@
      "entry_cost": 0.0,
      "friction": 0.0,
      "note": "Claude 0.55: Sert d\u00fc\u015f\u00fc\u015f\u00fcn ard\u0131ndan 127.5 dibinden y\u00fckselen diplerle toparlan\u0131yor; QQQ'nun son saatteki g\u00fcc\u00fc k\u0131sa vadeli tepki al\u0131m\u0131n\u0131 destekliyor. | GPT 0.63: Y\u00fckselen dipler ve QQQ\u2019daki toparlanma k\u0131sa vadeli al\u0131m\u0131 destekliyor, ancak haber g\u00fc\u00e7l\u00fc bir kataliz\u00f6r de\u011fil.",
-     "cur": 129.94
+     "cur": 130.22
     },
     {
      "id": "753bdc75-9264-4823-9164-80a69ef97397",
@@ -95288,7 +95288,7 @@
      "entry_cost": 0.0,
      "friction": 0.0,
      "note": "Claude 0.55: G\u00fcn\u00fcn d\u00fc\u015f\u00fc\u015f\u00fcne ra\u011fmen son bir saatte toparlanma ve y\u00fckselen dipler k\u0131sa vadeli bir tepki al\u0131m\u0131na i\u015faret ediyor. | GPT 0.6: Son saatteki y\u00fckseli\u015f ve toparlanan kapan\u0131\u015flar k\u0131sa vadeli tepki al\u0131m\u0131n\u0131 destekliyor.",
-     "cur": 643.34
+     "cur": 644.205
     },
     {
      "id": "e493cba3-bbd9-4515-9d38-64e39fcb9e47",
@@ -95302,7 +95302,7 @@
      "entry_cost": 0.0,
      "friction": 0.0,
      "note": "Claude 0.52: Endeks g\u00fcn i\u00e7inde d\u00fc\u015f\u00fck tepeler yap\u0131yor ve son bir saatte zay\u0131fl\u0131k s\u00fcr\u00fcyor; trend y\u00f6n\u00fcnde \u0131l\u0131ml\u0131 bir k\u0131sa pozisyon. | GPT 0.6: Son kapan\u0131\u015flardaki a\u015fa\u011f\u0131 y\u00f6nl\u00fc yap\u0131 ve zay\u0131f tepki, s\u0131n\u0131rl\u0131 d\u00fc\u015f\u00fc\u015fe ra\u011fmen sat\u0131\u015f devam\u0131 lehine \u0131l\u0131ml\u0131 avantaj sunuyor.",
-     "cur": 720.57
+     "cur": 721.269
     }
    ],
    "trades": [
@@ -96749,18 +96749,14 @@
    ],
    "day": {
     "date": "2026-12-07",
-    "pnl": -2306.11,
+    "pnl": -2086.58,
     "trades": 1,
     "stopped": false
    },
    "last_check_ms": 0,
-   "equity": 125877.07
+   "equity": 126096.6
   },
   "equity_curve": [
-   [
-    1796152102,
-    128183.18
-   ],
    [
     1796152270,
     128183.18
@@ -108756,6 +108752,10 @@
    [
     1796667396,
     126033.04
+   ],
+   [
+    1796667530,
+    126071.77
    ]
   ],
   "open": {
@@ -108983,10 +108983,6 @@
    "last_check_ms": 0
   },
   "equity_curve": [
-   [
-    1796152102,
-    4876.96
-   ],
    [
     1796152270,
     4876.96
@@ -120981,6 +120977,10 @@
    ],
    [
     1796667396,
+    4876.96
+   ],
+   [
+    1796667530,
     4876.96
    ]
   ],
@@ -121239,10 +121239,6 @@
   },
   "equity_curve": [
    [
-    1796152102,
-    100
-   ],
-   [
     1796152270,
     100
    ],
@@ -133236,6 +133232,10 @@
    ],
    [
     1796667396,
+    100
+   ],
+   [
+    1796667530,
     100
    ]
   ],
@@ -134354,6 +134354,10 @@
    [
     1796667396,
     8.55
+   ],
+   [
+    1796667530,
+    8.55
    ]
   ],
   "day": {
@@ -135061,6 +135065,10 @@
    ],
    [
     1796667396,
+    10
+   ],
+   [
+    1796667530,
     10
    ]
   ],
@@ -135781,6 +135789,10 @@
    ],
    [
     1796667396,
+    8.77
+   ],
+   [
+    1796667530,
     8.77
    ]
   ],
