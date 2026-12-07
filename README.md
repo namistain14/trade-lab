@@ -1,7 +1,7 @@
 # trade-lab — SANAL işlem denemesi
 
 > ⚠️ Bu tamamen **sanal (paper) trading**. Hiçbir borsaya emir gitmez, gerçek para yoktur.
-> Son güncelleme: 07.12.2026 15:02 (İstanbul)
+> Son güncelleme: 07.12.2026 15:04 (İstanbul)
 
 ## Bot A — Kripto 1 saatlik trend (x1)
 
@@ -12,7 +12,7 @@
 | Kazanma oranı | %0.0 | %75.0 |
 | Ödenen komisyon/spread | 0.00 $ | 6.58 $ |
 
-**Hesap değeri: 5,169.83 $** (başlangıç 5,000 $, +169.83 $ / %+3.40)
+**Hesap değeri: 5,181.59 $** (başlangıç 5,000 $, +181.59 $ / %+3.63)
 
 Açık pozisyonlar: BTCUSDT short @ 47922.73 (TP 44824.46 / SL 49471.87); ETHUSDT short @ 1491.04 (TP 1402.86 / SL 1535.13)
 
@@ -29,14 +29,12 @@ Son işlemler:
 
 | | Bugün | Toplam |
 |---|---|---|
-| Net kâr/zarar | +0.00 $ | +297.35 $ |
-| İşlem sayısı | 0 | 193 |
-| Kazanma oranı | %0.0 | %46.1 |
-| Ödenen komisyon/spread | 0.00 $ | 2307.16 $ |
+| Net kâr/zarar | +69.01 $ | +366.36 $ |
+| İşlem sayısı | 1 | 194 |
+| Kazanma oranı | %100.0 | %46.4 |
+| Ödenen komisyon/spread | 12.01 $ | 2319.17 $ |
 
-**Hesap değeri: 5,352.83 $** (başlangıç 5,000 $, +352.83 $ / %+7.06)
-
-Açık pozisyonlar: PAXGUSDT short @ 3740.82 (TP 3729.60 / SL 3748.30)
+**Hesap değeri: 5,366.36 $** (başlangıç 5,000 $, +366.36 $ / %+7.33)
 
 Son haber analizi (07.12 14:58): Claude puan **-0.20**, güven 0.35 — Haberlerin çoğu Fed'in sıkılaştırma beklentisini ve doların desteğini öne çıkarıyor; bu altın için hafif negatif. Ancak İran savaşı ve Çin'in yörüngedeki silah haberi jeopolitik talebi destekliyor, ayrıca istihdam verisindeki sürpriz zayıflık dolar pozisyonlarını bozabilir; bu çelişkiler güveni düşürüyor.
 
@@ -46,11 +44,11 @@ Son işlemler:
 
 | Kapanış | Parite | Yön | Sonuç | Neden |
 |---|---|---|---|---|
+| 07.12 15:03 | PAXGUSDT | short | +69.01 $ | take profit |
 | 20.11 19:13 | PAXGUSDT | short | -56.07 $ | stop |
 | 20.11 19:02 | PAXGUSDT | short | +68.96 $ | take profit |
 | 20.11 18:37 | PAXGUSDT | short | -56.07 $ | stop |
 | 20.11 18:28 | PAXGUSDT | short | +68.95 $ | take profit |
-| 20.11 17:53 | PAXGUSDT | short | +68.97 $ | take profit |
 
 ## Bot B5P — Brent petrol: Claude + GPT hemfikir (x10, 25.000 $ pozisyon)
 
@@ -115,7 +113,7 @@ Son işlemler:
 | Kazanma oranı | %0.0 | %0.0 |
 | Ödenen komisyon/spread | 0.00 $ | 0.00 $ |
 
-**Hesap değeri: 9.40 $** (başlangıç 10 $, -0.60 $ / %-6.05)
+**Hesap değeri: 9.56 $** (başlangıç 10 $, -0.44 $ / %-4.45)
 
 Açık pozisyonlar: BRENT long @ 92.30 (TP 93.46 / SL 91.61)
 
@@ -152,7 +150,6 @@ Son işlemler:
 ## Son olaylar
 
 ```
-07.12 14:16 AF  Fable SİNYAL BRENT ALIŞ @ 92.3048 (stop %0.75, hedef %1.25, güven 0.55, risk 0.69 USD): 1 saatlik yükseliş trendinde fiyat kırılım bölgesine geri çekildi ve tanker saldırısı haberleri arz endişesini destekliyor. Stop 91.60 civar
 07.12 14:16 AG  GPT BRENT: işlem yok, bekle. Saatlik trend yukarı olsa da fiyat 15 dakikalık EMA50 altında; RSI'ın 41'e toparlanması ve son küçük yükseliş, düşen kısa vadeli yapının kır
 07.12 14:16 AD  DeepSeek SİNYAL BRENT ALIŞ @ 92.3048 (stop %0.4, hedef %0.7, güven 0.62, risk 1.11 USD): 1 saatlik yükseliş trendi ve tanker saldırıları arz endişesi destekliyor; 15 dakikalık geri çekilme RSI 39'dan 41'e dönüyor. Stop son dip 92
 07.12 14:21 N  NEWS (12 new) score -0.20 conf 0.35: Fed kararı ve ABD enflasyon verisi öncesinde haberlerin çoğu faiz artırımı beklentisini ve güçlü doları öne çıkarıyor; bu altın için baskılayıcı. Öte yandan istihdam verisindeki sürpriz zayıflık ve doların aşırı alımının sorgulanması kısmen destekleyici olabilir, İran savaşı ise jeopolitik talebi canlı tutuyor ancak büyük ölçüde fiyatlanmış durumda. Net görünüm hafif negatif, ancak Fed açıklaması belirleyici olacağı için güven düşük.
@@ -167,6 +164,7 @@ Son işlemler:
 07.12 14:58 N  NEWS (10 new) score -0.20 conf 0.35: Haberlerin çoğu Fed'in sıkılaştırma beklentisini ve doların desteğini öne çıkarıyor; bu altın için hafif negatif. Ancak İran savaşı ve Çin'in yörüngedeki silah haberi jeopolitik talebi destekliyor, ayrıca istihdam verisindeki sürpriz zayıflık dolar pozisyonlarını bozabilir; bu çelişkiler güveni düşürüyor.
 07.12 14:58 N  GPT  score -0.15 conf 0.30: Fed kararı ve enflasyon verisi öncesinde doların Fed sıkılaşmasıyla desteklenebileceği beklentisi altın için hafif negatif. Ancak yeni başlıkların çoğu piyasa açısından etkisiz; İran savaşı kaynaklı güvenli liman talebi ve zayıf istihdam sürprizi bu görünümü dengeliyor.
 07.12 15:02 AD  DeepSeek SİNYAL EURUSD SATIŞ @ 1.08714 (stop %0.12, hedef %0.2, güven 0.6, risk 1.06 USD): 1 saatlik düşüş trendinde fiyat 1.0880 direncine yaklaştı, RSI aşırı alım bölgesinde ve 15 dakikalık yükseliş ivmesi zayıflıyor; stop son zi
+07.12 15:04 B5  CLOSE short take profit: +69.01 USD
 ```
 
 Günlük analiz raporları: `reports/` klasörü. Ayarlar: `config.yaml`.
