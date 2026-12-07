@@ -312,6 +312,9 @@ def main():
     self_test(acc)
     if st.get("epoch"):
         log("kayitli defterler:", board(st))
+    if os.environ.get("ARENA_TEST"):       # arena_test.bat: yalnizca kablo testi, soru sormadan cikar
+        log("yalnizca test: cikiliyor")
+        return
     print()
     ans = input("CANLI islem icin EVET yaz ve Enter'a bas. Yalnizca test icin dogrudan Enter'a bas: ").strip().upper()
     LIVE = ans == "EVET"
