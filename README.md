@@ -1,7 +1,7 @@
 # trade-lab — SANAL işlem denemesi
 
 > ⚠️ Bu tamamen **sanal (paper) trading**. Hiçbir borsaya emir gitmez, gerçek para yoktur.
-> Son güncelleme: 07.12.2026 14:42 (İstanbul)
+> Son güncelleme: 07.12.2026 14:45 (İstanbul)
 
 ## Bot A — Kripto 1 saatlik trend (x1)
 
@@ -12,7 +12,7 @@
 | Kazanma oranı | %0.0 | %75.0 |
 | Ödenen komisyon/spread | 0.00 $ | 6.58 $ |
 
-**Hesap değeri: 5,158.24 $** (başlangıç 5,000 $, +158.24 $ / %+3.16)
+**Hesap değeri: 5,154.93 $** (başlangıç 5,000 $, +154.93 $ / %+3.10)
 
 Açık pozisyonlar: BTCUSDT short @ 47922.73 (TP 44824.46 / SL 49471.87); ETHUSDT short @ 1491.04 (TP 1402.86 / SL 1535.13)
 
@@ -34,13 +34,13 @@ Son işlemler:
 | Kazanma oranı | %0.0 | %46.1 |
 | Ödenen komisyon/spread | 0.00 $ | 2307.16 $ |
 
-**Hesap değeri: 5,276.17 $** (başlangıç 5,000 $, +276.17 $ / %+5.52)
+**Hesap değeri: 5,284.86 $** (başlangıç 5,000 $, +284.86 $ / %+5.70)
 
 Açık pozisyonlar: PAXGUSDT short @ 3740.82 (TP 3729.60 / SL 3748.30)
 
-Son haber analizi (07.12 14:33): Claude puan **-0.30**, güven 0.45 — Altın, Fed kararı ve enflasyon verisi öncesinde baskı altında; "faiz artırımı" beklentisi ve dolar gücü altını olumsuz etkiliyor. İstihdam verisinin beklentinin altında kalması ve doların yükselişinin sorgulanması kısmen destekleyici olsa da, İran savaşına ilişkin jeopolitik haberler büyük ölçüde fiyatlanmış durumda.
+Son haber analizi (07.12 14:45): Claude puan **-0.20**, güven 0.40 — Fed kararı ve ABD enflasyon verisi öncesinde sıkılaşma beklentisi (SocGen: "Fed sıkılaşması doları destekliyor", "faiz artırımı sürecek") altına baskı yaratıyor; altın zaten düşüşte. İran savaşı ve jeopolitik gerilim güvenli liman talebini destekliyor olsa da, bu etki Fed beklentilerinin gölgesinde kalıyor ve haberler çelişkili.
 
-GPT (gpt-6-luna): puan **-0.25**, güven 0.48 — Altının %0,7 düşmesi ve Fed kararı öncesinde doların/faiz beklentilerinin baskı oluşturması kısa vadede aşağı yönlü sinyal veriyor. İran savaşı ve jeopolitik riskler güvenli liman talebini destekleyebilir; haber akışı bu nedenle karışık ve Fed kararı yaklaşırken güven sınırlı.
+GPT (gpt-6-luna): puan **-0.18**, güven 0.36 — İran savaşı ve bütçe tartışmaları güvenli liman talebini destekleyebilir; ancak yeni bir tırmanış haberi yok. Fed kararı ve enflasyon verisi öncesi dolar/faiz beklentileri ile altındaki yakın dönem düşüş kısa vadede aşağı yönlü baskıyı biraz daha ağır basar kılıyor.
 
 Son işlemler:
 
@@ -115,7 +115,7 @@ Son işlemler:
 | Kazanma oranı | %0.0 | %0.0 |
 | Ödenen komisyon/spread | 0.00 $ | 0.00 $ |
 
-**Hesap değeri: 9.78 $** (başlangıç 10 $, -0.22 $ / %-2.25)
+**Hesap değeri: 9.88 $** (başlangıç 10 $, -0.12 $ / %-1.25)
 
 Açık pozisyonlar: BRENT long @ 92.30 (TP 93.46 / SL 91.61)
 
@@ -139,16 +139,13 @@ Açık pozisyonlar: BRENT long @ 92.30 (TP 93.46 / SL 91.61)
 | Kazanma oranı | %0.0 | %0.0 |
 | Ödenen komisyon/spread | 0.00 $ | 0.00 $ |
 
-**Hesap değeri: 9.33 $** (başlangıç 10 $, -0.67 $ / %-6.74)
+**Hesap değeri: 9.63 $** (başlangıç 10 $, -0.37 $ / %-3.74)
 
 Açık pozisyonlar: BRENT long @ 92.30 (TP 92.95 / SL 91.94)
 
 ## Son olaylar
 
 ```
-07.12 13:44 N  NEWS (45 new) score -0.35 conf 0.50: Fed'in aralıkta faiz artırmasının beklendiği ve ilave artırımların gelebileceği haberleri, dolar endeksinin yıl zirvelerine yakın seyretmesi ve altının %0,7 düştüğüne dair haber gold için baskı oluşturuyor. İran savaşı ve jeopolitik gerilim güvenli liman talebini destekleyebilir, ancak bu etki şu an fiyatlarda kısmen yansımış görünüyor; ayrıca dolar kazançlarının bir kısmının geri verilmesi ve Fed beklentisinin belirsizliği nedeniyle güven orta seviyede tutuldu.
-07.12 13:56 N  GPT news failed: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.
-07.12 13:56 N  NEWS (9 new) score -0.35 conf 0.50: Fed'in aralıkta faiz artırmasının beklendiği ve daha fazla artırım ihtimalinin konuşulması, güçlü dolar ve "altın %0,7 düştü" haberi altını baskılıyor. Hormuz'daki savaş riski ise "dost ateşi" açıklamasıyla bir miktar yatıştı; jeopolitik güvenli liman talebi zayıf kalıyor. Dolar bir miktar geri verse de Fed beklentisi belirleyici olduğundan, kısa vadeli görünüm hafif negatif.
 07.12 14:03 S3  GPT: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.
 07.12 14:03 S3  KURUL BRENT: işlem yok, üç üyeden biri cevap vermedi
 07.12 14:09 N  NEWS (14 new) score -0.30 conf 0.40: Fed'in Aralık'ta faiz artırması beklentisi ve yaklaşan enflasyon verisi, reel faiz ve dolar tarafında altın için baskı yaratıyor; altın da iki haftalık zirveden geri çekildi. İran savaşı ve jeopolitik gerilim sınırlı bir güvenli liman desteği sağlasa da, bu risk zaten fiyatlanmış görünüyor ve haberler çelişkili olduğu için güven düşük tutuldu.
@@ -161,6 +158,9 @@ Açık pozisyonlar: BRENT long @ 92.30 (TP 92.95 / SL 91.94)
 07.12 14:21 B5  SHORT gold 25000 USD x10 @ 3740.82 (TP 3729.60, SL 3748.30; news -0.20)
 07.12 14:33 N  NEWS (15 new) score -0.30 conf 0.45: Altın, Fed kararı ve enflasyon verisi öncesinde baskı altında; "faiz artırımı" beklentisi ve dolar gücü altını olumsuz etkiliyor. İstihdam verisinin beklentinin altında kalması ve doların yükselişinin sorgulanması kısmen destekleyici olsa da, İran savaşına ilişkin jeopolitik haberler büyük ölçüde fiyatlanmış durumda.
 07.12 14:33 N  GPT  score -0.25 conf 0.48: Altının %0,7 düşmesi ve Fed kararı öncesinde doların/faiz beklentilerinin baskı oluşturması kısa vadede aşağı yönlü sinyal veriyor. İran savaşı ve jeopolitik riskler güvenli liman talebini destekleyebilir; haber akışı bu nedenle karışık ve Fed kararı yaklaşırken güven sınırlı.
+07.12 14:45 N  NEWS (7 new) score -0.20 conf 0.40: Fed kararı ve ABD enflasyon verisi öncesinde sıkılaşma beklentisi (SocGen: "Fed sıkılaşması doları destekliyor", "faiz artırımı sürecek") altına baskı yaratıyor; altın zaten düşüşte. İran savaşı ve jeopolitik gerilim güvenli liman talebini destekliyor olsa da, bu etki Fed beklentilerinin gölgesinde kalıyor ve haberler çelişkili.
+07.12 14:45 N  GPT  score -0.18 conf 0.36: İran savaşı ve bütçe tartışmaları güvenli liman talebini destekleyebilir; ancak yeni bir tırmanış haberi yok. Fed kararı ve enflasyon verisi öncesi dolar/faiz beklentileri ile altındaki yakın dönem düşüş kısa vadede aşağı yönlü baskıyı biraz daha ağır basar kılıyor.
+07.12 14:45 AG  GPT EURUSD: işlem yok, bekle. 1 saatlik düşüş etiketi son fiyatların güçlü yükselişiyle çelişiyor; 15 dakikalık RSI’ın 76’da sabit kalması aşağı dönüş teyidi değil. Fiyat
 ```
 
 Günlük analiz raporları: `reports/` klasörü. Ayarlar: `config.yaml`.
