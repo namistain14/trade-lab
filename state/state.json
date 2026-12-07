@@ -125,10 +125,6 @@
   },
   "equity_curve": [
    [
-    1796122355,
-    5145.97
-   ],
-   [
     1796122535,
     5145.97
    ],
@@ -12123,6 +12119,10 @@
    [
     1796637548,
     5122.95
+   ],
+   [
+    1796637727,
+    5125.62
    ]
   ],
   "archive": [
@@ -13977,10 +13977,10 @@
   "trend_seen": {
    "BTCUSDT": 1796626800000,
    "ETHUSDT": 1796626800000,
-   "SOLUSDT": 1796630400000,
-   "BNBUSDT": 1796630400000,
-   "XRPUSDT": 1796630400000,
-   "DOGEUSDT": 1796630400000
+   "SOLUSDT": 1796634000000,
+   "BNBUSDT": 1796634000000,
+   "XRPUSDT": 1796634000000,
+   "DOGEUSDT": 1796634000000
   }
  },
  "gold_news": {
@@ -15196,10 +15196,6 @@
    "last_check_ms": 0
   },
   "equity_curve": [
-   [
-    1796122355,
-    4868.5
-   ],
    [
     1796122535,
     4868.5
@@ -27194,6 +27190,10 @@
    ],
    [
     1796637548,
+    4868.5
+   ],
+   [
+    1796637727,
     4868.5
    ]
   ],
@@ -29968,7 +29968,6 @@
   ]
  },
  "log": [
-  "06.12 18:52 ERROR B5P: No market data for BZ=F: https://query2.finance.yahoo.com: HTTP 200 {\"chart\":{\"result\":[{\"meta\":{\"currency\":\"USD\",\"symbol\":\"BZ=F\",\"exchangeName\":\"NYM\",\"fullExchangeName\":\"NY Mercantile\",\"i",
   "06.12 18:55 ERROR B5P: No market data for BZ=F: https://query2.finance.yahoo.com: HTTP 200 {\"chart\":{\"result\":[{\"meta\":{\"currency\":\"USD\",\"symbol\":\"BZ=F\",\"exchangeName\":\"NYM\",\"fullExchangeName\":\"NY Mercantile\",\"i",
   "06.12 18:58 ERROR B5P: No market data for BZ=F: https://query2.finance.yahoo.com: HTTP 200 {\"chart\":{\"result\":[{\"meta\":{\"currency\":\"USD\",\"symbol\":\"BZ=F\",\"exchangeName\":\"NYM\",\"fullExchangeName\":\"NY Mercantile\",\"i",
   "06.12 19:01 ERROR B5P: No market data for BZ=F: https://query2.finance.yahoo.com: HTTP 200 {\"chart\":{\"result\":[{\"meta\":{\"currency\":\"USD\",\"symbol\":\"BZ=F\",\"exchangeName\":\"NYM\",\"fullExchangeName\":\"NY Mercantile\",\"i",
@@ -30267,7 +30266,8 @@
   "07.12 12:50 B  NEWS failed: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011ChnA5X7dEsqhPjtP6VB4j, path: /v1/messages, type: invalid_request_error)",
   "07.12 12:53 B  NEWS failed: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011ChnAJgAwq9Z6ZKNVbhkJN, path: /v1/messages, type: invalid_request_error)",
   "07.12 12:56 B  NEWS failed: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011ChnAXz65NEWk5ESGC2zvV, path: /v1/messages, type: invalid_request_error)",
-  "07.12 12:59 B  NEWS failed: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011ChnAmDAzJUXfPk3dHBfRg, path: /v1/messages, type: invalid_request_error)"
+  "07.12 12:59 B  NEWS failed: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011ChnAmDAzJUXfPk3dHBfRg, path: /v1/messages, type: invalid_request_error)",
+  "07.12 13:02 B  NEWS failed: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011ChnAzRnsmMRGWRMZH5gii, path: /v1/messages, type: invalid_request_error)"
  ],
  "gold_big": {
   "account": {
@@ -30454,10 +30454,6 @@
   },
   "equity_curve": [
    [
-    1796122355,
-    4963.78
-   ],
-   [
     1796122535,
     4963.78
    ],
@@ -42451,6 +42447,10 @@
    ],
    [
     1796637548,
+    4963.78
+   ],
+   [
+    1796637727,
     4963.78
    ]
   ],
@@ -42566,10 +42566,6 @@
   },
   "equity_curve": [
    [
-    1796122355,
-    4975.18
-   ],
-   [
     1796122535,
     4975.18
    ],
@@ -54563,6 +54559,10 @@
    ],
    [
     1796637548,
+    4975.18
+   ],
+   [
+    1796637727,
     4975.18
    ]
   ],
@@ -54648,10 +54648,6 @@
   },
   "equity_curve": [
    [
-    1796122355,
-    4993.28
-   ],
-   [
     1796122535,
     4993.28
    ],
@@ -66645,6 +66641,10 @@
    ],
    [
     1796637548,
+    4993.28
+   ],
+   [
+    1796637727,
     4993.28
    ]
   ]
@@ -66855,10 +66855,6 @@
   },
   "equity_curve": [
    [
-    1796122355,
-    4969.22
-   ],
-   [
     1796122535,
     4969.22
    ],
@@ -78852,6 +78848,10 @@
    ],
    [
     1796637548,
+    4969.22
+   ],
+   [
+    1796637727,
     4969.22
    ]
   ],
@@ -82930,10 +82930,6 @@
   },
   "equity_curve": [
    [
-    1796122355,
-    5297.35
-   ],
-   [
     1796122535,
     5297.35
    ],
@@ -94927,6 +94923,10 @@
    ],
    [
     1796637548,
+    5297.35
+   ],
+   [
+    1796637727,
     5297.35
    ]
   ],
@@ -96573,10 +96573,6 @@
   },
   "equity_curve": [
    [
-    1796122355,
-    128183.18
-   ],
-   [
     1796122535,
     128183.18
    ],
@@ -108570,6 +108566,10 @@
    ],
    [
     1796637548,
+    128183.18
+   ],
+   [
+    1796637727,
     128183.18
    ]
   ],
@@ -108754,10 +108754,6 @@
   },
   "equity_curve": [
    [
-    1796122355,
-    4876.96
-   ],
-   [
     1796122535,
     4876.96
    ],
@@ -120751,6 +120747,10 @@
    ],
    [
     1796637548,
+    4876.96
+   ],
+   [
+    1796637727,
     4876.96
    ]
   ],
@@ -121009,10 +121009,6 @@
   },
   "equity_curve": [
    [
-    1796122355,
-    100
-   ],
-   [
     1796122535,
     100
    ],
@@ -133006,6 +133002,10 @@
    ],
    [
     1796637548,
+    100
+   ],
+   [
+    1796637727,
     100
    ]
   ],
@@ -133396,11 +133396,11 @@
    "councils": 4
   },
   "seen": {
-   "NVDA": 1796635800000,
-   "AAPL": 1796635800000,
-   "TSLA": 1796635800000,
-   "BRENT": 1796635800000,
-   "WTI": 1796635800000
+   "NVDA": 1796636700000,
+   "AAPL": 1796636700000,
+   "TSLA": 1796636700000,
+   "BRENT": 1796636700000,
+   "WTI": 1796636700000
   },
   "cal": {
    "ts": 1796607136872,
