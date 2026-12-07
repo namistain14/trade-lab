@@ -12,7 +12,7 @@
 | Kazanma oranı | %0.0 | %75.0 |
 | Ödenen komisyon/spread | 0.00 $ | 6.58 $ |
 
-**Hesap değeri: 5,207.74 $** (başlangıç 5,000 $, +207.74 $ / %+4.15)
+**Hesap değeri: 5,209.37 $** (başlangıç 5,000 $, +209.37 $ / %+4.19)
 
 Açık pozisyonlar: BTCUSDT short @ 47922.73 (TP 44824.46 / SL 49471.87); ETHUSDT short @ 1491.04 (TP 1402.86 / SL 1535.13)
 
@@ -34,7 +34,7 @@ Son işlemler:
 | Kazanma oranı | %100.0 | %46.4 |
 | Ödenen komisyon/spread | 12.01 $ | 2319.17 $ |
 
-**Hesap değeri: 5,369.39 $** (başlangıç 5,000 $, +369.39 $ / %+7.39)
+**Hesap değeri: 5,383.19 $** (başlangıç 5,000 $, +383.19 $ / %+7.66)
 
 Açık pozisyonlar: PAXGUSDT short @ 3732.54 (TP 3721.35 / SL 3740.01)
 
