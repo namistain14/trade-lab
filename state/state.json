@@ -125,10 +125,6 @@
   },
   "equity_curve": [
    [
-    1796134917,
-    5145.97
-   ],
-   [
     1796135097,
     5145.97
    ],
@@ -12123,6 +12119,10 @@
    [
     1796650123,
     5230.12
+   ],
+   [
+    1796650312,
+    5222.16
    ]
   ],
   "archive": [
@@ -15197,10 +15197,6 @@
   },
   "equity_curve": [
    [
-    1796134917,
-    4868.5
-   ],
-   [
     1796135097,
     4868.5
    ],
@@ -27194,6 +27190,10 @@
    ],
    [
     1796650123,
+    4868.5
+   ],
+   [
+    1796650312,
     4868.5
    ]
   ],
@@ -29978,7 +29978,6 @@
   ]
  },
  "log": [
-  "06.12 21:36 ERROR B5P: No market data for BZ=F: https://query2.finance.yahoo.com: HTTP 200 {\"chart\":{\"result\":[{\"meta\":{\"currency\":\"USD\",\"symbol\":\"BZ=F\",\"exchangeName\":\"NYM\",\"fullExchangeName\":\"NY Mercantile\",\"i",
   "06.12 21:39 ERROR B5P: No market data for BZ=F: https://query2.finance.yahoo.com: HTTP 200 {\"chart\":{\"result\":[{\"meta\":{\"currency\":\"USD\",\"symbol\":\"BZ=F\",\"exchangeName\":\"NYM\",\"fullExchangeName\":\"NY Mercantile\",\"i",
   "06.12 21:42 ERROR B5P: No market data for BZ=F: https://query2.finance.yahoo.com: HTTP 200 {\"chart\":{\"result\":[{\"meta\":{\"currency\":\"USD\",\"symbol\":\"BZ=F\",\"exchangeName\":\"NYM\",\"fullExchangeName\":\"NY Mercantile\",\"i",
   "06.12 21:45 ERROR B5P: No market data for BZ=F: https://query2.finance.yahoo.com: HTTP 200 {\"chart\":{\"result\":[{\"meta\":{\"currency\":\"USD\",\"symbol\":\"BZ=F\",\"exchangeName\":\"NYM\",\"fullExchangeName\":\"NY Mercantile\",\"i",
@@ -30277,7 +30276,8 @@
   "07.12 16:10 N  GPT  score +0.24 conf 0.38: ABD dolar\u0131ndaki geri \u00e7ekilme ve Hazine tahvil getirilerindeki d\u00fc\u015f\u00fc\u015f k\u0131sa vadede alt\u0131n\u0131 destekliyor; Rusya\u2019n\u0131n sava\u015f\u0131 yak\u0131n zamanda bitirmesinin beklenmemesi de g\u00fcvenli liman talebine katk\u0131 sa\u011flayabilir. Ancak Fed ve enflasyon verisi \u00f6ncesindeki belirsizlik ile olas\u0131 s\u0131k\u0131la\u015fma beklentileri y\u00fckseli\u015fi ",
   "07.12 16:16 AG  GPT SILVER: i\u015flem yok, bekle. Saatlik trend etiketi yukar\u0131 olsa da fiyat hem saatlik EMA50'nin hem de 15 dakikal\u0131k ortalamalar\u0131n alt\u0131nda; d\u00fc\u015fen kapan\u0131\u015flar kar\u015f\u0131s\u0131nda RSI'",
   "07.12 16:22 N  NEWS (4 new) score +0.15 conf 0.45: Zay\u0131f ABD istihdam verisi sonras\u0131 alt\u0131n y\u00fckseldi, dolar geriledi ve ABD tahvil getirileri d\u00fc\u015ft\u00fc; \u00c7in'in resmi alt\u0131n rezervlerini art\u0131rmas\u0131 yap\u0131sal olarak destekleyici. Buna kar\u015f\u0131n Fed'in bu hafta faiz art\u0131rmas\u0131 beklentisi ve Warsh'un s\u0131k\u0131la\u015ft\u0131rma y\u00f6nl\u00fc beklentileri alt\u0131na bask\u0131 yapabilir; bu beklentiler b\u00fcy\u00fck \u00f6l\u00e7\u00fcde fiyatlanm\u0131\u015f oldu\u011fu i\u00e7in net etki s\u0131n\u0131rl\u0131 ve y\u00f6n belirsiz kal\u0131yor.",
-  "07.12 16:22 N  GPT  score +0.12 conf 0.34: Dolar\u0131n geri \u00e7ekilmesi ve tahvil getirilerindeki d\u00fc\u015f\u00fc\u015f k\u0131sa vadede alt\u0131na hafif destek sa\u011fl\u0131yor; \u00c7in\u2019in resmi alt\u0131n rezervlerinde y\u00fckseli\u015f haberi de olumlu, ancak etkisi daha \u00e7ok uzun vadeli. Fed\u2019in faiz art\u0131r\u0131m\u0131 beklentisi ve yakla\u015fan enflasyon verileri bu deste\u011fi s\u0131n\u0131rl\u0131yor."
+  "07.12 16:22 N  GPT  score +0.12 conf 0.34: Dolar\u0131n geri \u00e7ekilmesi ve tahvil getirilerindeki d\u00fc\u015f\u00fc\u015f k\u0131sa vadede alt\u0131na hafif destek sa\u011fl\u0131yor; \u00c7in\u2019in resmi alt\u0131n rezervlerinde y\u00fckseli\u015f haberi de olumlu, ancak etkisi daha \u00e7ok uzun vadeli. Fed\u2019in faiz art\u0131r\u0131m\u0131 beklentisi ve yakla\u015fan enflasyon verileri bu deste\u011fi s\u0131n\u0131rl\u0131yor.",
+  "07.12 16:31 B6  seans \u00f6ncesi g\u00f6r\u00fc\u015f: Teknoloji a\u011f\u0131rl\u0131kl\u0131 sert bir risk-off a\u00e7\u0131l\u0131\u015f\u0131 bekleniyor; a\u015f\u0131r\u0131 d\u00fc\u015fen ve g\u00f6receli g\u00fc\u00e7l\u00fc hisselerde se\u00e7ici, k\u0131sa vadeli i\u015flemler tercih edilmeli."
  ],
  "gold_big": {
   "account": {
@@ -30464,10 +30464,6 @@
   },
   "equity_curve": [
    [
-    1796134917,
-    4963.78
-   ],
-   [
     1796135097,
     4963.78
    ],
@@ -42461,6 +42457,10 @@
    ],
    [
     1796650123,
+    4963.78
+   ],
+   [
+    1796650312,
     4963.78
    ]
   ],
@@ -42576,10 +42576,6 @@
   },
   "equity_curve": [
    [
-    1796134917,
-    4975.18
-   ],
-   [
     1796135097,
     4975.18
    ],
@@ -54573,6 +54569,10 @@
    ],
    [
     1796650123,
+    4975.18
+   ],
+   [
+    1796650312,
     4975.18
    ]
   ],
@@ -54658,10 +54658,6 @@
   },
   "equity_curve": [
    [
-    1796134917,
-    4993.28
-   ],
-   [
     1796135097,
     4993.28
    ],
@@ -66655,6 +66651,10 @@
    ],
    [
     1796650123,
+    4993.28
+   ],
+   [
+    1796650312,
     4993.28
    ]
   ]
@@ -66865,10 +66865,6 @@
   },
   "equity_curve": [
    [
-    1796134917,
-    4969.22
-   ],
-   [
     1796135097,
     4969.22
    ],
@@ -78862,6 +78858,10 @@
    ],
    [
     1796650123,
+    4969.22
+   ],
+   [
+    1796650312,
     4969.22
    ]
   ],
@@ -82976,10 +82976,6 @@
    "last_check_ms": 0
   },
   "equity_curve": [
-   [
-    1796134917,
-    5297.35
-   ],
    [
     1796135097,
     5297.35
@@ -94975,6 +94971,10 @@
    [
     1796650123,
     5387.61
+   ],
+   [
+    1796650312,
+    5426.66
    ]
   ],
   "news_calls": {
@@ -96620,10 +96620,6 @@
   },
   "equity_curve": [
    [
-    1796134917,
-    128183.18
-   ],
-   [
     1796135097,
     128183.18
    ],
@@ -108618,6 +108614,10 @@
    [
     1796650123,
     128183.18
+   ],
+   [
+    1796650312,
+    128183.18
    ]
   ],
   "open": {},
@@ -108625,67 +108625,15 @@
   "market_open": false,
   "last_decision_ms": 1796415058713,
   "view": {
-   "ts": 1796415058713,
-   "claude": "",
+   "ts": 1796650303686,
+   "claude": "Teknoloji a\u011f\u0131rl\u0131kl\u0131 sert bir risk-off a\u00e7\u0131l\u0131\u015f\u0131 bekleniyor; a\u015f\u0131r\u0131 d\u00fc\u015fen ve g\u00f6receli g\u00fc\u00e7l\u00fc hisselerde se\u00e7ici, k\u0131sa vadeli i\u015flemler tercih edilmeli.",
+   "claude_model": "claude-opus-5-5",
    "gpt": "",
-   "gpt_model": null,
-   "claude_model": null,
-   "picks": {
-    "SPY": {
-     "claude": [
-      null,
-      null
-     ],
-     "gpt": [
-      null,
-      null
-     ]
-    },
-    "QQQ": {
-     "claude": [
-      null,
-      null
-     ],
-     "gpt": [
-      null,
-      null
-     ]
-    },
-    "NVDA": {
-     "claude": [
-      null,
-      null
-     ],
-     "gpt": [
-      null,
-      null
-     ]
-    },
-    "AAPL": {
-     "claude": [
-      null,
-      null
-     ],
-     "gpt": [
-      null,
-      null
-     ]
-    },
-    "TSLA": {
-     "claude": [
-      null,
-      null
-     ],
-     "gpt": [
-      null,
-      null
-     ]
-    }
-   }
+   "premarket": true
   },
   "next_open": "2026-12-07T09:30:00-05:00",
-  "state": "uyku (piyasa kapal\u0131)",
-  "premarket_day": "2026-12-04",
+  "state": "haz\u0131rl\u0131k (seans \u00f6ncesi)",
+  "premarket_day": "2026-12-07",
   "alpaca": {
    "multiplier": "4",
    "buying_power": "512732.72",
@@ -108801,10 +108749,6 @@
   },
   "equity_curve": [
    [
-    1796134917,
-    4876.96
-   ],
-   [
     1796135097,
     4876.96
    ],
@@ -120798,6 +120742,10 @@
    ],
    [
     1796650123,
+    4876.96
+   ],
+   [
+    1796650312,
     4876.96
    ]
   ],
@@ -121056,10 +121004,6 @@
   },
   "equity_curve": [
    [
-    1796134917,
-    100
-   ],
-   [
     1796135097,
     100
    ],
@@ -133053,6 +132997,10 @@
    ],
    [
     1796650123,
+    100
+   ],
+   [
+    1796650312,
     100
    ]
   ],
@@ -133462,11 +133410,11 @@
    "councils": 6
   },
   "seen": {
-   "NVDA": 1796648400000,
-   "AAPL": 1796648400000,
-   "TSLA": 1796648400000,
-   "BRENT": 1796648400000,
-   "WTI": 1796648400000
+   "NVDA": 1796649300000,
+   "AAPL": 1796649300000,
+   "TSLA": 1796649300000,
+   "BRENT": 1796649300000,
+   "WTI": 1796649300000
   },
   "cal": {
    "ts": 1796641366585,
@@ -133741,6 +133689,10 @@
    [
     1796650123,
     9.79
+   ],
+   [
+    1796650312,
+    9.76
    ]
   ],
   "day": {
@@ -133748,18 +133700,18 @@
    "asks": 1
   },
   "seen": {
-   "GOLD": 1796648400000,
-   "SILVER": 1796648400000,
-   "EURUSD": 1796648400000,
-   "GBPUSD": 1796648400000,
-   "BRENT": 1796648400000,
-   "WTI": 1796648400000,
-   "US500": 1796648400000,
-   "BTC": 1796648400000,
-   "ETH": 1796648400000,
-   "NVDA": 1796648400000,
-   "AAPL": 1796648400000,
-   "TSLA": 1796648400000
+   "GOLD": 1796649300000,
+   "SILVER": 1796649300000,
+   "EURUSD": 1796649300000,
+   "GBPUSD": 1796649300000,
+   "BRENT": 1796649300000,
+   "WTI": 1796649300000,
+   "US500": 1796649300000,
+   "BTC": 1796649300000,
+   "ETH": 1796649300000,
+   "NVDA": 1796649300000,
+   "AAPL": 1796649300000,
+   "TSLA": 1796649300000
   },
   "last_sym": {
    "BRENT": 1796642126506
@@ -134032,6 +133984,10 @@
    [
     1796650123,
     10
+   ],
+   [
+    1796650312,
+    10
    ]
   ],
   "day": {
@@ -134039,18 +133995,18 @@
    "asks": 4
   },
   "seen": {
-   "GOLD": 1796648400000,
-   "SILVER": 1796648400000,
-   "EURUSD": 1796648400000,
-   "GBPUSD": 1796648400000,
-   "BRENT": 1796648400000,
-   "WTI": 1796648400000,
-   "US500": 1796648400000,
-   "BTC": 1796648400000,
-   "ETH": 1796648400000,
-   "NVDA": 1796648400000,
-   "AAPL": 1796648400000,
-   "TSLA": 1796648400000
+   "GOLD": 1796649300000,
+   "SILVER": 1796649300000,
+   "EURUSD": 1796649300000,
+   "GBPUSD": 1796649300000,
+   "BRENT": 1796649300000,
+   "WTI": 1796649300000,
+   "US500": 1796649300000,
+   "BTC": 1796649300000,
+   "ETH": 1796649300000,
+   "NVDA": 1796649300000,
+   "AAPL": 1796649300000,
+   "TSLA": 1796649300000
   },
   "last_sym": {
    "BRENT": 1796642135667,
@@ -134345,6 +134301,10 @@
    [
     1796650123,
     9.0
+   ],
+   [
+    1796650312,
+    8.81
    ]
   ],
   "day": {
@@ -134352,18 +134312,18 @@
    "asks": 2
   },
   "seen": {
-   "GOLD": 1796648400000,
-   "SILVER": 1796648400000,
-   "EURUSD": 1796648400000,
-   "GBPUSD": 1796648400000,
-   "BRENT": 1796648400000,
-   "WTI": 1796648400000,
-   "US500": 1796648400000,
-   "BTC": 1796648400000,
-   "ETH": 1796648400000,
-   "NVDA": 1796648400000,
-   "AAPL": 1796648400000,
-   "TSLA": 1796648400000
+   "GOLD": 1796649300000,
+   "SILVER": 1796649300000,
+   "EURUSD": 1796649300000,
+   "GBPUSD": 1796649300000,
+   "BRENT": 1796649300000,
+   "WTI": 1796649300000,
+   "US500": 1796649300000,
+   "BTC": 1796649300000,
+   "ETH": 1796649300000,
+   "NVDA": 1796649300000,
+   "AAPL": 1796649300000,
+   "TSLA": 1796649300000
   },
   "last_sym": {
    "BRENT": 1796642142775,

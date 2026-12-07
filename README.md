@@ -1,7 +1,7 @@
 # trade-lab — SANAL işlem denemesi
 
 > ⚠️ Bu tamamen **sanal (paper) trading**. Hiçbir borsaya emir gitmez, gerçek para yoktur.
-> Son güncelleme: 07.12.2026 16:28 (İstanbul)
+> Son güncelleme: 07.12.2026 16:31 (İstanbul)
 
 ## Bot A — Kripto 1 saatlik trend (x1)
 
@@ -12,7 +12,7 @@
 | Kazanma oranı | %0.0 | %75.0 |
 | Ödenen komisyon/spread | 0.00 $ | 6.58 $ |
 
-**Hesap değeri: 5,230.12 $** (başlangıç 5,000 $, +230.12 $ / %+4.60)
+**Hesap değeri: 5,222.16 $** (başlangıç 5,000 $, +222.16 $ / %+4.44)
 
 Açık pozisyonlar: BTCUSDT short @ 47922.73 (TP 44824.46 / SL 49471.87); ETHUSDT short @ 1491.04 (TP 1402.86 / SL 1535.13)
 
@@ -34,7 +34,7 @@ Son işlemler:
 | Kazanma oranı | %100.0 | %46.4 |
 | Ödenen komisyon/spread | 12.01 $ | 2319.17 $ |
 
-**Hesap değeri: 5,387.61 $** (başlangıç 5,000 $, +387.61 $ / %+7.75)
+**Hesap değeri: 5,426.66 $** (başlangıç 5,000 $, +426.66 $ / %+8.53)
 
 Açık pozisyonlar: PAXGUSDT short @ 3732.54 (TP 3721.35 / SL 3740.01)
 
@@ -115,7 +115,7 @@ Son işlemler:
 | Kazanma oranı | %0.0 | %0.0 |
 | Ödenen komisyon/spread | 0.00 $ | 0.00 $ |
 
-**Hesap değeri: 9.79 $** (başlangıç 10 $, -0.21 $ / %-2.15)
+**Hesap değeri: 9.76 $** (başlangıç 10 $, -0.24 $ / %-2.45)
 
 Açık pozisyonlar: BRENT long @ 92.30 (TP 93.46 / SL 91.61)
 
@@ -139,7 +139,7 @@ Açık pozisyonlar: BRENT long @ 92.30 (TP 93.46 / SL 91.61)
 | Kazanma oranı | %0.0 | %0.0 |
 | Ödenen komisyon/spread | 0.00 $ | 0.00 $ |
 
-**Hesap değeri: 9.00 $** (başlangıç 10 $, -1.00 $ / %-10.01)
+**Hesap değeri: 8.81 $** (başlangıç 10 $, -1.19 $ / %-11.92)
 
 Açık pozisyonlar: EURUSD short @ 1.09 (TP 1.08 / SL 1.09)
 
@@ -152,7 +152,6 @@ Son işlemler:
 ## Son olaylar
 
 ```
-07.12 15:22 N  NEWS (11 new) score -0.20 conf 0.40: Fed kararı ve ABD enflasyon verisi öncesinde başlıklar sıkılaşma beklentisini ve dolar desteğini öne çıkarıyor; bu, altın için kısa vadede baskı yaratıyor. İran savaşı ve Hürmüz'deki olaylar güvenli liman talebini destekliyor, ancak bu etki büyük ölçüde fiyatlanmış görünüyor ve çelişkili sinyaller güveni düşürüyor.
 07.12 15:22 N  GPT  score +0.20 conf 0.36: Çin’in uzay tabanlı silah testi ve İran savaşı çevresindeki gerilim güvenli liman talebini bir miktar destekleyebilir; ancak Hürmüz’deki uçak olayı dost ateşi olarak aktarılıyor. Fed öncesi doların güçlenebileceği beklentisi yükselişi sınırlıyor ve kısa vadeli net etki belirsiz kalıyor.
 07.12 15:34 N  NEWS (9 new) score -0.30 conf 0.50: Piyasa beklentileri Fed'in sıkılaştırma yönüne kayıyor (Warsh'un faiz artırabileceği, SocGen ve ING'nin doların Fed öncesi ve sonrası güçleneceği yorumları), bu da altın için kısa vadede baskı oluşturuyor. İran savaşının sürmesi güvenli liman talebini destekliyor, ancak haberlerde altın Fed toplantısı öncesi iki haftalık zirveden geri çekildi; Trump'ın 'devasa indirim' çağrısı ise beklentilerle çelişen, net yön vermeyen bir unsur.
 07.12 15:34 N  GPT  score -0.22 conf 0.46: Fed kararı öncesi doların güçlenebileceği ve altının iki haftalık zirveden geri çekildiği haberleri kısa vadede aşağı yönlü baskı yaratıyor. İran savaşı kaynaklı riskler güvenli liman talebini desteklese de bu etki kısmen fiyatlanmış olabilir; Fed belirsizliği yön konusunda güveni sınırlıyor.
@@ -167,6 +166,7 @@ Son işlemler:
 07.12 16:16 AG  GPT SILVER: işlem yok, bekle. Saatlik trend etiketi yukarı olsa da fiyat hem saatlik EMA50'nin hem de 15 dakikalık ortalamaların altında; düşen kapanışlar karşısında RSI'
 07.12 16:22 N  NEWS (4 new) score +0.15 conf 0.45: Zayıf ABD istihdam verisi sonrası altın yükseldi, dolar geriledi ve ABD tahvil getirileri düştü; Çin'in resmi altın rezervlerini artırması yapısal olarak destekleyici. Buna karşın Fed'in bu hafta faiz artırması beklentisi ve Warsh'un sıkılaştırma yönlü beklentileri altına baskı yapabilir; bu beklentiler büyük ölçüde fiyatlanmış olduğu için net etki sınırlı ve yön belirsiz kalıyor.
 07.12 16:22 N  GPT  score +0.12 conf 0.34: Doların geri çekilmesi ve tahvil getirilerindeki düşüş kısa vadede altına hafif destek sağlıyor; Çin’in resmi altın rezervlerinde yükseliş haberi de olumlu, ancak etkisi daha çok uzun vadeli. Fed’in faiz artırımı beklentisi ve yaklaşan enflasyon verileri bu desteği sınırlıyor.
+07.12 16:31 B6  seans öncesi görüş: Teknoloji ağırlıklı sert bir risk-off açılışı bekleniyor; aşırı düşen ve göreceli güçlü hisselerde seçici, kısa vadeli işlemler tercih edilmeli.
 ```
 
 Günlük analiz raporları: `reports/` klasörü. Ayarlar: `config.yaml`.
