@@ -125,10 +125,6 @@
   },
   "equity_curve": [
    [
-    1796134016,
-    5145.97
-   ],
-   [
     1796134197,
     5145.97
    ],
@@ -12123,6 +12119,10 @@
    [
     1796649223,
     5219.4
+   ],
+   [
+    1796649411,
+    5231.09
    ]
   ],
   "archive": [
@@ -15197,10 +15197,6 @@
   },
   "equity_curve": [
    [
-    1796134016,
-    4868.5
-   ],
-   [
     1796134197,
     4868.5
    ],
@@ -27194,6 +27190,10 @@
    ],
    [
     1796649223,
+    4868.5
+   ],
+   [
+    1796649411,
     4868.5
    ]
   ],
@@ -29978,7 +29978,6 @@
   ]
  },
  "log": [
-  "06.12 21:27 ERROR B5P: No market data for BZ=F: https://query2.finance.yahoo.com: HTTP 200 {\"chart\":{\"result\":[{\"meta\":{\"currency\":\"USD\",\"symbol\":\"BZ=F\",\"exchangeName\":\"NYM\",\"fullExchangeName\":\"NY Mercantile\",\"i",
   "06.12 21:30 ERROR B5P: No market data for BZ=F: https://query2.finance.yahoo.com: HTTP 200 {\"chart\":{\"result\":[{\"meta\":{\"currency\":\"USD\",\"symbol\":\"BZ=F\",\"exchangeName\":\"NYM\",\"fullExchangeName\":\"NY Mercantile\",\"i",
   "06.12 21:33 ERROR B5P: No market data for BZ=F: https://query2.finance.yahoo.com: HTTP 200 {\"chart\":{\"result\":[{\"meta\":{\"currency\":\"USD\",\"symbol\":\"BZ=F\",\"exchangeName\":\"NYM\",\"fullExchangeName\":\"NY Mercantile\",\"i",
   "06.12 21:36 ERROR B5P: No market data for BZ=F: https://query2.finance.yahoo.com: HTTP 200 {\"chart\":{\"result\":[{\"meta\":{\"currency\":\"USD\",\"symbol\":\"BZ=F\",\"exchangeName\":\"NYM\",\"fullExchangeName\":\"NY Mercantile\",\"i",
@@ -30277,7 +30276,8 @@
   "07.12 15:58 N  NEWS (11 new) score -0.20 conf 0.40: Piyasa, yakla\u015fan Fed toplant\u0131s\u0131 ve CPI verisi \u00f6ncesinde s\u0131k\u0131la\u015fma beklentilerini ve g\u00fc\u00e7lenen dolar\u0131 fiyatl\u0131yor; bu da alt\u0131n i\u00e7in k\u0131sa vadede hafif negatif. \u0130ran sava\u015f\u0131 ve jet yak\u0131t\u0131 \u015foklar\u0131 g\u00fcvenli liman talebini destekliyor olsa da bu etki b\u00fcy\u00fck \u00f6l\u00e7\u00fcde fiyatlanm\u0131\u015f durumda ve zay\u0131f istihdam verisinin yaratt\u0131\u011f\u0131 y\u00fckseli\u015f s\u00f6n\u00fcmleniyor.",
   "07.12 15:58 N  GPT  score +0.05 conf 0.34: \u0130ran sava\u015f\u0131 kaynakl\u0131 enerji bask\u0131s\u0131 ve Rusya\u2019ya yapt\u0131r\u0131mlar\u0131n s\u00fcrece\u011fi mesaj\u0131 g\u00fcvenli liman talebini destekleyebilir; ancak dolar\u0131n Fed ve enflasyon verileri \u00f6ncesinde g\u00fc\u00e7l\u00fc seyri alt\u0131n\u0131 s\u0131n\u0131rl\u0131yor. Yeni ba\u015fl\u0131klar k\u0131sa vadeli y\u00f6n i\u00e7in net bir kataliz\u00f6r sunmad\u0131\u011f\u0131ndan etki b\u00fcy\u00fck olas\u0131l\u0131kla hafif ve ka",
   "07.12 16:10 N  NEWS (12 new) score -0.10 conf 0.35: Piyasa, yakla\u015fan Fed toplant\u0131s\u0131 ve CPI verisi \u00f6ncesinde s\u0131k\u0131la\u015fma (faiz art\u0131r\u0131m\u0131) beklentisine odakl\u0131; bu, alt\u0131n i\u00e7in k\u0131sa vadede bask\u0131 olu\u015fturuyor. Buna kar\u015f\u0131n ABD tahvil getirilerinin d\u00fc\u015fmesi ve dolar\u0131n hafif geri \u00e7ekilmesi alt\u0131n\u0131 destekliyor, bu y\u00fczden etki s\u0131n\u0131rl\u0131 ve y\u00f6n belirsiz.",
-  "07.12 16:10 N  GPT  score +0.24 conf 0.38: ABD dolar\u0131ndaki geri \u00e7ekilme ve Hazine tahvil getirilerindeki d\u00fc\u015f\u00fc\u015f k\u0131sa vadede alt\u0131n\u0131 destekliyor; Rusya\u2019n\u0131n sava\u015f\u0131 yak\u0131n zamanda bitirmesinin beklenmemesi de g\u00fcvenli liman talebine katk\u0131 sa\u011flayabilir. Ancak Fed ve enflasyon verisi \u00f6ncesindeki belirsizlik ile olas\u0131 s\u0131k\u0131la\u015fma beklentileri y\u00fckseli\u015fi "
+  "07.12 16:10 N  GPT  score +0.24 conf 0.38: ABD dolar\u0131ndaki geri \u00e7ekilme ve Hazine tahvil getirilerindeki d\u00fc\u015f\u00fc\u015f k\u0131sa vadede alt\u0131n\u0131 destekliyor; Rusya\u2019n\u0131n sava\u015f\u0131 yak\u0131n zamanda bitirmesinin beklenmemesi de g\u00fcvenli liman talebine katk\u0131 sa\u011flayabilir. Ancak Fed ve enflasyon verisi \u00f6ncesindeki belirsizlik ile olas\u0131 s\u0131k\u0131la\u015fma beklentileri y\u00fckseli\u015fi ",
+  "07.12 16:16 AG  GPT SILVER: i\u015flem yok, bekle. Saatlik trend etiketi yukar\u0131 olsa da fiyat hem saatlik EMA50'nin hem de 15 dakikal\u0131k ortalamalar\u0131n alt\u0131nda; d\u00fc\u015fen kapan\u0131\u015flar kar\u015f\u0131s\u0131nda RSI'"
  ],
  "gold_big": {
   "account": {
@@ -30464,10 +30464,6 @@
   },
   "equity_curve": [
    [
-    1796134016,
-    4963.78
-   ],
-   [
     1796134197,
     4963.78
    ],
@@ -42461,6 +42457,10 @@
    ],
    [
     1796649223,
+    4963.78
+   ],
+   [
+    1796649411,
     4963.78
    ]
   ],
@@ -42576,10 +42576,6 @@
   },
   "equity_curve": [
    [
-    1796134016,
-    4975.18
-   ],
-   [
     1796134197,
     4975.18
    ],
@@ -54573,6 +54569,10 @@
    ],
    [
     1796649223,
+    4975.18
+   ],
+   [
+    1796649411,
     4975.18
    ]
   ],
@@ -54658,10 +54658,6 @@
   },
   "equity_curve": [
    [
-    1796134016,
-    4993.28
-   ],
-   [
     1796134197,
     4993.28
    ],
@@ -66655,6 +66651,10 @@
    ],
    [
     1796649223,
+    4993.28
+   ],
+   [
+    1796649411,
     4993.28
    ]
   ]
@@ -66865,10 +66865,6 @@
   },
   "equity_curve": [
    [
-    1796134016,
-    4969.22
-   ],
-   [
     1796134197,
     4969.22
    ],
@@ -78862,6 +78858,10 @@
    ],
    [
     1796649223,
+    4969.22
+   ],
+   [
+    1796649411,
     4969.22
    ]
   ],
@@ -82976,10 +82976,6 @@
    "last_check_ms": 0
   },
   "equity_curve": [
-   [
-    1796134016,
-    5297.35
-   ],
    [
     1796134197,
     5297.35
@@ -94975,6 +94971,10 @@
    [
     1796649223,
     5352.72
+   ],
+   [
+    1796649411,
+    5354.99
    ]
   ],
   "news_calls": {
@@ -96620,10 +96620,6 @@
   },
   "equity_curve": [
    [
-    1796134016,
-    128183.18
-   ],
-   [
     1796134197,
     128183.18
    ],
@@ -108617,6 +108613,10 @@
    ],
    [
     1796649223,
+    128183.18
+   ],
+   [
+    1796649411,
     128183.18
    ]
   ],
@@ -108801,10 +108801,6 @@
   },
   "equity_curve": [
    [
-    1796134016,
-    4876.96
-   ],
-   [
     1796134197,
     4876.96
    ],
@@ -120798,6 +120794,10 @@
    ],
    [
     1796649223,
+    4876.96
+   ],
+   [
+    1796649411,
     4876.96
    ]
   ],
@@ -121056,10 +121056,6 @@
   },
   "equity_curve": [
    [
-    1796134016,
-    100
-   ],
-   [
     1796134197,
     100
    ],
@@ -133053,6 +133049,10 @@
    ],
    [
     1796649223,
+    100
+   ],
+   [
+    1796649411,
     100
    ]
   ],
@@ -133462,11 +133462,11 @@
    "councils": 6
   },
   "seen": {
-   "NVDA": 1796647500000,
-   "AAPL": 1796647500000,
-   "TSLA": 1796647500000,
-   "BRENT": 1796647500000,
-   "WTI": 1796647500000
+   "NVDA": 1796648400000,
+   "AAPL": 1796648400000,
+   "TSLA": 1796648400000,
+   "BRENT": 1796648400000,
+   "WTI": 1796648400000
   },
   "cal": {
    "ts": 1796641366585,
@@ -133721,6 +133721,10 @@
    [
     1796649223,
     9.46
+   ],
+   [
+    1796649411,
+    9.6
    ]
   ],
   "day": {
@@ -133728,18 +133732,18 @@
    "asks": 1
   },
   "seen": {
-   "GOLD": 1796647500000,
-   "SILVER": 1796647500000,
-   "EURUSD": 1796647500000,
-   "GBPUSD": 1796647500000,
-   "BRENT": 1796647500000,
-   "WTI": 1796647500000,
-   "US500": 1796647500000,
-   "BTC": 1796647500000,
-   "ETH": 1796647500000,
-   "NVDA": 1796647500000,
-   "AAPL": 1796647500000,
-   "TSLA": 1796647500000
+   "GOLD": 1796648400000,
+   "SILVER": 1796648400000,
+   "EURUSD": 1796648400000,
+   "GBPUSD": 1796648400000,
+   "BRENT": 1796648400000,
+   "WTI": 1796648400000,
+   "US500": 1796648400000,
+   "BTC": 1796648400000,
+   "ETH": 1796648400000,
+   "NVDA": 1796648400000,
+   "AAPL": 1796648400000,
+   "TSLA": 1796648400000
   },
   "last_sym": {
    "BRENT": 1796642126506
@@ -133992,30 +133996,35 @@
    [
     1796649223,
     10
+   ],
+   [
+    1796649411,
+    10
    ]
   ],
   "day": {
    "date": "2026-12-07",
-   "asks": 3
+   "asks": 4
   },
   "seen": {
-   "GOLD": 1796647500000,
-   "SILVER": 1796647500000,
-   "EURUSD": 1796647500000,
-   "GBPUSD": 1796647500000,
-   "BRENT": 1796647500000,
-   "WTI": 1796647500000,
-   "US500": 1796647500000,
-   "BTC": 1796647500000,
-   "ETH": 1796647500000,
-   "NVDA": 1796647500000,
-   "AAPL": 1796647500000,
-   "TSLA": 1796647500000
+   "GOLD": 1796648400000,
+   "SILVER": 1796648400000,
+   "EURUSD": 1796648400000,
+   "GBPUSD": 1796648400000,
+   "BRENT": 1796648400000,
+   "WTI": 1796648400000,
+   "US500": 1796648400000,
+   "BTC": 1796648400000,
+   "ETH": 1796648400000,
+   "NVDA": 1796648400000,
+   "AAPL": 1796648400000,
+   "TSLA": 1796648400000
   },
   "last_sym": {
    "BRENT": 1796642135667,
    "EURUSD": 1796643934503,
-   "GOLD": 1796647642858
+   "GOLD": 1796647642858,
+   "SILVER": 1796649404514
   },
   "cal": {
    "ts": 1796642135562,
@@ -134055,10 +134064,10 @@
    ],
    "ok": true
   },
-  "last_ask": 1796647642858,
+  "last_ask": 1796649404514,
   "view": {
-   "ts": 1796647648275,
-   "claude": "Gold \u2014 wait (0.84): Saatlik ana e\u011filim yukar\u0131 olsa da fiyat 15 dakikal\u0131k EMA50'nin alt\u0131nda; son d\u00fc\u015f\u00fc\u015f dizisindeki tek s\u0131\u00e7rama d\u00f6n\u00fc\u015f\u00fc hen\u00fcz do\u011frulam\u0131yor. Zay\u0131f istihdam alt\u0131n\u0131 desteklerken faiz art\u0131\u015f\u0131 beklentileri ve g\u00fc\u00e7l\u00fc dolar ters y\u00f6nde bask\u0131 yarat\u0131yor; yap\u0131",
+   "ts": 1796649410861,
+   "claude": "Silver \u2014 wait (0.88): Saatlik trend etiketi yukar\u0131 olsa da fiyat hem saatlik EMA50'nin hem de 15 dakikal\u0131k ortalamalar\u0131n alt\u0131nda; d\u00fc\u015fen kapan\u0131\u015flar kar\u015f\u0131s\u0131nda RSI'\u0131n 32'ye toparlanmas\u0131 d\u00f6n\u00fc\u015f teyidi de\u011fil. D\u00f6rt saatlik y\u00f6n belirsiz, haberler \u00e7eli\u015fkili ve 45.125 de",
    "gpt": "gpt-6-astra"
   }
  },
@@ -134284,6 +134293,10 @@
    [
     1796649223,
     9.09
+   ],
+   [
+    1796649411,
+    8.81
    ]
   ],
   "day": {
@@ -134291,18 +134304,18 @@
    "asks": 2
   },
   "seen": {
-   "GOLD": 1796647500000,
-   "SILVER": 1796647500000,
-   "EURUSD": 1796647500000,
-   "GBPUSD": 1796647500000,
-   "BRENT": 1796647500000,
-   "WTI": 1796647500000,
-   "US500": 1796647500000,
-   "BTC": 1796647500000,
-   "ETH": 1796647500000,
-   "NVDA": 1796647500000,
-   "AAPL": 1796647500000,
-   "TSLA": 1796647500000
+   "GOLD": 1796648400000,
+   "SILVER": 1796648400000,
+   "EURUSD": 1796648400000,
+   "GBPUSD": 1796648400000,
+   "BRENT": 1796648400000,
+   "WTI": 1796648400000,
+   "US500": 1796648400000,
+   "BTC": 1796648400000,
+   "ETH": 1796648400000,
+   "NVDA": 1796648400000,
+   "AAPL": 1796648400000,
+   "TSLA": 1796648400000
   },
   "last_sym": {
    "BRENT": 1796642142775,

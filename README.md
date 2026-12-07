@@ -1,7 +1,7 @@
 # trade-lab — SANAL işlem denemesi
 
 > ⚠️ Bu tamamen **sanal (paper) trading**. Hiçbir borsaya emir gitmez, gerçek para yoktur.
-> Son güncelleme: 07.12.2026 16:13 (İstanbul)
+> Son güncelleme: 07.12.2026 16:16 (İstanbul)
 
 ## Bot A — Kripto 1 saatlik trend (x1)
 
@@ -12,7 +12,7 @@
 | Kazanma oranı | %0.0 | %75.0 |
 | Ödenen komisyon/spread | 0.00 $ | 6.58 $ |
 
-**Hesap değeri: 5,219.40 $** (başlangıç 5,000 $, +219.40 $ / %+4.39)
+**Hesap değeri: 5,231.09 $** (başlangıç 5,000 $, +231.09 $ / %+4.62)
 
 Açık pozisyonlar: BTCUSDT short @ 47922.73 (TP 44824.46 / SL 49471.87); ETHUSDT short @ 1491.04 (TP 1402.86 / SL 1535.13)
 
@@ -34,7 +34,7 @@ Son işlemler:
 | Kazanma oranı | %100.0 | %46.4 |
 | Ödenen komisyon/spread | 12.01 $ | 2319.17 $ |
 
-**Hesap değeri: 5,352.72 $** (başlangıç 5,000 $, +352.72 $ / %+7.05)
+**Hesap değeri: 5,354.99 $** (başlangıç 5,000 $, +354.99 $ / %+7.10)
 
 Açık pozisyonlar: PAXGUSDT short @ 3732.54 (TP 3721.35 / SL 3740.01)
 
@@ -115,7 +115,7 @@ Son işlemler:
 | Kazanma oranı | %0.0 | %0.0 |
 | Ödenen komisyon/spread | 0.00 $ | 0.00 $ |
 
-**Hesap değeri: 9.46 $** (başlangıç 10 $, -0.54 $ / %-5.45)
+**Hesap değeri: 9.60 $** (başlangıç 10 $, -0.40 $ / %-4.05)
 
 Açık pozisyonlar: BRENT long @ 92.30 (TP 93.46 / SL 91.61)
 
@@ -139,7 +139,7 @@ Açık pozisyonlar: BRENT long @ 92.30 (TP 93.46 / SL 91.61)
 | Kazanma oranı | %0.0 | %0.0 |
 | Ödenen komisyon/spread | 0.00 $ | 0.00 $ |
 
-**Hesap değeri: 9.09 $** (başlangıç 10 $, -0.91 $ / %-9.05)
+**Hesap değeri: 8.81 $** (başlangıç 10 $, -1.19 $ / %-11.92)
 
 Açık pozisyonlar: EURUSD short @ 1.09 (TP 1.08 / SL 1.09)
 
@@ -152,7 +152,6 @@ Son işlemler:
 ## Son olaylar
 
 ```
-07.12 15:10 N  NEWS (10 new) score -0.30 conf 0.50: Haberlerin çoğu Fed'in faiz artırımına devam edeceği ve doların güçleneceği yönünde; bu, altın için 1-4 saatlik görünümde baskı oluşturuyor. Öte yandan İran savaşı gibi jeopolitik riskler güvenli liman talebini destekleyebilir ve istihdam verisindeki sürpriz zayıflık doların pozisyonlarını bozabilir, bu yüzden güven sınırlı.
 07.12 15:10 N  GPT  score -0.35 conf 0.52: Fed öncesi doların güçlenebileceği ve Fed’in sıkı duruşunu sürdürebileceği yönündeki beklentiler, kısa vadede altın üzerinde baskı yaratıyor. İran savaşı kaynaklı güvenli liman talebi destek sağlayabilir; ancak başlıklarda yeni ve belirgin bir tırmanış yok.
 07.12 15:10 B5  SHORT gold 25000 USD x10 @ 3732.54 (TP 3721.35, SL 3740.01; news -0.32)
 07.12 15:22 N  NEWS (11 new) score -0.20 conf 0.40: Fed kararı ve ABD enflasyon verisi öncesinde başlıklar sıkılaşma beklentisini ve dolar desteğini öne çıkarıyor; bu, altın için kısa vadede baskı yaratıyor. İran savaşı ve Hürmüz'deki olaylar güvenli liman talebini destekliyor, ancak bu etki büyük ölçüde fiyatlanmış görünüyor ve çelişkili sinyaller güveni düşürüyor.
@@ -167,6 +166,7 @@ Son işlemler:
 07.12 15:58 N  GPT  score +0.05 conf 0.34: İran savaşı kaynaklı enerji baskısı ve Rusya’ya yaptırımların süreceği mesajı güvenli liman talebini destekleyebilir; ancak doların Fed ve enflasyon verileri öncesinde güçlü seyri altını sınırlıyor. Yeni başlıklar kısa vadeli yön için net bir katalizör sunmadığından etki büyük olasılıkla hafif ve ka
 07.12 16:10 N  NEWS (12 new) score -0.10 conf 0.35: Piyasa, yaklaşan Fed toplantısı ve CPI verisi öncesinde sıkılaşma (faiz artırımı) beklentisine odaklı; bu, altın için kısa vadede baskı oluşturuyor. Buna karşın ABD tahvil getirilerinin düşmesi ve doların hafif geri çekilmesi altını destekliyor, bu yüzden etki sınırlı ve yön belirsiz.
 07.12 16:10 N  GPT  score +0.24 conf 0.38: ABD dolarındaki geri çekilme ve Hazine tahvil getirilerindeki düşüş kısa vadede altını destekliyor; Rusya’nın savaşı yakın zamanda bitirmesinin beklenmemesi de güvenli liman talebine katkı sağlayabilir. Ancak Fed ve enflasyon verisi öncesindeki belirsizlik ile olası sıkılaşma beklentileri yükselişi 
+07.12 16:16 AG  GPT SILVER: işlem yok, bekle. Saatlik trend etiketi yukarı olsa da fiyat hem saatlik EMA50'nin hem de 15 dakikalık ortalamaların altında; düşen kapanışlar karşısında RSI'
 ```
 
 Günlük analiz raporları: `reports/` klasörü. Ayarlar: `config.yaml`.
