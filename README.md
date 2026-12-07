@@ -1,7 +1,7 @@
 # trade-lab — SANAL işlem denemesi
 
 > ⚠️ Bu tamamen **sanal (paper) trading**. Hiçbir borsaya emir gitmez, gerçek para yoktur.
-> Son güncelleme: 07.12.2026 21:31 (İstanbul)
+> Son güncelleme: 07.12.2026 21:34 (İstanbul)
 
 ## Bot A — Kripto 1 saatlik trend (x1)
 
@@ -12,7 +12,7 @@
 | Kazanma oranı | %0.0 | %75.0 |
 | Ödenen komisyon/spread | 0.00 $ | 6.58 $ |
 
-**Hesap değeri: 5,160.69 $** (başlangıç 5,000 $, +160.69 $ / %+3.21)
+**Hesap değeri: 5,161.58 $** (başlangıç 5,000 $, +161.58 $ / %+3.23)
 
 Açık pozisyonlar: BTCUSDT short @ 47922.73 (TP 44824.46 / SL 49471.87); ETHUSDT short @ 1491.04 (TP 1402.86 / SL 1535.13)
 
@@ -81,7 +81,7 @@ Son işlemler:
 | Kazanma oranı | %0.0 | %52.5 |
 | Ödenen komisyon/spread | 0.00 $ | 0.00 $ |
 
-**Hesap değeri: 125,980.75 $** (başlangıç 100,000 $, +25980.75 $ / %+25.98)
+**Hesap değeri: 126,040.51 $** (başlangıç 100,000 $, +26040.51 $ / %+26.04)
 
 Açık pozisyonlar: AAPL long @ 346.66 (TP 351.84 / SL 343.17); NVDA long @ 130.49 (TP 132.51 / SL 129.24); QQQ long @ 647.15 (TP 656.99 / SL 640.81); SPY short @ 723.78 (TP 712.05 / SL 730.12)
 
@@ -156,7 +156,6 @@ Son işlemler:
 ## Son olaylar
 
 ```
-07.12 20:48 N  NEWS (11 new) score -0.30 conf 0.40: Piyasada Fed'in faiz artırımı beklentisi (şahin tutum), güçlenen dolar ve "gold prices drop sharply" başlığı altın için olumsuz. İran savaşına ilişkin jeopolitik gerilim güvenli liman talebini bir miktar destekleyebilir, ancak Tehran'ın barış çağrısı ve ABD'nin İran bağlantılı tankerleri yaptırım listesinden çıkarması bu etkiyi zayıflatıyor. Fed ve CPI gibi olaylar henüz gerçekleşmediği için sinyal orta düzeyde güvenilir.
 07.12 20:48 N  GPT  score -0.30 conf 0.42: Altın fiyatlarının sert düştüğüne dair yeni haber ve Fed’in faiz artırımı beklentileri kısa vadede baskı yaratıyor. İran çevresindeki jeopolitik riskler güvenli liman talebini destekleyebilir; haber akışı gürültülü ve etkiler çelişkili olduğundan güven sınırlı.
 07.12 20:48 B5  SHORT gold 25000 USD x10 @ 3729.52 (TP 3718.34, SL 3736.98; news -0.30)
 07.12 20:58 B6  karar turu: Claude «Teknoloji ağırlıklı satış baskısıyla piyasa negatif seyrediyor; QQQ %2 ve NVDA %6,6 düşüşte, son saatte de hafif zayıflık sürüyor.» / GPT «Endekslerde satış baskısı sürüyor ancak TSLA'nın yataylaşması mevcut seviyeden yeni pozisyon için yeterli yönsel avantaj sağlamıyor.»
@@ -171,6 +170,7 @@ Son işlemler:
 07.12 21:24 B5  CLOSE short stop: -56.02 USD
 07.12 21:24 N  NEWS (7 new) score -0.25 conf 0.50: Piyasa Fed'in faiz artırımı ve yakında açıklanacak ABD TÜFE verisi nedeniyle temkinli; bu durum reel faiz ve dolar beklentilerini yukarı çekerek altı baskılıyor. Hürmüz'deki F-16 düşürme olayı ve İran savaşı güvenli liman talebini destekliyor, ancak bu etki sınırlı kalıyor; Polonya'nın 1.000 ton altın alım planı ise uzun vadeli destek sağlıyor.
 07.12 21:24 N  GPT  score +0.20 conf 0.38: İran savaşında bir F-16’nın düşürüldüğü haberi kısa vadede güvenli liman talebini destekleyebilir. Ancak Fed’in faiz artıracağı beklentisi altını baskılıyor ve altın fiyatına dair başlıklar çelişkili; bu nedenle net yön ve güven sınırlı.
+07.12 21:34 B6  karar turu: Claude «Endeksler günü ekside geçirse de son bir saatte hafif toparlanma var; teknoloji tarafında satış baskısı henüz tam dağılmış değil.» / GPT «Endekslerde sınırlı toparlanma görülse de teknoloji hisselerindeki günlük zayıflık sürüyor.»
 ```
 
 Günlük analiz raporları: `reports/` klasörü. Ayarlar: `config.yaml`.
