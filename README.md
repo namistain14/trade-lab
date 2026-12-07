@@ -1,7 +1,7 @@
 # trade-lab — SANAL işlem denemesi
 
 > ⚠️ Bu tamamen **sanal (paper) trading**. Hiçbir borsaya emir gitmez, gerçek para yoktur.
-> Son güncelleme: 07.12.2026 13:20 (İstanbul)
+> Son güncelleme: 07.12.2026 13:23 (İstanbul)
 
 ## Bot A — Kripto 1 saatlik trend (x1)
 
@@ -12,7 +12,7 @@
 | Kazanma oranı | %0.0 | %75.0 |
 | Ödenen komisyon/spread | 0.00 $ | 6.58 $ |
 
-**Hesap değeri: 5,136.77 $** (başlangıç 5,000 $, +136.77 $ / %+2.74)
+**Hesap değeri: 5,132.95 $** (başlangıç 5,000 $, +132.95 $ / %+2.66)
 
 Açık pozisyonlar: BTCUSDT short @ 47922.73 (TP 44824.46 / SL 49471.87); ETHUSDT short @ 1491.04 (TP 1402.86 / SL 1535.13)
 
@@ -105,7 +105,6 @@ Son işlemler:
 ## Son olaylar
 
 ```
-07.12 12:41 B  NEWS failed: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011Chn9PdAtu9efyff2gZ8DF, path: /v1/messages, type: invalid_request_error)
 07.12 12:44 B  NEWS failed: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011Chn9cvZ266RMyS6h4K3xm, path: /v1/messages, type: invalid_request_error)
 07.12 12:47 B  NEWS failed: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011Chn9r8BNk2XA82xeXc9f7, path: /v1/messages, type: invalid_request_error)
 07.12 12:50 B  NEWS failed: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011ChnA5X7dEsqhPjtP6VB4j, path: /v1/messages, type: invalid_request_error)
@@ -120,6 +119,7 @@ Son işlemler:
 07.12 13:17 B  NEWS failed: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011ChnC8sDg7Gc2DNSiFbAwP, path: /v1/messages, type: invalid_request_error)
 07.12 13:17 B  NEWS failed: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011ChnCBtgp365LiPZBYoC1C, path: /v1/messages, type: invalid_request_error)
 07.12 13:20 B  NEWS failed: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011ChnCR6UbDZiDVTFv6d6Lg, path: /v1/messages, type: invalid_request_error)
+07.12 13:23 B  NEWS failed: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011ChnCeRWBwvEUGZQztMFEu, path: /v1/messages, type: invalid_request_error)
 ```
 
 Günlük analiz raporları: `reports/` klasörü. Ayarlar: `config.yaml`.
