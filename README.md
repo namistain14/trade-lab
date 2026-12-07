@@ -1,7 +1,7 @@
 # trade-lab — SANAL işlem denemesi
 
 > ⚠️ Bu tamamen **sanal (paper) trading**. Hiçbir borsaya emir gitmez, gerçek para yoktur.
-> Son güncelleme: 07.12.2026 17:30 (İstanbul)
+> Son güncelleme: 07.12.2026 17:33 (İstanbul)
 
 ## Bot A — Kripto 1 saatlik trend (x1)
 
@@ -12,7 +12,7 @@
 | Kazanma oranı | %0.0 | %75.0 |
 | Ödenen komisyon/spread | 0.00 $ | 6.58 $ |
 
-**Hesap değeri: 5,241.07 $** (başlangıç 5,000 $, +241.07 $ / %+4.82)
+**Hesap değeri: 5,253.55 $** (başlangıç 5,000 $, +253.55 $ / %+5.07)
 
 Açık pozisyonlar: BTCUSDT short @ 47922.73 (TP 44824.46 / SL 49471.87); ETHUSDT short @ 1491.04 (TP 1402.86 / SL 1535.13)
 
@@ -29,14 +29,12 @@ Son işlemler:
 
 | | Bugün | Toplam |
 |---|---|---|
-| Net kâr/zarar | +13.00 $ | +310.34 $ |
-| İşlem sayısı | 2 | 195 |
-| Kazanma oranı | %50.0 | %46.2 |
-| Ödenen komisyon/spread | 24.02 $ | 2331.18 $ |
+| Net kâr/zarar | -43.02 $ | +254.33 $ |
+| İşlem sayısı | 3 | 196 |
+| Kazanma oranı | %33.3 | %45.9 |
+| Ödenen komisyon/spread | 36.03 $ | 2343.19 $ |
 
-**Hesap değeri: 5,282.69 $** (başlangıç 5,000 $, +282.69 $ / %+5.65)
-
-Açık pozisyonlar: PAXGUSDT short @ 3729.60 (TP 3718.42 / SL 3737.06)
+**Hesap değeri: 5,254.33 $** (başlangıç 5,000 $, +254.33 $ / %+5.09)
 
 Son haber analizi (07.12 17:24): Claude puan **-0.30**, güven 0.50 — Fed'in sıkılaştırma (faiz artırımı) beklentisi, güçlü doların sınırlı kalması ve reel faiz baskısı altın için olumsuz; ABD tarım dışı istihdamının beklenmedik şekilde gerilemesi ve Fed kararı öncesi belirsizlik ise zıt yönde etki yaratabileceğinden güven orta düzeyde tutuldu. Orta Doğu ve Ukrayna'daki jeopolitik haberler ise yeni bir güvenli liman talebi sinyali vermiyor.
 
@@ -46,11 +44,11 @@ Son işlemler:
 
 | Kapanış | Parite | Yön | Sonuç | Neden |
 |---|---|---|---|---|
+| 07.12 17:31 | PAXGUSDT | short | -56.02 $ | stop |
 | 07.12 16:49 | PAXGUSDT | short | -56.01 $ | stop |
 | 07.12 15:03 | PAXGUSDT | short | +69.01 $ | take profit |
 | 20.11 19:13 | PAXGUSDT | short | -56.07 $ | stop |
 | 20.11 19:02 | PAXGUSDT | short | +68.96 $ | take profit |
-| 20.11 18:37 | PAXGUSDT | short | -56.07 $ | stop |
 
 ## Bot B5P — Brent petrol: Claude + GPT hemfikir (x10, 25.000 $ pozisyon)
 
@@ -115,7 +113,7 @@ Son işlemler:
 | Kazanma oranı | %0.0 | %0.0 |
 | Ödenen komisyon/spread | 0.00 $ | 0.00 $ |
 
-**Hesap değeri: 9.82 $** (başlangıç 10 $, -0.18 $ / %-1.85)
+**Hesap değeri: 9.79 $** (başlangıç 10 $, -0.21 $ / %-2.15)
 
 Açık pozisyonlar: BRENT long @ 92.30 (TP 93.46 / SL 91.61)
 
@@ -139,7 +137,7 @@ Açık pozisyonlar: BRENT long @ 92.30 (TP 93.46 / SL 91.61)
 | Kazanma oranı | %0.0 | %0.0 |
 | Ödenen komisyon/spread | 0.00 $ | 0.00 $ |
 
-**Hesap değeri: 9.29 $** (başlangıç 10 $, -0.71 $ / %-7.14)
+**Hesap değeri: 9.00 $** (başlangıç 10 $, -1.00 $ / %-10.01)
 
 Açık pozisyonlar: EURUSD short @ 1.09 (TP 1.08 / SL 1.09)
 
@@ -152,9 +150,6 @@ Son işlemler:
 ## Son olaylar
 
 ```
-07.12 16:22 N  GPT  score +0.12 conf 0.34: Doların geri çekilmesi ve tahvil getirilerindeki düşüş kısa vadede altına hafif destek sağlıyor; Çin’in resmi altın rezervlerinde yükseliş haberi de olumlu, ancak etkisi daha çok uzun vadeli. Fed’in faiz artırımı beklentisi ve yaklaşan enflasyon verileri bu desteği sınırlıyor.
-07.12 16:31 B6  seans öncesi görüş: Teknoloji ağırlıklı sert bir risk-off açılışı bekleniyor; aşırı düşen ve göreceli güçlü hisselerde seçici, kısa vadeli işlemler tercih edilmeli.
-07.12 16:35 N  NEWS (10 new) score -0.20 conf 0.40: Piyasa, bu hafta faiz artırımı beklenen ve doların güçlendiği bir Fed ortamına odaklanıyor; bu da altın için 1-4 saatlik görünümde hafif negatif. İran savaşı ve yaptırım haberleri güvenli liman talebini destekleyebilir, ancak bu haberlerin çoğu bilinen ve fiyatlanmış gelişmeler; Trump'ın faiz indirimi çağrısı ise çelişkili bir sinyal olarak güveni düşürüyor.
 07.12 16:35 N  GPT  score -0.12 conf 0.29: İran savaşı ve yaptırımlara ilişkin yeni başlıklar güvenli liman talebini destekleyebilir; ancak belirgin bir tırmanış haberi yok. Fed toplantısı öncesi doların güçlü seyri ve altının yakın zamanda geri çekilmesi kısa vadede hafif baskın görünüyor.
 07.12 16:47 N  NEWS (16 new) score -0.10 conf 0.40: 
 07.12 16:47 N  GPT  score -0.18 conf 0.36: Üç ardışık Fed faiz artışı beklentisi ve yaklaşan Fed/CPI gündemi kısa vadede altın için baskı oluşturabilir; ancak bu haberler tahmin niteliğinde ve büyük ölçüde beklentilere yansımış olabilir. Tahvil getirilerindeki düşüş, Çin’in altın rezervlerindeki artış haberi ve bölgesel gerilimler aşağı yönl
@@ -167,6 +162,9 @@ Son işlemler:
 07.12 17:11 N  GPT  score +0.10 conf 0.28: Doların Fed öncesinde kazanımlarının bir kısmını geri vermesi ve tahvil getirilerindeki düşüş altına hafif destek sağlayabilir. Ancak Fed ve enflasyon belirsizliği ile yakın tarihli güçlü dolar baskısı yönü sınırlıyor; yeni başlıklar arasında belirleyici bir gelişme yok.
 07.12 17:24 N  NEWS (18 new) score -0.30 conf 0.50: Fed'in sıkılaştırma (faiz artırımı) beklentisi, güçlü doların sınırlı kalması ve reel faiz baskısı altın için olumsuz; ABD tarım dışı istihdamının beklenmedik şekilde gerilemesi ve Fed kararı öncesi belirsizlik ise zıt yönde etki yaratabileceğinden güven orta düzeyde tutuldu. Orta Doğu ve Ukrayna'daki jeopolitik haberler ise yeni bir güvenli liman talebi sinyali vermiyor.
 07.12 17:24 N  GPT  score -0.15 conf 0.35: Fed’in art arda faiz artıracağı beklentisi ve yüksek reel getiriler altın için kısa vadede baskı oluşturuyor; ancak bu beklentilerin büyük ölçüde fiyatlanmış olması ve doların kazançlarının bir kısmını geri vermesi düşüşü sınırlıyor. Ukrayna kaynaklı riskler destekleyici olsa da başlıklar yeni ve be
+07.12 17:33 B5  CLOSE short stop: -56.02 USD
+07.12 17:33 B6  karar turu: Claude «Piyasa NVDA ve TSLA öncülüğünde teknoloji ağırlıklı satış baskısı altında; göreli güçlü kalan AAPL dışında yeni pozisyon için kovalamaktan kaçınmak mantıklı.» / GPT «Piyasa genelinde savunmacı görünüm baskın; dört kat kaldıraçta uzamış düşüşleri kovalamadan seçici işlem tercih ediyorum.»
+07.12 17:33 B6  ALIŞ AAPL 367 adet ≈ 128,153 $ (1:4) @ 349.19 (TP 354.43, SL 345.7; ikisi de hemfikir, güven 0.55)
 ```
 
 Günlük analiz raporları: `reports/` klasörü. Ayarlar: `config.yaml`.
