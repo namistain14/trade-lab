@@ -125,10 +125,6 @@
   },
   "equity_curve": [
    [
-    1796137329,
-    5145.97
-   ],
-   [
     1796137514,
     5145.97
    ],
@@ -12123,6 +12119,10 @@
    [
     1796652505,
     5232.7
+   ],
+   [
+    1796652694,
+    5226.61
    ]
   ],
   "archive": [
@@ -15197,10 +15197,6 @@
   },
   "equity_curve": [
    [
-    1796137329,
-    4868.5
-   ],
-   [
     1796137514,
     4868.5
    ],
@@ -27195,28 +27191,32 @@
    [
     1796652505,
     4868.5
+   ],
+   [
+    1796652694,
+    4868.5
    ]
   ],
   "news": {
-   "score": -0.3,
-   "confidence": 0.4,
-   "reason": "Piyasa, bu hafta faiz art\u0131r\u0131m\u0131 beklenen ve dolar\u0131n g\u00fc\u00e7lendi\u011fi bir Fed ortam\u0131na odaklan\u0131yor; bu da alt\u0131n i\u00e7in 1-4 saatlik g\u00f6r\u00fcn\u00fcmde hafif negatif. \u0130ran sava\u015f\u0131 ve yapt\u0131r\u0131m haberleri g\u00fcvenli liman talebini destekleyebilir, ancak bu haberlerin \u00e7o\u011fu bilinen ve fiyatlanm\u0131\u015f geli\u015fmeler; Trump'\u0131n faiz indirimi \u00e7a\u011fr\u0131s\u0131 ise \u00e7eli\u015fkili bir sinyal olarak g\u00fcveni d\u00fc\u015f\u00fcr\u00fcyor.",
+   "score": -0.15,
+   "confidence": 0.35,
+   "reason": "Alt\u0131n i\u00e7in net bir jeopolitik \u015fok yok; haberlerin \u00e7o\u011fu Fed karar\u0131 ve CPI \u00f6ncesi beklentilere odakl\u0131. TD Securities'in \u00fcst \u00fcste \u00fc\u00e7 faiz art\u0131\u015f\u0131 beklentisi ve dolarda toparlanma alt\u0131n i\u00e7in hafif bask\u0131lay\u0131c\u0131, ancak dolar kazan\u00e7lar\u0131n\u0131 geri veriyor ve Fed karar\u0131 \u00e7ift y\u00f6nl\u00fc risk ta\u015f\u0131yor, bu y\u00fczden sinyal zay\u0131f ve g\u00fcven d\u00fc\u015f\u00fck.",
    "n": 45,
-   "ts": 1796651969999,
-   "new_headlines": 9,
+   "ts": 1796652689196,
+   "new_headlines": 13,
    "key_events": [
-    "Gold falls 0.7% as investors assess Fed rate outlook (10:41 UTC)",
-    "Jobs report may resurface Fed debate but won't stop rate hike (11:23 UTC)",
-    "UAE gold prices fall ahead of Fed decision (11:26 UTC)"
+    "Fed karar\u0131 ve ABD CPI verisi \u00f6ncesi belirsizlik",
+    "TD Securities: \u00fcst \u00fcste \u00fc\u00e7 faiz art\u0131\u015f\u0131 beklentisi (\u015fahin, alt\u0131n i\u00e7in olumsuz)",
+    "Dolar kazan\u00e7lar\u0131n\u0131 k\u0131smen geri veriyor; alt\u0131n 3.750$ deste\u011finde tutunuyor"
    ],
    "gpt": {
-    "score": -0.35,
-    "confidence": 0.48,
-    "reason": "Alt\u0131n fiyat\u0131n\u0131n g\u00fc\u00e7l\u00fc dolar ve Fed\u2019in art arda faiz art\u0131rabilece\u011fi beklentisiyle geriledi\u011fi haberi k\u0131sa vadede bask\u0131 yarat\u0131yor. Jeopolitik riskler destekleyici olsa da ba\u015fl\u0131klar \u00e7eli\u015fkili ve \u00e7o\u011fu yeni bir t\u0131rman\u0131\u015f de\u011fil; bu nedenle d\u00fc\u015f\u00fc\u015f e\u011filimi s\u0131n\u0131rl\u0131 g\u00fcven ta\u015f\u0131yor.",
+    "score": 0.1,
+    "confidence": 0.28,
+    "reason": "Dolar\u0131n Fed \u00f6ncesinde kazan\u0131mlar\u0131n\u0131n bir k\u0131sm\u0131n\u0131 geri vermesi ve tahvil getirilerindeki d\u00fc\u015f\u00fc\u015f alt\u0131na hafif destek sa\u011flayabilir. Ancak Fed ve enflasyon belirsizli\u011fi ile yak\u0131n tarihli g\u00fc\u00e7l\u00fc dolar bask\u0131s\u0131 y\u00f6n\u00fc s\u0131n\u0131rl\u0131yor; yeni ba\u015fl\u0131klar aras\u0131nda belirleyici bir geli\u015fme yok.",
     "key_events": [
-     "G\u00fc\u00e7l\u00fc dolar ve Fed faiz art\u0131\u015f\u0131 beklentisi alt\u0131n\u0131 bask\u0131l\u0131yor",
-     "Tayvan Bo\u011faz\u0131 ve Ukrayna riskleri g\u00fcvenli liman talebini destekleyebilir",
-     "Rusya\u2019ya yapt\u0131r\u0131mlarda olas\u0131 gev\u015feme haberleri \u00e7eli\u015fkili"
+     "Dolar Fed beklentileri \u00f6ncesi geri \u00e7ekildi",
+     "Tahvil getirileri geriledi",
+     "Fed \u00f6ncesi alt\u0131n g\u00f6r\u00fcn\u00fcm\u00fcnde a\u015fa\u011f\u0131 y\u00f6n riski"
     ],
     "model": "gpt-6-luna"
    },
@@ -27224,15 +27224,6 @@
    "score_note": "none"
   },
   "news_history": [
-   {
-    "ts": 1796023020119,
-    "score": -0.4,
-    "confidence": 0.5,
-    "reason": "Dolar 20 ayl\u0131k zirvesine yak\u0131n ve Fed'de s\u0131k\u0131la\u015fma beklentileri g\u00fc\u00e7leniyor; bu, alt\u0131n i\u00e7in 1-4 saatlik vadede bask\u0131lay\u0131c\u0131 bir etki yarat\u0131yor. \u0130ran ve Ukrayna'daki jeopolitik gerilim g\u00fcvenli liman talebini destekleyebilir, ancak bu etki dolar ve faiz kanal\u0131n\u0131n gerisinde kal\u0131yor; haber ak\u0131\u015f\u0131 da birbiriyle \u00e7eli\u015fkili oldu\u011fu i\u00e7in g\u00fcven s\u0131n\u0131rl\u0131.",
-    "new": 20,
-    "gpt_score": null,
-    "gpt_confidence": null
-   },
    {
     "ts": 1796023740128,
     "score": -0.5,
@@ -29923,15 +29914,30 @@
     "new": 9,
     "gpt_score": -0.35,
     "gpt_confidence": 0.48
+   },
+   {
+    "ts": 1796652689196,
+    "score": -0.15,
+    "confidence": 0.35,
+    "reason": "Alt\u0131n i\u00e7in net bir jeopolitik \u015fok yok; haberlerin \u00e7o\u011fu Fed karar\u0131 ve CPI \u00f6ncesi beklentilere odakl\u0131. TD Securities'in \u00fcst \u00fcste \u00fc\u00e7 faiz art\u0131\u015f\u0131 beklentisi ve dolarda toparlanma alt\u0131n i\u00e7in hafif bask\u0131lay\u0131c\u0131, ancak dolar kazan\u00e7lar\u0131n\u0131 geri veriyor ve Fed karar\u0131 \u00e7ift y\u00f6nl\u00fc risk ta\u015f\u0131yor, bu y\u00fczden sinyal zay\u0131f ve g\u00fcven d\u00fc\u015f\u00fck.",
+    "new": 13,
+    "gpt_score": 0.1,
+    "gpt_confidence": 0.28
    }
   ],
   "news_calls": {
    "date": "2026-12-07",
-   "n": 17
+   "n": 18
   },
   "news_seen": [
+   "What does Bezos investment mean for Liverpool?",
+   "Hegseth\u2019s War on Woke Blocks Efforts to Stop Military Sexual Assault - The New Republic",
+   "\u2018The Dreamed Adventure\u2019 Trailer: A Woman at War With the Bulgarian Mob (Exclusive) - The Hollywood Reporter",
+   "SoCal World War II veterans travel to Pearl Harbor to \u2018honor and never forget\u2019 - Orange County Register",
+   "Dollar gives back some gains as traders look to the Fed - Reuters",
+   "Gold Price Forecast: Gold Faces Downside Risk Ahead of Fed Decision - FXEmpire",
+   "Gold price forecast: Holding $3,750 keeps recovery in play - Traders Union",
    "Russia Will Lose the War, Ukraine\u2019s Top General Says. Here Are the Numbers - UNITED24 Media",
-   "Europe Weighs Conditional Sanctions Relief for Russia as Peace Negotiations Take Shape - EU Today",
    "Taiwan Strait looms as shipping\u2019s next geopolitical tinderbox - Lloyd's List",
    "Japanese Yen: Recovery against US Dollar needs more than intervention - HSBC - FXStreet",
    "Silver Price Forecast: High US Real Yields Keep Me Bearish on Silver - FXEmpire",
@@ -29951,35 +29957,27 @@
    "Glencore trims copper outlook but eyes output rebound - Mining.com",
    "What this remote location reveals about your energy bills",
    "One of last surviving second world war Navajo code talkers dies aged (about) 101 - The Guardian",
+   "Gold Rate Today in Dhanbad (07 Dec 2026) - Kotak Neo",
+   "Gold Rate Today in Theni (07 Dec 2026) - Kotak Neo",
    "Elon Musk's Tesla and SpaceX call off talks over mega-merger",
    "Japanese Yen finds some breathing room as US Dollar retreats - FXStreet",
+   "Gold Rate Today in Haryana, 07 Dec 2026 - Live 18K, 22K & 24K Gold Prices - Kotak Neo",
    "Italian president calls for sanctions over violations of international humanitarian law - Anadolu Ajans\u0131",
    "China set to become third-largest country holder of official gold reserves - Reuters",
+   "Lockheed Martin Unveils Ground Launched JASSM Cruise Missile Variant - Overt Defense -",
    "U.S. Treasury, Eurozone Government Bond Yields Turn Lower - WSJ",
    "CIA director says Russia unlikely to end war with Ukraine this winter - WPLG Local 10",
    "Wall Street Federal Reserve Data Critique: Waller Sees January Follow-Up - \u0634\u0628\u0643\u0629 \u062a\u0648\u0627\u0635\u0644 \u0627\u0644\u0625\u062e\u0628\u0627\u0631\u064a\u0629",
+   "Peacetime Production and Wartime Needs: The Industrial Capacity Paradox - Modern War Institute -",
    "Trump Blames the Fed for a \"Dead\" Housing Market and Wants a \"Giant\" Rate Cut - 24/7 Wall St.",
    "Australian Dollar: RBA stance offers limited support against US Dollar \u2013 ING - FXStreet",
+   "Tanker attack exposes Dubai ship manager\u2019s fight to overturn US sanctions - TradeWinds News",
    "Hillsborough County to honor World War II veterans on 85th anniversary of Pearl Harbor attack - FOX 13 Tampa Bay",
    "Eisenkot in talks to broaden coalition ahead of vote that would unseat Netanyahu as Israel PM",
-   "Can Stocks Hold Their Rebound? Fed, Inflation, and Earnings Take Center Stage - Investing.com",
-   "US Dollar: Fed path and CPI guide cyclical trend \u2013 BBH - FXStreet",
-   "Gold Rate Today in Kerala, 07 Dec 2026 - Live 18K, 22K & 24K Gold Prices - Kotak Neo",
-   "Gold and Silver Price Forecast: Rebound Faces a Fed Hike and CPI Test - FXEmpire",
-   "Gold (XAUUSD) & Silver Price Forecast: Gold Holds $3,727 as Citi Sees $5bn Index Bid - FXEmpire",
-   "Canada\u2019s gold shipment value and production share strong - Canadian Mining Report",
-   "Apollo\u2019s Slok Says Inflation Has Peaked and a Fed Rate Hike Would Be a \u201cBig Mistake\u201d - 24/7 Wall St.",
-   "Gold prices today, Monday, December 7, 2026: Gold prices rose following a weak November jobs report - Yahoo Finance",
-   "Nearly 20,000 USD Long Contracts Hit by Nonfarm Payrolls \"Cold Water\"; Fed Meeting May Be the Spark for a Tactical Pullback - BigGo Finance",
-   "The War by the Numbers: Ukraine\u2019s Commander-in-Chief on Losses, Strategy and Technology - UNITED24 Media",
-   "Airlines face bankruptcy, mass layoffs as Iran war drives up jet fuel prices - The Jerusalem Post",
-   "EU on future talks with Russia: \"In no place did we mention easing sanctions\" - \u0423\u043a\u0440\u0430\u0457\u043d\u0441\u044c\u043a\u0430 \u043f\u0440\u0430\u0432\u0434\u0430",
-   "World War II Navajo Code Talker dies at 101 - 12News"
+   "US Dollar: Fed path and CPI guide cyclical trend \u2013 BBH - FXStreet"
   ]
  },
  "log": [
-  "06.12 22:03 ERROR B5P: No market data for BZ=F: https://query2.finance.yahoo.com: HTTP 200 {\"chart\":{\"result\":[{\"meta\":{\"currency\":\"USD\",\"symbol\":\"BZ=F\",\"exchangeName\":\"NYM\",\"fullExchangeName\":\"NY Mercantile\",\"i",
-  "06.12 22:06 ERROR B5P: No market data for BZ=F: https://query2.finance.yahoo.com: HTTP 200 {\"chart\":{\"result\":[{\"meta\":{\"currency\":\"USD\",\"symbol\":\"BZ=F\",\"exchangeName\":\"NYM\",\"fullExchangeName\":\"NY Mercantile\",\"i",
   "06.12 22:09 ERROR B5P: No market data for BZ=F: https://query2.finance.yahoo.com: HTTP 200 {\"chart\":{\"result\":[{\"meta\":{\"currency\":\"USD\",\"symbol\":\"BZ=F\",\"exchangeName\":\"NYM\",\"fullExchangeName\":\"NY Mercantile\",\"i",
   "06.12 22:12 ERROR B5P: No market data for BZ=F: https://query2.finance.yahoo.com: HTTP 200 {\"chart\":{\"result\":[{\"meta\":{\"currency\":\"USD\",\"symbol\":\"BZ=F\",\"exchangeName\":\"NYM\",\"fullExchangeName\":\"NY Mercantile\",\"i",
   "06.12 22:15 ERROR B5P: No market data for BZ=F: https://query2.finance.yahoo.com: HTTP 200 {\"chart\":{\"result\":[{\"meta\":{\"currency\":\"USD\",\"symbol\":\"BZ=F\",\"exchangeName\":\"NYM\",\"fullExchangeName\":\"NY Mercantile\",\"i",
@@ -30277,7 +30275,9 @@
   "07.12 16:59 N  NEWS (9 new) score -0.30 conf 0.40: ",
   "07.12 16:59 N  GPT  score -0.35 conf 0.48: Alt\u0131n fiyat\u0131n\u0131n g\u00fc\u00e7l\u00fc dolar ve Fed\u2019in art arda faiz art\u0131rabilece\u011fi beklentisiyle geriledi\u011fi haberi k\u0131sa vadede bask\u0131 yarat\u0131yor. Jeopolitik riskler destekleyici olsa da ba\u015fl\u0131klar \u00e7eli\u015fkili ve \u00e7o\u011fu yeni bir t\u0131rman\u0131\u015f de\u011fil; bu nedenle d\u00fc\u015f\u00fc\u015f e\u011filimi s\u0131n\u0131rl\u0131 g\u00fcven ta\u015f\u0131yor.",
   "07.12 16:59 B5  SHORT gold 25000 USD x10 @ 3729.60 (TP 3718.42, SL 3737.06; news -0.32)",
-  "07.12 17:02 AG  GPT EURUSD: i\u015flem yok, bekle. Saatlik d\u00fc\u015f\u00fc\u015f etiketi son fiyat yap\u0131s\u0131yla uyu\u015fmuyor: fiyat EMA50 \u00fczerinde, 15 dakikal\u0131k trend yukar\u0131 ve haberler dolar\u0131n zay\u0131flamas\u0131na i\u015fare"
+  "07.12 17:02 AG  GPT EURUSD: i\u015flem yok, bekle. Saatlik d\u00fc\u015f\u00fc\u015f etiketi son fiyat yap\u0131s\u0131yla uyu\u015fmuyor: fiyat EMA50 \u00fczerinde, 15 dakikal\u0131k trend yukar\u0131 ve haberler dolar\u0131n zay\u0131flamas\u0131na i\u015fare",
+  "07.12 17:11 N  NEWS (13 new) score -0.15 conf 0.35: Alt\u0131n i\u00e7in net bir jeopolitik \u015fok yok; haberlerin \u00e7o\u011fu Fed karar\u0131 ve CPI \u00f6ncesi beklentilere odakl\u0131. TD Securities'in \u00fcst \u00fcste \u00fc\u00e7 faiz art\u0131\u015f\u0131 beklentisi ve dolarda toparlanma alt\u0131n i\u00e7in hafif bask\u0131lay\u0131c\u0131, ancak dolar kazan\u00e7lar\u0131n\u0131 geri veriyor ve Fed karar\u0131 \u00e7ift y\u00f6nl\u00fc risk ta\u015f\u0131yor, bu y\u00fczden sinyal zay\u0131f ve g\u00fcven d\u00fc\u015f\u00fck.",
+  "07.12 17:11 N  GPT  score +0.10 conf 0.28: Dolar\u0131n Fed \u00f6ncesinde kazan\u0131mlar\u0131n\u0131n bir k\u0131sm\u0131n\u0131 geri vermesi ve tahvil getirilerindeki d\u00fc\u015f\u00fc\u015f alt\u0131na hafif destek sa\u011flayabilir. Ancak Fed ve enflasyon belirsizli\u011fi ile yak\u0131n tarihli g\u00fc\u00e7l\u00fc dolar bask\u0131s\u0131 y\u00f6n\u00fc s\u0131n\u0131rl\u0131yor; yeni ba\u015fl\u0131klar aras\u0131nda belirleyici bir geli\u015fme yok."
  ],
  "gold_big": {
   "account": {
@@ -30464,10 +30464,6 @@
   },
   "equity_curve": [
    [
-    1796137329,
-    4963.78
-   ],
-   [
     1796137514,
     4963.78
    ],
@@ -42461,6 +42457,10 @@
    ],
    [
     1796652505,
+    4963.78
+   ],
+   [
+    1796652694,
     4963.78
    ]
   ],
@@ -42576,10 +42576,6 @@
   },
   "equity_curve": [
    [
-    1796137329,
-    4975.18
-   ],
-   [
     1796137514,
     4975.18
    ],
@@ -54573,6 +54569,10 @@
    ],
    [
     1796652505,
+    4975.18
+   ],
+   [
+    1796652694,
     4975.18
    ]
   ],
@@ -54658,10 +54658,6 @@
   },
   "equity_curve": [
    [
-    1796137329,
-    4993.28
-   ],
-   [
     1796137514,
     4993.28
    ],
@@ -66655,6 +66651,10 @@
    ],
    [
     1796652505,
+    4993.28
+   ],
+   [
+    1796652694,
     4993.28
    ]
   ]
@@ -66865,10 +66865,6 @@
   },
   "equity_curve": [
    [
-    1796137329,
-    4969.22
-   ],
-   [
     1796137514,
     4969.22
    ],
@@ -78862,6 +78858,10 @@
    ],
    [
     1796652505,
+    4969.22
+   ],
+   [
+    1796652694,
     4969.22
    ]
   ],
@@ -82997,10 +82997,6 @@
    "last_check_ms": 0
   },
   "equity_curve": [
-   [
-    1796137329,
-    5297.35
-   ],
    [
     1796137514,
     5297.35
@@ -94996,6 +94992,10 @@
    [
     1796652505,
     5318.61
+   ],
+   [
+    1796652694,
+    5319.42
    ]
   ],
   "news_calls": {
@@ -96641,10 +96641,6 @@
   },
   "equity_curve": [
    [
-    1796137329,
-    128183.18
-   ],
-   [
     1796137514,
     128183.18
    ],
@@ -108638,6 +108634,10 @@
    ],
    [
     1796652505,
+    128183.18
+   ],
+   [
+    1796652694,
     128183.18
    ]
   ],
@@ -108770,10 +108770,6 @@
   },
   "equity_curve": [
    [
-    1796137329,
-    4876.96
-   ],
-   [
     1796137514,
     4876.96
    ],
@@ -120767,6 +120763,10 @@
    ],
    [
     1796652505,
+    4876.96
+   ],
+   [
+    1796652694,
     4876.96
    ]
   ],
@@ -121025,10 +121025,6 @@
   },
   "equity_curve": [
    [
-    1796137329,
-    100
-   ],
-   [
     1796137514,
     100
    ],
@@ -133022,6 +133018,10 @@
    ],
    [
     1796652505,
+    100
+   ],
+   [
+    1796652694,
     100
    ]
   ],
@@ -133766,6 +133766,10 @@
    [
     1796652505,
     10.09
+   ],
+   [
+    1796652694,
+    9.98
    ]
   ],
   "day": {
@@ -134112,6 +134116,10 @@
    ],
    [
     1796652505,
+    10
+   ],
+   [
+    1796652694,
     10
    ]
   ],
@@ -134482,6 +134490,10 @@
    [
     1796652505,
     9.09
+   ],
+   [
+    1796652694,
+    9.0
    ]
   ],
   "day": {

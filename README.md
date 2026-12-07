@@ -1,7 +1,7 @@
 # trade-lab — SANAL işlem denemesi
 
 > ⚠️ Bu tamamen **sanal (paper) trading**. Hiçbir borsaya emir gitmez, gerçek para yoktur.
-> Son güncelleme: 07.12.2026 17:08 (İstanbul)
+> Son güncelleme: 07.12.2026 17:11 (İstanbul)
 
 ## Bot A — Kripto 1 saatlik trend (x1)
 
@@ -12,7 +12,7 @@
 | Kazanma oranı | %0.0 | %75.0 |
 | Ödenen komisyon/spread | 0.00 $ | 6.58 $ |
 
-**Hesap değeri: 5,232.70 $** (başlangıç 5,000 $, +232.70 $ / %+4.65)
+**Hesap değeri: 5,226.61 $** (başlangıç 5,000 $, +226.61 $ / %+4.53)
 
 Açık pozisyonlar: BTCUSDT short @ 47922.73 (TP 44824.46 / SL 49471.87); ETHUSDT short @ 1491.04 (TP 1402.86 / SL 1535.13)
 
@@ -34,13 +34,13 @@ Son işlemler:
 | Kazanma oranı | %50.0 | %46.2 |
 | Ödenen komisyon/spread | 24.02 $ | 2331.18 $ |
 
-**Hesap değeri: 5,318.61 $** (başlangıç 5,000 $, +318.61 $ / %+6.37)
+**Hesap değeri: 5,319.42 $** (başlangıç 5,000 $, +319.42 $ / %+6.39)
 
 Açık pozisyonlar: PAXGUSDT short @ 3729.60 (TP 3718.42 / SL 3737.06)
 
-Son haber analizi (07.12 16:59): Claude puan **-0.30**, güven 0.40 — Piyasa, bu hafta faiz artırımı beklenen ve doların güçlendiği bir Fed ortamına odaklanıyor; bu da altın için 1-4 saatlik görünümde hafif negatif. İran savaşı ve yaptırım haberleri güvenli liman talebini destekleyebilir, ancak bu haberlerin çoğu bilinen ve fiyatlanmış gelişmeler; Trump'ın faiz indirimi çağrısı ise çelişkili bir sinyal olarak güveni düşürüyor.
+Son haber analizi (07.12 17:11): Claude puan **-0.15**, güven 0.35 — Altın için net bir jeopolitik şok yok; haberlerin çoğu Fed kararı ve CPI öncesi beklentilere odaklı. TD Securities'in üst üste üç faiz artışı beklentisi ve dolarda toparlanma altın için hafif baskılayıcı, ancak dolar kazançlarını geri veriyor ve Fed kararı çift yönlü risk taşıyor, bu yüzden sinyal zayıf ve güven düşük.
 
-GPT (gpt-6-luna): puan **-0.35**, güven 0.48 — Altın fiyatının güçlü dolar ve Fed’in art arda faiz artırabileceği beklentisiyle gerilediği haberi kısa vadede baskı yaratıyor. Jeopolitik riskler destekleyici olsa da başlıklar çelişkili ve çoğu yeni bir tırmanış değil; bu nedenle düşüş eğilimi sınırlı güven taşıyor.
+GPT (gpt-6-luna): puan **+0.10**, güven 0.28 — Doların Fed öncesinde kazanımlarının bir kısmını geri vermesi ve tahvil getirilerindeki düşüş altına hafif destek sağlayabilir. Ancak Fed ve enflasyon belirsizliği ile yakın tarihli güçlü dolar baskısı yönü sınırlıyor; yeni başlıklar arasında belirleyici bir gelişme yok.
 
 Son işlemler:
 
@@ -115,7 +115,7 @@ Son işlemler:
 | Kazanma oranı | %0.0 | %0.0 |
 | Ödenen komisyon/spread | 0.00 $ | 0.00 $ |
 
-**Hesap değeri: 10.09 $** (başlangıç 10 $, +0.09 $ / %+0.85)
+**Hesap değeri: 9.98 $** (başlangıç 10 $, -0.02 $ / %-0.25)
 
 Açık pozisyonlar: BRENT long @ 92.30 (TP 93.46 / SL 91.61)
 
@@ -139,7 +139,7 @@ Açık pozisyonlar: BRENT long @ 92.30 (TP 93.46 / SL 91.61)
 | Kazanma oranı | %0.0 | %0.0 |
 | Ödenen komisyon/spread | 0.00 $ | 0.00 $ |
 
-**Hesap değeri: 9.09 $** (başlangıç 10 $, -0.91 $ / %-9.05)
+**Hesap değeri: 9.00 $** (başlangıç 10 $, -1.00 $ / %-10.01)
 
 Açık pozisyonlar: EURUSD short @ 1.09 (TP 1.08 / SL 1.09)
 
@@ -152,8 +152,6 @@ Son işlemler:
 ## Son olaylar
 
 ```
-07.12 16:10 N  NEWS (12 new) score -0.10 conf 0.35: Piyasa, yaklaşan Fed toplantısı ve CPI verisi öncesinde sıkılaşma (faiz artırımı) beklentisine odaklı; bu, altın için kısa vadede baskı oluşturuyor. Buna karşın ABD tahvil getirilerinin düşmesi ve doların hafif geri çekilmesi altını destekliyor, bu yüzden etki sınırlı ve yön belirsiz.
-07.12 16:10 N  GPT  score +0.24 conf 0.38: ABD dolarındaki geri çekilme ve Hazine tahvil getirilerindeki düşüş kısa vadede altını destekliyor; Rusya’nın savaşı yakın zamanda bitirmesinin beklenmemesi de güvenli liman talebine katkı sağlayabilir. Ancak Fed ve enflasyon verisi öncesindeki belirsizlik ile olası sıkılaşma beklentileri yükselişi 
 07.12 16:16 AG  GPT SILVER: işlem yok, bekle. Saatlik trend etiketi yukarı olsa da fiyat hem saatlik EMA50'nin hem de 15 dakikalık ortalamaların altında; düşen kapanışlar karşısında RSI'
 07.12 16:22 N  NEWS (4 new) score +0.15 conf 0.45: Zayıf ABD istihdam verisi sonrası altın yükseldi, dolar geriledi ve ABD tahvil getirileri düştü; Çin'in resmi altın rezervlerini artırması yapısal olarak destekleyici. Buna karşın Fed'in bu hafta faiz artırması beklentisi ve Warsh'un sıkılaştırma yönlü beklentileri altına baskı yapabilir; bu beklentiler büyük ölçüde fiyatlanmış olduğu için net etki sınırlı ve yön belirsiz kalıyor.
 07.12 16:22 N  GPT  score +0.12 conf 0.34: Doların geri çekilmesi ve tahvil getirilerindeki düşüş kısa vadede altına hafif destek sağlıyor; Çin’in resmi altın rezervlerinde yükseliş haberi de olumlu, ancak etkisi daha çok uzun vadeli. Fed’in faiz artırımı beklentisi ve yaklaşan enflasyon verileri bu desteği sınırlıyor.
@@ -167,6 +165,8 @@ Son işlemler:
 07.12 16:59 N  GPT  score -0.35 conf 0.48: Altın fiyatının güçlü dolar ve Fed’in art arda faiz artırabileceği beklentisiyle gerilediği haberi kısa vadede baskı yaratıyor. Jeopolitik riskler destekleyici olsa da başlıklar çelişkili ve çoğu yeni bir tırmanış değil; bu nedenle düşüş eğilimi sınırlı güven taşıyor.
 07.12 16:59 B5  SHORT gold 25000 USD x10 @ 3729.60 (TP 3718.42, SL 3737.06; news -0.32)
 07.12 17:02 AG  GPT EURUSD: işlem yok, bekle. Saatlik düşüş etiketi son fiyat yapısıyla uyuşmuyor: fiyat EMA50 üzerinde, 15 dakikalık trend yukarı ve haberler doların zayıflamasına işare
+07.12 17:11 N  NEWS (13 new) score -0.15 conf 0.35: Altın için net bir jeopolitik şok yok; haberlerin çoğu Fed kararı ve CPI öncesi beklentilere odaklı. TD Securities'in üst üste üç faiz artışı beklentisi ve dolarda toparlanma altın için hafif baskılayıcı, ancak dolar kazançlarını geri veriyor ve Fed kararı çift yönlü risk taşıyor, bu yüzden sinyal zayıf ve güven düşük.
+07.12 17:11 N  GPT  score +0.10 conf 0.28: Doların Fed öncesinde kazanımlarının bir kısmını geri vermesi ve tahvil getirilerindeki düşüş altına hafif destek sağlayabilir. Ancak Fed ve enflasyon belirsizliği ile yakın tarihli güçlü dolar baskısı yönü sınırlıyor; yeni başlıklar arasında belirleyici bir gelişme yok.
 ```
 
 Günlük analiz raporları: `reports/` klasörü. Ayarlar: `config.yaml`.
