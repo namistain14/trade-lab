@@ -1,7 +1,7 @@
 # trade-lab — SANAL işlem denemesi
 
 > ⚠️ Bu tamamen **sanal (paper) trading**. Hiçbir borsaya emir gitmez, gerçek para yoktur.
-> Son güncelleme: 07.12.2026 13:53 (İstanbul)
+> Son güncelleme: 07.12.2026 13:56 (İstanbul)
 
 ## Bot A — Kripto 1 saatlik trend (x1)
 
@@ -12,7 +12,7 @@
 | Kazanma oranı | %0.0 | %75.0 |
 | Ödenen komisyon/spread | 0.00 $ | 6.58 $ |
 
-**Hesap değeri: 5,154.40 $** (başlangıç 5,000 $, +154.40 $ / %+3.09)
+**Hesap değeri: 5,160.60 $** (başlangıç 5,000 $, +160.60 $ / %+3.21)
 
 Açık pozisyonlar: BTCUSDT short @ 47922.73 (TP 44824.46 / SL 49471.87); ETHUSDT short @ 1491.04 (TP 1402.86 / SL 1535.13)
 
@@ -36,7 +36,7 @@ Son işlemler:
 
 **Hesap değeri: 5,297.35 $** (başlangıç 5,000 $, +297.35 $ / %+5.95)
 
-Son haber analizi (07.12 13:44): Claude puan **-0.35**, güven 0.50 — Fed'in aralıkta faiz artırmasının beklendiği ve ilave artırımların gelebileceği haberleri, dolar endeksinin yıl zirvelerine yakın seyretmesi ve altının %0,7 düştüğüne dair haber gold için baskı oluşturuyor. İran savaşı ve jeopolitik gerilim güvenli liman talebini destekleyebilir, ancak bu etki şu an fiyatlarda kısmen yansımış görünüyor; ayrıca dolar kazançlarının bir kısmının geri verilmesi ve Fed beklentisinin belirsizliği nedeniyle güven orta seviyede tutuldu.
+Son haber analizi (07.12 13:56): Claude puan **-0.35**, güven 0.50 — Fed'in aralıkta faiz artırmasının beklendiği ve daha fazla artırım ihtimalinin konuşulması, güçlü dolar ve "altın %0,7 düştü" haberi altını baskılıyor. Hormuz'daki savaş riski ise "dost ateşi" açıklamasıyla bir miktar yatıştı; jeopolitik güvenli liman talebi zayıf kalıyor. Dolar bir miktar geri verse de Fed beklentisi belirleyici olduğundan, kısa vadeli görünüm hafif negatif.
 
 Son işlemler:
 
@@ -105,8 +105,6 @@ Son işlemler:
 ## Son olaylar
 
 ```
-07.12 13:08 B  NEWS failed: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011ChnBT3tFX7CQYJncPb9Be, path: /v1/messages, type: invalid_request_error)
-07.12 13:11 B  NEWS failed: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011ChnBgG6LV1dvD4SrN6r5C, path: /v1/messages, type: invalid_request_error)
 07.12 13:14 B  NEWS failed: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011ChnBuXxgZbXQRZ3hu9ksE, path: /v1/messages, type: invalid_request_error)
 07.12 13:17 B  NEWS failed: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011ChnC8sDg7Gc2DNSiFbAwP, path: /v1/messages, type: invalid_request_error)
 07.12 13:17 B  NEWS failed: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011ChnCBtgp365LiPZBYoC1C, path: /v1/messages, type: invalid_request_error)
@@ -120,6 +118,8 @@ Son işlemler:
 07.12 13:41 B  NEWS failed: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011ChnE21TZ7nFdu2AFL3Sfn, path: /v1/messages, type: invalid_request_error)
 07.12 13:44 N  GPT news failed: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.
 07.12 13:44 N  NEWS (45 new) score -0.35 conf 0.50: Fed'in aralıkta faiz artırmasının beklendiği ve ilave artırımların gelebileceği haberleri, dolar endeksinin yıl zirvelerine yakın seyretmesi ve altının %0,7 düştüğüne dair haber gold için baskı oluşturuyor. İran savaşı ve jeopolitik gerilim güvenli liman talebini destekleyebilir, ancak bu etki şu an fiyatlarda kısmen yansımış görünüyor; ayrıca dolar kazançlarının bir kısmının geri verilmesi ve Fed beklentisinin belirsizliği nedeniyle güven orta seviyede tutuldu.
+07.12 13:56 N  GPT news failed: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.
+07.12 13:56 N  NEWS (9 new) score -0.35 conf 0.50: Fed'in aralıkta faiz artırmasının beklendiği ve daha fazla artırım ihtimalinin konuşulması, güçlü dolar ve "altın %0,7 düştü" haberi altını baskılıyor. Hormuz'daki savaş riski ise "dost ateşi" açıklamasıyla bir miktar yatıştı; jeopolitik güvenli liman talebi zayıf kalıyor. Dolar bir miktar geri verse de Fed beklentisi belirleyici olduğundan, kısa vadeli görünüm hafif negatif.
 ```
 
 Günlük analiz raporları: `reports/` klasörü. Ayarlar: `config.yaml`.
