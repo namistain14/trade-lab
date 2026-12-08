@@ -125,10 +125,6 @@
   },
   "equity_curve": [
    [
-    1796157393,
-    5145.97
-   ],
-   [
     1796157571,
     5145.97
    ],
@@ -12123,6 +12119,10 @@
    [
     1796706342,
     5222.15
+   ],
+   [
+    1796706526,
+    5221.46
    ]
   ],
   "archive": [
@@ -15197,10 +15197,6 @@
   },
   "equity_curve": [
    [
-    1796157393,
-    4868.5
-   ],
-   [
     1796157571,
     4868.5
    ],
@@ -27194,6 +27190,10 @@
    ],
    [
     1796706342,
+    4868.5
+   ],
+   [
+    1796706526,
     4868.5
    ]
   ],
@@ -29978,7 +29978,6 @@
   ]
  },
  "log": [
-  "07.12 07:55 B  NEWS failed: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011ChmmczJgiUyRciPRPzMWf, path: /v1/messages, type: invalid_request_error)",
   "07.12 07:58 B  NEWS failed: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011ChmmrGRukYGR4erDfUH6G, path: /v1/messages, type: invalid_request_error)",
   "07.12 08:01 B  NEWS failed: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011Chmn5YD3rK4qgVpJYoQCH, path: /v1/messages, type: invalid_request_error)",
   "07.12 08:01 ERROR B5P: No market data for BZ=F: https://query2.finance.yahoo.com: HTTP 200 {\"chart\":{\"result\":[{\"meta\":{\"currency\":\"USD\",\"symbol\":\"BZ=F\",\"exchangeName\":\"NYM\",\"fullExchangeName\":\"NY Mercantile\",\"i",
@@ -30277,7 +30276,8 @@
   "08.12 07:59 N  NEWS (13 new) score -0.25 conf 0.40: Piyasa, \u00e7ar\u015famba g\u00fcnk\u00fc Fed karar\u0131n\u0131 bekliyor ve 93 ekonomistin anketinde faiz art\u0131r\u0131m\u0131 \u00f6ng\u00f6r\u00fcl\u00fcyor; bu s\u0131k\u0131la\u015fma beklentisi alt\u0131n i\u00e7in k\u0131sa vadede bask\u0131 olu\u015fturur. \u00d6te yandan \u0130ran sava\u015f\u0131nda ABD'nin b\u00fcy\u00fck bir operasyonu durdurmas\u0131 jeopolitik risk primini azaltarak g\u00fcvenli liman talebini s\u0131n\u0131rl\u0131yor; \u00c7in'in 25 ay \u00fcst \u00fcste alt\u0131n al\u0131m\u0131 ise destekleyici ama b\u00fcy\u00fck \u00f6l\u00e7\u00fcde fiyatlanm\u0131\u015f bir etken.",
   "08.12 07:59 N  GPT  score +0.16 conf 0.38: \u0130ran sava\u015f\u0131n\u0131n s\u00fcrece\u011fine ve ABD\u2019nin hedeflerinin belirsizli\u011fine dair yeni haberler k\u0131sa vadeli g\u00fcvenli liman talebini destekleyebilir. Ancak alt\u0131n\u0131n Fed karar\u0131 \u00f6ncesi yatay seyretmesi ve dolar/faiz beklentilerinin belirleyici olmas\u0131 y\u00fckseli\u015f etkisini s\u0131n\u0131rl\u0131yor.",
   "08.12 08:02 ERROR B5P: No market data for BZ=F: https://query2.finance.yahoo.com: HTTP 200 {\"chart\":{\"result\":[{\"meta\":{\"currency\":\"USD\",\"symbol\":\"BZ=F\",\"exchangeName\":\"NYM\",\"fullExchangeName\":\"NY Mercantile\",\"i",
-  "08.12 08:05 ERROR B5P: No market data for BZ=F: https://query2.finance.yahoo.com: HTTP 200 {\"chart\":{\"result\":[{\"meta\":{\"currency\":\"USD\",\"symbol\":\"BZ=F\",\"exchangeName\":\"NYM\",\"fullExchangeName\":\"NY Mercantile\",\"i"
+  "08.12 08:05 ERROR B5P: No market data for BZ=F: https://query2.finance.yahoo.com: HTTP 200 {\"chart\":{\"result\":[{\"meta\":{\"currency\":\"USD\",\"symbol\":\"BZ=F\",\"exchangeName\":\"NYM\",\"fullExchangeName\":\"NY Mercantile\",\"i",
+  "08.12 08:08 ERROR B5P: No market data for BZ=F: https://query2.finance.yahoo.com: HTTP 200 {\"chart\":{\"result\":[{\"meta\":{\"currency\":\"USD\",\"symbol\":\"BZ=F\",\"exchangeName\":\"NYM\",\"fullExchangeName\":\"NY Mercantile\",\"i"
  ],
  "gold_big": {
   "account": {
@@ -30464,10 +30464,6 @@
   },
   "equity_curve": [
    [
-    1796157393,
-    4963.78
-   ],
-   [
     1796157571,
     4963.78
    ],
@@ -42461,6 +42457,10 @@
    ],
    [
     1796706342,
+    4963.78
+   ],
+   [
+    1796706526,
     4963.78
    ]
   ],
@@ -42576,10 +42576,6 @@
   },
   "equity_curve": [
    [
-    1796157393,
-    4975.18
-   ],
-   [
     1796157571,
     4975.18
    ],
@@ -54573,6 +54569,10 @@
    ],
    [
     1796706342,
+    4975.18
+   ],
+   [
+    1796706526,
     4975.18
    ]
   ],
@@ -54658,10 +54658,6 @@
   },
   "equity_curve": [
    [
-    1796157393,
-    4993.28
-   ],
-   [
     1796157571,
     4993.28
    ],
@@ -66655,6 +66651,10 @@
    ],
    [
     1796706342,
+    4993.28
+   ],
+   [
+    1796706526,
     4993.28
    ]
   ]
@@ -66865,10 +66865,6 @@
   },
   "equity_curve": [
    [
-    1796157393,
-    4969.22
-   ],
-   [
     1796157571,
     4969.22
    ],
@@ -78862,6 +78858,10 @@
    ],
    [
     1796706342,
+    4969.22
+   ],
+   [
+    1796706526,
     4969.22
    ]
   ],
@@ -83065,10 +83065,6 @@
    "last_check_ms": 0
   },
   "equity_curve": [
-   [
-    1796157393,
-    5297.35
-   ],
    [
     1796157571,
     5297.35
@@ -95064,6 +95060,10 @@
    [
     1796706342,
     5141.81
+   ],
+   [
+    1796706526,
+    5141.81
    ]
   ],
   "news_calls": {
@@ -95286,7 +95286,7 @@
      "entry_cost": 0.0,
      "friction": 0.0,
      "note": "Claude 0.55: Piyasa d\u00fc\u015ferken g\u00f6receli g\u00fc\u00e7 g\u00f6steriyor ve AI ajan App Store haberi olumlu kataliz\u00f6r sa\u011fl\u0131yor. | GPT 0.56: Zay\u0131f endekslere kar\u015f\u0131 pozitif ayr\u0131\u015fma ve saat i\u00e7i diplerden toparlanma, s\u0131n\u0131rl\u0131 bir al\u0131m avantaj\u0131 sa\u011fl\u0131yor.",
-     "cur": 348.54
+     "cur": 348.6
     },
     {
      "id": "753bdc75-9264-4823-9164-80a69ef97397",
@@ -95300,7 +95300,7 @@
      "entry_cost": 0.0,
      "friction": 0.0,
      "note": "Claude 0.55: G\u00fcn\u00fcn d\u00fc\u015f\u00fc\u015f\u00fcne ra\u011fmen son bir saatte toparlanma ve y\u00fckselen dipler k\u0131sa vadeli bir tepki al\u0131m\u0131na i\u015faret ediyor. | GPT 0.6: Son saatteki y\u00fckseli\u015f ve toparlanan kapan\u0131\u015flar k\u0131sa vadeli tepki al\u0131m\u0131n\u0131 destekliyor.",
-     "cur": 648.53
+     "cur": 648.67
     },
     {
      "id": "e493cba3-bbd9-4515-9d38-64e39fcb9e47",
@@ -95314,7 +95314,7 @@
      "entry_cost": 0.0,
      "friction": 0.0,
      "note": "Claude 0.52: Endeks g\u00fcn i\u00e7inde d\u00fc\u015f\u00fck tepeler yap\u0131yor ve son bir saatte zay\u0131fl\u0131k s\u00fcr\u00fcyor; trend y\u00f6n\u00fcnde \u0131l\u0131ml\u0131 bir k\u0131sa pozisyon. | GPT 0.6: Son kapan\u0131\u015flardaki a\u015fa\u011f\u0131 y\u00f6nl\u00fc yap\u0131 ve zay\u0131f tepki, s\u0131n\u0131rl\u0131 d\u00fc\u015f\u00fc\u015fe ra\u011fmen sat\u0131\u015f devam\u0131 lehine \u0131l\u0131ml\u0131 avantaj sunuyor.",
-     "cur": 723.33
+     "cur": 723.21
     }
    ],
    "trades": [
@@ -96779,18 +96779,14 @@
    ],
    "day": {
     "date": "2026-12-08",
-    "pnl": -1451.65,
+    "pnl": -1381.19,
     "trades": 2,
     "stopped": false
    },
    "last_check_ms": 0,
-   "equity": 126731.53
+   "equity": 126801.99
   },
   "equity_curve": [
-   [
-    1796157393,
-    128183.18
-   ],
    [
     1796157571,
     128183.18
@@ -108786,6 +108782,10 @@
    [
     1796706342,
     126731.53
+   ],
+   [
+    1796706526,
+    126801.99
    ]
   ],
   "open": {
@@ -108890,7 +108890,7 @@
   "premarket_day": "2026-12-07",
   "alpaca": {
    "multiplier": "4",
-   "buying_power": "48932.55",
+   "buying_power": "49180.81",
    "daytrading_buying_power": null
   },
   "rebuilt": "v2"
@@ -109002,10 +109002,6 @@
    "last_check_ms": 0
   },
   "equity_curve": [
-   [
-    1796157393,
-    4876.96
-   ],
    [
     1796157571,
     4876.96
@@ -121000,6 +120996,10 @@
    ],
    [
     1796706342,
+    4876.96
+   ],
+   [
+    1796706526,
     4876.96
    ]
   ],
@@ -121258,10 +121258,6 @@
   },
   "equity_curve": [
    [
-    1796157393,
-    100
-   ],
-   [
     1796157571,
     100
    ],
@@ -133255,6 +133251,10 @@
    ],
    [
     1796706342,
+    100
+   ],
+   [
+    1796706526,
     100
    ]
   ],
@@ -134497,6 +134497,10 @@
    [
     1796706342,
     8.55
+   ],
+   [
+    1796706526,
+    8.55
    ]
   ],
   "day": {
@@ -135330,6 +135334,10 @@
    ],
    [
     1796706342,
+    10
+   ],
+   [
+    1796706526,
     10
    ]
   ],
@@ -136191,6 +136199,10 @@
    [
     1796706342,
     8.8
+   ],
+   [
+    1796706526,
+    8.77
    ]
   ],
   "day": {
