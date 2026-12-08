@@ -1,7 +1,7 @@
 # trade-lab — SANAL işlem denemesi
 
 > ⚠️ Bu tamamen **sanal (paper) trading**. Hiçbir borsaya emir gitmez, gerçek para yoktur.
-> Son güncelleme: 08.12.2026 19:14 (İstanbul)
+> Son güncelleme: 08.12.2026 19:17 (İstanbul)
 
 ## Bot A — Kripto 1 saatlik trend (x1)
 
@@ -12,7 +12,7 @@
 | Kazanma oranı | %0.0 | %75.0 |
 | Ödenen komisyon/spread | 0.00 $ | 6.58 $ |
 
-**Hesap değeri: 5,287.73 $** (başlangıç 5,000 $, +287.73 $ / %+5.75)
+**Hesap değeri: 5,283.66 $** (başlangıç 5,000 $, +283.66 $ / %+5.67)
 
 Açık pozisyonlar: BTCUSDT short @ 47922.73 (TP 44824.46 / SL 49471.87); ETHUSDT short @ 1491.04 (TP 1402.86 / SL 1535.13)
 
@@ -81,7 +81,7 @@ Son işlemler:
 | Kazanma oranı | %0.0 | %51.9 |
 | Ödenen komisyon/spread | 0.00 $ | 0.00 $ |
 
-**Hesap değeri: 127,269.17 $** (başlangıç 100,000 $, +27269.17 $ / %+27.27)
+**Hesap değeri: 127,375.30 $** (başlangıç 100,000 $, +27375.30 $ / %+27.38)
 
 Açık pozisyonlar: AAPL long @ 346.66 (TP 351.84 / SL 343.17); QQQ long @ 647.15 (TP 656.99 / SL 640.81); SPY short @ 723.78 (TP 712.05 / SL 730.12)
 
@@ -157,9 +157,6 @@ Son işlemler:
 ## Son olaylar
 
 ```
-08.12 08:11 N  NEWS (11 new) score -0.30 conf 0.50: Piyasa, Çarşamba günkü Fed toplantısında faiz artırımı beklentisini fiyatlıyor; 93 ekonomistin tamamı artırım öngörüyor ve enflasyon inatçı görünüyor, bu da reel faizler ve dolar açısından altın için baskılayıcı. İran savaşı ve Çin'in merkez bankası altın alımları gibi destekleyici unsurlar var, ancak savaş haberleri büyük ölçüde fiyatlanmış durumda ve altın zaten yatay seyrediyor.
-08.12 08:11 N  GPT  score -0.18 conf 0.36: Fed faiz artışı beklentisi ve inatçı enflasyon vurgusu kısa vadede getirileri ve doları destekleyerek altını baskılayabilir. Ancak kararın önceden fiyatlanmış olması, altındaki toparlanma haberleri ve çelişkili fiyat sinyalleri etkiyi sınırlıyor.
-08.12 08:23 N  NEWS (7 new) score -0.15 conf 0.40: Fed'in çarşamba günkü kararı öncesinde enflasyonun inatçı kalmasıyla faiz artırımı beklentisi öne çıkıyor; bu, reel faizler ve dolar açısından altın için hafif negatif. Savaş kaynaklı güvenli liman talebi ve Çin'in 25 aylık merkez bankası altın alımı destekleyici olsa da bunların büyük kısmı fiyatlanmış durumda, bu nedenle etki sınırlı kalıyor.
 08.12 08:23 N  GPT  score -0.18 conf 0.38: Yapışkan enflasyon nedeniyle faiz artışı beklentisi ve Fed kararına odaklanılması, kısa vadede dolar/faiz kanalı üzerinden altın için hafif baskı yaratabilir. Jeopolitik riskler destekleyici olsa da haber akışı karışık ve altın Fed öncesinde yatay konsolide oluyor.
 08.12 18:58 N  NEWS (45 new) score -0.10 conf 0.35: İran savaşının sürmesi ve Hormuz saldırıları güvenli liman talebini destekliyor, ancak dolar güçlenmesi, Fed'in son faiz kararı ve dot plot'a ilişkin belirsizlik ile altın için teknik kırılma uyarıları altını baskılayabilir. Haberler karışık ve Fed kararının sonucu henüz bilinmediği için sinyal zayıf.
 08.12 18:58 N  GPT  score +0.20 conf 0.40: Hürmüz saldırılarının sürdüğü ve ABD’nin İran’a yönelik yeni yaptırımlar açıkladığı haberleri kısa vadede güvenli liman talebini destekleyebilir. Ancak doların güçlenmesi ve Fed kararı öncesi belirsizlik altın üzerindeki yükselişi sınırlıyor; haber akışı da kısmen tekrarlı ve çelişkili.
@@ -172,6 +169,9 @@ Son işlemler:
 08.12 19:08 N  GPT  score +0.10 conf 0.32: İran petrol taşımacılığına yönelik yeni ABD yaptırımları güvenli liman talebini hafifçe destekleyebilir. Ancak güçlü dolar haberi ve Fed kararı öncesindeki belirsizlik bu etkiyi sınırlıyor; kısa vadeli yön net değil.
 08.12 19:08 B6  karar turu: Claude «Endeksler öğleden sonraya hafif zayıf ve yatay bir görünümle giriyor; son bir saatteki satış baskısı teknoloji hisselerinde belirgin.» / GPT «Endekslerde saatlik eğilim aşağı olsa da son tepki yükselişi nedeniyle agresif satış yerine göreli zayıflığa dayalı seçici kısa pozisyon daha uygun.»
 08.12 19:08 B6  NVDA emir reddedildi: Alpaca POST /v2/orders: 403 {"buying_power":"43099.05","code":40310000,"cost_basis":"50709.79","message":"insufficient buying power"}
+08.12 19:17 AF  Fable SILVER: işlem yok, bekle. 1 saatlik yapı düşen tepeler ve yeni diplerle bozuluyor, fiyat EMA50'lerin altında; Fed faiz artırımı beklentisi, güçlü dolar ve %5 üstü tah
+08.12 19:17 AG  GPT GBPUSD: işlem yok, bekle. Saatlik düşüş etiketiyle fiyat yapısı uyuşmuyor: fiyat saatlik EMA50 üzerinde, 15 dakikalık trend yukarı ve 4 saatlik yön belirsiz; RSI geri
+08.12 19:17 AD  DeepSeek SILVER: işlem yok, bekle. 4 saatlik yön belirsiz ve Fed öncesi haber akışı gümüş için baskı yaratıyor; 1 saatlik yükseliş tek başına kenar sağlamıyor. Beklemede kalma
 ```
 
 Günlük analiz raporları: `reports/` klasörü. Ayarlar: `config.yaml`.
