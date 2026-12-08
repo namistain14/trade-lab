@@ -125,10 +125,6 @@
   },
   "equity_curve": [
    [
-    1796158291,
-    5145.97
-   ],
-   [
     1796158472,
     5145.97
    ],
@@ -12123,6 +12119,10 @@
    [
     1796707239,
     5210.26
+   ],
+   [
+    1796707426,
+    5211.1
    ]
   ],
   "archive": [
@@ -15197,10 +15197,6 @@
   },
   "equity_curve": [
    [
-    1796158291,
-    4868.5
-   ],
-   [
     1796158472,
     4868.5
    ],
@@ -27195,15 +27191,19 @@
    [
     1796707239,
     4868.5
+   ],
+   [
+    1796707426,
+    4868.5
    ]
   ],
   "news": {
-   "score": -0.3,
-   "confidence": 0.5,
-   "reason": "Piyasa, \u00c7ar\u015famba g\u00fcnk\u00fc Fed toplant\u0131s\u0131nda faiz art\u0131r\u0131m\u0131 beklentisini fiyatl\u0131yor; 93 ekonomistin tamam\u0131 art\u0131r\u0131m \u00f6ng\u00f6r\u00fcyor ve enflasyon inat\u00e7\u0131 g\u00f6r\u00fcn\u00fcyor, bu da reel faizler ve dolar a\u00e7\u0131s\u0131ndan alt\u0131n i\u00e7in bask\u0131lay\u0131c\u0131. \u0130ran sava\u015f\u0131 ve \u00c7in'in merkez bankas\u0131 alt\u0131n al\u0131mlar\u0131 gibi destekleyici unsurlar var, ancak sava\u015f haberleri b\u00fcy\u00fck \u00f6l\u00e7\u00fcde fiyatlanm\u0131\u015f durumda ve alt\u0131n zaten yatay seyrediyor.",
+   "score": -0.15,
+   "confidence": 0.4,
+   "reason": "Fed'in \u00e7ar\u015famba g\u00fcnk\u00fc karar\u0131 \u00f6ncesinde enflasyonun inat\u00e7\u0131 kalmas\u0131yla faiz art\u0131r\u0131m\u0131 beklentisi \u00f6ne \u00e7\u0131k\u0131yor; bu, reel faizler ve dolar a\u00e7\u0131s\u0131ndan alt\u0131n i\u00e7in hafif negatif. Sava\u015f kaynakl\u0131 g\u00fcvenli liman talebi ve \u00c7in'in 25 ayl\u0131k merkez bankas\u0131 alt\u0131n al\u0131m\u0131 destekleyici olsa da bunlar\u0131n b\u00fcy\u00fck k\u0131sm\u0131 fiyatlanm\u0131\u015f durumda, bu nedenle etki s\u0131n\u0131rl\u0131 kal\u0131yor.",
    "n": 45,
-   "ts": 1796706704782,
-   "new_headlines": 11,
+   "ts": 1796707422683,
+   "new_headlines": 7,
    "key_events": [
     "Fed \u00e7ar\u015famba g\u00fcn\u00fc faiz art\u0131r\u0131m\u0131 bekleniyor (93 ekonomistin tamam\u0131)",
     "Alt\u0131n 3.800 dolar\u0131n alt\u0131nda konsolide oluyor, DXY 104,7 civar\u0131nda",
@@ -27211,12 +27211,12 @@
    ],
    "gpt": {
     "score": -0.18,
-    "confidence": 0.36,
-    "reason": "Fed faiz art\u0131\u015f\u0131 beklentisi ve inat\u00e7\u0131 enflasyon vurgusu k\u0131sa vadede getirileri ve dolar\u0131 destekleyerek alt\u0131n\u0131 bask\u0131layabilir. Ancak karar\u0131n \u00f6nceden fiyatlanm\u0131\u015f olmas\u0131, alt\u0131ndaki toparlanma haberleri ve \u00e7eli\u015fkili fiyat sinyalleri etkiyi s\u0131n\u0131rl\u0131yor.",
+    "confidence": 0.38,
+    "reason": "Yap\u0131\u015fkan enflasyon nedeniyle faiz art\u0131\u015f\u0131 beklentisi ve Fed karar\u0131na odaklan\u0131lmas\u0131, k\u0131sa vadede dolar/faiz kanal\u0131 \u00fczerinden alt\u0131n i\u00e7in hafif bask\u0131 yaratabilir. Jeopolitik riskler destekleyici olsa da haber ak\u0131\u015f\u0131 kar\u0131\u015f\u0131k ve alt\u0131n Fed \u00f6ncesinde yatay konsolide oluyor.",
     "key_events": [
-     "Fed faiz art\u0131\u015f\u0131 beklentisi",
-     "Alt\u0131n Fed \u00f6ncesi 3.800 dolar\u0131n alt\u0131nda yatay",
-     "\u00c7in Merkez Bankas\u0131 alt\u0131n al\u0131mlar\u0131n\u0131 s\u00fcrd\u00fcr\u00fcyor"
+     "Enflasyon nedeniyle faiz art\u0131\u015f\u0131 beklentisi",
+     "Alt\u0131n Fed karar\u0131n\u0131 beklerken 3.800 dolar\u0131n alt\u0131nda konsolide oluyor",
+     "\u00c7in\u2019in y\u00f6r\u00fcngeden f\u00fcze \u00f6nleme iddias\u0131 jeopolitik riski art\u0131r\u0131yor"
     ],
     "model": "gpt-6-luna"
    },
@@ -27224,15 +27224,6 @@
    "score_note": "none"
   },
   "news_history": [
-   {
-    "ts": 1796044847345,
-    "score": -0.4,
-    "confidence": 0.6,
-    "reason": "Dolar 20 ayl\u0131k zirveye yak\u0131n seyrediyor ve Fed'in faiz art\u0131rma beklentileri g\u00fc\u00e7leniyor; bu, reel faizleri ve dolar g\u00fcc\u00fcn\u00fc art\u0131rarak alt\u0131n i\u00e7in bask\u0131lay\u0131c\u0131. Jeopolitik ba\u015fl\u0131klar\u0131n \u00e7o\u011fu (Ukrayna, Duterte davas\u0131 vb.) alt\u0131n\u0131 do\u011frudan destekleyecek nitelikte de\u011fil ve \u00f6nceden fiyatlanm\u0131\u015f olabilir; ayr\u0131ca yakla\u015fan ABD istihdam verisi sonucu belirsizli\u011fi art\u0131r\u0131yor.",
-    "new": 15,
-    "gpt_score": null,
-    "gpt_confidence": null
-   },
    {
     "ts": 1796045566752,
     "score": -0.4,
@@ -29923,25 +29914,37 @@
     "new": 11,
     "gpt_score": -0.18,
     "gpt_confidence": 0.36
+   },
+   {
+    "ts": 1796707422683,
+    "score": -0.15,
+    "confidence": 0.4,
+    "reason": "Fed'in \u00e7ar\u015famba g\u00fcnk\u00fc karar\u0131 \u00f6ncesinde enflasyonun inat\u00e7\u0131 kalmas\u0131yla faiz art\u0131r\u0131m\u0131 beklentisi \u00f6ne \u00e7\u0131k\u0131yor; bu, reel faizler ve dolar a\u00e7\u0131s\u0131ndan alt\u0131n i\u00e7in hafif negatif. Sava\u015f kaynakl\u0131 g\u00fcvenli liman talebi ve \u00c7in'in 25 ayl\u0131k merkez bankas\u0131 alt\u0131n al\u0131m\u0131 destekleyici olsa da bunlar\u0131n b\u00fcy\u00fck k\u0131sm\u0131 fiyatlanm\u0131\u015f durumda, bu nedenle etki s\u0131n\u0131rl\u0131 kal\u0131yor.",
+    "new": 7,
+    "gpt_score": -0.18,
+    "gpt_confidence": 0.38
    }
   ],
   "news_calls": {
    "date": "2026-12-08",
-   "n": 4
+   "n": 5
   },
   "news_seen": [
-   "Fed interest rate hike anticipated with inflation remaining stubbornly persistent - CT Insider",
+   "Gold prices face a turning point, Fed becomes the focus of attention - Laodong.vn",
    "Gold Price Rises, Silver Price Falls in Nepali Market - Ratopati",
+   "Fed interest rate hike anticipated with inflation remaining stubbornly persistent - The Winchester Star",
    "A Late \u2018Welcome Home\u2019 For War Vets In Ansonia - Valley Independent Sentinel",
    "US Headlines: School lunch changes, Russia-Ukraine war continues, FAA leader faces Congress - The Post",
    "Gold prices slip 0.36% - VnExpress International",
    "Gold Price Jumps $398 in 12 Days. Could AI Encryption Fears Push It to $5,000 Next Quarter? - FXEmpire",
    "After nine months of war with Iran, the U.S. military is still trying to understand what Trump will consider a victory - \u0423\u043a\u0440\u0430\u0457\u043d\u0441\u044c\u043a\u0456 \u041d\u0430\u0446\u0456\u043e\u043d\u0430\u043b\u044c\u043d\u0456 \u041d\u043e\u0432\u0438\u043d\u0438 (\u0423\u041d\u041d)",
+   "Adm. Paparo Says China Fired Weapon From Orbit to Intercept Earth-Launched Missile - The SOFX Report",
    "Indian carrier SpiceJet's auditor quits, flights grounded as Iran war takes a toll - CNBC",
    "Gold Rate Today, December 8: Check 18, 22 and 24 carat gold prices in Chennai, Mumbai, Delhi, Kolkata and other cities - The Indian Express",
    "MCX Gold prices rebound Rs 900/10 grams; silver jumps Rs 3,300/kg ahead of US Fed decision. Buy, sell or h - The Economic Times",
-   "Gold consolidates below $3,800; looks to Fed decision on Wednesday for fresh impetus - www.tmgm.com",
+   "The Hidden Cost of the Iran War - The Santa Clara",
    "Gold price in India: Rates on December 8 - FXStreet",
+   "Gold consolidates below $3,800; looks to Fed decision on Wednesday for fresh impetus - FXStreet",
    "Gold loan boom meets price plunge - TradingView",
    "Gold rate today in Hyderabad, December 8, 2026: Check 22K, 24K and 18K gold prices - Hyderabad Mail",
    "Gold Price Forecast: US Jobs Data and Fed Rate Outlook - www.equiti.com",
@@ -29951,9 +29954,9 @@
    "World War II vet shares love of piano, storytelling with young students - CBS News",
    "Gold Rate Today in Rajkot (08 Dec 2026) - Kotak Neo",
    "Asian shares edge higher as AI concerns weigh; oil, Aussie dollar fall - Reuters",
-   "Gold Rate Today in Kerala, 08 Dec 2026 - Live 18K, 22K & 24K Gold Prices - Kotak Neo",
    "Navy discloses 14 suicides across carrier strike groups since Iran War began - Stars and Stripes",
    "US Dollar Index (DXY) bulls appear cautious around 104.70-104.75 as Fed stays in focus - www.tmgm.com",
+   "Today in History: December 8, U.S. enters World War II - Texarkana Gazette",
    "Gold, silver prices today, 8 December: Check retail rates of 24K, 22K gold, 999 silver in Delhi, Mumbai and Kolkata - Livemint",
    "Amnesty hands rights prize to critics of Israel's Gaza war - Al-Monitor",
    "Swiss Franc falls against US Dollar in countdown to Fed-SNB policy | FXStreet - \u0634\u0628\u0643\u0629 \u062a\u0648\u0627\u0635\u0644 \u0627\u0644\u0625\u062e\u0628\u0627\u0631\u064a\u0629",
@@ -29969,17 +29972,12 @@
    "Gold Price Forecast: XAU/USD defends key 21-day SMA as focus shifts to Fed meeting - FXStreet",
    "How the Iran War Is Pushing \u2018Shadow Tankers\u2019 to Go Legit - WSJ",
    "Democrat Introduces Trump Impeachment Articles Over Iran War: Read in Full - Newsweek",
-   "Gold and silver price today, December 8: Check rates of 24K, 22K gold in Delhi, Mumbai, Kolkata other cities - Moneycontrol.com",
+   "Gold Rate Today in Rajasthan, 08 Dec 2026 - Live 18K, 22K & 24K Gold Prices - Kotak Neo",
    "Gold prices reverse and recover after a night's decline - Laodong.vn",
-   "US Dollar Index (DXY) bulls seem hesitant near 104.70-104.75 as focus remains on Fed - FXStreet",
-   "All 93 Economists in Reuters Poll See a Fed Rate Hike Wednesday\u2014But the Bigger Question Is What Comes Next - Latin Times",
-   "Gold Rate Today in Uttar Pradesh, 08 Dec 2026 - Live 18K, 22K & 24K Gold Prices - Kotak Neo",
-   "One of last surviving second world war Navajo code talkers dies aged (about) 101 - The Guardian"
+   "US Dollar Index (DXY) bulls seem hesitant near 104.70-104.75 as focus remains on Fed - FXStreet"
   ]
  },
  "log": [
-  "07.12 08:01 ERROR B5P: No market data for BZ=F: https://query2.finance.yahoo.com: HTTP 200 {\"chart\":{\"result\":[{\"meta\":{\"currency\":\"USD\",\"symbol\":\"BZ=F\",\"exchangeName\":\"NYM\",\"fullExchangeName\":\"NY Mercantile\",\"i",
-  "07.12 08:04 B  NEWS failed: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011ChmnJoXu1ghrhT6WhXDYh, path: /v1/messages, type: invalid_request_error)",
   "07.12 08:04 ERROR B5P: No market data for BZ=F: https://query2.finance.yahoo.com: HTTP 200 {\"chart\":{\"result\":[{\"meta\":{\"currency\":\"USD\",\"symbol\":\"BZ=F\",\"exchangeName\":\"NYM\",\"fullExchangeName\":\"NY Mercantile\",\"i",
   "07.12 08:08 B  NEWS failed: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011ChmnY5TUNFwKtRRhmyCxh, path: /v1/messages, type: invalid_request_error)",
   "07.12 08:08 S3  Fable: Claude cevap vermedi: claude-fable-5-2: 400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anth",
@@ -30277,7 +30275,9 @@
   "08.12 08:05 ERROR B5P: No market data for BZ=F: https://query2.finance.yahoo.com: HTTP 200 {\"chart\":{\"result\":[{\"meta\":{\"currency\":\"USD\",\"symbol\":\"BZ=F\",\"exchangeName\":\"NYM\",\"fullExchangeName\":\"NY Mercantile\",\"i",
   "08.12 08:08 ERROR B5P: No market data for BZ=F: https://query2.finance.yahoo.com: HTTP 200 {\"chart\":{\"result\":[{\"meta\":{\"currency\":\"USD\",\"symbol\":\"BZ=F\",\"exchangeName\":\"NYM\",\"fullExchangeName\":\"NY Mercantile\",\"i",
   "08.12 08:11 N  NEWS (11 new) score -0.30 conf 0.50: Piyasa, \u00c7ar\u015famba g\u00fcnk\u00fc Fed toplant\u0131s\u0131nda faiz art\u0131r\u0131m\u0131 beklentisini fiyatl\u0131yor; 93 ekonomistin tamam\u0131 art\u0131r\u0131m \u00f6ng\u00f6r\u00fcyor ve enflasyon inat\u00e7\u0131 g\u00f6r\u00fcn\u00fcyor, bu da reel faizler ve dolar a\u00e7\u0131s\u0131ndan alt\u0131n i\u00e7in bask\u0131lay\u0131c\u0131. \u0130ran sava\u015f\u0131 ve \u00c7in'in merkez bankas\u0131 alt\u0131n al\u0131mlar\u0131 gibi destekleyici unsurlar var, ancak sava\u015f haberleri b\u00fcy\u00fck \u00f6l\u00e7\u00fcde fiyatlanm\u0131\u015f durumda ve alt\u0131n zaten yatay seyrediyor.",
-  "08.12 08:11 N  GPT  score -0.18 conf 0.36: Fed faiz art\u0131\u015f\u0131 beklentisi ve inat\u00e7\u0131 enflasyon vurgusu k\u0131sa vadede getirileri ve dolar\u0131 destekleyerek alt\u0131n\u0131 bask\u0131layabilir. Ancak karar\u0131n \u00f6nceden fiyatlanm\u0131\u015f olmas\u0131, alt\u0131ndaki toparlanma haberleri ve \u00e7eli\u015fkili fiyat sinyalleri etkiyi s\u0131n\u0131rl\u0131yor."
+  "08.12 08:11 N  GPT  score -0.18 conf 0.36: Fed faiz art\u0131\u015f\u0131 beklentisi ve inat\u00e7\u0131 enflasyon vurgusu k\u0131sa vadede getirileri ve dolar\u0131 destekleyerek alt\u0131n\u0131 bask\u0131layabilir. Ancak karar\u0131n \u00f6nceden fiyatlanm\u0131\u015f olmas\u0131, alt\u0131ndaki toparlanma haberleri ve \u00e7eli\u015fkili fiyat sinyalleri etkiyi s\u0131n\u0131rl\u0131yor.",
+  "08.12 08:23 N  NEWS (7 new) score -0.15 conf 0.40: Fed'in \u00e7ar\u015famba g\u00fcnk\u00fc karar\u0131 \u00f6ncesinde enflasyonun inat\u00e7\u0131 kalmas\u0131yla faiz art\u0131r\u0131m\u0131 beklentisi \u00f6ne \u00e7\u0131k\u0131yor; bu, reel faizler ve dolar a\u00e7\u0131s\u0131ndan alt\u0131n i\u00e7in hafif negatif. Sava\u015f kaynakl\u0131 g\u00fcvenli liman talebi ve \u00c7in'in 25 ayl\u0131k merkez bankas\u0131 alt\u0131n al\u0131m\u0131 destekleyici olsa da bunlar\u0131n b\u00fcy\u00fck k\u0131sm\u0131 fiyatlanm\u0131\u015f durumda, bu nedenle etki s\u0131n\u0131rl\u0131 kal\u0131yor.",
+  "08.12 08:23 N  GPT  score -0.18 conf 0.38: Yap\u0131\u015fkan enflasyon nedeniyle faiz art\u0131\u015f\u0131 beklentisi ve Fed karar\u0131na odaklan\u0131lmas\u0131, k\u0131sa vadede dolar/faiz kanal\u0131 \u00fczerinden alt\u0131n i\u00e7in hafif bask\u0131 yaratabilir. Jeopolitik riskler destekleyici olsa da haber ak\u0131\u015f\u0131 kar\u0131\u015f\u0131k ve alt\u0131n Fed \u00f6ncesinde yatay konsolide oluyor."
  ],
  "gold_big": {
   "account": {
@@ -30464,10 +30464,6 @@
   },
   "equity_curve": [
    [
-    1796158291,
-    4963.78
-   ],
-   [
     1796158472,
     4963.78
    ],
@@ -42461,6 +42457,10 @@
    ],
    [
     1796707239,
+    4963.78
+   ],
+   [
+    1796707426,
     4963.78
    ]
   ],
@@ -42576,10 +42576,6 @@
   },
   "equity_curve": [
    [
-    1796158291,
-    4975.18
-   ],
-   [
     1796158472,
     4975.18
    ],
@@ -54573,6 +54569,10 @@
    ],
    [
     1796707239,
+    4975.18
+   ],
+   [
+    1796707426,
     4975.18
    ]
   ],
@@ -54658,10 +54658,6 @@
   },
   "equity_curve": [
    [
-    1796158291,
-    4993.28
-   ],
-   [
     1796158472,
     4993.28
    ],
@@ -66655,6 +66651,10 @@
    ],
    [
     1796707239,
+    4993.28
+   ],
+   [
+    1796707426,
     4993.28
    ]
   ]
@@ -66865,10 +66865,6 @@
   },
   "equity_curve": [
    [
-    1796158291,
-    4969.22
-   ],
-   [
     1796158472,
     4969.22
    ],
@@ -78862,6 +78858,10 @@
    ],
    [
     1796707239,
+    4969.22
+   ],
+   [
+    1796707426,
     4969.22
    ]
   ],
@@ -83065,10 +83065,6 @@
    "last_check_ms": 0
   },
   "equity_curve": [
-   [
-    1796158291,
-    5297.35
-   ],
    [
     1796158472,
     5297.35
@@ -95064,6 +95060,10 @@
    [
     1796707239,
     5141.81
+   ],
+   [
+    1796707426,
+    5141.81
    ]
   ],
   "news_calls": {
@@ -95271,7 +95271,7 @@
  },
  "stocks_ai": {
   "account": {
-   "balance": 125697.12004699999,
+   "balance": 125697.120847,
    "start": 100000.0,
    "positions": [
     {
@@ -95286,7 +95286,7 @@
      "entry_cost": 0.0,
      "friction": 0.0,
      "note": "Claude 0.55: Piyasa d\u00fc\u015ferken g\u00f6receli g\u00fc\u00e7 g\u00f6steriyor ve AI ajan App Store haberi olumlu kataliz\u00f6r sa\u011fl\u0131yor. | GPT 0.56: Zay\u0131f endekslere kar\u015f\u0131 pozitif ayr\u0131\u015fma ve saat i\u00e7i diplerden toparlanma, s\u0131n\u0131rl\u0131 bir al\u0131m avantaj\u0131 sa\u011fl\u0131yor.",
-     "cur": 348.6
+     "cur": 348.58
     },
     {
      "id": "753bdc75-9264-4823-9164-80a69ef97397",
@@ -95300,7 +95300,7 @@
      "entry_cost": 0.0,
      "friction": 0.0,
      "note": "Claude 0.55: G\u00fcn\u00fcn d\u00fc\u015f\u00fc\u015f\u00fcne ra\u011fmen son bir saatte toparlanma ve y\u00fckselen dipler k\u0131sa vadeli bir tepki al\u0131m\u0131na i\u015faret ediyor. | GPT 0.6: Son saatteki y\u00fckseli\u015f ve toparlanan kapan\u0131\u015flar k\u0131sa vadeli tepki al\u0131m\u0131n\u0131 destekliyor.",
-     "cur": 648.85
+     "cur": 648.5527
     },
     {
      "id": "e493cba3-bbd9-4515-9d38-64e39fcb9e47",
@@ -95314,7 +95314,7 @@
      "entry_cost": 0.0,
      "friction": 0.0,
      "note": "Claude 0.52: Endeks g\u00fcn i\u00e7inde d\u00fc\u015f\u00fck tepeler yap\u0131yor ve son bir saatte zay\u0131fl\u0131k s\u00fcr\u00fcyor; trend y\u00f6n\u00fcnde \u0131l\u0131ml\u0131 bir k\u0131sa pozisyon. | GPT 0.6: Son kapan\u0131\u015flardaki a\u015fa\u011f\u0131 y\u00f6nl\u00fc yap\u0131 ve zay\u0131f tepki, s\u0131n\u0131rl\u0131 d\u00fc\u015f\u00fc\u015fe ra\u011fmen sat\u0131\u015f devam\u0131 lehine \u0131l\u0131ml\u0131 avantaj sunuyor.",
-     "cur": 723.6
+     "cur": 723.55
     }
    ],
    "trades": [
@@ -96779,18 +96779,14 @@
    ],
    "day": {
     "date": "2026-12-08",
-    "pnl": -1414.94,
+    "pnl": -1471.62,
     "trades": 2,
     "stopped": false
    },
    "last_check_ms": 0,
-   "equity": 126768.24
+   "equity": 126711.56
   },
   "equity_curve": [
-   [
-    1796158291,
-    128183.18
-   ],
    [
     1796158472,
     128183.18
@@ -108786,6 +108782,10 @@
    [
     1796707239,
     126768.24
+   ],
+   [
+    1796707426,
+    126711.56
    ]
   ],
   "open": {
@@ -108890,7 +108890,7 @@
   "premarket_day": "2026-12-07",
   "alpaca": {
    "multiplier": "4",
-   "buying_power": "48920.64",
+   "buying_power": "48783.17",
    "daytrading_buying_power": null
   },
   "rebuilt": "v2"
@@ -109002,10 +109002,6 @@
    "last_check_ms": 0
   },
   "equity_curve": [
-   [
-    1796158291,
-    4876.96
-   ],
    [
     1796158472,
     4876.96
@@ -121000,6 +120996,10 @@
    ],
    [
     1796707239,
+    4876.96
+   ],
+   [
+    1796707426,
     4876.96
    ]
   ],
@@ -121258,10 +121258,6 @@
   },
   "equity_curve": [
    [
-    1796158291,
-    100
-   ],
-   [
     1796158472,
     100
    ],
@@ -133255,6 +133251,10 @@
    ],
    [
     1796707239,
+    100
+   ],
+   [
+    1796707426,
     100
    ]
   ],
@@ -134517,6 +134517,10 @@
    [
     1796707239,
     8.55
+   ],
+   [
+    1796707426,
+    8.55
    ]
   ],
   "day": {
@@ -135370,6 +135374,10 @@
    ],
    [
     1796707239,
+    10
+   ],
+   [
+    1796707426,
     10
    ]
   ],
@@ -136251,6 +136259,10 @@
    [
     1796707239,
     8.82
+   ],
+   [
+    1796707426,
+    8.85
    ]
   ],
   "day": {

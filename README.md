@@ -1,7 +1,7 @@
 # trade-lab — SANAL işlem denemesi
 
 > ⚠️ Bu tamamen **sanal (paper) trading**. Hiçbir borsaya emir gitmez, gerçek para yoktur.
-> Son güncelleme: 08.12.2026 08:20 (İstanbul)
+> Son güncelleme: 08.12.2026 08:23 (İstanbul)
 
 ## Bot A — Kripto 1 saatlik trend (x1)
 
@@ -12,7 +12,7 @@
 | Kazanma oranı | %0.0 | %75.0 |
 | Ödenen komisyon/spread | 0.00 $ | 6.58 $ |
 
-**Hesap değeri: 5,210.26 $** (başlangıç 5,000 $, +210.26 $ / %+4.21)
+**Hesap değeri: 5,211.10 $** (başlangıç 5,000 $, +211.10 $ / %+4.22)
 
 Açık pozisyonlar: BTCUSDT short @ 47922.73 (TP 44824.46 / SL 49471.87); ETHUSDT short @ 1491.04 (TP 1402.86 / SL 1535.13)
 
@@ -36,9 +36,9 @@ Son işlemler:
 
 **Hesap değeri: 5,141.81 $** (başlangıç 5,000 $, +141.81 $ / %+2.84)
 
-Son haber analizi (08.12 08:11): Claude puan **-0.30**, güven 0.50 — Piyasa, Çarşamba günkü Fed toplantısında faiz artırımı beklentisini fiyatlıyor; 93 ekonomistin tamamı artırım öngörüyor ve enflasyon inatçı görünüyor, bu da reel faizler ve dolar açısından altın için baskılayıcı. İran savaşı ve Çin'in merkez bankası altın alımları gibi destekleyici unsurlar var, ancak savaş haberleri büyük ölçüde fiyatlanmış durumda ve altın zaten yatay seyrediyor.
+Son haber analizi (08.12 08:23): Claude puan **-0.15**, güven 0.40 — Fed'in çarşamba günkü kararı öncesinde enflasyonun inatçı kalmasıyla faiz artırımı beklentisi öne çıkıyor; bu, reel faizler ve dolar açısından altın için hafif negatif. Savaş kaynaklı güvenli liman talebi ve Çin'in 25 aylık merkez bankası altın alımı destekleyici olsa da bunların büyük kısmı fiyatlanmış durumda, bu nedenle etki sınırlı kalıyor.
 
-GPT (gpt-6-luna): puan **-0.18**, güven 0.36 — Fed faiz artışı beklentisi ve inatçı enflasyon vurgusu kısa vadede getirileri ve doları destekleyerek altını baskılayabilir. Ancak kararın önceden fiyatlanmış olması, altındaki toparlanma haberleri ve çelişkili fiyat sinyalleri etkiyi sınırlıyor.
+GPT (gpt-6-luna): puan **-0.18**, güven 0.38 — Yapışkan enflasyon nedeniyle faiz artışı beklentisi ve Fed kararına odaklanılması, kısa vadede dolar/faiz kanalı üzerinden altın için hafif baskı yaratabilir. Jeopolitik riskler destekleyici olsa da haber akışı karışık ve altın Fed öncesinde yatay konsolide oluyor.
 
 Son işlemler:
 
@@ -81,7 +81,7 @@ Son işlemler:
 | Kazanma oranı | %0.0 | %51.9 |
 | Ödenen komisyon/spread | 0.00 $ | 0.00 $ |
 
-**Hesap değeri: 126,768.24 $** (başlangıç 100,000 $, +26768.24 $ / %+26.77)
+**Hesap değeri: 126,711.56 $** (başlangıç 100,000 $, +26711.56 $ / %+26.71)
 
 Açık pozisyonlar: AAPL long @ 346.66 (TP 351.84 / SL 343.17); QQQ long @ 647.15 (TP 656.99 / SL 640.81); SPY short @ 723.78 (TP 712.05 / SL 730.12)
 
@@ -144,7 +144,7 @@ Son işlemler:
 | Kazanma oranı | %0.0 | %0.0 |
 | Ödenen komisyon/spread | 0.00 $ | 0.00 $ |
 
-**Hesap değeri: 8.82 $** (başlangıç 10 $, -1.18 $ / %-11.76)
+**Hesap değeri: 8.85 $** (başlangıç 10 $, -1.15 $ / %-11.55)
 
 Açık pozisyonlar: GBPUSD short @ 1.30 (TP 1.30 / SL 1.30)
 
@@ -158,8 +158,6 @@ Son işlemler:
 ## Son olaylar
 
 ```
-08.12 07:35 N  NEWS (44 new) score -0.20 conf 0.50: Piyasa, çarşamba günkü Fed kararı öncesi faiz artırımı beklentisiyle (93 ekonomistin anketi, BofA'nın üç artırım tahmini) temkinli; bu ve DXY'nin 104,7 civarındaki gücü altın için kısa vadede hafif baskılayıcı. Çin MB'nin 25. ay üst üste altın alımı ve İran savaşındaki olası gerileme gibi destekleyici/karşıt unsurlar ise etkiyi sınırlıyor; ayrıca beklentiler büyük ölçüde fiyatlanmış olduğu için güven orta düzeyde.
-08.12 07:35 N  GPT  score -0.18 conf 0.42: Fed kararı öncesinde faiz artışı beklentisinin güçlü olması ve altının karar öncesi gerilemesi kısa vadede baskı yaratıyor. Doların 104,70 civarında temkinli seyri ve Çin’in süregelen altın alımları düşüşü sınırlayabilir; İran savaşı kaynaklı riskler ise büyük ölçüde mevcut fiyatlamalara yansımış ol
 08.12 07:35 B6  CLOSE long NVDA stop: -456.66 USD
 08.12 07:48 N  NEWS (11 new) score -0.25 conf 0.50: Piyasa, çarşamba günkü Fed kararı öncesinde temkinli; 93 ekonomistin tamamı faiz artırımı bekliyor ve bu büyük ölçüde fiyatlanmış durumda. Sıkılaştırma beklentisi ve güçlü dolar (DXY ~104,7) altın için kısa vadede baskılayıcı, Çin'in altın alımı ve İran savaşı ise sınırlı destek sağlıyor.
 08.12 07:48 N  GPT  score -0.15 conf 0.35: Fed kararı öncesi bekleyiş ve faiz artırımı beklentisi kısa vadede altını baskılayabilir; ancak doların temkinli seyri ve Çin’in düzenli altın alımları düşüşü sınırlıyor. Haber akışı çelişkili ve büyük ölçüde beklenti odaklı olduğundan etki hafif negatif görünüyor.
@@ -173,6 +171,8 @@ Son işlemler:
 08.12 08:08 ERROR B5P: No market data for BZ=F: https://query2.finance.yahoo.com: HTTP 200 {"chart":{"result":[{"meta":{"currency":"USD","symbol":"BZ=F","exchangeName":"NYM","fullExchangeName":"NY Mercantile","i
 08.12 08:11 N  NEWS (11 new) score -0.30 conf 0.50: Piyasa, Çarşamba günkü Fed toplantısında faiz artırımı beklentisini fiyatlıyor; 93 ekonomistin tamamı artırım öngörüyor ve enflasyon inatçı görünüyor, bu da reel faizler ve dolar açısından altın için baskılayıcı. İran savaşı ve Çin'in merkez bankası altın alımları gibi destekleyici unsurlar var, ancak savaş haberleri büyük ölçüde fiyatlanmış durumda ve altın zaten yatay seyrediyor.
 08.12 08:11 N  GPT  score -0.18 conf 0.36: Fed faiz artışı beklentisi ve inatçı enflasyon vurgusu kısa vadede getirileri ve doları destekleyerek altını baskılayabilir. Ancak kararın önceden fiyatlanmış olması, altındaki toparlanma haberleri ve çelişkili fiyat sinyalleri etkiyi sınırlıyor.
+08.12 08:23 N  NEWS (7 new) score -0.15 conf 0.40: Fed'in çarşamba günkü kararı öncesinde enflasyonun inatçı kalmasıyla faiz artırımı beklentisi öne çıkıyor; bu, reel faizler ve dolar açısından altın için hafif negatif. Savaş kaynaklı güvenli liman talebi ve Çin'in 25 aylık merkez bankası altın alımı destekleyici olsa da bunların büyük kısmı fiyatlanmış durumda, bu nedenle etki sınırlı kalıyor.
+08.12 08:23 N  GPT  score -0.18 conf 0.38: Yapışkan enflasyon nedeniyle faiz artışı beklentisi ve Fed kararına odaklanılması, kısa vadede dolar/faiz kanalı üzerinden altın için hafif baskı yaratabilir. Jeopolitik riskler destekleyici olsa da haber akışı karışık ve altın Fed öncesinde yatay konsolide oluyor.
 ```
 
 Günlük analiz raporları: `reports/` klasörü. Ayarlar: `config.yaml`.
