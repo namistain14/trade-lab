@@ -1,7 +1,7 @@
 # trade-lab — SANAL işlem denemesi
 
 > ⚠️ Bu tamamen **sanal (paper) trading**. Hiçbir borsaya emir gitmez, gerçek para yoktur.
-> Son güncelleme: 08.12.2026 07:59 (İstanbul)
+> Son güncelleme: 08.12.2026 08:02 (İstanbul)
 
 ## Bot A — Kripto 1 saatlik trend (x1)
 
@@ -12,7 +12,7 @@
 | Kazanma oranı | %0.0 | %75.0 |
 | Ödenen komisyon/spread | 0.00 $ | 6.58 $ |
 
-**Hesap değeri: 5,215.04 $** (başlangıç 5,000 $, +215.04 $ / %+4.30)
+**Hesap değeri: 5,210.64 $** (başlangıç 5,000 $, +210.64 $ / %+4.21)
 
 Açık pozisyonlar: BTCUSDT short @ 47922.73 (TP 44824.46 / SL 49471.87); ETHUSDT short @ 1491.04 (TP 1402.86 / SL 1535.13)
 
@@ -81,7 +81,7 @@ Son işlemler:
 | Kazanma oranı | %0.0 | %51.9 |
 | Ödenen komisyon/spread | 0.00 $ | 0.00 $ |
 
-**Hesap değeri: 126,721.89 $** (başlangıç 100,000 $, +26721.89 $ / %+26.72)
+**Hesap değeri: 126,854.42 $** (başlangıç 100,000 $, +26854.42 $ / %+26.85)
 
 Açık pozisyonlar: AAPL long @ 346.66 (TP 351.84 / SL 343.17); QQQ long @ 647.15 (TP 656.99 / SL 640.81); SPY short @ 723.78 (TP 712.05 / SL 730.12)
 
@@ -158,7 +158,6 @@ Son işlemler:
 ## Son olaylar
 
 ```
-07.12 22:01 N  GPT  score +0.14 conf 0.28: Ukrayna’ya yeni füze paketi ve Rusya savaşının kışın da sürebileceği açıklaması güvenli liman talebini hafifçe destekleyebilir. Ancak bunlar doğrudan yeni bir çatışma tırmanışı değil; yaptırımların kaldırılması gibi karşıt ve belirsiz haberler de etkiyi sınırlıyor.
 07.12 22:10 B6  karar turu: Claude «Piyasa özellikle teknoloji tarafında satış baskısı altında, ancak son bir saatte endeksler yatay seyrederek dengelenme sinyali veriyor.» / GPT «Endekslerde günlük kayıplara rağmen son saatte yatay seyir ve kapanışa kalan kısa süre, yeni yönlü işlemlerin cazibesini azaltıyor.»
 07.12 22:13 N  NEWS (21 new) score -0.30 conf 0.50: Piyasa yakın vadede Fed'in Aralık'ta faiz artırımına hazırlandığını fiyatlıyor ve ABD CPI verisi bekleniyor; bu, reel faiz ve dolar tarafından altı baskılayan bir unsur. Buna karşılık Polonya Merkez Bankası'nın 1.000 ton altın alım planı ve jeopolitik risklerin sürmesi kısmi destek sağlıyor, bu nedenle etki orta düzeyde negatif ve belirsiz.
 07.12 22:13 N  GPT  score -0.38 conf 0.62: Fed’in faiz artırımı beklentisinin tahvil piyasasında öne çıkması ve altının yaklaşık %1 gerilemesi, önümüzdeki saatlerde fiyat üzerinde baskı yaratabilir. Polonya’nın uzun vadeli altın alım planı destekleyici olsa da kısa vadeli faiz ve CPI belirsizliğini dengelemiyor; jeopolitik başlıklar ise beli
@@ -173,6 +172,7 @@ Son işlemler:
 08.12 07:48 AD  DeepSeek SİNYAL GBPUSD SATIŞ @ 1.29827 (stop %0.13, hedef %0.25, güven 0.6, risk 1.05 USD): Saatlik trend aşağı yönlü ve 15 dakikalık kapanış 12 saatlik düşük seviyenin altına sarktı; stop 1.3000 üzerine, hedef 1.2950 ile risk/kazan
 08.12 07:59 N  NEWS (13 new) score -0.25 conf 0.40: Piyasa, çarşamba günkü Fed kararını bekliyor ve 93 ekonomistin anketinde faiz artırımı öngörülüyor; bu sıkılaşma beklentisi altın için kısa vadede baskı oluşturur. Öte yandan İran savaşında ABD'nin büyük bir operasyonu durdurması jeopolitik risk primini azaltarak güvenli liman talebini sınırlıyor; Çin'in 25 ay üst üste altın alımı ise destekleyici ama büyük ölçüde fiyatlanmış bir etken.
 08.12 07:59 N  GPT  score +0.16 conf 0.38: İran savaşının süreceğine ve ABD’nin hedeflerinin belirsizliğine dair yeni haberler kısa vadeli güvenli liman talebini destekleyebilir. Ancak altının Fed kararı öncesi yatay seyretmesi ve dolar/faiz beklentilerinin belirleyici olması yükseliş etkisini sınırlıyor.
+08.12 08:02 ERROR B5P: No market data for BZ=F: https://query2.finance.yahoo.com: HTTP 200 {"chart":{"result":[{"meta":{"currency":"USD","symbol":"BZ=F","exchangeName":"NYM","fullExchangeName":"NY Mercantile","i
 ```
 
 Günlük analiz raporları: `reports/` klasörü. Ayarlar: `config.yaml`.
