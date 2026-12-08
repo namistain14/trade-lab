@@ -116,18 +116,14 @@
     }
    ],
    "day": {
-    "date": "2026-12-07",
-    "trades": 2,
+    "date": "2026-12-08",
+    "trades": 0,
     "pnl": 0.0,
     "stopped": false
    },
    "last_check_ms": 0
   },
   "equity_curve": [
-   [
-    1796155553,
-    5145.97
-   ],
    [
     1796155742,
     5145.97
@@ -12123,6 +12119,10 @@
    [
     1796670833,
     5192.58
+   ],
+   [
+    1796704547,
+    5224.03
    ]
   ],
   "archive": [
@@ -13977,10 +13977,10 @@
   "trend_seen": {
    "BTCUSDT": 1796626800000,
    "ETHUSDT": 1796626800000,
-   "SOLUSDT": 1796666400000,
-   "BNBUSDT": 1796666400000,
-   "XRPUSDT": 1796666400000,
-   "DOGEUSDT": 1796666400000
+   "SOLUSDT": 1796698800000,
+   "BNBUSDT": 1796698800000,
+   "XRPUSDT": 1796698800000,
+   "DOGEUSDT": 1796698800000
   }
  },
  "gold_news": {
@@ -15196,10 +15196,6 @@
    "last_check_ms": 0
   },
   "equity_curve": [
-   [
-    1796155553,
-    4868.5
-   ],
    [
     1796155742,
     4868.5
@@ -27195,28 +27191,32 @@
    [
     1796670833,
     4868.5
+   ],
+   [
+    1796704547,
+    4868.5
    ]
   ],
   "news": {
-   "score": -0.3,
+   "score": -0.2,
    "confidence": 0.5,
-   "reason": "Piyasa yak\u0131n vadede Fed'in Aral\u0131k'ta faiz art\u0131r\u0131m\u0131na haz\u0131rland\u0131\u011f\u0131n\u0131 fiyatl\u0131yor ve ABD CPI verisi bekleniyor; bu, reel faiz ve dolar taraf\u0131ndan alt\u0131 bask\u0131layan bir unsur. Buna kar\u015f\u0131l\u0131k Polonya Merkez Bankas\u0131'n\u0131n 1.000 ton alt\u0131n al\u0131m plan\u0131 ve jeopolitik risklerin s\u00fcrmesi k\u0131smi destek sa\u011fl\u0131yor, bu nedenle etki orta d\u00fczeyde negatif ve belirsiz.",
+   "reason": "Piyasa, \u00e7ar\u015famba g\u00fcnk\u00fc Fed karar\u0131 \u00f6ncesi faiz art\u0131r\u0131m\u0131 beklentisiyle (93 ekonomistin anketi, BofA'n\u0131n \u00fc\u00e7 art\u0131r\u0131m tahmini) temkinli; bu ve DXY'nin 104,7 civar\u0131ndaki g\u00fcc\u00fc alt\u0131n i\u00e7in k\u0131sa vadede hafif bask\u0131lay\u0131c\u0131. \u00c7in MB'nin 25. ay \u00fcst \u00fcste alt\u0131n al\u0131m\u0131 ve \u0130ran sava\u015f\u0131ndaki olas\u0131 gerileme gibi destekleyici/kar\u015f\u0131t unsurlar ise etkiyi s\u0131n\u0131rl\u0131yor; ayr\u0131ca beklentiler b\u00fcy\u00fck \u00f6l\u00e7\u00fcde fiyatlanm\u0131\u015f oldu\u011fu i\u00e7in g\u00fcven orta d\u00fczeyde.",
    "n": 45,
-   "ts": 1796670824773,
-   "new_headlines": 21,
+   "ts": 1796704544346,
+   "new_headlines": 44,
    "key_events": [
     "\u0130ngiltere Ukrayna'ya yeni f\u00fcze paketi taahh\u00fct etti (eski/fiyatlanm\u0131\u015f gerilim)",
     "ABD Hazinesi 63 ki\u015fi/kurumu yapt\u0131r\u0131m listesinden \u00e7\u0131kard\u0131 (n\u00f6tr)",
     "CIA: Rusya'n\u0131n k\u0131\u015f boyunca Ukrayna sava\u015f\u0131n\u0131 bitirmeyece\u011fi \u00f6ng\u00f6r\u00fcs\u00fc (jeopolitik, d\u00fc\u015f\u00fck etki)"
    ],
    "gpt": {
-    "score": -0.38,
-    "confidence": 0.62,
-    "reason": "Fed\u2019in faiz art\u0131r\u0131m\u0131 beklentisinin tahvil piyasas\u0131nda \u00f6ne \u00e7\u0131kmas\u0131 ve alt\u0131n\u0131n yakla\u015f\u0131k %1 gerilemesi, \u00f6n\u00fcm\u00fczdeki saatlerde fiyat \u00fczerinde bask\u0131 yaratabilir. Polonya\u2019n\u0131n uzun vadeli alt\u0131n al\u0131m plan\u0131 destekleyici olsa da k\u0131sa vadeli faiz ve CPI belirsizli\u011fini dengelemiyor; jeopolitik ba\u015fl\u0131klar ise beli",
+    "score": -0.18,
+    "confidence": 0.42,
+    "reason": "Fed karar\u0131 \u00f6ncesinde faiz art\u0131\u015f\u0131 beklentisinin g\u00fc\u00e7l\u00fc olmas\u0131 ve alt\u0131n\u0131n karar \u00f6ncesi gerilemesi k\u0131sa vadede bask\u0131 yarat\u0131yor. Dolar\u0131n 104,70 civar\u0131nda temkinli seyri ve \u00c7in\u2019in s\u00fcregelen alt\u0131n al\u0131mlar\u0131 d\u00fc\u015f\u00fc\u015f\u00fc s\u0131n\u0131rlayabilir; \u0130ran sava\u015f\u0131 kaynakl\u0131 riskler ise b\u00fcy\u00fck \u00f6l\u00e7\u00fcde mevcut fiyatlamalara yans\u0131m\u0131\u015f ol",
     "key_events": [
-     "Piyasalar Fed faiz art\u0131r\u0131m\u0131na haz\u0131rlan\u0131yor",
-     "Alt\u0131n 3.800 dolar\u0131n alt\u0131na geriledi",
-     "Polonya\u2019n\u0131n alt\u0131n al\u0131m plan\u0131 uzun vadede destekleyici"
+     "Fed faiz art\u0131\u015f\u0131 beklentisi alt\u0131n i\u00e7in bask\u0131",
+     "Dolar y\u00fckseli\u015finde temkinli g\u00f6r\u00fcn\u00fcm",
+     "\u00c7in merkez bankas\u0131 25. ay \u00fcst \u00fcste alt\u0131n rezervi art\u0131rd\u0131"
     ],
     "model": "gpt-6-luna"
    },
@@ -27224,15 +27224,6 @@
    "score_note": "none"
   },
   "news_history": [
-   {
-    "ts": 1796041934944,
-    "score": -0.1,
-    "confidence": 0.35,
-    "reason": "Yeni ba\u015fl\u0131klar\u0131n \u00e7o\u011fu g\u00fcr\u00fclt\u00fc niteli\u011finde. Husilerin Suudi gaz tesislerine sald\u0131r\u0131 iddias\u0131 ve \u0130ran sava\u015f\u0131n\u0131n yeniden ba\u015flayabilece\u011fine dair uyar\u0131lar g\u00fcvenli liman talebini destekliyor, ancak petrol kaynakl\u0131 enflasyon ve Fed faiz art\u0131r\u0131m\u0131 beklentileri (FXStreet: \"Fed rate hike bets\") alt\u0131n i\u00e7in bask\u0131lay\u0131c\u0131; alt\u0131n \u00fcst \u00fcste \u00fc\u00e7\u00fcnc\u00fc ayl\u0131k d\u00fc\u015f\u00fc\u015fe y\u00f6nelmi\u015f durumda. Net etki hafif negatif, g\u00fcven d\u00fc\u015f\u00fck.",
-    "new": 12,
-    "gpt_score": null,
-    "gpt_confidence": null
-   },
    {
     "ts": 1796042655136,
     "score": -0.4,
@@ -29923,65 +29914,70 @@
     "new": 21,
     "gpt_score": -0.38,
     "gpt_confidence": 0.62
+   },
+   {
+    "ts": 1796704544346,
+    "score": -0.2,
+    "confidence": 0.5,
+    "reason": "Piyasa, \u00e7ar\u015famba g\u00fcnk\u00fc Fed karar\u0131 \u00f6ncesi faiz art\u0131r\u0131m\u0131 beklentisiyle (93 ekonomistin anketi, BofA'n\u0131n \u00fc\u00e7 art\u0131r\u0131m tahmini) temkinli; bu ve DXY'nin 104,7 civar\u0131ndaki g\u00fcc\u00fc alt\u0131n i\u00e7in k\u0131sa vadede hafif bask\u0131lay\u0131c\u0131. \u00c7in MB'nin 25. ay \u00fcst \u00fcste alt\u0131n al\u0131m\u0131 ve \u0130ran sava\u015f\u0131ndaki olas\u0131 gerileme gibi destekleyici/kar\u015f\u0131t unsurlar ise etkiyi s\u0131n\u0131rl\u0131yor; ayr\u0131ca beklentiler b\u00fcy\u00fck \u00f6l\u00e7\u00fcde fiyatlanm\u0131\u015f oldu\u011fu i\u00e7in g\u00fcven orta d\u00fczeyde.",
+    "new": 44,
+    "gpt_score": -0.18,
+    "gpt_confidence": 0.42
    }
   ],
   "news_calls": {
-   "date": "2026-12-07",
-   "n": 43
+   "date": "2026-12-08",
+   "n": 1
   },
   "news_seen": [
-   "Ocean County\u2019s Role In Revolutionary War Celebrated - Jersey Shore Online",
-   "Weekly Geopolitical Report \u2013 Issue No. 49 - horn review",
-   "What we know about New York subway killing of chef Liang Jie Cai",
-   "Ruby Franke describes committing 'war-like crimes' against her children at parole hearing - KUTV",
-   "Erdogan defends Turkey\u2019s acquisition of Russian S-400 missile systems - eKathimerini.com",
-   "Gold And Silver Still Belong In Portfolios\u2014Just Don\u2019t Treat Them As Hedges Against Every Market Shock - Benzinga",
-   "UK Pledges New Missile Package for Ukraine - Newser",
-   "Treasury removes 63 individuals, entities, vessels from US sanctions list - Anadolu Ajans\u0131",
-   "CIA chief says Russia won\u2019t end Ukraine war this winter, touts Trump\u2019s \u2018strategic patience\u2019 on Iran - Mon Valley Independent",
-   "More than 100 states sign declaration to uphold rules of war amid rising global violations - Reuters",
-   "ICC members open a diplomatic track to counter US sanctions - Courthouse News",
-   "Trump Calls for Giant Rate Cut Before Fed Decision\u2014Data Worries Economists - Newsweek",
-   "Can Europe increase its geopolitical leverage through its dominance in the chip industry? - Tomorrow's Affairs",
-   "Aurora receives plaque for critical role in WWII, only 1 city per state receives prestigious award - CBS News",
-   "Gold price surrenders $3,800 as Fed decision, US CPI lurk | FXStreet - \u0634\u0628\u0643\u0629 \u062a\u0648\u0627\u0635\u0644 \u0627\u0644\u0625\u062e\u0628\u0627\u0631\u064a\u0629",
-   "Trump demands \u2018giant\u2019 Fed rate cut days before expected hike, claiming no inflation and \u2018dead\u2019 housing market - Florida\u2019s Voice",
-   "Economists: Markets are pricing in multiple Federal Reserve rate hikes in 2027, but a single hike may be the optimal path - Moomoo",
-   "Jordan: Leaders gathered reaffirm commitment to making respect for rules of war a priority - https://www.icrcnewsroom.org/",
-   "Only 1 in 10 US voters back sending troops to defend Taiwan if it means war with China: Poll - Anadolu Ajans\u0131",
-   "Trump spent almost his entire campaign war chest on midterms but could not stave off historic losses - WJTV",
-   "Iran war needs independent probe similar to 9/11 Commission, Senate Democrats say - The Washington Post",
-   "Holmdel unveils plaque honoring Revolutionary War-era 'Hornet's Nest' - News12 | New Jersey",
+   "Gold rate today in Hyderabad, December 8, 2026: Check 22K, 24K and 18K gold prices - Hyderabad Mail",
+   "Gold Price Forecast: US Jobs Data and Fed Rate Outlook - www.equiti.com",
+   "China's Central Bank Hikes Gold Reserves for 25th Straight Month - Yicai Global",
+   "World War II vet shares love of piano, storytelling with young students - CBS News",
+   "Navy discloses 14 suicides across carrier strike groups since Iran War began - Stars and Stripes",
+   "US Dollar Index (DXY) bulls appear cautious around 104.70-104.75 as Fed stays in focus - www.tmgm.com",
+   "Gold Price Jumps $398 in 12 Days. Could AI Encryption Fears Push It to $5,000 Next Quarter? - FXEmpire",
+   "Gold, silver prices today, 8 December: Check retail rates of 24K, 22K gold, 999 silver in Delhi, Mumbai and Kolkata - Livemint",
+   "Swiss Franc falls against US Dollar in countdown to Fed-SNB policy | FXStreet - \u0634\u0628\u0643\u0629 \u062a\u0648\u0627\u0635\u0644 \u0627\u0644\u0625\u062e\u0628\u0627\u0631\u064a\u0629",
+   "102-year-old Utah World War II veteran still remembers day that changed America - KSL News",
+   "Markets turn cautious ahead of the Federal Reserve's decision, with gold edging lower. - Moomoo",
+   "War and Khamenei's death test Iran's nuclear taboo - Iran International",
+   "Former 'mom influencer' tells parole board she committed 'war-like crimes' against her children - ABC7 Chicago",
+   "Pearl Harbor attack transformed Fort McCoy into a major World War II training base - news8000.com",
+   "Swiss Franc falls against US Dollar in countdown to Fed-SNB policy - FXStreet",
+   "At Doha Forum, Iran talks tough on war, nukes and protests - Amwaj.media",
+   "Inflation Cooling, Employment Outlook Turning Grim: \"Fire and Ice Stark Contrast\" Revealed in New York Fed November Survey - 36Kr",
+   "Gold Price Forecast: XAU/USD defends key 21-day SMA as focus shifts to Fed meeting - FXStreet",
+   "How the Iran War Is Pushing \u2018Shadow Tankers\u2019 to Go Legit - WSJ",
+   "Democrat Introduces Trump Impeachment Articles Over Iran War: Read in Full - Newsweek",
+   "Gold and silver price today, December 8: Check rates of 24K, 22K gold in Delhi, Mumbai, Kolkata other cities - Moneycontrol.com",
+   "Gold Rate Today in Rajasthan, 08 Dec 2026 - Live 18K, 22K & 24K Gold Prices - Kotak Neo",
+   "Gold prices reverse and recover after a night's decline - Laodong.vn",
+   "US Dollar Index (DXY) bulls seem hesitant near 104.70-104.75 as focus remains on Fed - FXStreet",
+   "All 93 Economists in Reuters Poll See a Fed Rate Hike Wednesday\u2014But the Bigger Question Is What Comes Next - Latin Times",
+   "Gold Rate Today in Andhra Pradesh, 08 Dec 2026 - Live 18K, 22K & 24K Gold Prices - Kotak Neo",
+   "Gold Rate Today in Uttar Pradesh, 08 Dec 2026 - Live 18K, 22K & 24K Gold Prices - Kotak Neo",
+   "One of last surviving second world war Navajo code talkers dies aged (about) 101 - The Guardian",
+   "Goldman\u2019s Rich Privorotsky on Wall Street\u2019s 48-Hour Risk Window and the Rising AI Tax - The Dark Side Of The Boom",
+   "Rupee draws support from lower oil, softer dollar; traders track inflows - Reuters",
+   "Thai baht/US dollar stronger on Tuesday - marketscreener.com",
+   "US military halted major Iran operation as doubts grow over Trump's war strategy and what is victory - Ynetnews",
+   "Gold Rate Today in Kerala, 08 Dec 2026 - Live 18K, 22K & 24K Gold Prices - Kotak Neo",
+   "14 US Sailors Died By Suicide Across Navy Carriers Since Iran War Began: Report - NDTV",
+   "Gold Steadies as Focus Turns to Federal Reserve\u2019s Rate-Hike Path - Bloomberg.com",
    "Gold (XAUUSD), Silver, Platinum Forecasts \u2013 Gold Pulls Back As Appetite For Risk Declines - FXEmpire",
-   "Bond investors brace for Fed hike, but some wonder if it's warranted - Reuters",
-   "Zelensky says US \u2018can stop\u2019 Ukraine war if it puts \u2018pressure\u2019 on Putin - New York Post",
-   "Gold Rate Today in India, 07 Dec 2026 - Live 18K, 22K & 24K Gold Prices - Kotak Neo",
-   "Gold price surrenders $3,800 as Fed decision, US CPI lurk - FXStreet",
-   "International Gold Prices Rise for Third Straight Session to Reclaim $3,800; Poland's Central Bank 1,000-Ton Gold Purchase Plan Reinforces Long-Term Support - BigGo Finance",
-   "The Fed\u2019s December Hike Is Not Free Money For Brokers - Benzinga",
-   "Gold drops 1% as investors anticipate Fed rate hike, assess 2027 outlook - Crypto Briefing",
-   "'It was live': Cold War-era grenade found inside foreclosed home - WESH",
-   "Iran-backed Hezbollah protests unleash chaos as Middle East nation fears return to civil war - Fox News",
-   "Century of excellence: World War II, Korean War veteran celebrates 100th birthday - The Killeen Daily Herald",
-   "Theater of War Productions Brings AI Conversations to Campus - Columbia University",
-   "Trump Says the Housing Market Is \u2018Dead\u2019 Because of the Fed as He Calls for Rate Cuts - Realtor.com",
-   "The balance between the dollar, the Euro, emerging technologies and new geopolitical realities continue to evolve. - London Business School",
-   "Iranians turn on their leaders as war and blockade sink public mood to record lows, survey finds - Arab News",
-   "Israel skips Jordan's conference on humanity in war as Gaza takes center stage - The Jerusalem Post",
-   "Belgian king calls for accountability for war crimes in Gaza, Lebanon - Anadolu Ajans\u0131",
-   "Nvidia shares fall further as Huang's affair delays financial filing",
-   "Ruby Franke says she treated her children worse than war prisoners - KSL",
-   "UK to provide more Storm Shadow missiles to Ukraine as Zelensky meets PM and Prince William - BBC",
-   "World War II Was A War Of \u201cEngines And Octanes\u201d - Robert Bryce | Substack",
-   "The Unintended Climate Benefits of the Iran War - Earth Island Institute",
-   "Gold prices drop sharply in global market - bdglobaltimes.com"
+   "News by CNBC TV18 on TradingView, 2026-12-08 \u2014 cnbctv:bdc866c41094b:0 - TradingView",
+   "Gold holds steady as markets await Fed decision - Reuters",
+   "Russian Offensive Campaign Assessment, December 7, 2026 - Institute for the Study of War",
+   "Gold Price Analysis Today | Forex Gold Analysis | XAU/USD Analysis - December 8, 2026 - Mitrade",
+   "Navy Reports 14 Suicides and 124 Attempts on Carriers This Year - The New York Times",
+   "Moment French billionaire is slapped in the face as he arrives at court",
+   "Bank of America Urges Buying Dollar Dips, Bets on Three Straight Fed Hikes, Sees Euro Falling 6% in First Half of Next Year - BigGo Finance",
+   "New Zealand Dollar flatlines around 0.5400 vs subdued USD; Fed policy update awaited - FXStreet",
+   "Gold Rate Today in Bihar, 08 Dec 2026 - Live 18K, 22K & 24K Gold Prices - Kotak Neo"
   ]
  },
  "log": [
-  "07.12 07:18 B  NEWS failed: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011ChmipjmZDXmSdYdbT43ij, path: /v1/messages, type: invalid_request_error)",
-  "07.12 07:21 B  NEWS failed: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011Chmj3yrk2TfKUUsU8cdVP, path: /v1/messages, type: invalid_request_error)",
-  "07.12 07:24 B  NEWS failed: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011ChmjHETghNvhPu5aKE3es, path: /v1/messages, type: invalid_request_error)",
-  "07.12 07:27 B  NEWS failed: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011ChmjWSveSVm6u7rcSNUdC, path: /v1/messages, type: invalid_request_error)",
   "07.12 07:30 B  NEWS failed: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011ChmjjmLY4qFUgHbfhhuy4, path: /v1/messages, type: invalid_request_error)",
   "07.12 07:33 B  NEWS failed: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011Chmjy6bXf3HNGQEd3aRjs, path: /v1/messages, type: invalid_request_error)",
   "07.12 07:36 B  NEWS failed: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011ChmkCKhSAsb2f6kC54Mun, path: /v1/messages, type: invalid_request_error)",
@@ -30277,7 +30273,11 @@
   "07.12 22:01 N  GPT  score +0.14 conf 0.28: Ukrayna\u2019ya yeni f\u00fcze paketi ve Rusya sava\u015f\u0131n\u0131n k\u0131\u015f\u0131n da s\u00fcrebilece\u011fi a\u00e7\u0131klamas\u0131 g\u00fcvenli liman talebini hafif\u00e7e destekleyebilir. Ancak bunlar do\u011frudan yeni bir \u00e7at\u0131\u015fma t\u0131rman\u0131\u015f\u0131 de\u011fil; yapt\u0131r\u0131mlar\u0131n kald\u0131r\u0131lmas\u0131 gibi kar\u015f\u0131t ve belirsiz haberler de etkiyi s\u0131n\u0131rl\u0131yor.",
   "07.12 22:10 B6  karar turu: Claude \u00abPiyasa \u00f6zellikle teknoloji taraf\u0131nda sat\u0131\u015f bask\u0131s\u0131 alt\u0131nda, ancak son bir saatte endeksler yatay seyrederek dengelenme sinyali veriyor.\u00bb / GPT \u00abEndekslerde g\u00fcnl\u00fck kay\u0131plara ra\u011fmen son saatte yatay seyir ve kapan\u0131\u015fa kalan k\u0131sa s\u00fcre, yeni y\u00f6nl\u00fc i\u015flemlerin cazibesini azalt\u0131yor.\u00bb",
   "07.12 22:13 N  NEWS (21 new) score -0.30 conf 0.50: Piyasa yak\u0131n vadede Fed'in Aral\u0131k'ta faiz art\u0131r\u0131m\u0131na haz\u0131rland\u0131\u011f\u0131n\u0131 fiyatl\u0131yor ve ABD CPI verisi bekleniyor; bu, reel faiz ve dolar taraf\u0131ndan alt\u0131 bask\u0131layan bir unsur. Buna kar\u015f\u0131l\u0131k Polonya Merkez Bankas\u0131'n\u0131n 1.000 ton alt\u0131n al\u0131m plan\u0131 ve jeopolitik risklerin s\u00fcrmesi k\u0131smi destek sa\u011fl\u0131yor, bu nedenle etki orta d\u00fczeyde negatif ve belirsiz.",
-  "07.12 22:13 N  GPT  score -0.38 conf 0.62: Fed\u2019in faiz art\u0131r\u0131m\u0131 beklentisinin tahvil piyasas\u0131nda \u00f6ne \u00e7\u0131kmas\u0131 ve alt\u0131n\u0131n yakla\u015f\u0131k %1 gerilemesi, \u00f6n\u00fcm\u00fczdeki saatlerde fiyat \u00fczerinde bask\u0131 yaratabilir. Polonya\u2019n\u0131n uzun vadeli alt\u0131n al\u0131m plan\u0131 destekleyici olsa da k\u0131sa vadeli faiz ve CPI belirsizli\u011fini dengelemiyor; jeopolitik ba\u015fl\u0131klar ise beli"
+  "07.12 22:13 N  GPT  score -0.38 conf 0.62: Fed\u2019in faiz art\u0131r\u0131m\u0131 beklentisinin tahvil piyasas\u0131nda \u00f6ne \u00e7\u0131kmas\u0131 ve alt\u0131n\u0131n yakla\u015f\u0131k %1 gerilemesi, \u00f6n\u00fcm\u00fczdeki saatlerde fiyat \u00fczerinde bask\u0131 yaratabilir. Polonya\u2019n\u0131n uzun vadeli alt\u0131n al\u0131m plan\u0131 destekleyici olsa da k\u0131sa vadeli faiz ve CPI belirsizli\u011fini dengelemiyor; jeopolitik ba\u015fl\u0131klar ise beli",
+  "08.12 07:35 B5  CLOSE short stop (gap): -125.51 USD",
+  "08.12 07:35 N  NEWS (44 new) score -0.20 conf 0.50: Piyasa, \u00e7ar\u015famba g\u00fcnk\u00fc Fed karar\u0131 \u00f6ncesi faiz art\u0131r\u0131m\u0131 beklentisiyle (93 ekonomistin anketi, BofA'n\u0131n \u00fc\u00e7 art\u0131r\u0131m tahmini) temkinli; bu ve DXY'nin 104,7 civar\u0131ndaki g\u00fcc\u00fc alt\u0131n i\u00e7in k\u0131sa vadede hafif bask\u0131lay\u0131c\u0131. \u00c7in MB'nin 25. ay \u00fcst \u00fcste alt\u0131n al\u0131m\u0131 ve \u0130ran sava\u015f\u0131ndaki olas\u0131 gerileme gibi destekleyici/kar\u015f\u0131t unsurlar ise etkiyi s\u0131n\u0131rl\u0131yor; ayr\u0131ca beklentiler b\u00fcy\u00fck \u00f6l\u00e7\u00fcde fiyatlanm\u0131\u015f oldu\u011fu i\u00e7in g\u00fcven orta d\u00fczeyde.",
+  "08.12 07:35 N  GPT  score -0.18 conf 0.42: Fed karar\u0131 \u00f6ncesinde faiz art\u0131\u015f\u0131 beklentisinin g\u00fc\u00e7l\u00fc olmas\u0131 ve alt\u0131n\u0131n karar \u00f6ncesi gerilemesi k\u0131sa vadede bask\u0131 yarat\u0131yor. Dolar\u0131n 104,70 civar\u0131nda temkinli seyri ve \u00c7in\u2019in s\u00fcregelen alt\u0131n al\u0131mlar\u0131 d\u00fc\u015f\u00fc\u015f\u00fc s\u0131n\u0131rlayabilir; \u0130ran sava\u015f\u0131 kaynakl\u0131 riskler ise b\u00fcy\u00fck \u00f6l\u00e7\u00fcde mevcut fiyatlamalara yans\u0131m\u0131\u015f ol",
+  "08.12 07:35 B6  CLOSE long NVDA stop: -456.66 USD"
  ],
  "gold_big": {
   "account": {
@@ -30464,10 +30464,6 @@
   },
   "equity_curve": [
    [
-    1796155553,
-    4963.78
-   ],
-   [
     1796155742,
     4963.78
    ],
@@ -42461,6 +42457,10 @@
    ],
    [
     1796670833,
+    4963.78
+   ],
+   [
+    1796704547,
     4963.78
    ]
   ],
@@ -42576,10 +42576,6 @@
   },
   "equity_curve": [
    [
-    1796155553,
-    4975.18
-   ],
-   [
     1796155742,
     4975.18
    ],
@@ -54573,6 +54569,10 @@
    ],
    [
     1796670833,
+    4975.18
+   ],
+   [
+    1796704547,
     4975.18
    ]
   ],
@@ -54658,10 +54658,6 @@
   },
   "equity_curve": [
    [
-    1796155553,
-    4993.28
-   ],
-   [
     1796155742,
     4993.28
    ],
@@ -66655,6 +66651,10 @@
    ],
    [
     1796670833,
+    4993.28
+   ],
+   [
+    1796704547,
     4993.28
    ]
   ]
@@ -66865,10 +66865,6 @@
   },
   "equity_curve": [
    [
-    1796155553,
-    4969.22
-   ],
-   [
     1796155742,
     4969.22
    ],
@@ -78863,6 +78859,10 @@
    [
     1796670833,
     4969.22
+   ],
+   [
+    1796704547,
+    4969.22
    ]
   ],
   "news_calls": {
@@ -78872,25 +78872,9 @@
  },
  "gold_consensus": {
   "account": {
-   "balance": 5267.324132428821,
+   "balance": 5141.813780393804,
    "start": 5000.0,
-   "positions": [
-    {
-     "id": "b75ad5a3",
-     "symbol": "PAXGUSDT",
-     "side": "short",
-     "qty": 6.694797362532199,
-     "entry": 3734.242972,
-     "tp": 3723.040243084,
-     "sl": 3741.711457944,
-     "opened_ms": 1796669736047,
-     "entry_cost": 0.0,
-     "max_hold_min": 360,
-     "margin": 2500.0,
-     "note": "news -0.28/0.40",
-     "friction": 12.0108
-    }
-   ],
+   "positions": [],
    "trades": [
     {
      "id": "f6f333ef",
@@ -83049,21 +83033,38 @@
      "gross": -56.0155,
      "costs": 0.0,
      "pnl": -56.0155
+    },
+    {
+     "id": "b75ad5a3",
+     "symbol": "PAXGUSDT",
+     "side": "short",
+     "qty": 6.694797362532199,
+     "entry": 3734.242972,
+     "tp": 3723.040243084,
+     "sl": 3741.711457944,
+     "opened_ms": 1796669736047,
+     "entry_cost": 0.0,
+     "max_hold_min": 360,
+     "margin": 2500.0,
+     "note": "news -0.28/0.40",
+     "friction": 12.0108,
+     "exit": 3752.9904180000003,
+     "closed_ms": 1796690220000,
+     "reason": "stop (gap)",
+     "gross": -125.5104,
+     "costs": 0.0,
+     "pnl": -125.5104
     }
    ],
    "day": {
-    "date": "2026-12-07",
-    "trades": 6,
-    "pnl": -30.0218226123474,
+    "date": "2026-12-08",
+    "trades": 0,
+    "pnl": -125.5103520350169,
     "stopped": false
    },
    "last_check_ms": 0
   },
   "equity_curve": [
-   [
-    1796155553,
-    5297.35
-   ],
    [
     1796155742,
     5297.35
@@ -95059,6 +95060,10 @@
    [
     1796670833,
     5227.64
+   ],
+   [
+    1796704547,
+    5141.81
    ]
   ],
   "news_calls": {
@@ -95266,7 +95271,7 @@
  },
  "stocks_ai": {
   "account": {
-   "balance": 126123.02011299998,
+   "balance": 125697.120047,
    "start": 100000.0,
    "positions": [
     {
@@ -95281,21 +95286,7 @@
      "entry_cost": 0.0,
      "friction": 0.0,
      "note": "Claude 0.55: Piyasa d\u00fc\u015ferken g\u00f6receli g\u00fc\u00e7 g\u00f6steriyor ve AI ajan App Store haberi olumlu kataliz\u00f6r sa\u011fl\u0131yor. | GPT 0.56: Zay\u0131f endekslere kar\u015f\u0131 pozitif ayr\u0131\u015fma ve saat i\u00e7i diplerden toparlanma, s\u0131n\u0131rl\u0131 bir al\u0131m avantaj\u0131 sa\u011fl\u0131yor.",
-     "cur": 347.97
-    },
-    {
-     "id": "2f1d3f9c-cbd9-4102-b83d-cd80bc5c1c3b",
-     "symbol": "NVDA",
-     "side": "long",
-     "qty": 354.0,
-     "entry": 130.488729,
-     "tp": 132.51,
-     "sl": 129.24,
-     "opened_ms": 1796656909240,
-     "entry_cost": 0.0,
-     "friction": 0.0,
-     "note": "Claude 0.55: Sert d\u00fc\u015f\u00fc\u015f\u00fcn ard\u0131ndan 127.5 dibinden y\u00fckselen diplerle toparlan\u0131yor; QQQ'nun son saatteki g\u00fcc\u00fc k\u0131sa vadeli tepki al\u0131m\u0131n\u0131 destekliyor. | GPT 0.63: Y\u00fckselen dipler ve QQQ\u2019daki toparlanma k\u0131sa vadeli al\u0131m\u0131 destekliyor, ancak haber g\u00fc\u00e7l\u00fc bir kataliz\u00f6r de\u011fil.",
-     "cur": 129.74
+     "cur": 348.62
     },
     {
      "id": "753bdc75-9264-4823-9164-80a69ef97397",
@@ -95309,7 +95300,7 @@
      "entry_cost": 0.0,
      "friction": 0.0,
      "note": "Claude 0.55: G\u00fcn\u00fcn d\u00fc\u015f\u00fc\u015f\u00fcne ra\u011fmen son bir saatte toparlanma ve y\u00fckselen dipler k\u0131sa vadeli bir tepki al\u0131m\u0131na i\u015faret ediyor. | GPT 0.6: Son saatteki y\u00fckseli\u015f ve toparlanan kapan\u0131\u015flar k\u0131sa vadeli tepki al\u0131m\u0131n\u0131 destekliyor.",
-     "cur": 643.71
+     "cur": 647.86
     },
     {
      "id": "e493cba3-bbd9-4515-9d38-64e39fcb9e47",
@@ -95323,7 +95314,7 @@
      "entry_cost": 0.0,
      "friction": 0.0,
      "note": "Claude 0.52: Endeks g\u00fcn i\u00e7inde d\u00fc\u015f\u00fck tepeler yap\u0131yor ve son bir saatte zay\u0131fl\u0131k s\u00fcr\u00fcyor; trend y\u00f6n\u00fcnde \u0131l\u0131ml\u0131 bir k\u0131sa pozisyon. | GPT 0.6: Son kapan\u0131\u015flardaki a\u015fa\u011f\u0131 y\u00f6nl\u00fc yap\u0131 ve zay\u0131f tepki, s\u0131n\u0131rl\u0131 d\u00fc\u015f\u00fc\u015fe ra\u011fmen sat\u0131\u015f devam\u0131 lehine \u0131l\u0131ml\u0131 avantaj sunuyor.",
-     "cur": 720.7
+     "cur": 722.95
     }
    ],
    "trades": [
@@ -96766,22 +96757,36 @@
      "costs": 0.0,
      "pnl": -1284.5,
      "entry_cost": 0.0
+    },
+    {
+     "id": "2f1d3f9c-cbd9-4102-b83d-cd80bc5c1c3b",
+     "symbol": "NVDA",
+     "side": "long",
+     "qty": 354,
+     "entry": 130.55,
+     "tp": 132.51,
+     "sl": 129.24,
+     "opened_ms": 1796656909240,
+     "note": "Claude 0.55: Sert d\u00fc\u015f\u00fc\u015f\u00fcn ard\u0131ndan 127.5 dibinden y\u00fckselen diplerle toparlan\u0131yor; QQQ'nun son saatteki g\u00fcc\u00fc k\u0131sa vadeli tepki al\u0131m\u0131n\u0131 destekliyor. | GPT 0.63: Y\u00fckselen dipler ve QQQ\u2019daki toparlanma k\u0131sa vadeli al\u0131m\u0131 destekliyor, ancak haber g\u00fc\u00e7l\u00fc bir kataliz\u00f6r de\u011fil.",
+     "exit": 129.26,
+     "closed_ms": 1796704544677,
+     "reason": "stop",
+     "gross": -456.66,
+     "costs": 0.0,
+     "pnl": -456.66,
+     "entry_cost": 0.0
     }
    ],
    "day": {
-    "date": "2026-12-07",
-    "pnl": -1976.92,
-    "trades": 1,
+    "date": "2026-12-08",
+    "pnl": -1486.67,
+    "trades": 2,
     "stopped": false
    },
    "last_check_ms": 0,
-   "equity": 126206.26
+   "equity": 126696.51
   },
   "equity_curve": [
-   [
-    1796155553,
-    128183.18
-   ],
    [
     1796155742,
     128183.18
@@ -108777,6 +108782,10 @@
    [
     1796670833,
     126040.63
+   ],
+   [
+    1796704547,
+    126696.51
    ]
   ],
   "open": {
@@ -108802,17 +108811,6 @@
     "opened_ms": 1796656133463,
     "note": "Claude 0.55: G\u00fcn\u00fcn d\u00fc\u015f\u00fc\u015f\u00fcne ra\u011fmen son bir saatte toparlanma ve y\u00fckselen dipler k\u0131sa vadeli bir tepki al\u0131m\u0131na i\u015faret ediyor. | GPT 0.6: Son saatteki y\u00fckseli\u015f ve toparlanan kapan\u0131\u015flar k\u0131sa vadeli tepki al\u0131m\u0131n\u0131 destekliyor."
    },
-   "NVDA": {
-    "order_id": "2f1d3f9c-cbd9-4102-b83d-cd80bc5c1c3b",
-    "symbol": "NVDA",
-    "side": "long",
-    "qty": 354,
-    "entry": 130.55,
-    "tp": 132.51,
-    "sl": 129.24,
-    "opened_ms": 1796656909240,
-    "note": "Claude 0.55: Sert d\u00fc\u015f\u00fc\u015f\u00fcn ard\u0131ndan 127.5 dibinden y\u00fckselen diplerle toparlan\u0131yor; QQQ'nun son saatteki g\u00fcc\u00fc k\u0131sa vadeli tepki al\u0131m\u0131n\u0131 destekliyor. | GPT 0.63: Y\u00fckselen dipler ve QQQ\u2019daki toparlanma k\u0131sa vadeli al\u0131m\u0131 destekliyor, ancak haber g\u00fc\u00e7l\u00fc bir kataliz\u00f6r de\u011fil."
-   },
    "AAPL": {
     "order_id": "ac0d045c-09c9-40d8-a03f-1a1002ed805c",
     "symbol": "AAPL",
@@ -108826,7 +108824,7 @@
    }
   },
   "started": "2026-10-23T14:50:15+00:00",
-  "market_open": true,
+  "market_open": false,
   "last_decision_ms": 1796670636540,
   "view": {
    "ts": 1796670636540,
@@ -108887,12 +108885,12 @@
     }
    }
   },
-  "next_open": "2026-12-07T09:30:00-05:00",
-  "state": "aktif (seans a\u00e7\u0131k)",
+  "next_open": "2026-12-08T09:30:00-05:00",
+  "state": "uyku (piyasa kapal\u0131)",
   "premarket_day": "2026-12-07",
   "alpaca": {
    "multiplier": "4",
-   "buying_power": "0",
+   "buying_power": "48995.92",
    "daytrading_buying_power": null
   },
   "rebuilt": "v2"
@@ -108996,7 +108994,7 @@
     }
    ],
    "day": {
-    "date": "2026-12-07",
+    "date": "2026-12-08",
     "trades": 0,
     "pnl": 0.0,
     "stopped": false
@@ -109004,10 +109002,6 @@
    "last_check_ms": 0
   },
   "equity_curve": [
-   [
-    1796155553,
-    4876.96
-   ],
    [
     1796155742,
     4876.96
@@ -121003,6 +120997,10 @@
    [
     1796670833,
     4876.96
+   ],
+   [
+    1796704547,
+    4876.96
    ]
   ],
   "news": {
@@ -121020,7 +121018,7 @@
    ]
   },
   "news_calls": {
-   "date": "2026-12-07",
+   "date": "2026-12-08",
    "n": 0
   },
   "news_seen": [
@@ -121251,7 +121249,7 @@
    "positions": [],
    "trades": [],
    "day": {
-    "date": "2026-12-07",
+    "date": "2026-12-08",
     "trades": 0,
     "pnl": 0.0,
     "stopped": false
@@ -121259,10 +121257,6 @@
    "last_check_ms": 0
   },
   "equity_curve": [
-   [
-    1796155553,
-    100
-   ],
    [
     1796155742,
     100
@@ -133257,6 +133251,10 @@
    ],
    [
     1796670833,
+    100
+   ],
+   [
+    1796704547,
     100
    ]
   ],
@@ -133666,15 +133664,15 @@
   ],
   "block_note": null,
   "day": {
-   "date": "2026-12-07",
-   "councils": 6
+   "date": "2026-12-08",
+   "councils": 0
   },
   "seen": {
    "NVDA": 1796669100000,
    "AAPL": 1796669100000,
    "TSLA": 1796669100000,
-   "BRENT": 1796669100000,
-   "WTI": 1796669100000
+   "BRENT": 1796703300000,
+   "WTI": 1796703300000
   },
   "cal": {
    "ts": 1796641366585,
@@ -133776,9 +133774,9 @@
     }
    ],
    "day": {
-    "date": "2026-12-07",
-    "trades": 2,
-    "pnl": -1.454646856467292,
+    "date": "2026-12-08",
+    "trades": 0,
+    "pnl": 0.0,
     "stopped": false
    },
    "last_check_ms": 0
@@ -134455,22 +134453,26 @@
    [
     1796670833,
     8.55
+   ],
+   [
+    1796704547,
+    8.55
    ]
   ],
   "day": {
-   "date": "2026-12-07",
-   "asks": 5
+   "date": "2026-12-08",
+   "asks": 0
   },
   "seen": {
-   "GOLD": 1796669100000,
-   "SILVER": 1796669100000,
-   "EURUSD": 1796669100000,
-   "GBPUSD": 1796669100000,
-   "BRENT": 1796669100000,
-   "WTI": 1796669100000,
-   "US500": 1796669100000,
-   "BTC": 1796669100000,
-   "ETH": 1796669100000,
+   "GOLD": 1796703300000,
+   "SILVER": 1796703300000,
+   "EURUSD": 1796703300000,
+   "GBPUSD": 1796703300000,
+   "BRENT": 1796703300000,
+   "WTI": 1796703300000,
+   "US500": 1796703300000,
+   "BTC": 1796703300000,
+   "ETH": 1796703300000,
    "NVDA": 1796669100000,
    "AAPL": 1796669100000,
    "TSLA": 1796669100000
@@ -134565,7 +134567,7 @@
    "positions": [],
    "trades": [],
    "day": {
-    "date": "2026-12-07",
+    "date": "2026-12-08",
     "trades": 0,
     "pnl": 0.0,
     "stopped": false
@@ -135244,22 +135246,26 @@
    [
     1796670833,
     10
+   ],
+   [
+    1796704547,
+    10
    ]
   ],
   "day": {
-   "date": "2026-12-07",
-   "asks": 8
+   "date": "2026-12-08",
+   "asks": 0
   },
   "seen": {
-   "GOLD": 1796669100000,
-   "SILVER": 1796669100000,
-   "EURUSD": 1796669100000,
-   "GBPUSD": 1796669100000,
-   "BRENT": 1796669100000,
-   "WTI": 1796669100000,
-   "US500": 1796669100000,
-   "BTC": 1796669100000,
-   "ETH": 1796669100000,
+   "GOLD": 1796703300000,
+   "SILVER": 1796703300000,
+   "EURUSD": 1796703300000,
+   "GBPUSD": 1796703300000,
+   "BRENT": 1796703300000,
+   "WTI": 1796703300000,
+   "US500": 1796703300000,
+   "BTC": 1796703300000,
+   "ETH": 1796703300000,
    "NVDA": 1796669100000,
    "AAPL": 1796669100000,
    "TSLA": 1796669100000
@@ -135365,9 +135371,9 @@
     }
    ],
    "day": {
-    "date": "2026-12-07",
-    "trades": 2,
-    "pnl": -1.2328038853347074,
+    "date": "2026-12-08",
+    "trades": 0,
+    "pnl": 0.0,
     "stopped": false
    },
    "last_check_ms": 0
@@ -136044,22 +136050,26 @@
    [
     1796670833,
     8.77
+   ],
+   [
+    1796704547,
+    8.77
    ]
   ],
   "day": {
-   "date": "2026-12-07",
-   "asks": 4
+   "date": "2026-12-08",
+   "asks": 0
   },
   "seen": {
-   "GOLD": 1796669100000,
-   "SILVER": 1796669100000,
-   "EURUSD": 1796669100000,
-   "GBPUSD": 1796669100000,
-   "BRENT": 1796669100000,
-   "WTI": 1796669100000,
-   "US500": 1796669100000,
-   "BTC": 1796669100000,
-   "ETH": 1796669100000,
+   "GOLD": 1796703300000,
+   "SILVER": 1796703300000,
+   "EURUSD": 1796703300000,
+   "GBPUSD": 1796703300000,
+   "BRENT": 1796703300000,
+   "WTI": 1796703300000,
+   "US500": 1796703300000,
+   "BTC": 1796703300000,
+   "ETH": 1796703300000,
    "NVDA": 1796669100000,
    "AAPL": 1796669100000,
    "TSLA": 1796669100000
