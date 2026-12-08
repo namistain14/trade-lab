@@ -1,7 +1,7 @@
 # trade-lab — SANAL işlem denemesi
 
 > ⚠️ Bu tamamen **sanal (paper) trading**. Hiçbir borsaya emir gitmez, gerçek para yoktur.
-> Son güncelleme: 08.12.2026 07:44 (İstanbul)
+> Son güncelleme: 08.12.2026 07:48 (İstanbul)
 
 ## Bot A — Kripto 1 saatlik trend (x1)
 
@@ -12,7 +12,7 @@
 | Kazanma oranı | %0.0 | %75.0 |
 | Ödenen komisyon/spread | 0.00 $ | 6.58 $ |
 
-**Hesap değeri: 5,224.48 $** (başlangıç 5,000 $, +224.48 $ / %+4.49)
+**Hesap değeri: 5,224.97 $** (başlangıç 5,000 $, +224.97 $ / %+4.50)
 
 Açık pozisyonlar: BTCUSDT short @ 47922.73 (TP 44824.46 / SL 49471.87); ETHUSDT short @ 1491.04 (TP 1402.86 / SL 1535.13)
 
@@ -36,9 +36,9 @@ Son işlemler:
 
 **Hesap değeri: 5,141.81 $** (başlangıç 5,000 $, +141.81 $ / %+2.84)
 
-Son haber analizi (08.12 07:35): Claude puan **-0.20**, güven 0.50 — Piyasa, çarşamba günkü Fed kararı öncesi faiz artırımı beklentisiyle (93 ekonomistin anketi, BofA'nın üç artırım tahmini) temkinli; bu ve DXY'nin 104,7 civarındaki gücü altın için kısa vadede hafif baskılayıcı. Çin MB'nin 25. ay üst üste altın alımı ve İran savaşındaki olası gerileme gibi destekleyici/karşıt unsurlar ise etkiyi sınırlıyor; ayrıca beklentiler büyük ölçüde fiyatlanmış olduğu için güven orta düzeyde.
+Son haber analizi (08.12 07:47): Claude puan **-0.25**, güven 0.50 — Piyasa, çarşamba günkü Fed kararı öncesinde temkinli; 93 ekonomistin tamamı faiz artırımı bekliyor ve bu büyük ölçüde fiyatlanmış durumda. Sıkılaştırma beklentisi ve güçlü dolar (DXY ~104,7) altın için kısa vadede baskılayıcı, Çin'in altın alımı ve İran savaşı ise sınırlı destek sağlıyor.
 
-GPT (gpt-6-luna): puan **-0.18**, güven 0.42 — Fed kararı öncesinde faiz artışı beklentisinin güçlü olması ve altının karar öncesi gerilemesi kısa vadede baskı yaratıyor. Doların 104,70 civarında temkinli seyri ve Çin’in süregelen altın alımları düşüşü sınırlayabilir; İran savaşı kaynaklı riskler ise büyük ölçüde mevcut fiyatlamalara yansımış ol
+GPT (gpt-6-luna): puan **-0.15**, güven 0.35 — Fed kararı öncesi bekleyiş ve faiz artırımı beklentisi kısa vadede altını baskılayabilir; ancak doların temkinli seyri ve Çin’in düzenli altın alımları düşüşü sınırlıyor. Haber akışı çelişkili ve büyük ölçüde beklenti odaklı olduğundan etki hafif negatif görünüyor.
 
 Son işlemler:
 
@@ -81,7 +81,7 @@ Son işlemler:
 | Kazanma oranı | %0.0 | %51.9 |
 | Ödenen komisyon/spread | 0.00 $ | 0.00 $ |
 
-**Hesap değeri: 126,705.55 $** (başlangıç 100,000 $, +26705.55 $ / %+26.71)
+**Hesap değeri: 126,729.26 $** (başlangıç 100,000 $, +26729.26 $ / %+26.73)
 
 Açık pozisyonlar: AAPL long @ 346.66 (TP 351.84 / SL 343.17); QQQ long @ 647.15 (TP 656.99 / SL 640.81); SPY short @ 723.78 (TP 712.05 / SL 730.12)
 
@@ -144,7 +144,9 @@ Son işlemler:
 | Kazanma oranı | %0.0 | %0.0 |
 | Ödenen komisyon/spread | 0.00 $ | 0.00 $ |
 
-**Hesap değeri: 8.77 $** (başlangıç 10 $, -1.23 $ / %-12.33)
+**Hesap değeri: 8.73 $** (başlangıç 10 $, -1.27 $ / %-12.70)
+
+Açık pozisyonlar: GBPUSD short @ 1.30 (TP 1.30 / SL 1.30)
 
 Son işlemler:
 
@@ -156,11 +158,6 @@ Son işlemler:
 ## Son olaylar
 
 ```
-07.12 21:47 AF  Fable BTC: işlem yok, bekle. Sinyaller çelişiyor: 1 saatlik trend aşağı ama fiyat 1s EMA50'nin üstünde, 15 dakikalık yapı yukarı ve kuantum savunma haberi fiyatı destekl
-07.12 21:47 AD  DeepSeek BTC: işlem yok, bekle. 15 dakikalık yükseliş ile 1 saatlik düşüş trendi çelişiyor; fiyat 48125 direncinin altında ve haber akışı karışık. Net bir risk/kazanç kenar
-07.12 21:49 N  NEWS (11 new) score -0.25 conf 0.40: Piyasa beklentisi Fed'in faiz artırımına (sıkılaşma) yöneliyor ve bu reel faizleri yükselterek altın üzerinde baskı yaratıyor; altın 3.800$ desteğini kaybetti ve %1 düştü. İran savaşı ve F-16 düşürülmesi gibi jeopolitik gelişmeler güvenli liman talebini destekleyebilir, Polonya Merkez Bankası'nın altın alım planı ise uzun vadeli destek sağlıyor, ancak bu unsurlar Fed sıkılaşma riskini dengelemeye yetmiyor. Haberlerin bir kısmı eski veya fiyatlanmış olduğundan güven düşük.
-07.12 21:49 N  GPT  score -0.30 conf 0.43: Fed kararı ve ABD TÜFE’si öncesinde faiz artışı beklentileri ile altının 3.800 doların altına çekilmesi kısa vadede baskı yaratıyor. Trump’ın faiz indirimi çağrısı ters yönde olsa da etkisi belirsiz; yeni jeopolitik başlıklar yakın vadeli fiyatlama için sınırlı görünüyor.
-07.12 21:55 B5  SHORT gold 25000 USD x10 @ 3734.24 (TP 3723.04, SL 3741.71; news -0.28)
 07.12 21:58 B6  karar turu: Claude «Piyasa gün genelinde teknoloji ağırlıklı satış baskısında ve son yarım saatte SPY/QQQ hafifçe geri çekiliyor, kapanışa doğru temkinli negatif görünüm hakim.» / GPT «Endekslerde son bölümde satış baskısı artıyor, ancak kapanışa yaklaşık bir saat kala yeni pozisyon için belirgin yön avantajı yok.»
 07.12 22:01 N  NEWS (18 new) score +0.10 conf 0.25: Yeni başlıkların çoğu genel savaş haberi ve gündelik konular; altın fiyatını doğrudan etkileyecek Fed, enflasyon, dolar veya merkez bankası alımı haberi yok. İran savaşı ve Ukrayna gerilimi sürdüğü için hafif bir güvenli liman desteği var, ancak bu haberler büyük ölçüde fiyatlanmış durumda, bu yüzden etki çok sınırlı.
 07.12 22:01 N  GPT  score +0.14 conf 0.28: Ukrayna’ya yeni füze paketi ve Rusya savaşının kışın da sürebileceği açıklaması güvenli liman talebini hafifçe destekleyebilir. Ancak bunlar doğrudan yeni bir çatışma tırmanışı değil; yaptırımların kaldırılması gibi karşıt ve belirsiz haberler de etkiyi sınırlıyor.
@@ -171,6 +168,11 @@ Son işlemler:
 08.12 07:35 N  NEWS (44 new) score -0.20 conf 0.50: Piyasa, çarşamba günkü Fed kararı öncesi faiz artırımı beklentisiyle (93 ekonomistin anketi, BofA'nın üç artırım tahmini) temkinli; bu ve DXY'nin 104,7 civarındaki gücü altın için kısa vadede hafif baskılayıcı. Çin MB'nin 25. ay üst üste altın alımı ve İran savaşındaki olası gerileme gibi destekleyici/karşıt unsurlar ise etkiyi sınırlıyor; ayrıca beklentiler büyük ölçüde fiyatlanmış olduğu için güven orta düzeyde.
 08.12 07:35 N  GPT  score -0.18 conf 0.42: Fed kararı öncesinde faiz artışı beklentisinin güçlü olması ve altının karar öncesi gerilemesi kısa vadede baskı yaratıyor. Doların 104,70 civarında temkinli seyri ve Çin’in süregelen altın alımları düşüşü sınırlayabilir; İran savaşı kaynaklı riskler ise büyük ölçüde mevcut fiyatlamalara yansımış ol
 08.12 07:35 B6  CLOSE long NVDA stop: -456.66 USD
+08.12 07:48 N  NEWS (11 new) score -0.25 conf 0.50: Piyasa, çarşamba günkü Fed kararı öncesinde temkinli; 93 ekonomistin tamamı faiz artırımı bekliyor ve bu büyük ölçüde fiyatlanmış durumda. Sıkılaştırma beklentisi ve güçlü dolar (DXY ~104,7) altın için kısa vadede baskılayıcı, Çin'in altın alımı ve İran savaşı ise sınırlı destek sağlıyor.
+08.12 07:48 N  GPT  score -0.15 conf 0.35: Fed kararı öncesi bekleyiş ve faiz artırımı beklentisi kısa vadede altını baskılayabilir; ancak doların temkinli seyri ve Çin’in düzenli altın alımları düşüşü sınırlıyor. Haber akışı çelişkili ve büyük ölçüde beklenti odaklı olduğundan etki hafif negatif görünüyor.
+08.12 07:48 AF  Fable GBPUSD: işlem yok, bekle. Asya seansında çok dar bir aralıkta, 12 saatlik dibin sadece 1 pip altına sarkma gerçek bir kırılım değil; volatilite çok düşük, Fed öncesi 
+08.12 07:48 AG  GPT GBPUSD: işlem yok, bekle. 1 saatlik eğilim aşağı olsa da son 15 dakikalık kapanış 1.2983 ile hem belirtilen 1.2980 kırılım eşiğinin hem de verilen 1.2982 dip seviyesi
+08.12 07:48 AD  DeepSeek SİNYAL GBPUSD SATIŞ @ 1.29827 (stop %0.13, hedef %0.25, güven 0.6, risk 1.05 USD): Saatlik trend aşağı yönlü ve 15 dakikalık kapanış 12 saatlik düşük seviyenin altına sarktı; stop 1.3000 üzerine, hedef 1.2950 ile risk/kazan
 ```
 
 Günlük analiz raporları: `reports/` klasörü. Ayarlar: `config.yaml`.

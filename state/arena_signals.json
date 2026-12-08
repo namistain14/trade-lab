@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated_ms": 1796705079356,
+ "updated_ms": 1796705335144,
  "start_usd": 10,
  "death_usd": 3,
  "risk_pct": 12,
@@ -77,6 +77,21 @@
      "close_by_ms": 1796666463347,
      "confidence": 0.6,
      "reason": "1 saatlik düşüş trendinde fiyat 1.0880 direncine yaklaştı, RSI aşırı alım bölgesinde ve 15 dakikalık yükseliş ivmesi zayıflıyor; stop son zirvenin üzerinde, hedef 1.0850."
+    },
+    {
+     "id": "a8664a59",
+     "member": "deepseek",
+     "t_ms": 1796705335144,
+     "expires_ms": 1796706235144,
+     "sym": "GBPUSD",
+     "mt5": "GBPUSDm#",
+     "side": "short",
+     "ref_price": 1.29833,
+     "stop_pct": 0.13,
+     "target_pct": 0.25,
+     "close_by_ms": 1796734074688,
+     "confidence": 0.6,
+     "reason": "Saatlik trend aşağı yönlü ve 15 dakikalık kapanış 12 saatlik düşük seviyenin altına sarktı; stop 1.3000 üzerine, hedef 1.2950 ile risk/kazanç uygun."
     }
    ]
   }

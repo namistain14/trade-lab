@@ -125,10 +125,6 @@
   },
   "equity_curve": [
    [
-    1796156274,
-    5145.97
-   ],
-   [
     1796156454,
     5145.97
    ],
@@ -12123,6 +12119,10 @@
    [
     1796705079,
     5224.48
+   ],
+   [
+    1796705335,
+    5224.97
    ]
   ],
   "archive": [
@@ -15197,10 +15197,6 @@
   },
   "equity_curve": [
    [
-    1796156274,
-    4868.5
-   ],
-   [
     1796156454,
     4868.5
    ],
@@ -27195,28 +27191,32 @@
    [
     1796705079,
     4868.5
+   ],
+   [
+    1796705335,
+    4868.5
    ]
   ],
   "news": {
-   "score": -0.2,
+   "score": -0.25,
    "confidence": 0.5,
-   "reason": "Piyasa, \u00e7ar\u015famba g\u00fcnk\u00fc Fed karar\u0131 \u00f6ncesi faiz art\u0131r\u0131m\u0131 beklentisiyle (93 ekonomistin anketi, BofA'n\u0131n \u00fc\u00e7 art\u0131r\u0131m tahmini) temkinli; bu ve DXY'nin 104,7 civar\u0131ndaki g\u00fcc\u00fc alt\u0131n i\u00e7in k\u0131sa vadede hafif bask\u0131lay\u0131c\u0131. \u00c7in MB'nin 25. ay \u00fcst \u00fcste alt\u0131n al\u0131m\u0131 ve \u0130ran sava\u015f\u0131ndaki olas\u0131 gerileme gibi destekleyici/kar\u015f\u0131t unsurlar ise etkiyi s\u0131n\u0131rl\u0131yor; ayr\u0131ca beklentiler b\u00fcy\u00fck \u00f6l\u00e7\u00fcde fiyatlanm\u0131\u015f oldu\u011fu i\u00e7in g\u00fcven orta d\u00fczeyde.",
+   "reason": "Piyasa, \u00e7ar\u015famba g\u00fcnk\u00fc Fed karar\u0131 \u00f6ncesinde temkinli; 93 ekonomistin tamam\u0131 faiz art\u0131r\u0131m\u0131 bekliyor ve bu b\u00fcy\u00fck \u00f6l\u00e7\u00fcde fiyatlanm\u0131\u015f durumda. S\u0131k\u0131la\u015ft\u0131rma beklentisi ve g\u00fc\u00e7l\u00fc dolar (DXY ~104,7) alt\u0131n i\u00e7in k\u0131sa vadede bask\u0131lay\u0131c\u0131, \u00c7in'in alt\u0131n al\u0131m\u0131 ve \u0130ran sava\u015f\u0131 ise s\u0131n\u0131rl\u0131 destek sa\u011fl\u0131yor.",
    "n": 45,
-   "ts": 1796704544346,
-   "new_headlines": 44,
+   "ts": 1796705263144,
+   "new_headlines": 11,
    "key_events": [
-    "\u0130ngiltere Ukrayna'ya yeni f\u00fcze paketi taahh\u00fct etti (eski/fiyatlanm\u0131\u015f gerilim)",
-    "ABD Hazinesi 63 ki\u015fi/kurumu yapt\u0131r\u0131m listesinden \u00e7\u0131kard\u0131 (n\u00f6tr)",
-    "CIA: Rusya'n\u0131n k\u0131\u015f boyunca Ukrayna sava\u015f\u0131n\u0131 bitirmeyece\u011fi \u00f6ng\u00f6r\u00fcs\u00fc (jeopolitik, d\u00fc\u015f\u00fck etki)"
+    "Fed \u00e7ar\u015famba g\u00fcn\u00fc faiz art\u0131r\u0131m\u0131 bekleniyor (93 ekonomistin tamam\u0131)",
+    "Alt\u0131n 3.800 dolar\u0131n alt\u0131nda konsolide oluyor, DXY 104,7 civar\u0131nda",
+    "\u00c7in Merkez Bankas\u0131 25. ay \u00fcst \u00fcste alt\u0131n rezervi art\u0131rd\u0131"
    ],
    "gpt": {
-    "score": -0.18,
-    "confidence": 0.42,
-    "reason": "Fed karar\u0131 \u00f6ncesinde faiz art\u0131\u015f\u0131 beklentisinin g\u00fc\u00e7l\u00fc olmas\u0131 ve alt\u0131n\u0131n karar \u00f6ncesi gerilemesi k\u0131sa vadede bask\u0131 yarat\u0131yor. Dolar\u0131n 104,70 civar\u0131nda temkinli seyri ve \u00c7in\u2019in s\u00fcregelen alt\u0131n al\u0131mlar\u0131 d\u00fc\u015f\u00fc\u015f\u00fc s\u0131n\u0131rlayabilir; \u0130ran sava\u015f\u0131 kaynakl\u0131 riskler ise b\u00fcy\u00fck \u00f6l\u00e7\u00fcde mevcut fiyatlamalara yans\u0131m\u0131\u015f ol",
+    "score": -0.15,
+    "confidence": 0.35,
+    "reason": "Fed karar\u0131 \u00f6ncesi bekleyi\u015f ve faiz art\u0131r\u0131m\u0131 beklentisi k\u0131sa vadede alt\u0131n\u0131 bask\u0131layabilir; ancak dolar\u0131n temkinli seyri ve \u00c7in\u2019in d\u00fczenli alt\u0131n al\u0131mlar\u0131 d\u00fc\u015f\u00fc\u015f\u00fc s\u0131n\u0131rl\u0131yor. Haber ak\u0131\u015f\u0131 \u00e7eli\u015fkili ve b\u00fcy\u00fck \u00f6l\u00e7\u00fcde beklenti odakl\u0131 oldu\u011fundan etki hafif negatif g\u00f6r\u00fcn\u00fcyor.",
     "key_events": [
-     "Fed faiz art\u0131\u015f\u0131 beklentisi alt\u0131n i\u00e7in bask\u0131",
-     "Dolar y\u00fckseli\u015finde temkinli g\u00f6r\u00fcn\u00fcm",
-     "\u00c7in merkez bankas\u0131 25. ay \u00fcst \u00fcste alt\u0131n rezervi art\u0131rd\u0131"
+     "Fed karar\u0131 \u00f6ncesi faiz art\u0131r\u0131m\u0131 beklentisi",
+     "Alt\u0131n 3.800 dolar\u0131n alt\u0131nda yatay seyrediyor",
+     "\u00c7in merkez bankas\u0131 alt\u0131n rezervlerini art\u0131rd\u0131"
     ],
     "model": "gpt-6-luna"
    },
@@ -27224,15 +27224,6 @@
    "score_note": "none"
   },
   "news_history": [
-   {
-    "ts": 1796042655136,
-    "score": -0.4,
-    "confidence": 0.5,
-    "reason": "Fed faiz art\u0131r\u0131m\u0131 beklentileri ve ABD istihdam verisi \u00f6ncesi dolar g\u00fc\u00e7leniyor; bu bask\u0131 alt\u0131n i\u00e7in k\u0131sa vadede olumsuz. \u0130ran ve Ukrayna ile ilgili jeopolitik ba\u015fl\u0131klar g\u00fcvenli liman talebini destekleyebilir, ancak \u00e7o\u011fu eski veya zaten fiyatlanm\u0131\u015f haberler oldu\u011fu i\u00e7in etkisi s\u0131n\u0131rl\u0131 kal\u0131yor.",
-    "new": 20,
-    "gpt_score": null,
-    "gpt_confidence": null
-   },
    {
     "ts": 1796043407800,
     "score": -0.5,
@@ -29923,39 +29914,55 @@
     "new": 44,
     "gpt_score": -0.18,
     "gpt_confidence": 0.42
+   },
+   {
+    "ts": 1796705263144,
+    "score": -0.25,
+    "confidence": 0.5,
+    "reason": "Piyasa, \u00e7ar\u015famba g\u00fcnk\u00fc Fed karar\u0131 \u00f6ncesinde temkinli; 93 ekonomistin tamam\u0131 faiz art\u0131r\u0131m\u0131 bekliyor ve bu b\u00fcy\u00fck \u00f6l\u00e7\u00fcde fiyatlanm\u0131\u015f durumda. S\u0131k\u0131la\u015ft\u0131rma beklentisi ve g\u00fc\u00e7l\u00fc dolar (DXY ~104,7) alt\u0131n i\u00e7in k\u0131sa vadede bask\u0131lay\u0131c\u0131, \u00c7in'in alt\u0131n al\u0131m\u0131 ve \u0130ran sava\u015f\u0131 ise s\u0131n\u0131rl\u0131 destek sa\u011fl\u0131yor.",
+    "new": 11,
+    "gpt_score": -0.15,
+    "gpt_confidence": 0.35
    }
   ],
   "news_calls": {
    "date": "2026-12-08",
-   "n": 1
+   "n": 2
   },
   "news_seen": [
+   "Gold consolidates below $3,800; looks to Fed decision on Wednesday for fresh impetus - www.tmgm.com",
+   "Gold price in India: Rates on December 8 - FXStreet",
+   "Gold loan boom meets price plunge - TradingView",
    "Gold rate today in Hyderabad, December 8, 2026: Check 22K, 24K and 18K gold prices - Hyderabad Mail",
    "Gold Price Forecast: US Jobs Data and Fed Rate Outlook - www.equiti.com",
+   "Aussie dollar near one-year low after RBA hold, Fed looms - The Lufkin Daily News",
    "China's Central Bank Hikes Gold Reserves for 25th Straight Month - Yicai Global",
    "World War II vet shares love of piano, storytelling with young students - CBS News",
+   "Gold Rebounds, Silver Shines: Yellow Metal Above Rs 1,30,000, White Metal Jumps By Rs 3,200 Ahead Of US Fed Policy - NDTV Profit",
    "Navy discloses 14 suicides across carrier strike groups since Iran War began - Stars and Stripes",
    "US Dollar Index (DXY) bulls appear cautious around 104.70-104.75 as Fed stays in focus - www.tmgm.com",
    "Gold Price Jumps $398 in 12 Days. Could AI Encryption Fears Push It to $5,000 Next Quarter? - FXEmpire",
+   "Nasdaq Futures Struggle To Rebound After Tech Rout On AI Jitters, Fed Rate Hike Concerns: TSLA, OKLO, COGT, SOXX In Focus - TradingView",
    "Gold, silver prices today, 8 December: Check retail rates of 24K, 22K gold, 999 silver in Delhi, Mumbai and Kolkata - Livemint",
+   "Gold Rate Today in Muktsar, 08 Dec 2026 - Live 18K, 22K & 24K Gold Prices - Kotak Neo",
+   "Gold Rate Today in Jaunpur, 08 Dec 2026 - Live 18K, 22K & 24K Gold Prices - Kotak Neo",
    "Swiss Franc falls against US Dollar in countdown to Fed-SNB policy | FXStreet - \u0634\u0628\u0643\u0629 \u062a\u0648\u0627\u0635\u0644 \u0627\u0644\u0625\u062e\u0628\u0627\u0631\u064a\u0629",
    "102-year-old Utah World War II veteran still remembers day that changed America - KSL News",
    "Markets turn cautious ahead of the Federal Reserve's decision, with gold edging lower. - Moomoo",
    "War and Khamenei's death test Iran's nuclear taboo - Iran International",
    "Former 'mom influencer' tells parole board she committed 'war-like crimes' against her children - ABC7 Chicago",
+   "Gold Rate Today in India, 08 Dec 2026 - Live 18K, 22K & 24K Gold Prices - Kotak Neo",
    "Pearl Harbor attack transformed Fort McCoy into a major World War II training base - news8000.com",
    "Swiss Franc falls against US Dollar in countdown to Fed-SNB policy - FXStreet",
+   "Gold Rate Today in Hyderabad, 08 Dec 2026 - Live 18K, 22K & 24K Gold Prices - Kotak Neo",
    "At Doha Forum, Iran talks tough on war, nukes and protests - Amwaj.media",
    "Inflation Cooling, Employment Outlook Turning Grim: \"Fire and Ice Stark Contrast\" Revealed in New York Fed November Survey - 36Kr",
    "Gold Price Forecast: XAU/USD defends key 21-day SMA as focus shifts to Fed meeting - FXStreet",
    "How the Iran War Is Pushing \u2018Shadow Tankers\u2019 to Go Legit - WSJ",
    "Democrat Introduces Trump Impeachment Articles Over Iran War: Read in Full - Newsweek",
-   "Gold and silver price today, December 8: Check rates of 24K, 22K gold in Delhi, Mumbai, Kolkata other cities - Moneycontrol.com",
-   "Gold Rate Today in Rajasthan, 08 Dec 2026 - Live 18K, 22K & 24K Gold Prices - Kotak Neo",
-   "Gold prices reverse and recover after a night's decline - Laodong.vn",
+   "Gold Rate Today In Maharashtra: Check 22K, 24K Prices In Mumbai, Pune, Nagpur And Other Cities On Dec. 8 - NDTV Profit",
    "US Dollar Index (DXY) bulls seem hesitant near 104.70-104.75 as focus remains on Fed - FXStreet",
    "All 93 Economists in Reuters Poll See a Fed Rate Hike Wednesday\u2014But the Bigger Question Is What Comes Next - Latin Times",
-   "Gold Rate Today in Andhra Pradesh, 08 Dec 2026 - Live 18K, 22K & 24K Gold Prices - Kotak Neo",
    "Gold Rate Today in Uttar Pradesh, 08 Dec 2026 - Live 18K, 22K & 24K Gold Prices - Kotak Neo",
    "One of last surviving second world war Navajo code talkers dies aged (about) 101 - The Guardian",
    "Goldman\u2019s Rich Privorotsky on Wall Street\u2019s 48-Hour Risk Window and the Rising AI Tax - The Dark Side Of The Boom",
@@ -29966,23 +29973,11 @@
    "14 US Sailors Died By Suicide Across Navy Carriers Since Iran War Began: Report - NDTV",
    "Gold Steadies as Focus Turns to Federal Reserve\u2019s Rate-Hike Path - Bloomberg.com",
    "Gold (XAUUSD), Silver, Platinum Forecasts \u2013 Gold Pulls Back As Appetite For Risk Declines - FXEmpire",
-   "News by CNBC TV18 on TradingView, 2026-12-08 \u2014 cnbctv:bdc866c41094b:0 - TradingView",
-   "Gold holds steady as markets await Fed decision - Reuters",
    "Russian Offensive Campaign Assessment, December 7, 2026 - Institute for the Study of War",
-   "Gold Price Analysis Today | Forex Gold Analysis | XAU/USD Analysis - December 8, 2026 - Mitrade",
-   "Navy Reports 14 Suicides and 124 Attempts on Carriers This Year - The New York Times",
-   "Moment French billionaire is slapped in the face as he arrives at court",
-   "Bank of America Urges Buying Dollar Dips, Bets on Three Straight Fed Hikes, Sees Euro Falling 6% in First Half of Next Year - BigGo Finance",
-   "New Zealand Dollar flatlines around 0.5400 vs subdued USD; Fed policy update awaited - FXStreet",
-   "Gold Rate Today in Bihar, 08 Dec 2026 - Live 18K, 22K & 24K Gold Prices - Kotak Neo"
+   "Gold Price Analysis Today | Forex Gold Analysis | XAU/USD Analysis - December 8, 2026 - Mitrade"
   ]
  },
  "log": [
-  "07.12 07:30 B  NEWS failed: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011ChmjjmLY4qFUgHbfhhuy4, path: /v1/messages, type: invalid_request_error)",
-  "07.12 07:33 B  NEWS failed: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011Chmjy6bXf3HNGQEd3aRjs, path: /v1/messages, type: invalid_request_error)",
-  "07.12 07:36 B  NEWS failed: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011ChmkCKhSAsb2f6kC54Mun, path: /v1/messages, type: invalid_request_error)",
-  "07.12 07:37 B  NEWS failed: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011ChmkFSLcv62awvTX9y7cH, path: /v1/messages, type: invalid_request_error)",
-  "07.12 07:40 B  NEWS failed: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011ChmkUeZShBLQ3vFCoSvjF, path: /v1/messages, type: invalid_request_error)",
   "07.12 07:43 B  NEWS failed: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011Chmkhv3DwNyvBjHqESV2m, path: /v1/messages, type: invalid_request_error)",
   "07.12 07:46 B  NEWS failed: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011ChmkwCX2z4bqEnN157zoo, path: /v1/messages, type: invalid_request_error)",
   "07.12 07:49 B  NEWS failed: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011ChmmAVnDnD9n5rAN3QdQg, path: /v1/messages, type: invalid_request_error)",
@@ -30277,7 +30272,12 @@
   "08.12 07:35 B5  CLOSE short stop (gap): -125.51 USD",
   "08.12 07:35 N  NEWS (44 new) score -0.20 conf 0.50: Piyasa, \u00e7ar\u015famba g\u00fcnk\u00fc Fed karar\u0131 \u00f6ncesi faiz art\u0131r\u0131m\u0131 beklentisiyle (93 ekonomistin anketi, BofA'n\u0131n \u00fc\u00e7 art\u0131r\u0131m tahmini) temkinli; bu ve DXY'nin 104,7 civar\u0131ndaki g\u00fcc\u00fc alt\u0131n i\u00e7in k\u0131sa vadede hafif bask\u0131lay\u0131c\u0131. \u00c7in MB'nin 25. ay \u00fcst \u00fcste alt\u0131n al\u0131m\u0131 ve \u0130ran sava\u015f\u0131ndaki olas\u0131 gerileme gibi destekleyici/kar\u015f\u0131t unsurlar ise etkiyi s\u0131n\u0131rl\u0131yor; ayr\u0131ca beklentiler b\u00fcy\u00fck \u00f6l\u00e7\u00fcde fiyatlanm\u0131\u015f oldu\u011fu i\u00e7in g\u00fcven orta d\u00fczeyde.",
   "08.12 07:35 N  GPT  score -0.18 conf 0.42: Fed karar\u0131 \u00f6ncesinde faiz art\u0131\u015f\u0131 beklentisinin g\u00fc\u00e7l\u00fc olmas\u0131 ve alt\u0131n\u0131n karar \u00f6ncesi gerilemesi k\u0131sa vadede bask\u0131 yarat\u0131yor. Dolar\u0131n 104,70 civar\u0131nda temkinli seyri ve \u00c7in\u2019in s\u00fcregelen alt\u0131n al\u0131mlar\u0131 d\u00fc\u015f\u00fc\u015f\u00fc s\u0131n\u0131rlayabilir; \u0130ran sava\u015f\u0131 kaynakl\u0131 riskler ise b\u00fcy\u00fck \u00f6l\u00e7\u00fcde mevcut fiyatlamalara yans\u0131m\u0131\u015f ol",
-  "08.12 07:35 B6  CLOSE long NVDA stop: -456.66 USD"
+  "08.12 07:35 B6  CLOSE long NVDA stop: -456.66 USD",
+  "08.12 07:48 N  NEWS (11 new) score -0.25 conf 0.50: Piyasa, \u00e7ar\u015famba g\u00fcnk\u00fc Fed karar\u0131 \u00f6ncesinde temkinli; 93 ekonomistin tamam\u0131 faiz art\u0131r\u0131m\u0131 bekliyor ve bu b\u00fcy\u00fck \u00f6l\u00e7\u00fcde fiyatlanm\u0131\u015f durumda. S\u0131k\u0131la\u015ft\u0131rma beklentisi ve g\u00fc\u00e7l\u00fc dolar (DXY ~104,7) alt\u0131n i\u00e7in k\u0131sa vadede bask\u0131lay\u0131c\u0131, \u00c7in'in alt\u0131n al\u0131m\u0131 ve \u0130ran sava\u015f\u0131 ise s\u0131n\u0131rl\u0131 destek sa\u011fl\u0131yor.",
+  "08.12 07:48 N  GPT  score -0.15 conf 0.35: Fed karar\u0131 \u00f6ncesi bekleyi\u015f ve faiz art\u0131r\u0131m\u0131 beklentisi k\u0131sa vadede alt\u0131n\u0131 bask\u0131layabilir; ancak dolar\u0131n temkinli seyri ve \u00c7in\u2019in d\u00fczenli alt\u0131n al\u0131mlar\u0131 d\u00fc\u015f\u00fc\u015f\u00fc s\u0131n\u0131rl\u0131yor. Haber ak\u0131\u015f\u0131 \u00e7eli\u015fkili ve b\u00fcy\u00fck \u00f6l\u00e7\u00fcde beklenti odakl\u0131 oldu\u011fundan etki hafif negatif g\u00f6r\u00fcn\u00fcyor.",
+  "08.12 07:48 AF  Fable GBPUSD: i\u015flem yok, bekle. Asya seans\u0131nda \u00e7ok dar bir aral\u0131kta, 12 saatlik dibin sadece 1 pip alt\u0131na sarkma ger\u00e7ek bir k\u0131r\u0131l\u0131m de\u011fil; volatilite \u00e7ok d\u00fc\u015f\u00fck, Fed \u00f6ncesi ",
+  "08.12 07:48 AG  GPT GBPUSD: i\u015flem yok, bekle. 1 saatlik e\u011filim a\u015fa\u011f\u0131 olsa da son 15 dakikal\u0131k kapan\u0131\u015f 1.2983 ile hem belirtilen 1.2980 k\u0131r\u0131l\u0131m e\u015fi\u011finin hem de verilen 1.2982 dip seviyesi",
+  "08.12 07:48 AD  DeepSeek S\u0130NYAL GBPUSD SATI\u015e @ 1.29827 (stop %0.13, hedef %0.25, g\u00fcven 0.6, risk 1.05 USD): Saatlik trend a\u015fa\u011f\u0131 y\u00f6nl\u00fc ve 15 dakikal\u0131k kapan\u0131\u015f 12 saatlik d\u00fc\u015f\u00fck seviyenin alt\u0131na sarkt\u0131; stop 1.3000 \u00fczerine, hedef 1.2950 ile risk/kazan"
  ],
  "gold_big": {
   "account": {
@@ -30464,10 +30464,6 @@
   },
   "equity_curve": [
    [
-    1796156274,
-    4963.78
-   ],
-   [
     1796156454,
     4963.78
    ],
@@ -42461,6 +42457,10 @@
    ],
    [
     1796705079,
+    4963.78
+   ],
+   [
+    1796705335,
     4963.78
    ]
   ],
@@ -42576,10 +42576,6 @@
   },
   "equity_curve": [
    [
-    1796156274,
-    4975.18
-   ],
-   [
     1796156454,
     4975.18
    ],
@@ -54573,6 +54569,10 @@
    ],
    [
     1796705079,
+    4975.18
+   ],
+   [
+    1796705335,
     4975.18
    ]
   ],
@@ -54658,10 +54658,6 @@
   },
   "equity_curve": [
    [
-    1796156274,
-    4993.28
-   ],
-   [
     1796156454,
     4993.28
    ],
@@ -66655,6 +66651,10 @@
    ],
    [
     1796705079,
+    4993.28
+   ],
+   [
+    1796705335,
     4993.28
    ]
   ]
@@ -66865,10 +66865,6 @@
   },
   "equity_curve": [
    [
-    1796156274,
-    4969.22
-   ],
-   [
     1796156454,
     4969.22
    ],
@@ -78862,6 +78858,10 @@
    ],
    [
     1796705079,
+    4969.22
+   ],
+   [
+    1796705335,
     4969.22
    ]
   ],
@@ -83065,10 +83065,6 @@
    "last_check_ms": 0
   },
   "equity_curve": [
-   [
-    1796156274,
-    5297.35
-   ],
    [
     1796156454,
     5297.35
@@ -95064,6 +95060,10 @@
    [
     1796705079,
     5141.81
+   ],
+   [
+    1796705335,
+    5141.81
    ]
   ],
   "news_calls": {
@@ -95300,7 +95300,7 @@
      "entry_cost": 0.0,
      "friction": 0.0,
      "note": "Claude 0.55: G\u00fcn\u00fcn d\u00fc\u015f\u00fc\u015f\u00fcne ra\u011fmen son bir saatte toparlanma ve y\u00fckselen dipler k\u0131sa vadeli bir tepki al\u0131m\u0131na i\u015faret ediyor. | GPT 0.6: Son saatteki y\u00fckseli\u015f ve toparlanan kapan\u0131\u015flar k\u0131sa vadeli tepki al\u0131m\u0131n\u0131 destekliyor.",
-     "cur": 647.87
+     "cur": 648.0
     },
     {
      "id": "e493cba3-bbd9-4515-9d38-64e39fcb9e47",
@@ -95314,7 +95314,7 @@
      "entry_cost": 0.0,
      "friction": 0.0,
      "note": "Claude 0.52: Endeks g\u00fcn i\u00e7inde d\u00fc\u015f\u00fck tepeler yap\u0131yor ve son bir saatte zay\u0131fl\u0131k s\u00fcr\u00fcyor; trend y\u00f6n\u00fcnde \u0131l\u0131ml\u0131 bir k\u0131sa pozisyon. | GPT 0.6: Son kapan\u0131\u015flardaki a\u015fa\u011f\u0131 y\u00f6nl\u00fc yap\u0131 ve zay\u0131f tepki, s\u0131n\u0131rl\u0131 d\u00fc\u015f\u00fc\u015fe ra\u011fmen sat\u0131\u015f devam\u0131 lehine \u0131l\u0131ml\u0131 avantaj sunuyor.",
-     "cur": 722.91
+     "cur": 722.92
     }
    ],
    "trades": [
@@ -96779,18 +96779,14 @@
    ],
    "day": {
     "date": "2026-12-08",
-    "pnl": -1477.63,
+    "pnl": -1453.92,
     "trades": 2,
     "stopped": false
    },
    "last_check_ms": 0,
-   "equity": 126705.55
+   "equity": 126729.26
   },
   "equity_curve": [
-   [
-    1796156274,
-    128183.18
-   ],
    [
     1796156454,
     128183.18
@@ -108786,6 +108782,10 @@
    [
     1796705079,
     126705.55
+   ],
+   [
+    1796705335,
+    126729.26
    ]
   ],
   "open": {
@@ -108890,7 +108890,7 @@
   "premarket_day": "2026-12-07",
   "alpaca": {
    "multiplier": "4",
-   "buying_power": "49038.22",
+   "buying_power": "49100.36",
    "daytrading_buying_power": null
   },
   "rebuilt": "v2"
@@ -109002,10 +109002,6 @@
    "last_check_ms": 0
   },
   "equity_curve": [
-   [
-    1796156274,
-    4876.96
-   ],
    [
     1796156454,
     4876.96
@@ -121000,6 +120996,10 @@
    ],
    [
     1796705079,
+    4876.96
+   ],
+   [
+    1796705335,
     4876.96
    ]
   ],
@@ -121258,10 +121258,6 @@
   },
   "equity_curve": [
    [
-    1796156274,
-    100
-   ],
-   [
     1796156454,
     100
    ],
@@ -133255,6 +133251,10 @@
    ],
    [
     1796705079,
+    100
+   ],
+   [
+    1796705335,
     100
    ]
   ],
@@ -133671,8 +133671,8 @@
    "NVDA": 1796669100000,
    "AAPL": 1796669100000,
    "TSLA": 1796669100000,
-   "BRENT": 1796703300000,
-   "WTI": 1796703300000
+   "BRENT": 1796704200000,
+   "WTI": 1796704200000
   },
   "cal": {
    "ts": 1796641366585,
@@ -134469,22 +134469,26 @@
    [
     1796705079,
     8.55
+   ],
+   [
+    1796705335,
+    8.55
    ]
   ],
   "day": {
    "date": "2026-12-08",
-   "asks": 0
+   "asks": 1
   },
   "seen": {
-   "GOLD": 1796703300000,
-   "SILVER": 1796703300000,
-   "EURUSD": 1796703300000,
-   "GBPUSD": 1796703300000,
-   "BRENT": 1796703300000,
-   "WTI": 1796703300000,
-   "US500": 1796703300000,
-   "BTC": 1796703300000,
-   "ETH": 1796703300000,
+   "GOLD": 1796704200000,
+   "SILVER": 1796704200000,
+   "EURUSD": 1796704200000,
+   "GBPUSD": 1796704200000,
+   "BRENT": 1796704200000,
+   "WTI": 1796704200000,
+   "US500": 1796704200000,
+   "BTC": 1796704200000,
+   "ETH": 1796704200000,
    "NVDA": 1796669100000,
    "AAPL": 1796669100000,
    "TSLA": 1796669100000
@@ -134493,10 +134497,11 @@
    "BRENT": 1796657455422,
    "US500": 1796662026895,
    "SILVER": 1796663878126,
-   "BTC": 1796669214584
+   "BTC": 1796669214584,
+   "GBPUSD": 1796705268071
   },
   "cal": {
-   "ts": 1796663877066,
+   "ts": 1796705266997,
    "events": [
     {
      "t": 1796842800000,
@@ -134533,10 +134538,10 @@
    ],
    "ok": true
   },
-  "last_ask": 1796669214584,
+  "last_ask": 1796705268071,
   "view": {
-   "ts": 1796669217350,
-   "claude": "Bitcoin \u2014 wait (0.30): Sinyaller \u00e7eli\u015fiyor: 1 saatlik trend a\u015fa\u011f\u0131 ama fiyat 1s EMA50'nin \u00fcst\u00fcnde, 15 dakikal\u0131k yap\u0131 yukar\u0131 ve kuantum savunma haberi fiyat\u0131 destekliyor. Net bir avantaj yok, 12 saatlik aral\u0131\u011f\u0131n ortas\u0131nda i\u015flem a\u00e7mak yerine bekliyorum.",
+   "ts": 1796705270043,
+   "claude": "GBP/USD \u2014 wait (0.70): Asya seans\u0131nda \u00e7ok dar bir aral\u0131kta, 12 saatlik dibin sadece 1 pip alt\u0131na sarkma ger\u00e7ek bir k\u0131r\u0131l\u0131m de\u011fil; volatilite \u00e7ok d\u00fc\u015f\u00fck, Fed \u00f6ncesi piyasa y\u00f6ns\u00fcz ve spread maliyeti hedefe g\u00f6re y\u00fcksek. Net bir avantaj yok, bekliyorum.",
    "gpt": "claude-fable-5-2"
   },
   "signals": [
@@ -135274,22 +135279,26 @@
    [
     1796705079,
     10
+   ],
+   [
+    1796705335,
+    10
    ]
   ],
   "day": {
    "date": "2026-12-08",
-   "asks": 0
+   "asks": 1
   },
   "seen": {
-   "GOLD": 1796703300000,
-   "SILVER": 1796703300000,
-   "EURUSD": 1796703300000,
-   "GBPUSD": 1796703300000,
-   "BRENT": 1796703300000,
-   "WTI": 1796703300000,
-   "US500": 1796703300000,
-   "BTC": 1796703300000,
-   "ETH": 1796703300000,
+   "GOLD": 1796704200000,
+   "SILVER": 1796704200000,
+   "EURUSD": 1796704200000,
+   "GBPUSD": 1796704200000,
+   "BRENT": 1796704200000,
+   "WTI": 1796704200000,
+   "US500": 1796704200000,
+   "BTC": 1796704200000,
+   "ETH": 1796704200000,
    "NVDA": 1796669100000,
    "AAPL": 1796669100000,
    "TSLA": 1796669100000
@@ -135300,10 +135309,11 @@
    "GOLD": 1796647642858,
    "SILVER": 1796649404514,
    "AAPL": 1796655611784,
-   "US500": 1796659318072
+   "US500": 1796659318072,
+   "GBPUSD": 1796705270190
   },
   "cal": {
-   "ts": 1796642135562,
+   "ts": 1796705270098,
    "events": [
     {
      "t": 1796842800000,
@@ -135340,10 +135350,10 @@
    ],
    "ok": true
   },
-  "last_ask": 1796659318072,
+  "last_ask": 1796705270190,
   "view": {
-   "ts": 1796659323436,
-   "claude": "S&P 500 index \u2014 wait (0.80): 1 saatlik ve 15 dakikal\u0131k yap\u0131 d\u00fc\u015f\u00fc\u015f y\u00f6n\u00fcnde; ancak fiyat 5 g\u00fcnl\u00fck dibin hemen \u00fczerinde, RSI d\u00fc\u015f\u00fck ve haberler net bir y\u00f6n teyidi vermiyor. 7241 alt\u0131ndaki k\u0131r\u0131lman\u0131n ba\u015far\u0131s\u0131z bir geri testle do\u011frulanmas\u0131n\u0131 bekliyorum; mevcut veriler maliye",
+   "ts": 1796705274687,
+   "claude": "GBP/USD \u2014 wait (0.91): 1 saatlik e\u011filim a\u015fa\u011f\u0131 olsa da son 15 dakikal\u0131k kapan\u0131\u015f 1.2983 ile hem belirtilen 1.2980 k\u0131r\u0131l\u0131m e\u015fi\u011finin hem de verilen 1.2982 dip seviyesinin \u00fczerinde; a\u015fa\u011f\u0131 k\u0131r\u0131l\u0131m do\u011frulanm\u0131yor. 4 saatlik e\u011filim belirsiz ve haberler GBP/USD y\u00f6n\u00fcnde net",
    "gpt": "gpt-6-astra"
   }
  },
@@ -135351,7 +135361,22 @@
   "account": {
    "balance": 8.767196114665293,
    "start": 10,
-   "positions": [],
+   "positions": [
+    {
+     "id": "6542b933",
+     "symbol": "GBPUSD",
+     "side": "short",
+     "qty": 620,
+     "entry": 1.2982707030165195,
+     "tp": 1.2950250262589782,
+     "sl": 1.299958454930441,
+     "opened_ms": 1796705335144,
+     "entry_cost": 0.0,
+     "max_hold_min": 480,
+     "margin": 8.049278358702422,
+     "note": "Saatlik trend a\u015fa\u011f\u0131 y\u00f6nl\u00fc ve 15 dakikal\u0131k kapan\u0131\u015f 12 saatlik d\u00fc\u015f\u00fck seviyenin alt\u0131na sarkt\u0131; stop 1.3000 \u00fczerine, hedef 1.2950 ile risk/kazan\u00e7 uygun."
+    }
+   ],
    "trades": [
     {
      "id": "93c6d084",
@@ -135396,7 +135421,7 @@
    ],
    "day": {
     "date": "2026-12-08",
-    "trades": 0,
+    "trades": 1,
     "pnl": 0.0,
     "stopped": false
    },
@@ -136090,22 +136115,26 @@
    [
     1796705079,
     8.77
+   ],
+   [
+    1796705335,
+    8.73
    ]
   ],
   "day": {
    "date": "2026-12-08",
-   "asks": 0
+   "asks": 1
   },
   "seen": {
-   "GOLD": 1796703300000,
-   "SILVER": 1796703300000,
-   "EURUSD": 1796703300000,
-   "GBPUSD": 1796703300000,
-   "BRENT": 1796703300000,
-   "WTI": 1796703300000,
-   "US500": 1796703300000,
-   "BTC": 1796703300000,
-   "ETH": 1796703300000,
+   "GOLD": 1796704200000,
+   "SILVER": 1796704200000,
+   "EURUSD": 1796704200000,
+   "GBPUSD": 1796704200000,
+   "BRENT": 1796704200000,
+   "WTI": 1796704200000,
+   "US500": 1796704200000,
+   "BTC": 1796704200000,
+   "ETH": 1796704200000,
    "NVDA": 1796669100000,
    "AAPL": 1796669100000,
    "TSLA": 1796669100000
@@ -136114,10 +136143,11 @@
    "BRENT": 1796642142775,
    "EURUSD": 1796644864263,
    "SILVER": 1796667350937,
-   "BTC": 1796669217592
+   "BTC": 1796669217592,
+   "GBPUSD": 1796705274834
   },
   "cal": {
-   "ts": 1796667350011,
+   "ts": 1796705274737,
    "events": [
     {
      "t": 1796842800000,
@@ -136152,12 +136182,12 @@
      "title": "CPI y/y"
     }
    ],
-   "ok": true
+   "ok": false
   },
-  "last_ask": 1796669217592,
+  "last_ask": 1796705274834,
   "view": {
-   "ts": 1796669248450,
-   "claude": "Bitcoin \u2014 wait (0.30): 15 dakikal\u0131k y\u00fckseli\u015f ile 1 saatlik d\u00fc\u015f\u00fc\u015f trendi \u00e7eli\u015fiyor; fiyat 48125 direncinin alt\u0131nda ve haber ak\u0131\u015f\u0131 kar\u0131\u015f\u0131k. Net bir risk/kazan\u00e7 kenar\u0131 olu\u015fmad\u0131\u011f\u0131 i\u00e7in bekliyorum.",
+   "ts": 1796705335143,
+   "claude": "GBP/USD \u2014 short (0.60): Saatlik trend a\u015fa\u011f\u0131 y\u00f6nl\u00fc ve 15 dakikal\u0131k kapan\u0131\u015f 12 saatlik d\u00fc\u015f\u00fck seviyenin alt\u0131na sarkt\u0131; stop 1.3000 \u00fczerine, hedef 1.2950 ile risk/kazan\u00e7 uygun.",
    "gpt": "deepseek-v4-pro"
   },
   "signals": [
@@ -136190,6 +136220,21 @@
     "close_by_ms": 1796666463347,
     "confidence": 0.6,
     "reason": "1 saatlik d\u00fc\u015f\u00fc\u015f trendinde fiyat 1.0880 direncine yakla\u015ft\u0131, RSI a\u015f\u0131r\u0131 al\u0131m b\u00f6lgesinde ve 15 dakikal\u0131k y\u00fckseli\u015f ivmesi zay\u0131fl\u0131yor; stop son zirvenin \u00fczerinde, hedef 1.0850."
+   },
+   {
+    "id": "a8664a59",
+    "member": "deepseek",
+    "t_ms": 1796705335144,
+    "expires_ms": 1796706235144,
+    "sym": "GBPUSD",
+    "mt5": "GBPUSDm#",
+    "side": "short",
+    "ref_price": 1.29833,
+    "stop_pct": 0.13,
+    "target_pct": 0.25,
+    "close_by_ms": 1796734074688,
+    "confidence": 0.6,
+    "reason": "Saatlik trend a\u015fa\u011f\u0131 y\u00f6nl\u00fc ve 15 dakikal\u0131k kapan\u0131\u015f 12 saatlik d\u00fc\u015f\u00fck seviyenin alt\u0131na sarkt\u0131; stop 1.3000 \u00fczerine, hedef 1.2950 ile risk/kazan\u00e7 uygun."
    }
   ]
  }
