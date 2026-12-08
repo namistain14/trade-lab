@@ -1,7 +1,7 @@
 # trade-lab — SANAL işlem denemesi
 
 > ⚠️ Bu tamamen **sanal (paper) trading**. Hiçbir borsaya emir gitmez, gerçek para yoktur.
-> Son güncelleme: 08.12.2026 08:17 (İstanbul)
+> Son güncelleme: 08.12.2026 08:20 (İstanbul)
 
 ## Bot A — Kripto 1 saatlik trend (x1)
 
@@ -12,7 +12,7 @@
 | Kazanma oranı | %0.0 | %75.0 |
 | Ödenen komisyon/spread | 0.00 $ | 6.58 $ |
 
-**Hesap değeri: 5,212.73 $** (başlangıç 5,000 $, +212.73 $ / %+4.25)
+**Hesap değeri: 5,210.26 $** (başlangıç 5,000 $, +210.26 $ / %+4.21)
 
 Açık pozisyonlar: BTCUSDT short @ 47922.73 (TP 44824.46 / SL 49471.87); ETHUSDT short @ 1491.04 (TP 1402.86 / SL 1535.13)
 
@@ -81,7 +81,7 @@ Son işlemler:
 | Kazanma oranı | %0.0 | %51.9 |
 | Ödenen komisyon/spread | 0.00 $ | 0.00 $ |
 
-**Hesap değeri: 126,772.79 $** (başlangıç 100,000 $, +26772.79 $ / %+26.77)
+**Hesap değeri: 126,768.24 $** (başlangıç 100,000 $, +26768.24 $ / %+26.77)
 
 Açık pozisyonlar: AAPL long @ 346.66 (TP 351.84 / SL 343.17); QQQ long @ 647.15 (TP 656.99 / SL 640.81); SPY short @ 723.78 (TP 712.05 / SL 730.12)
 
@@ -144,7 +144,7 @@ Son işlemler:
 | Kazanma oranı | %0.0 | %0.0 |
 | Ödenen komisyon/spread | 0.00 $ | 0.00 $ |
 
-**Hesap değeri: 8.83 $** (başlangıç 10 $, -1.17 $ / %-11.65)
+**Hesap değeri: 8.82 $** (başlangıç 10 $, -1.18 $ / %-11.76)
 
 Açık pozisyonlar: GBPUSD short @ 1.30 (TP 1.30 / SL 1.30)
 
