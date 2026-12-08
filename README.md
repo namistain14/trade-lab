@@ -1,7 +1,7 @@
 # trade-lab — SANAL işlem denemesi
 
 > ⚠️ Bu tamamen **sanal (paper) trading**. Hiçbir borsaya emir gitmez, gerçek para yoktur.
-> Son güncelleme: 08.12.2026 19:29 (İstanbul)
+> Son güncelleme: 08.12.2026 19:32 (İstanbul)
 
 ## Bot A — Kripto 1 saatlik trend (x1)
 
@@ -12,7 +12,7 @@
 | Kazanma oranı | %0.0 | %75.0 |
 | Ödenen komisyon/spread | 0.00 $ | 6.58 $ |
 
-**Hesap değeri: 5,286.15 $** (başlangıç 5,000 $, +286.15 $ / %+5.72)
+**Hesap değeri: 5,289.10 $** (başlangıç 5,000 $, +289.10 $ / %+5.78)
 
 Açık pozisyonlar: BTCUSDT short @ 47922.73 (TP 44824.46 / SL 49471.87); ETHUSDT short @ 1491.04 (TP 1402.86 / SL 1535.13)
 
@@ -36,9 +36,9 @@ Son işlemler:
 
 **Hesap değeri: 5,141.81 $** (başlangıç 5,000 $, +141.81 $ / %+2.84)
 
-Son haber analizi (08.12 19:20): Claude puan **+0.08**, güven 0.30 — Haberlerin çoğu İran yaptırımları ve bilinen jeopolitik gelişmeler olup büyük ölçüde fiyatlanmış durumda; ağırlıklı etki zayıf. Trump'ın Fed'e faiz indirimi talebi ve "gerçek enflasyon yok" söylemi altın için hafif boğa, buna karşılık "Dollar positive US economic news" başlığı dolar gücü üzerinden hafif ayı etkisi yaratıyor; İran savaşının sürmesi güvenli liman talebini sınırlı destekliyor.
+Son haber analizi (08.12 19:32): Claude puan **-0.35**, güven 0.50 — Yeni haberlerin ağırlığı baskı yönünde: Fed'in Trump'ın indirim talebine rağmen faiz artırmaya hazır olduğu haberi reel faiz ve Fed beklentileri açısından altın için olumsuz, ABD doları da pozitif ekonomik verilerle güçleniyor. Jeopolitik tarafta İran'a yönelik yeni ABD yaptırımları güvenli liman talebini bir miktar destekliyor ancak bu haberler büyük ölçüde fiyatlanmış durumda; ETF'lerde ardışık girişlerin sona ermesi de zayıf bir sinyal. Sinyaller karışık olduğu için güven orta düzeyde tutuldu.
 
-GPT (gpt-6-luna): puan **+0.12**, güven 0.34 — İran’a yönelik yeni yaptırımlar ve Rusya-Japonya arasındaki füze gerilimi güvenli liman talebini sınırlı ölçüde destekleyebilir. Ancak ABD verilerinin doları güçlendirdiği haberi altın için ters yönde; kısa vadeli etki bu nedenle zayıf ve karışık görünüyor.
+GPT (gpt-6-luna): puan **-0.20**, güven 0.40 — ETF giriş serisinin sona ermesi ve Fed’in faiz artırabileceğine dair haber, dolar ve faiz beklentileri kanalıyla altını kısa vadede baskılayabilir. İran’a yönelik yeni yaptırımlar güvenli liman talebini destekleyebilir; haber akışı karışık ve kısa vadeli fiyat etkisi belirsiz.
 
 Son işlemler:
 
@@ -81,7 +81,7 @@ Son işlemler:
 | Kazanma oranı | %0.0 | %51.9 |
 | Ödenen komisyon/spread | 0.00 $ | 0.00 $ |
 
-**Hesap değeri: 127,438.46 $** (başlangıç 100,000 $, +27438.46 $ / %+27.44)
+**Hesap değeri: 127,187.38 $** (başlangıç 100,000 $, +27187.38 $ / %+27.19)
 
 Açık pozisyonlar: AAPL long @ 346.66 (TP 351.84 / SL 343.17); QQQ long @ 647.15 (TP 656.99 / SL 640.81); SPY short @ 723.78 (TP 712.05 / SL 730.12)
 
@@ -157,10 +157,6 @@ Son işlemler:
 ## Son olaylar
 
 ```
-08.12 18:58 AF  Fable US500: short dedi ama en küçük işlem bile risk sınırını aşıyor, açılmadı
-08.12 18:58 AG  GPT SILVER: işlem yok, bekle. Saatlik trend yukarı etiketlense de fiyat saatlik EMA50’nin ve 15 dakikalık ortalamaların altında; RSI’daki toparlanma henüz dönüşü doğrulam
-08.12 18:58 AD  KAPANDI GBPUSD short time limit: -0.38 USD (gölge hesap, bakiye 8.39)
-08.12 18:58 AD  DeepSeek US500: short dedi ama en küçük işlem bile risk sınırını aşıyor, açılmadı
 08.12 19:08 N  NEWS (7 new) score +0.05 conf 0.30: Yeni haberlerin çoğu İran'a yönelik rutin ABD yaptırımları olup büyük bir jeopolitik şok içermiyor ve kısmen fiyatlanmış durumda; ayrıca yaptırımların bazı gemilere gevşetildiği yönündeki çelişkili haberler etkiyi sınırlıyor. Dolar tarafındaki olumlu ABD ekonomik verileri gold için hafif negatifken, Trump'ın Fed'den faiz indirimi talebi hafif pozitif; net etki sınırlı.
 08.12 19:08 N  GPT  score +0.10 conf 0.32: İran petrol taşımacılığına yönelik yeni ABD yaptırımları güvenli liman talebini hafifçe destekleyebilir. Ancak güçlü dolar haberi ve Fed kararı öncesindeki belirsizlik bu etkiyi sınırlıyor; kısa vadeli yön net değil.
 08.12 19:08 B6  karar turu: Claude «Endeksler öğleden sonraya hafif zayıf ve yatay bir görünümle giriyor; son bir saatteki satış baskısı teknoloji hisselerinde belirgin.» / GPT «Endekslerde saatlik eğilim aşağı olsa da son tepki yükselişi nedeniyle agresif satış yerine göreli zayıflığa dayalı seçici kısa pozisyon daha uygun.»
@@ -172,6 +168,10 @@ Son işlemler:
 08.12 19:20 N  GPT  score +0.12 conf 0.34: İran’a yönelik yeni yaptırımlar ve Rusya-Japonya arasındaki füze gerilimi güvenli liman talebini sınırlı ölçüde destekleyebilir. Ancak ABD verilerinin doları güçlendirdiği haberi altın için ters yönde; kısa vadeli etki bu nedenle zayıf ve karışık görünüyor.
 08.12 19:20 B6  karar turu: Claude «Endeksler öğleden sonra hafif satış baskısı altında yatay-negatif seyrediyor, zayıf hisselerde düşüş momentumu sürebilir.» / GPT «Endekslerdeki saatlik zayıflık kısa yönü destekliyor; dört kat kaldıraç nedeniyle toplam pozisyon riskini sınırlı tutarım.»
 08.12 19:20 B6  TSLA emir reddedildi: Alpaca POST /v2/orders: 403 {"buying_power":"42973.77","code":40310000,"cost_basis":"50559.21","message":"insufficient buying power"}
+08.12 19:32 N  NEWS (7 new) score -0.35 conf 0.50: Yeni haberlerin ağırlığı baskı yönünde: Fed'in Trump'ın indirim talebine rağmen faiz artırmaya hazır olduğu haberi reel faiz ve Fed beklentileri açısından altın için olumsuz, ABD doları da pozitif ekonomik verilerle güçleniyor. Jeopolitik tarafta İran'a yönelik yeni ABD yaptırımları güvenli liman talebini bir miktar destekliyor ancak bu haberler büyük ölçüde fiyatlanmış durumda; ETF'lerde ardışık girişlerin sona ermesi de zayıf bir sinyal. Sinyaller karışık olduğu için güven orta düzeyde tutuldu.
+08.12 19:32 N  GPT  score -0.20 conf 0.40: ETF giriş serisinin sona ermesi ve Fed’in faiz artırabileceğine dair haber, dolar ve faiz beklentileri kanalıyla altını kısa vadede baskılayabilir. İran’a yönelik yeni yaptırımlar güvenli liman talebini destekleyebilir; haber akışı karışık ve kısa vadeli fiyat etkisi belirsiz.
+08.12 19:32 B6  karar turu: Claude «Endeksler öğle saatlerinde hafif negatif ve yatay seyrediyor; teknoloji tarafında zayıflık sürüyor.» / GPT «Endekslerdeki kısa vadeli zayıflık seçici kısa pozisyonları destekliyor ancak kaldıraç ve gerçekleşmiş sert hareketler düşüşü kovalamama disiplinini önemli kılıyor.»
+08.12 19:32 B6  NVDA emir reddedildi: Alpaca POST /v2/orders: 403 {"buying_power":"42770.51","code":40310000,"cost_basis":"50357.74","message":"insufficient buying power"}
 ```
 
 Günlük analiz raporları: `reports/` klasörü. Ayarlar: `config.yaml`.
