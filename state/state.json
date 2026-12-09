@@ -125,10 +125,6 @@
   },
   "equity_curve": [
    [
-    1796163055,
-    5145.97
-   ],
-   [
     1796163241,
     5145.97
    ],
@@ -12123,6 +12119,10 @@
    [
     1796782430,
     5227.32
+   ],
+   [
+    1796782646,
+    5235.77
    ]
   ],
   "archive": [
@@ -15197,10 +15197,6 @@
   },
   "equity_curve": [
    [
-    1796163055,
-    4868.5
-   ],
-   [
     1796163241,
     4868.5
    ],
@@ -27194,6 +27190,10 @@
    ],
    [
     1796782430,
+    4868.5
+   ],
+   [
+    1796782646,
     4868.5
    ]
   ],
@@ -29978,9 +29978,6 @@
   ]
  },
  "log": [
-  "07.12 09:32 B  NEWS failed: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011Chmu2mM4RJ7316x3t9ZCP, path: /v1/messages, type: invalid_request_error)",
-  "07.12 09:35 B  NEWS failed: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011ChmuG46yvvD4EPDpgLnmy, path: /v1/messages, type: invalid_request_error)",
-  "07.12 09:38 B  NEWS failed: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011ChmuVFRyVigCGyzsGDDrA, path: /v1/messages, type: invalid_request_error)",
   "07.12 09:41 B  NEWS failed: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011ChmuiX3SgByF4kWzJdEXX, path: /v1/messages, type: invalid_request_error)",
   "07.12 09:44 B  NEWS failed: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011ChmuwnmrqKCD6e71mo7HF, path: /v1/messages, type: invalid_request_error)",
   "07.12 09:47 B  NEWS failed: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011ChmvB9mmwEYwq8s6EjArM, path: /v1/messages, type: invalid_request_error)",
@@ -30277,7 +30274,10 @@
   "09.12 05:01 B5  CLOSE short stop (gap): -57.80 USD",
   "09.12 05:07 B5  SHORT gold 25000 USD x10 @ 3728.28 (TP 3717.10, SL 3735.74; news -0.40)",
   "09.12 05:10 N  NEWS (5 new) score -0.50 conf 0.60: Fed'in faiz art\u0131r\u0131m\u0131 beklentisi, 21 ayl\u0131k zirveye yak\u0131n dolar ve 2027 i\u00e7in s\u0131k\u0131la\u015fma sinyalleri alt\u0131n i\u00e7in bask\u0131lay\u0131c\u0131; alt\u0131n 3.750 dolar civar\u0131nda zay\u0131f seyrediyor. \u0130ran sava\u015f\u0131 ve yeni yapt\u0131r\u0131mlar g\u00fcvenli liman talebini destekliyor ancak bu haberlerin b\u00fcy\u00fck k\u0131sm\u0131 fiyatlanm\u0131\u015f, Kongre'deki finansman anla\u015fmas\u0131 haberi ise gerilimi biraz azaltabilir; Fed karar\u0131n\u0131n s\u00fcrpriz riski nedeniyle g\u00fcven orta d\u00fczeyde tutuldu.",
-  "09.12 05:10 N  GPT  score -0.35 conf 0.65: Fed\u2019in yak\u0131n d\u00f6nemde faiz art\u0131raca\u011f\u0131 beklentisi ve 21 ay\u0131n zirvesine yak\u0131n dolar, \u00f6n\u00fcm\u00fczdeki saatlerde alt\u0131n \u00fczerinde bask\u0131 yarat\u0131yor; alt\u0131n\u0131n karar \u00f6ncesi gerilemesi bu beklentilerin b\u00fcy\u00fck \u00f6l\u00e7\u00fcde fiyatlanm\u0131\u015f olabilece\u011fini g\u00f6steriyor. \u0130ran\u2019a y\u00f6nelik yeni yapt\u0131r\u0131mlar ve Riyad\u2019daki f\u00fcze sald\u0131r\u0131s\u0131 g\u00fcve"
+  "09.12 05:10 N  GPT  score -0.35 conf 0.65: Fed\u2019in yak\u0131n d\u00f6nemde faiz art\u0131raca\u011f\u0131 beklentisi ve 21 ay\u0131n zirvesine yak\u0131n dolar, \u00f6n\u00fcm\u00fczdeki saatlerde alt\u0131n \u00fczerinde bask\u0131 yarat\u0131yor; alt\u0131n\u0131n karar \u00f6ncesi gerilemesi bu beklentilerin b\u00fcy\u00fck \u00f6l\u00e7\u00fcde fiyatlanm\u0131\u015f olabilece\u011fini g\u00f6steriyor. \u0130ran\u2019a y\u00f6nelik yeni yapt\u0131r\u0131mlar ve Riyad\u2019daki f\u00fcze sald\u0131r\u0131s\u0131 g\u00fcve",
+  "09.12 05:17 AF  Fable GOLD: i\u015flem yok, bekle. 1 saatlik yap\u0131 d\u00fc\u015fen tepeler yap\u0131yor, fiyat EMA50'nin alt\u0131nda ve dolar 21 ay\u0131n zirvesinde; long i\u00e7in teyit yok, short ise 12 saatlik dibin h",
+  "09.12 05:17 AG  GPT GOLD: i\u015flem yok, bekle. Saatlik trend etiketi yukar\u0131 olsa da fiyat saatlik ve 15 dakikal\u0131k EMA50 alt\u0131nda; RSI'\u0131n 36'dan 37'ye \u00e7\u0131kmas\u0131 d\u00fc\u015fen kapan\u0131\u015f yap\u0131s\u0131nda d\u00f6n\u00fc\u015f ",
+  "09.12 05:17 AD  DeepSeek GOLD: i\u015flem yok, bekle. Fed karar\u0131 \u00f6ncesinde alt\u0131n bask\u0131 alt\u0131nda ve y\u00fcksek zaman dilimi belirsiz; 15 dakikal\u0131k d\u00f6n\u00fc\u015f sinyali zay\u0131f. \u015eimdilik kenarda beklemek en do\u011f"
  ],
  "gold_big": {
   "account": {
@@ -30464,10 +30464,6 @@
   },
   "equity_curve": [
    [
-    1796163055,
-    4963.78
-   ],
-   [
     1796163241,
     4963.78
    ],
@@ -42461,6 +42457,10 @@
    ],
    [
     1796782430,
+    4963.78
+   ],
+   [
+    1796782646,
     4963.78
    ]
   ],
@@ -42576,10 +42576,6 @@
   },
   "equity_curve": [
    [
-    1796163055,
-    4975.18
-   ],
-   [
     1796163241,
     4975.18
    ],
@@ -54573,6 +54569,10 @@
    ],
    [
     1796782430,
+    4975.18
+   ],
+   [
+    1796782646,
     4975.18
    ]
   ],
@@ -54658,10 +54658,6 @@
   },
   "equity_curve": [
    [
-    1796163055,
-    4993.28
-   ],
-   [
     1796163241,
     4993.28
    ],
@@ -66655,6 +66651,10 @@
    ],
    [
     1796782430,
+    4993.28
+   ],
+   [
+    1796782646,
     4993.28
    ]
   ]
@@ -66865,10 +66865,6 @@
   },
   "equity_curve": [
    [
-    1796163055,
-    4969.22
-   ],
-   [
     1796163241,
     4969.22
    ],
@@ -78862,6 +78858,10 @@
    ],
    [
     1796782430,
+    4969.22
+   ],
+   [
+    1796782646,
     4969.22
    ]
   ],
@@ -83102,10 +83102,6 @@
    "last_check_ms": 0
   },
   "equity_curve": [
-   [
-    1796163055,
-    5297.35
-   ],
    [
     1796163241,
     5297.35
@@ -95101,6 +95097,10 @@
    [
     1796782430,
     5070.29
+   ],
+   [
+    1796782646,
+    5073.18
    ]
   ],
   "news_calls": {
@@ -95308,7 +95308,7 @@
  },
  "stocks_ai": {
   "account": {
-   "balance": 125690.92004699998,
+   "balance": 125690.920047,
    "start": 100000.0,
    "positions": [
     {
@@ -95323,7 +95323,7 @@
      "entry_cost": 0.0,
      "friction": 0.0,
      "note": "Claude 0.55: Piyasa d\u00fc\u015ferken g\u00f6receli g\u00fc\u00e7 g\u00f6steriyor ve AI ajan App Store haberi olumlu kataliz\u00f6r sa\u011fl\u0131yor. | GPT 0.56: Zay\u0131f endekslere kar\u015f\u0131 pozitif ayr\u0131\u015fma ve saat i\u00e7i diplerden toparlanma, s\u0131n\u0131rl\u0131 bir al\u0131m avantaj\u0131 sa\u011fl\u0131yor.",
-     "cur": 353.0
+     "cur": 352.99
     },
     {
      "id": "753bdc75-9264-4823-9164-80a69ef97397",
@@ -95337,7 +95337,7 @@
      "entry_cost": 0.0,
      "friction": 0.0,
      "note": "Claude 0.55: G\u00fcn\u00fcn d\u00fc\u015f\u00fc\u015f\u00fcne ra\u011fmen son bir saatte toparlanma ve y\u00fckselen dipler k\u0131sa vadeli bir tepki al\u0131m\u0131na i\u015faret ediyor. | GPT 0.6: Son saatteki y\u00fckseli\u015f ve toparlanan kapan\u0131\u015flar k\u0131sa vadeli tepki al\u0131m\u0131n\u0131 destekliyor.",
-     "cur": 647.46
+     "cur": 646.91
     },
     {
      "id": "e493cba3-bbd9-4515-9d38-64e39fcb9e47",
@@ -95351,7 +95351,7 @@
      "entry_cost": 0.0,
      "friction": 0.0,
      "note": "Claude 0.52: Endeks g\u00fcn i\u00e7inde d\u00fc\u015f\u00fck tepeler yap\u0131yor ve son bir saatte zay\u0131fl\u0131k s\u00fcr\u00fcyor; trend y\u00f6n\u00fcnde \u0131l\u0131ml\u0131 bir k\u0131sa pozisyon. | GPT 0.6: Son kapan\u0131\u015flardaki a\u015fa\u011f\u0131 y\u00f6nl\u00fc yap\u0131 ve zay\u0131f tepki, s\u0131n\u0131rl\u0131 d\u00fc\u015f\u00fc\u015fe ra\u011fmen sat\u0131\u015f devam\u0131 lehine \u0131l\u0131ml\u0131 avantaj sunuyor.",
-     "cur": 722.4
+     "cur": 722.33
     }
    ],
    "trades": [
@@ -96816,18 +96816,14 @@
    ],
    "day": {
     "date": "2026-12-09",
-    "pnl": 1708.8,
+    "pnl": 1609.76,
     "trades": 1,
     "stopped": false
    },
    "last_check_ms": 0,
-   "equity": 128299.2
+   "equity": 128200.16
   },
   "equity_curve": [
-   [
-    1796163055,
-    128183.18
-   ],
    [
     1796163241,
     128183.18
@@ -108823,6 +108819,10 @@
    [
     1796782430,
     128299.2
+   ],
+   [
+    1796782646,
+    128200.16
    ]
   ],
   "open": {
@@ -108927,7 +108927,7 @@
   "premarket_day": "2026-12-07",
   "alpaca": {
    "multiplier": "4",
-   "buying_power": "53709.65",
+   "buying_power": "53462.07",
    "daytrading_buying_power": null
   },
   "rebuilt": "v2"
@@ -109039,10 +109039,6 @@
    "last_check_ms": 0
   },
   "equity_curve": [
-   [
-    1796163055,
-    4876.96
-   ],
    [
     1796163241,
     4876.96
@@ -121037,6 +121033,10 @@
    ],
    [
     1796782430,
+    4876.96
+   ],
+   [
+    1796782646,
     4876.96
    ]
   ],
@@ -121295,10 +121295,6 @@
   },
   "equity_curve": [
    [
-    1796163055,
-    100
-   ],
-   [
     1796163241,
     100
    ],
@@ -133292,6 +133288,10 @@
    ],
    [
     1796782430,
+    100
+   ],
+   [
+    1796782646,
     100
    ]
   ],
@@ -133708,8 +133708,8 @@
    "NVDA": 1796746500000,
    "AAPL": 1796746500000,
    "TSLA": 1796746500000,
-   "BRENT": 1796780700000,
-   "WTI": 1796780700000
+   "BRENT": 1796781600000,
+   "WTI": 1796781600000
   },
   "cal": {
    "ts": 1796641366585,
@@ -134666,22 +134666,26 @@
    [
     1796782430,
     8.55
+   ],
+   [
+    1796782646,
+    8.55
    ]
   ],
   "day": {
    "date": "2026-12-09",
-   "asks": 1
+   "asks": 2
   },
   "seen": {
-   "GOLD": 1796780700000,
-   "SILVER": 1796780700000,
-   "EURUSD": 1796780700000,
-   "GBPUSD": 1796780700000,
-   "BRENT": 1796780700000,
-   "WTI": 1796780700000,
-   "US500": 1796780700000,
-   "BTC": 1796780700000,
-   "ETH": 1796780700000,
+   "GOLD": 1796781600000,
+   "SILVER": 1796781600000,
+   "EURUSD": 1796781600000,
+   "GBPUSD": 1796781600000,
+   "BRENT": 1796781600000,
+   "WTI": 1796781600000,
+   "US500": 1796781600000,
+   "BTC": 1796781600000,
+   "ETH": 1796781600000,
    "NVDA": 1796746500000,
    "AAPL": 1796746500000,
    "TSLA": 1796746500000
@@ -134691,7 +134695,8 @@
    "US500": 1796745405702,
    "SILVER": 1796780823208,
    "BTC": 1796669214584,
-   "GBPUSD": 1796705268071
+   "GBPUSD": 1796705268071,
+   "GOLD": 1796782611823
   },
   "cal": {
    "ts": 1796780822291,
@@ -134731,10 +134736,10 @@
    ],
    "ok": true
   },
-  "last_ask": 1796780823208,
+  "last_ask": 1796782611823,
   "view": {
-   "ts": 1796780825556,
-   "claude": "Silver \u2014 wait (0.30): 1 saatlik yap\u0131 d\u00fc\u015fen tepeler ve dipler yap\u0131yor, fiyat EMA'lar\u0131n alt\u0131nda ve Fed faiz art\u0131r\u0131m\u0131 \u00f6ncesi alt\u0131n/g\u00fcm\u00fc\u015f bask\u0131 alt\u0131nda; long i\u00e7in uyum yok, short i\u00e7in de FOMC \u00f6ncesi net bir avantaj g\u00f6rm\u00fcyorum, bekliyorum.",
+   "ts": 1796782614399,
+   "claude": "Gold \u2014 wait (0.70): 1 saatlik yap\u0131 d\u00fc\u015fen tepeler yap\u0131yor, fiyat EMA50'nin alt\u0131nda ve dolar 21 ay\u0131n zirvesinde; long i\u00e7in teyit yok, short ise 12 saatlik dibin hemen \u00fcst\u00fcnde ve FOMC \u00f6ncesi. Y\u00f6nler uyu\u015fmuyor, net bir avantaj yok, bekliyorum.",
    "gpt": "claude-fable-5-2"
   },
   "signals": [
@@ -135632,22 +135637,26 @@
    [
     1796782430,
     10
+   ],
+   [
+    1796782646,
+    10
    ]
   ],
   "day": {
    "date": "2026-12-09",
-   "asks": 1
+   "asks": 2
   },
   "seen": {
-   "GOLD": 1796780700000,
-   "SILVER": 1796780700000,
-   "EURUSD": 1796780700000,
-   "GBPUSD": 1796780700000,
-   "BRENT": 1796780700000,
-   "WTI": 1796780700000,
-   "US500": 1796780700000,
-   "BTC": 1796780700000,
-   "ETH": 1796780700000,
+   "GOLD": 1796781600000,
+   "SILVER": 1796781600000,
+   "EURUSD": 1796781600000,
+   "GBPUSD": 1796781600000,
+   "BRENT": 1796781600000,
+   "WTI": 1796781600000,
+   "US500": 1796781600000,
+   "BTC": 1796781600000,
+   "ETH": 1796781600000,
    "NVDA": 1796746500000,
    "AAPL": 1796746500000,
    "TSLA": 1796746500000
@@ -135655,7 +135664,7 @@
   "last_sym": {
    "BRENT": 1796657465653,
    "EURUSD": 1796652145939,
-   "GOLD": 1796647642858,
+   "GOLD": 1796782614516,
    "SILVER": 1796780825711,
    "AAPL": 1796655611784,
    "US500": 1796659318072,
@@ -135699,10 +135708,10 @@
    ],
    "ok": true
   },
-  "last_ask": 1796780825711,
+  "last_ask": 1796782614516,
   "view": {
-   "ts": 1796780831413,
-   "claude": "Silver \u2014 wait (0.89): Saatlik y\u00fckseli\u015f etiketine ra\u011fmen fiyat saatlik EMA50 ve EMA200 alt\u0131nda; 15 dakikal\u0131k d\u00fc\u015f\u00fc\u015fte RSI'\u0131n 37'ye toparlanmas\u0131 tek ba\u015f\u0131na d\u00f6n\u00fc\u015f teyidi de\u011fil. D\u00f6rt saatlik y\u00f6n belirsiz ve Fed \u00f6ncesi haber ak\u0131\u015f\u0131 net destek vermiyor; zaman dilimleriy",
+   "ts": 1796782620462,
+   "claude": "Gold \u2014 wait (0.88): Saatlik trend etiketi yukar\u0131 olsa da fiyat saatlik ve 15 dakikal\u0131k EMA50 alt\u0131nda; RSI'\u0131n 36'dan 37'ye \u00e7\u0131kmas\u0131 d\u00fc\u015fen kapan\u0131\u015f yap\u0131s\u0131nda d\u00f6n\u00fc\u015f teyidi de\u011fil. G\u00fc\u00e7l\u00fc dolar ve yakla\u015fan Fed karar\u0131 al\u0131m\u0131 desteklemiyor; 3762,4 deste\u011fine yak\u0131n sat\u0131\u015fta",
    "gpt": "gpt-6-astra"
   }
  },
@@ -136629,22 +136638,26 @@
    [
     1796782430,
     8.39
+   ],
+   [
+    1796782646,
+    8.39
    ]
   ],
   "day": {
    "date": "2026-12-09",
-   "asks": 1
+   "asks": 2
   },
   "seen": {
-   "GOLD": 1796780700000,
-   "SILVER": 1796780700000,
-   "EURUSD": 1796780700000,
-   "GBPUSD": 1796780700000,
-   "BRENT": 1796780700000,
-   "WTI": 1796780700000,
-   "US500": 1796780700000,
-   "BTC": 1796780700000,
-   "ETH": 1796780700000,
+   "GOLD": 1796781600000,
+   "SILVER": 1796781600000,
+   "EURUSD": 1796781600000,
+   "GBPUSD": 1796781600000,
+   "BRENT": 1796781600000,
+   "WTI": 1796781600000,
+   "US500": 1796781600000,
+   "BTC": 1796781600000,
+   "ETH": 1796781600000,
    "NVDA": 1796746500000,
    "AAPL": 1796746500000,
    "TSLA": 1796746500000
@@ -136655,7 +136668,8 @@
    "SILVER": 1796780831563,
    "BTC": 1796669217592,
    "GBPUSD": 1796705274834,
-   "US500": 1796745421759
+   "US500": 1796745421759,
+   "GOLD": 1796782620576
   },
   "cal": {
    "ts": 1796780831461,
@@ -136695,10 +136709,10 @@
    ],
    "ok": false
   },
-  "last_ask": 1796780831563,
+  "last_ask": 1796782620576,
   "view": {
-   "ts": 1796780868248,
-   "claude": "Silver \u2014 wait (0.70): FOMC \u00f6ncesi y\u00f6n belirsiz; 4 saatlik n\u00f6tr, 15 dakikal\u0131k d\u00fc\u015f\u00fc\u015fte ve haber ak\u0131\u015f\u0131 kar\u0131\u015f\u0131k. Net bir kenar yok, beklemek en do\u011frusu.",
+   "ts": 1796782646515,
+   "claude": "Gold \u2014 wait (0.20): Fed karar\u0131 \u00f6ncesinde alt\u0131n bask\u0131 alt\u0131nda ve y\u00fcksek zaman dilimi belirsiz; 15 dakikal\u0131k d\u00f6n\u00fc\u015f sinyali zay\u0131f. \u015eimdilik kenarda beklemek en do\u011frusu.",
    "gpt": "deepseek-v4-pro"
   },
   "signals": [
