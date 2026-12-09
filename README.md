@@ -1,7 +1,7 @@
 # trade-lab — SANAL işlem denemesi
 
 > ⚠️ Bu tamamen **sanal (paper) trading**. Hiçbir borsaya emir gitmez, gerçek para yoktur.
-> Son güncelleme: 09.12.2026 16:58 (İstanbul)
+> Son güncelleme: 09.12.2026 17:00 (İstanbul)
 
 ## Bot A — Kripto 1 saatlik trend (x1)
 
@@ -12,7 +12,9 @@
 | Kazanma oranı | %50.0 | %66.7 |
 | Ödenen komisyon/spread | 3.37 $ | 9.95 $ |
 
-**Hesap değeri: 5,193.54 $** (başlangıç 5,000 $, +193.54 $ / %+3.87)
+**Hesap değeri: 5,192.17 $** (başlangıç 5,000 $, +192.17 $ / %+3.84)
+
+Açık pozisyonlar: BTCUSDT short @ 49549.33 (TP 47203.54 / SL 50722.23)
 
 Son işlemler:
 
@@ -33,7 +35,7 @@ Son işlemler:
 | Kazanma oranı | %0.0 | %45.3 |
 | Ödenen komisyon/spread | 24.03 $ | 2403.26 $ |
 
-**Hesap değeri: 4,872.77 $** (başlangıç 5,000 $, -127.23 $ / %-2.54)
+**Hesap değeri: 4,856.20 $** (başlangıç 5,000 $, -143.80 $ / %-2.88)
 
 Açık pozisyonlar: PAXGUSDT short @ 3755.60 (TP 3744.33 / SL 3763.11)
 
@@ -82,7 +84,7 @@ Son işlemler:
 | Kazanma oranı | %0.0 | %51.9 |
 | Ödenen komisyon/spread | 0.00 $ | 0.00 $ |
 
-**Hesap değeri: 128,167.05 $** (başlangıç 100,000 $, +28167.05 $ / %+28.17)
+**Hesap değeri: 128,117.67 $** (başlangıç 100,000 $, +28117.67 $ / %+28.12)
 
 Açık pozisyonlar: AAPL long @ 346.66 (TP 351.84 / SL 343.17); QQQ long @ 647.15 (TP 656.99 / SL 640.81); SPY short @ 723.78 (TP 712.05 / SL 730.12)
 
@@ -158,7 +160,6 @@ Son işlemler:
 ## Son olaylar
 
 ```
-09.12 05:22 N  GPT  score -0.30 conf 0.62: Fed öncesi faiz artışı beklentisi, 21 ayın zirvesine yakın dolar ve yükselen getiriler altın üzerinde kısa vadeli baskı yaratıyor; düşüşün karar öncesinde büyük ölçüde fiyatlanmış olması etkiyi sınırlayabilir. Riyad’a yönelik Husi saldırısı güvenli liman talebini destekleyerek bu baskıyı kısmen deng
 09.12 05:35 N  NEWS (6 new) score -0.40 conf 0.60: Fed'in faiz artırımı beklentisi, doların 21 aylık zirveye yakın seyretmesi ve altının Fed kararı öncesi düşüşü altın için baskılayıcı. Suudi Arabistan'daki Husi saldırısı ve İran yaptırımları jeopolitik risk yaratsa da güvenli liman talebini belirgin biçimde artırmıyor; artırımın büyük ölçüde fiyatlanmış olması ve Fed'in beklenenden yumuşak bir ton verme ihtimali ise güveni sınırlıyor.
 09.12 05:35 N  GPT  score -0.18 conf 0.48: Fed’in faiz artırmasının beklendiği ve doların güçlü seyrettiği ortam altın için baskı yaratıyor. Riyad’a yönelik yeni füze saldırısı güvenli liman talebini destekleyebilir; bu karşıt etkiler nedeniyle kısa vadeli yön sınırlı ölçüde aşağı yönlü.
 09.12 16:47 A  CLOSE BTCUSDT short time limit: -11.75 USD
@@ -173,6 +174,7 @@ Son işlemler:
 09.12 16:58 N  NEWS (13 new) score -0.35 conf 0.55: Piyasa Fed'in faiz artırımı ve güncellenen projeksiyonlarına (dot plot) odaklanmış durumda; dolar endeksi 21 aylık zirveye yakın seyrediyor, bu da altın için baskı yaratır. İran savaşı ve enerji sıkıntısı güvenli liman talebini bir miktar destekliyor, ancak bu etki büyük ölçüde fiyatlanmış görünüyor; Trump'ın faiz indirimi baskısı ise Fed'in sertleşme beklentisini tam olarak değiştirmiyor.
 09.12 16:58 N  GPT  score -0.22 conf 0.48: Fed’in faiz artırmasının geniş ölçüde beklenmesi ve doların 21 ayın zirvesine yakın seyri altın üzerinde kısa vadeli baskı yaratabilir; ancak bu beklentiler büyük ölçüde fiyatlanmış görünüyor. Riyad’a yönelik Husi saldırısı ve süren bölgesel savaşın güvenli liman talebi yaratması düşüşü sınırlayabil
 09.12 16:58 B5  SHORT gold 25000 USD x10 @ 3755.60 (TP 3744.33, SL 3763.11; news -0.28)
+09.12 17:00 A  SHORT BTCUSDT 1714 USD @ 4.955e+04 (1s RSI 71, TP 4.72e+04, SL 5.072e+04)
 ```
 
 Günlük analiz raporları: `reports/` klasörü. Ayarlar: `config.yaml`.
