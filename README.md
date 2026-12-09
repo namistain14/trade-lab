@@ -1,7 +1,7 @@
 # trade-lab — SANAL işlem denemesi
 
 > ⚠️ Bu tamamen **sanal (paper) trading**. Hiçbir borsaya emir gitmez, gerçek para yoktur.
-> Son güncelleme: 09.12.2026 16:54 (İstanbul)
+> Son güncelleme: 09.12.2026 16:58 (İstanbul)
 
 ## Bot A — Kripto 1 saatlik trend (x1)
 
@@ -33,11 +33,13 @@ Son işlemler:
 | Kazanma oranı | %0.0 | %45.3 |
 | Ödenen komisyon/spread | 24.03 $ | 2403.26 $ |
 
-**Hesap değeri: 4,878.77 $** (başlangıç 5,000 $, -121.23 $ / %-2.42)
+**Hesap değeri: 4,872.77 $** (başlangıç 5,000 $, -127.23 $ / %-2.54)
 
-Son haber analizi (09.12 16:46): Claude puan **-0.25**, güven 0.40 — Fed'in faiz artırımı beklentisi ve enflasyonun hedefin üzerinde kalması altın için baskılayıcı (şahin) bir unsur; Fed kararı yaklaşırken bu beklenti büyük ölçüde fiyatlanmış durumda. İran savaşı ve yaptırımlar güvenli liman talebini destekleyebilir, ancak etkisi sınırlı görünüyor; Trump'ın faiz indirimi baskısı ve Warsh'un bağımsız duruşu belirsizlik yaratıyor.
+Açık pozisyonlar: PAXGUSDT short @ 3755.60 (TP 3744.33 / SL 3763.11)
 
-GPT (gpt-6-luna): puan **-0.25**, güven 0.48 — Fed’in beklenen faiz artışı ve enflasyonun yüksek kalması kısa vadede altın için baskı oluşturabilir; ancak karar büyük ölçüde fiyatlanmış görünüyor. Bölgesel savaş kaynaklı güvenli liman talebi ve karar öncesi doların yatay seyri düşüşü sınırlıyor.
+Son haber analizi (09.12 16:58): Claude puan **-0.35**, güven 0.55 — Piyasa Fed'in faiz artırımı ve güncellenen projeksiyonlarına (dot plot) odaklanmış durumda; dolar endeksi 21 aylık zirveye yakın seyrediyor, bu da altın için baskı yaratır. İran savaşı ve enerji sıkıntısı güvenli liman talebini bir miktar destekliyor, ancak bu etki büyük ölçüde fiyatlanmış görünüyor; Trump'ın faiz indirimi baskısı ise Fed'in sertleşme beklentisini tam olarak değiştirmiyor.
+
+GPT (gpt-6-luna): puan **-0.22**, güven 0.48 — Fed’in faiz artırmasının geniş ölçüde beklenmesi ve doların 21 ayın zirvesine yakın seyri altın üzerinde kısa vadeli baskı yaratabilir; ancak bu beklentiler büyük ölçüde fiyatlanmış görünüyor. Riyad’a yönelik Husi saldırısı ve süren bölgesel savaşın güvenli liman talebi yaratması düşüşü sınırlayabil
 
 Son işlemler:
 
@@ -80,7 +82,7 @@ Son işlemler:
 | Kazanma oranı | %0.0 | %51.9 |
 | Ödenen komisyon/spread | 0.00 $ | 0.00 $ |
 
-**Hesap değeri: 128,217.71 $** (başlangıç 100,000 $, +28217.71 $ / %+28.22)
+**Hesap değeri: 128,167.05 $** (başlangıç 100,000 $, +28167.05 $ / %+28.17)
 
 Açık pozisyonlar: AAPL long @ 346.66 (TP 351.84 / SL 343.17); QQQ long @ 647.15 (TP 656.99 / SL 640.81); SPY short @ 723.78 (TP 712.05 / SL 730.12)
 
@@ -156,9 +158,6 @@ Son işlemler:
 ## Son olaylar
 
 ```
-09.12 05:17 AG  GPT GOLD: işlem yok, bekle. Saatlik trend etiketi yukarı olsa da fiyat saatlik ve 15 dakikalık EMA50 altında; RSI'ın 36'dan 37'ye çıkması düşen kapanış yapısında dönüş 
-09.12 05:17 AD  DeepSeek GOLD: işlem yok, bekle. Fed kararı öncesinde altın baskı altında ve yüksek zaman dilimi belirsiz; 15 dakikalık dönüş sinyali zayıf. Şimdilik kenarda beklemek en doğ
-09.12 05:22 N  NEWS (6 new) score -0.50 conf 0.60: Fed'in faiz artırımı beklentisi, doların 21 aylık zirveye yakın olması ve ABD tahvil faizlerinin yükselmesi altın için baskı oluşturuyor; altın Fed kararı öncesinde düşüyor. İran savaşı, Husi saldırıları ve Riyad'daki füze isabeti jeopolitik risk primi sağlasa da, bu etki henüz altın fiyatını yukarı taşımıyor.
 09.12 05:22 N  GPT  score -0.30 conf 0.62: Fed öncesi faiz artışı beklentisi, 21 ayın zirvesine yakın dolar ve yükselen getiriler altın üzerinde kısa vadeli baskı yaratıyor; düşüşün karar öncesinde büyük ölçüde fiyatlanmış olması etkiyi sınırlayabilir. Riyad’a yönelik Husi saldırısı güvenli liman talebini destekleyerek bu baskıyı kısmen deng
 09.12 05:35 N  NEWS (6 new) score -0.40 conf 0.60: Fed'in faiz artırımı beklentisi, doların 21 aylık zirveye yakın seyretmesi ve altının Fed kararı öncesi düşüşü altın için baskılayıcı. Suudi Arabistan'daki Husi saldırısı ve İran yaptırımları jeopolitik risk yaratsa da güvenli liman talebini belirgin biçimde artırmıyor; artırımın büyük ölçüde fiyatlanmış olması ve Fed'in beklenenden yumuşak bir ton verme ihtimali ise güveni sınırlıyor.
 09.12 05:35 N  GPT  score -0.18 conf 0.48: Fed’in faiz artırmasının beklendiği ve doların güçlü seyrettiği ortam altın için baskı yaratıyor. Riyad’a yönelik yeni füze saldırısı güvenli liman talebini destekleyebilir; bu karşıt etkiler nedeniyle kısa vadeli yön sınırlı ölçüde aşağı yönlü.
@@ -171,6 +170,9 @@ Son işlemler:
 09.12 16:47 AF  Fable BTC: işlem yok, bekle. 1 saatlik 'düşüş trendi' etiketi güçlü bir yükseliş momentumuyla çelişiyor; fiyat 50.000 ve 4s EMA50/1s EMA200 direncinin hemen altında, yan
 09.12 16:47 AG  GPT BTC: işlem yok, bekle. Saatlik düşüş etiketi son fiyatlardaki güçlü yükselişle çelişiyor; 15 dakikalık RSI'ın 78'den 77'ye inmesi tek başına dönüş teyidi değil. 50
 09.12 16:47 AD  DeepSeek BTC: işlem yok, bekle. FOMC kararı öncesi 4 saatlik trend belirsiz ve fiyat 12 saatlik dirence yakın; 15 dakikalık aşırı alım tek başına gerçek bir kenar değil, be
+09.12 16:58 N  NEWS (13 new) score -0.35 conf 0.55: Piyasa Fed'in faiz artırımı ve güncellenen projeksiyonlarına (dot plot) odaklanmış durumda; dolar endeksi 21 aylık zirveye yakın seyrediyor, bu da altın için baskı yaratır. İran savaşı ve enerji sıkıntısı güvenli liman talebini bir miktar destekliyor, ancak bu etki büyük ölçüde fiyatlanmış görünüyor; Trump'ın faiz indirimi baskısı ise Fed'in sertleşme beklentisini tam olarak değiştirmiyor.
+09.12 16:58 N  GPT  score -0.22 conf 0.48: Fed’in faiz artırmasının geniş ölçüde beklenmesi ve doların 21 ayın zirvesine yakın seyri altın üzerinde kısa vadeli baskı yaratabilir; ancak bu beklentiler büyük ölçüde fiyatlanmış görünüyor. Riyad’a yönelik Husi saldırısı ve süren bölgesel savaşın güvenli liman talebi yaratması düşüşü sınırlayabil
+09.12 16:58 B5  SHORT gold 25000 USD x10 @ 3755.60 (TP 3744.33, SL 3763.11; news -0.28)
 ```
 
 Günlük analiz raporları: `reports/` klasörü. Ayarlar: `config.yaml`.
