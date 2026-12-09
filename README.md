@@ -1,7 +1,7 @@
 # trade-lab — SANAL işlem denemesi
 
 > ⚠️ Bu tamamen **sanal (paper) trading**. Hiçbir borsaya emir gitmez, gerçek para yoktur.
-> Son güncelleme: 09.12.2026 17:27 (İstanbul)
+> Son güncelleme: 09.12.2026 17:33 (İstanbul)
 
 ## Bot A — Kripto 1 saatlik trend (x1)
 
@@ -12,7 +12,7 @@
 | Kazanma oranı | %50.0 | %66.7 |
 | Ödenen komisyon/spread | 3.37 $ | 9.95 $ |
 
-**Hesap değeri: 5,190.70 $** (başlangıç 5,000 $, +190.70 $ / %+3.81)
+**Hesap değeri: 5,184.13 $** (başlangıç 5,000 $, +184.13 $ / %+3.68)
 
 Açık pozisyonlar: BTCUSDT short @ 49549.33 (TP 47203.54 / SL 50722.23)
 
@@ -30,14 +30,12 @@ Son işlemler:
 
 | | Bugün | Toplam |
 |---|---|---|
-| Net kâr/zarar | -263.04 $ | -121.23 $ |
-| İşlem sayısı | 2 | 201 |
-| Kazanma oranı | %0.0 | %45.3 |
-| Ödenen komisyon/spread | 24.03 $ | 2403.26 $ |
+| Net kâr/zarar | -319.05 $ | -177.23 $ |
+| İşlem sayısı | 3 | 202 |
+| Kazanma oranı | %0.0 | %45.0 |
+| Ödenen komisyon/spread | 36.03 $ | 2415.26 $ |
 
-**Hesap değeri: 4,835.10 $** (başlangıç 5,000 $, -164.90 $ / %-3.30)
-
-Açık pozisyonlar: PAXGUSDT short @ 3755.60 (TP 3744.33 / SL 3763.11)
+**Hesap değeri: 4,822.77 $** (başlangıç 5,000 $, -177.23 $ / %-3.54)
 
 Son haber analizi (09.12 17:22): Claude puan **-0.15**, güven 0.40 — Fed'in faiz artırımı büyük ölçüde beklenen bir olay, ancak dot plot ve açıklamadaki tonun sert çıkması altın için baskı yaratabilir. İran savaşı ve enerji krizi güvenli liman talebini destekleyerek bu baskıyı kısmen dengeliyor; dolar ise zayıf seyrediyor.
 
@@ -47,11 +45,11 @@ Son işlemler:
 
 | Kapanış | Parite | Yön | Sonuç | Neden |
 |---|---|---|---|---|
+| 09.12 17:31 | PAXGUSDT | short | -56.01 $ | stop |
 | 09.12 12:47 | PAXGUSDT | short | -205.24 $ | stop (gap) |
 | 09.12 05:02 | PAXGUSDT | short | -57.80 $ | stop (gap) |
 | 08.12 03:37 | PAXGUSDT | short | -125.51 $ | stop (gap) |
 | 07.12 21:25 | PAXGUSDT | short | -56.02 $ | stop |
-| 07.12 20:31 | PAXGUSDT | short | +69.01 $ | take profit |
 
 ## Bot B5P — Brent petrol: Claude + GPT hemfikir (x10, 25.000 $ pozisyon)
 
@@ -84,7 +82,7 @@ Son işlemler:
 | Kazanma oranı | %0.0 | %51.9 |
 | Ödenen komisyon/spread | 0.00 $ | 0.00 $ |
 
-**Hesap değeri: 128,269.27 $** (başlangıç 100,000 $, +28269.27 $ / %+28.27)
+**Hesap değeri: 128,646.99 $** (başlangıç 100,000 $, +28646.99 $ / %+28.65)
 
 Açık pozisyonlar: AAPL long @ 346.66 (TP 351.84 / SL 343.17); QQQ long @ 647.15 (TP 656.99 / SL 640.81); SPY short @ 723.78 (TP 712.05 / SL 730.12)
 
@@ -160,12 +158,6 @@ Son işlemler:
 ## Son olaylar
 
 ```
-09.12 16:47 B5  CLOSE short stop (gap): -205.24 USD
-09.12 16:47 N  NEWS (45 new) score -0.25 conf 0.40: Fed'in faiz artırımı beklentisi ve enflasyonun hedefin üzerinde kalması altın için baskılayıcı (şahin) bir unsur; Fed kararı yaklaşırken bu beklenti büyük ölçüde fiyatlanmış durumda. İran savaşı ve yaptırımlar güvenli liman talebini destekleyebilir, ancak etkisi sınırlı görünüyor; Trump'ın faiz indirimi baskısı ve Warsh'un bağımsız duruşu belirsizlik yaratıyor.
-09.12 16:47 N  GPT  score -0.25 conf 0.48: Fed’in beklenen faiz artışı ve enflasyonun yüksek kalması kısa vadede altın için baskı oluşturabilir; ancak karar büyük ölçüde fiyatlanmış görünüyor. Bölgesel savaş kaynaklı güvenli liman talebi ve karar öncesi doların yatay seyri düşüşü sınırlıyor.
-09.12 16:47 B6  seans öncesi görüş: Endeksler açılış öncesi teknoloji ağırlıklı hafif pozitif seyrediyor ama veriler sınırlı, bu yüzden yalnızca şirkete özgü olumsuz haberi olan TSLA'da pozisyon alınıyor.
-09.12 16:47 AF  Fable BTC: işlem yok, bekle. 1 saatlik 'düşüş trendi' etiketi güçlü bir yükseliş momentumuyla çelişiyor; fiyat 50.000 ve 4s EMA50/1s EMA200 direncinin hemen altında, yan
-09.12 16:47 AG  GPT BTC: işlem yok, bekle. Saatlik düşüş etiketi son fiyatlardaki güçlü yükselişle çelişiyor; 15 dakikalık RSI'ın 78'den 77'ye inmesi tek başına dönüş teyidi değil. 50
 09.12 16:47 AD  DeepSeek BTC: işlem yok, bekle. FOMC kararı öncesi 4 saatlik trend belirsiz ve fiyat 12 saatlik dirence yakın; 15 dakikalık aşırı alım tek başına gerçek bir kenar değil, be
 09.12 16:58 N  NEWS (13 new) score -0.35 conf 0.55: Piyasa Fed'in faiz artırımı ve güncellenen projeksiyonlarına (dot plot) odaklanmış durumda; dolar endeksi 21 aylık zirveye yakın seyrediyor, bu da altın için baskı yaratır. İran savaşı ve enerji sıkıntısı güvenli liman talebini bir miktar destekliyor, ancak bu etki büyük ölçüde fiyatlanmış görünüyor; Trump'ın faiz indirimi baskısı ise Fed'in sertleşme beklentisini tam olarak değiştirmiyor.
 09.12 16:58 N  GPT  score -0.22 conf 0.48: Fed’in faiz artırmasının geniş ölçüde beklenmesi ve doların 21 ayın zirvesine yakın seyri altın üzerinde kısa vadeli baskı yaratabilir; ancak bu beklentiler büyük ölçüde fiyatlanmış görünüyor. Riyad’a yönelik Husi saldırısı ve süren bölgesel savaşın güvenli liman talebi yaratması düşüşü sınırlayabil
@@ -175,6 +167,12 @@ Son işlemler:
 09.12 17:10 N  GPT  score +0.12 conf 0.34: Fed faiz artırımı beklentisi altın için kısa vadede baskı oluşturabilir, ancak bu büyük ölçüde fiyatlanmış görünüyor. Karar öncesi doların gerilemesi ve altının yükselmesi ile ticaret gerilimi haberleri hafif destekleyici; yön için Fed açıklaması belirleyici olacak.
 09.12 17:22 N  NEWS (9 new) score -0.15 conf 0.40: Fed'in faiz artırımı büyük ölçüde beklenen bir olay, ancak dot plot ve açıklamadaki tonun sert çıkması altın için baskı yaratabilir. İran savaşı ve enerji krizi güvenli liman talebini destekleyerek bu baskıyı kısmen dengeliyor; dolar ise zayıf seyrediyor.
 09.12 17:22 N  GPT  score -0.20 conf 0.43: Beklenen Fed faiz artışı ve yüksek enflasyon vurgusu kısa vadede altın için baskı oluşturabilir; ancak karar öncesinde fiyatlanmış olması, doların gerilemesi ve altındaki toparlanma bu etkiyi sınırlıyor. Trump’ın faiz indirimi çağrısı da Fed görünümüne dair belirsizlik yaratıyor.
+09.12 17:33 B5  CLOSE short stop: -56.01 USD
+09.12 17:33 B6  karar turu: Claude «Piyasa teknoloji liderliğinde hafif pozitif seyrediyor, ancak tekil hisselerde ayrışma ve göreceli zayıflık öne çıkıyor.» / GPT «Endeksler hafif pozitif fakat yatay seyrederken, dört kat kaldıraç altında seçici davranıp belirgin göreli zayıflığa odaklanıyorum.»
+09.12 17:33 S3  KURUL WTI: işlem yok, oybirliği yok (Fable wait, GPT wait, DeepSeek wait)
+09.12 17:33 AF  Fable WTI: işlem yok, bekle. 1 saatlik düşüş trendi zayıflıyor, fiyat EMA50 üstünde ve Hürmüz mayın haberi yukarı risk taşırken stok artışı ve EMA200 direnci aşağı bastı
+09.12 17:33 AG  GPT WTI: işlem yok, bekle. Saatlik düşüş etiketiyle son kapanışlardaki yükseliş çelişiyor; 4 saatlik yön belirsiz ve RSI'ın 65'ten 63'e inmesi tek başına satış teyidi 
+09.12 17:33 AD  DeepSeek cevap vermedi: Expecting value: line 1 column 1 (char 0)
 ```
 
 Günlük analiz raporları: `reports/` klasörü. Ayarlar: `config.yaml`.
