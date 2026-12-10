@@ -1,7 +1,7 @@
 # trade-lab — SANAL işlem denemesi
 
 > ⚠️ Bu tamamen **sanal (paper) trading**. Hiçbir borsaya emir gitmez, gerçek para yoktur.
-> Son güncelleme: 10.12.2026 23:41 (İstanbul)
+> Son güncelleme: 10.12.2026 23:44 (İstanbul)
 
 ## Bot A — Kripto 1 saatlik trend (x1)
 
@@ -12,7 +12,7 @@
 | Kazanma oranı | %0.0 | %66.7 |
 | Ödenen komisyon/spread | 0.00 $ | 9.95 $ |
 
-**Hesap değeri: 5,263.72 $** (başlangıç 5,000 $, +263.72 $ / %+5.27)
+**Hesap değeri: 5,267.06 $** (başlangıç 5,000 $, +267.06 $ / %+5.34)
 
 Açık pozisyonlar: BTCUSDT short @ 49549.33 (TP 47203.54 / SL 50722.23)
 
@@ -35,13 +35,13 @@ Son işlemler:
 | Kazanma oranı | %0.0 | %45.0 |
 | Ödenen komisyon/spread | 0.00 $ | 2415.26 $ |
 
-**Hesap değeri: 4,824.35 $** (başlangıç 5,000 $, -175.65 $ / %-3.51)
+**Hesap değeri: 4,827.74 $** (başlangıç 5,000 $, -172.26 $ / %-3.45)
 
 Açık pozisyonlar: PAXGUSDT short @ 3685.28 (TP 3674.23 / SL 3692.65)
 
-Son haber analizi (10.12 23:32): Claude puan **-0.60**, güven 0.65 — Fed faiz artırımı ve enflasyonun yüksek kalması beklentileri, güçlenen doları (yıllık zirveleri test ediyor) ve altında %2,5 civarı sert düşüşü destekliyor; bu nedenle kısa vadede altın için belirgin negatif bir görünüm var. Ukrayna ve İran savaşlarının sürmesi güvenli liman talebini bir miktar destekleyebilir, ancak bu etki zaten fiyatlanmış görünüyor ve reel faiz/dolar kanalı baskın.
+Son haber analizi (10.12 23:44): Claude puan **-0.50**, güven 0.60 — Fed faiz artırımı ve enflasyonun yüksek kalması beklentileri, güçlenen doları (yıllık zirveleri test ediyor) ve altında %2,5 civarı sert düşüşü destekliyor; bu nedenle kısa vadede altın için belirgin negatif bir görünüm var. Ukrayna ve İran savaşlarının sürmesi güvenli liman talebini bir miktar destekleyebilir, ancak bu etki zaten fiyatlanmış görünüyor ve reel faiz/dolar kanalı baskın.
 
-GPT (gpt-6-luna): puan **-0.58**, güven 0.68 — Güçlü dolar, faizlerin yüksek kalacağı beklentisi ve altındaki sert düşüş kısa vadede aşağı yönlü baskıyı destekliyor. Putin’in savaşın süreceği mesajı güvenli liman talebini artırabilir; ancak bu etki mevcut faiz ve dolar baskısını şimdilik dengelemiyor.
+GPT (gpt-6-luna): puan **-0.48**, güven 0.68 — Yüksek kalan enflasyon, Fed’in faizleri artırdığına dair haberler ve doların yıllık zirveleri test etmesi altın üzerinde baskı yaratıyor; altındaki sert düşüş de bu eğilimi destekliyor. Savaş haberleri güvenli liman talebi sağlayabilir, ancak çoğu yeni bir tırmanışa işaret etmiyor.
 
 Son işlemler:
 
@@ -84,7 +84,7 @@ Son işlemler:
 | Kazanma oranı | %0.0 | %51.9 |
 | Ödenen komisyon/spread | 0.00 $ | 0.00 $ |
 
-**Hesap değeri: 124,832.41 $** (başlangıç 100,000 $, +24832.41 $ / %+24.83)
+**Hesap değeri: 124,795.83 $** (başlangıç 100,000 $, +24795.83 $ / %+24.80)
 
 Açık pozisyonlar: AAPL long @ 346.66 (TP 351.84 / SL 343.17); QQQ long @ 647.15 (TP 656.99 / SL 640.81); SPY short @ 723.78 (TP 712.05 / SL 730.12)
 
@@ -118,7 +118,7 @@ Son işlemler:
 | Kazanma oranı | %0.0 | %0.0 |
 | Ödenen komisyon/spread | 0.00 $ | 0.00 $ |
 
-**Hesap değeri: 8.46 $** (başlangıç 10 $, -1.54 $ / %-15.44)
+**Hesap değeri: 8.45 $** (başlangıç 10 $, -1.55 $ / %-15.52)
 
 Açık pozisyonlar: GBPUSD short @ 1.29 (TP 1.28 / SL 1.29)
 
@@ -149,7 +149,7 @@ Son işlemler:
 | Kazanma oranı | %0.0 | %0.0 |
 | Ödenen komisyon/spread | 0.00 $ | 0.00 $ |
 
-**Hesap değeri: 8.31 $** (başlangıç 10 $, -1.69 $ / %-16.92)
+**Hesap değeri: 8.30 $** (başlangıç 10 $, -1.70 $ / %-17.00)
 
 Açık pozisyonlar: GBPUSD short @ 1.29 (TP 1.28 / SL 1.29)
 
@@ -164,8 +164,6 @@ Son işlemler:
 ## Son olaylar
 
 ```
-10.12 08:17 AG  GPT SILVER: işlem yok, bekle. Saatlik yükseliş eğilimine rağmen sert satış sonrası tepki, fiyatı 15 dakikalık EMA50 üzerine taşıyamadı; RSI 44 ve dört saatlik belirsizlik
-10.12 08:17 AD  DeepSeek SILVER: işlem yok, bekle. 4 saatlik trend belirsiz, Fed sonrası şahin ortam ve CPI öncesi net kenar yok; beklemek daha güvenli.
 10.12 08:19 N  NEWS (9 new) score +0.10 conf 0.35: Fed'in faiz artırımı ve sert duruş sinyali zaten fiyatlanmış olup altın için baskı yaratıyor, dolar da güçlendi. Buna karşılık yeni gelen benzin fiyatlarındaki düşüşün ABD enflasyonunu hafifletebileceği haberi ve İran savaşı/Lübnan gerilimi kaynaklı hafif güvenli liman talebi altını biraz destekleyebilir; net etki sınırlı ve belirsiz.
 10.12 08:19 N  GPT  score -0.15 conf 0.36: Fed’in şahin faiz artışı ve doların güçlenmesi altın için baskı oluşturuyor; bunlar büyük ölçüde önceden fiyatlanmış olabilir. Lübnan’daki gerilim güvenli liman talebini desteklerken, düşük benzin fiyatları enflasyon ve faiz görünümünü bir miktar yumuşatabilir; İran kaynaklı petrol arzı riski haberi
 10.12 08:31 N  NEWS (16 new) score -0.60 conf 0.70: Fed faiz artırdı ve daha fazla artış sinyali verdi; Warsh enflasyonun çok yüksek olduğunu söyledi. Bu şahin tutum reel faizleri ve doları yukarı iterek altın için baskılayıcıdır. İran savaşı kaynaklı güvenli liman talebi ise destekleyici olsa da, şahin Fed etkisinin gerisinde kalıyor; Trump'ın Fed'e faiz indirimi çağrısı kısa vadede etkisi sınırlı bir gürültü.
@@ -179,6 +177,8 @@ Son işlemler:
 10.12 23:33 N  NEWS (9 new) score -0.60 conf 0.65: Fed faiz artırımı ve enflasyonun yüksek kalması beklentileri, güçlenen doları (yıllık zirveleri test ediyor) ve altında %2,5 civarı sert düşüşü destekliyor; bu nedenle kısa vadede altın için belirgin negatif bir görünüm var. Ukrayna ve İran savaşlarının sürmesi güvenli liman talebini bir miktar destekleyebilir, ancak bu etki zaten fiyatlanmış görünüyor ve reel faiz/dolar kanalı baskın.
 10.12 23:33 N  GPT  score -0.58 conf 0.68: Güçlü dolar, faizlerin yüksek kalacağı beklentisi ve altındaki sert düşüş kısa vadede aşağı yönlü baskıyı destekliyor. Putin’in savaşın süreceği mesajı güvenli liman talebini artırabilir; ancak bu etki mevcut faiz ve dolar baskısını şimdilik dengelemiyor.
 10.12 23:33 S3  KURUL AAPL: işlem yok, oybirliği yok (Fable wait, GPT wait, DeepSeek wait)
+10.12 23:44 N  NEWS (13 new) score -0.50 conf 0.60: 
+10.12 23:44 N  GPT  score -0.48 conf 0.68: Yüksek kalan enflasyon, Fed’in faizleri artırdığına dair haberler ve doların yıllık zirveleri test etmesi altın üzerinde baskı yaratıyor; altındaki sert düşüş de bu eğilimi destekliyor. Savaş haberleri güvenli liman talebi sağlayabilir, ancak çoğu yeni bir tırmanışa işaret etmiyor.
 ```
 
 Günlük analiz raporları: `reports/` klasörü. Ayarlar: `config.yaml`.
