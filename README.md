@@ -1,7 +1,7 @@
 # trade-lab — SANAL işlem denemesi
 
 > ⚠️ Bu tamamen **sanal (paper) trading**. Hiçbir borsaya emir gitmez, gerçek para yoktur.
-> Son güncelleme: 10.12.2026 08:31 (İstanbul)
+> Son güncelleme: 10.12.2026 23:21 (İstanbul)
 
 ## Bot A — Kripto 1 saatlik trend (x1)
 
@@ -12,7 +12,7 @@
 | Kazanma oranı | %0.0 | %66.7 |
 | Ödenen komisyon/spread | 0.00 $ | 9.95 $ |
 
-**Hesap değeri: 5,223.21 $** (başlangıç 5,000 $, +223.21 $ / %+4.46)
+**Hesap değeri: 5,261.34 $** (başlangıç 5,000 $, +261.34 $ / %+5.23)
 
 Açık pozisyonlar: BTCUSDT short @ 49549.33 (TP 47203.54 / SL 50722.23)
 
@@ -35,11 +35,13 @@ Son işlemler:
 | Kazanma oranı | %0.0 | %45.0 |
 | Ödenen komisyon/spread | 0.00 $ | 2415.26 $ |
 
-**Hesap değeri: 4,822.77 $** (başlangıç 5,000 $, -177.23 $ / %-3.54)
+**Hesap değeri: 4,816.75 $** (başlangıç 5,000 $, -183.25 $ / %-3.67)
 
-Son haber analizi (10.12 08:31): Claude puan **-0.60**, güven 0.70 — Fed faiz artırdı ve daha fazla artış sinyali verdi; Warsh enflasyonun çok yüksek olduğunu söyledi. Bu şahin tutum reel faizleri ve doları yukarı iterek altın için baskılayıcıdır. İran savaşı kaynaklı güvenli liman talebi ise destekleyici olsa da, şahin Fed etkisinin gerisinde kalıyor; Trump'ın Fed'e faiz indirimi çağrısı kısa vadede etkisi sınırlı bir gürültü.
+Açık pozisyonlar: PAXGUSDT short @ 3685.28 (TP 3674.23 / SL 3692.65)
 
-GPT (gpt-6-luna): puan **-0.35**, güven 0.58 — Fed’in faiz artırması ve daha fazla artış sinyali vermesiyle doların güçlenmesi, kısa vadede altın üzerinde aşağı yönlü baskı yaratıyor. İran kaynaklı jeopolitik riskler güvenli liman talebiyle bu baskıyı kısmen dengelese de haberlerin çoğu tekrarlı ve etkisi önceden fiyatlanmış olabilir.
+Son haber analizi (10.12 23:20): Claude puan **-0.60**, güven 0.60 — Fed 0.25 puan faiz artırdı ve dolar güçlendi; haberlere göre altın %2,33 düştü ve bir aydan fazla süredir en sert gün içi kaybını yaşadı. Savaş kaynaklı güvenli liman talebi destekleyici olsa da, sıkılaşma ve güçlü dolar kısa vadede baskı yaratıyor. Çelişkili başlıklar (yumuşak enflasyon raporu, "altın direnç gösteriyor" yorumu) ve bazı haberlerin tekrar niteliği güveni sınırlıyor.
+
+GPT (gpt-6-luna): puan **-0.75**, güven 0.82 — Fed’in faiz artırımı ve enflasyonun yüksek kalması dolar ile faiz beklentilerini yukarı çekerek altın üzerinde belirgin baskı yaratıyor; haberlerde altındaki sert düşüş de bu etkiyle uyumlu. Savaş kaynaklı güvenli liman talebi düşüşü kısmen sınırlayabilir.
 
 Son işlemler:
 
@@ -82,7 +84,7 @@ Son işlemler:
 | Kazanma oranı | %0.0 | %51.9 |
 | Ödenen komisyon/spread | 0.00 $ | 0.00 $ |
 
-**Hesap değeri: 126,874.59 $** (başlangıç 100,000 $, +26874.59 $ / %+26.87)
+**Hesap değeri: 124,961.54 $** (başlangıç 100,000 $, +24961.54 $ / %+24.96)
 
 Açık pozisyonlar: AAPL long @ 346.66 (TP 351.84 / SL 343.17); QQQ long @ 647.15 (TP 656.99 / SL 640.81); SPY short @ 723.78 (TP 712.05 / SL 730.12)
 
@@ -116,7 +118,9 @@ Son işlemler:
 | Kazanma oranı | %0.0 | %0.0 |
 | Ödenen komisyon/spread | 0.00 $ | 0.00 $ |
 
-**Hesap değeri: 8.55 $** (başlangıç 10 $, -1.45 $ / %-14.55)
+**Hesap değeri: 8.53 $** (başlangıç 10 $, -1.47 $ / %-14.70)
+
+Açık pozisyonlar: GBPUSD short @ 1.29 (TP 1.28 / SL 1.29)
 
 Son işlemler:
 
@@ -145,7 +149,9 @@ Son işlemler:
 | Kazanma oranı | %0.0 | %0.0 |
 | Ödenen komisyon/spread | 0.00 $ | 0.00 $ |
 
-**Hesap değeri: 8.39 $** (başlangıç 10 $, -1.61 $ / %-16.10)
+**Hesap değeri: 8.38 $** (başlangıç 10 $, -1.62 $ / %-16.24)
+
+Açık pozisyonlar: GBPUSD short @ 1.29 (TP 1.28 / SL 1.29)
 
 Son işlemler:
 
@@ -158,12 +164,6 @@ Son işlemler:
 ## Son olaylar
 
 ```
-10.12 07:55 N  NEWS (9 new) score -0.35 conf 0.50: Fed'in faiz artırımı ve Warsh'un sıkı mesajı doların güçlenmesine ve reel faiz beklentilerinin yükselmesine yol açtığı için altın üzerinde kısa vadede baskı oluşturuyor. İran savaşı jeopolitik destek sağlasa da bu etki büyük ölçüde fiyatlanmış durumda; yaklaşan ABD enflasyon verisi (CPI) ise volatilite yaratabilir.
-10.12 07:55 N  GPT  score -0.30 conf 0.58: Fed’in şahin faiz artışı sonrası doların güçlenmesi altın için baskın kısa vadeli negatif unsur. İran savaşının yüksek maliyeti ve Bitcoin’deki düşüş güvenli liman talebini destekleyebilir; ancak bunlar yeni bir tırmanıştan çok mevcut riskleri yansıtıyor ve yaklaşan enflasyon verisi belirsizlik yara
-10.12 08:01 ERROR B5P: No market data for BZ=F: https://query2.finance.yahoo.com: HTTP 200 {"chart":{"result":[{"meta":{"currency":"USD","symbol":"BZ=F","exchangeName":"NYM","isCMEFuture":true,"fullExchangeName"
-10.12 08:04 ERROR B5P: No market data for BZ=F: https://query2.finance.yahoo.com: HTTP 200 {"chart":{"result":[{"meta":{"currency":"USD","symbol":"BZ=F","exchangeName":"NYM","isCMEFuture":true,"fullExchangeName"
-10.12 08:07 N  NEWS (12 new) score -0.40 conf 0.55: Fed faiz artırdı ve piyasalar bunu sertleşen (hawkish) bir duruş olarak yorumladı; dolar güçlendi ve bu, altın için baskılayıcı. İran savaşının jeopolitik risk desteği ve bekleyen ABD CPI verisi bu baskıyı kısmen dengeliyor, bu yüzden tahmin orta güvenle negatif.
-10.12 08:07 N  GPT  score -0.40 conf 0.70: Fed’in şahin faiz artırımı sonrası doların güçlenmesi ve enflasyonun yüksek kalacağı beklentisi, kısa vadede altının taşıma maliyetini artırarak baskı yaratıyor. İran çatışmasının süreceğine dair haberler güvenli liman talebi sağlayabilir; bu nedenle düşüş görünümü kesin değil.
 10.12 08:07 ERROR B5P: No market data for BZ=F: https://query2.finance.yahoo.com: HTTP 200 {"chart":{"result":[{"meta":{"currency":"USD","symbol":"BZ=F","exchangeName":"NYM","isCMEFuture":true,"fullExchangeName"
 10.12 08:10 ERROR B5P: No market data for BZ=F: https://query2.finance.yahoo.com: HTTP 200 {"chart":{"result":[{"meta":{"currency":"USD","symbol":"BZ=F","exchangeName":"NYM","isCMEFuture":true,"fullExchangeName"
 10.12 08:17 AF  Fable SILVER: işlem yok, bekle. Fed'in şahin faiz artışı sonrası gümüş son saatte sert düştü ve haberler (güçlenen dolar, gerileyen altın/bakır) long yönüyle çelişiyor; 15 
@@ -173,6 +173,12 @@ Son işlemler:
 10.12 08:19 N  GPT  score -0.15 conf 0.36: Fed’in şahin faiz artışı ve doların güçlenmesi altın için baskı oluşturuyor; bunlar büyük ölçüde önceden fiyatlanmış olabilir. Lübnan’daki gerilim güvenli liman talebini desteklerken, düşük benzin fiyatları enflasyon ve faiz görünümünü bir miktar yumuşatabilir; İran kaynaklı petrol arzı riski haberi
 10.12 08:31 N  NEWS (16 new) score -0.60 conf 0.70: Fed faiz artırdı ve daha fazla artış sinyali verdi; Warsh enflasyonun çok yüksek olduğunu söyledi. Bu şahin tutum reel faizleri ve doları yukarı iterek altın için baskılayıcıdır. İran savaşı kaynaklı güvenli liman talebi ise destekleyici olsa da, şahin Fed etkisinin gerisinde kalıyor; Trump'ın Fed'e faiz indirimi çağrısı kısa vadede etkisi sınırlı bir gürültü.
 10.12 08:31 N  GPT  score -0.35 conf 0.58: Fed’in faiz artırması ve daha fazla artış sinyali vermesiyle doların güçlenmesi, kısa vadede altın üzerinde aşağı yönlü baskı yaratıyor. İran kaynaklı jeopolitik riskler güvenli liman talebiyle bu baskıyı kısmen dengelese de haberlerin çoğu tekrarlı ve etkisi önceden fiyatlanmış olabilir.
+10.12 23:21 N  NEWS (45 new) score -0.60 conf 0.60: Fed 0.25 puan faiz artırdı ve dolar güçlendi; haberlere göre altın %2,33 düştü ve bir aydan fazla süredir en sert gün içi kaybını yaşadı. Savaş kaynaklı güvenli liman talebi destekleyici olsa da, sıkılaşma ve güçlü dolar kısa vadede baskı yaratıyor. Çelişkili başlıklar (yumuşak enflasyon raporu, "altın direnç gösteriyor" yorumu) ve bazı haberlerin tekrar niteliği güveni sınırlıyor.
+10.12 23:21 N  GPT  score -0.75 conf 0.82: Fed’in faiz artırımı ve enflasyonun yüksek kalması dolar ile faiz beklentilerini yukarı çekerek altın üzerinde belirgin baskı yaratıyor; haberlerde altındaki sert düşüş de bu etkiyle uyumlu. Savaş kaynaklı güvenli liman talebi düşüşü kısmen sınırlayabilir.
+10.12 23:21 B5  SHORT gold 25000 USD x10 @ 3685.28 (TP 3674.23, SL 3692.65; news -0.68)
+10.12 23:21 AF  Fable SİNYAL GBPUSD SATIŞ @ 1.29085 (stop %0.3, hedef %0.5, güven 0.57, risk 1.01 USD): Fed faiz artırıp devamını işaret etti, dolar 20 ayın zirvesinde ve hisseler sert düşüyor; 1 saatlik ve 15 dakikalık trend aşağı, fiyat 5 gün
+10.12 23:21 AG  GPT GBPUSD: işlem yok, bekle. Saatlik düşüş trendi ve Fed faiz artışı haberleri kısa yönü destekliyor; ancak fiyat 1,2908 dibini henüz aşmadı ve saatlik RSI 21 iken mevcu
+10.12 23:21 AD  DeepSeek SİNYAL GBPUSD SATIŞ @ 1.29085 (stop %0.32, hedef %0.52, güven 0.55, risk 0.99 USD): FED sonrası güçlü dolar ve 1 saatlik/15 dakikalık net düşüş trendi; 12 saatlik dip kırıldı. Stop 1.2950 üzerinde, hedef 1.2842 civarı, risk/
 ```
 
 Günlük analiz raporları: `reports/` klasörü. Ayarlar: `config.yaml`.

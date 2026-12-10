@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated_ms": 1796880698475,
+ "updated_ms": 1796934099860,
  "start_usd": 10,
  "death_usd": 3,
  "risk_pct": 12,
@@ -38,6 +38,21 @@
      "close_by_ms": 1796676300000,
      "confidence": 0.55,
      "reason": "Hürmüz'deki tanker saldırıları ve mayın haberi arz riskini canlı tutuyor; fiyat 1 saatlik EMA50 ile 15 dakikalık EMA200 desteğine geri çekildi. Stop 1 saatlik EMA200 ve 4 saatlik EMA50'nin altında (~9"
+    },
+    {
+     "id": "626e4c07",
+     "member": "fable",
+     "t_ms": 1796934051579,
+     "expires_ms": 1796934951579,
+     "sym": "GBPUSD",
+     "mt5": "GBPUSDm#",
+     "side": "short",
+     "ref_price": 1.290906,
+     "stop_pct": 0.3,
+     "target_pct": 0.5,
+     "close_by_ms": 1796935500000,
+     "confidence": 0.57,
+     "reason": "Fed faiz artırıp devamını işaret etti, dolar 20 ayın zirvesinde ve hisseler sert düşüyor; 1 saatlik ve 15 dakikalık trend aşağı, fiyat 5 günlük dibi kırdı. Aşırı satım kaynaklı tepki riskine karşı sto"
     }
    ]
   },
@@ -92,6 +107,21 @@
      "close_by_ms": 1796734074688,
      "confidence": 0.6,
      "reason": "Saatlik trend aşağı yönlü ve 15 dakikalık kapanış 12 saatlik düşük seviyenin altına sarktı; stop 1.3000 üzerine, hedef 1.2950 ile risk/kazanç uygun."
+    },
+    {
+     "id": "c41efffe",
+     "member": "deepseek",
+     "t_ms": 1796934099860,
+     "expires_ms": 1796934999860,
+     "sym": "GBPUSD",
+     "mt5": "GBPUSDm#",
+     "side": "short",
+     "ref_price": 1.290906,
+     "stop_pct": 0.32,
+     "target_pct": 0.52,
+     "close_by_ms": 1796935500000,
+     "confidence": 0.55,
+     "reason": "FED sonrası güçlü dolar ve 1 saatlik/15 dakikalık net düşüş trendi; 12 saatlik dip kırıldı. Stop 1.2950 üzerinde, hedef 1.2842 civarı, risk/kazanç uygun."
     }
    ]
   }
