@@ -1,18 +1,18 @@
 # trade-lab — SANAL işlem denemesi
 
 > ⚠️ Bu tamamen **sanal (paper) trading**. Hiçbir borsaya emir gitmez, gerçek para yoktur.
-> Son güncelleme: 09.12.2026 17:33 (İstanbul)
+> Son güncelleme: 10.12.2026 07:43 (İstanbul)
 
 ## Bot A — Kripto 1 saatlik trend (x1)
 
 | | Bugün | Toplam |
 |---|---|---|
-| Net kâr/zarar | +47.58 $ | +193.54 $ |
-| İşlem sayısı | 2 | 6 |
-| Kazanma oranı | %50.0 | %66.7 |
-| Ödenen komisyon/spread | 3.37 $ | 9.95 $ |
+| Net kâr/zarar | +0.00 $ | +193.54 $ |
+| İşlem sayısı | 0 | 6 |
+| Kazanma oranı | %0.0 | %66.7 |
+| Ödenen komisyon/spread | 0.00 $ | 9.95 $ |
 
-**Hesap değeri: 5,184.13 $** (başlangıç 5,000 $, +184.13 $ / %+3.68)
+**Hesap değeri: 5,211.48 $** (başlangıç 5,000 $, +211.48 $ / %+4.23)
 
 Açık pozisyonlar: BTCUSDT short @ 49549.33 (TP 47203.54 / SL 50722.23)
 
@@ -30,16 +30,16 @@ Son işlemler:
 
 | | Bugün | Toplam |
 |---|---|---|
-| Net kâr/zarar | -319.05 $ | -177.23 $ |
-| İşlem sayısı | 3 | 202 |
+| Net kâr/zarar | +0.00 $ | -177.23 $ |
+| İşlem sayısı | 0 | 202 |
 | Kazanma oranı | %0.0 | %45.0 |
-| Ödenen komisyon/spread | 36.03 $ | 2415.26 $ |
+| Ödenen komisyon/spread | 0.00 $ | 2415.26 $ |
 
 **Hesap değeri: 4,822.77 $** (başlangıç 5,000 $, -177.23 $ / %-3.54)
 
-Son haber analizi (09.12 17:22): Claude puan **-0.15**, güven 0.40 — Fed'in faiz artırımı büyük ölçüde beklenen bir olay, ancak dot plot ve açıklamadaki tonun sert çıkması altın için baskı yaratabilir. İran savaşı ve enerji krizi güvenli liman talebini destekleyerek bu baskıyı kısmen dengeliyor; dolar ise zayıf seyrediyor.
+Son haber analizi (10.12 07:43): Claude puan **-0.55**, güven 0.70 — Fed faiz artırdı ve 2027'de iki artış daha sinyali verdi; bu, reel faiz beklentilerini yükselterek ve doları güçlendirerek altın üzerinde baskı yaratıyor. Altın yaklaşık %2 düştü ve üç haftalık zirveden geri çekildi. İran savaşı ve jeopolitik riskler güvenli liman talebini destekliyor, ancak kısa vadede bu etkiyi hawkish Fed ve dolar talebi büyük ölçüde gölgeliyor.
 
-GPT (gpt-6-luna): puan **-0.20**, güven 0.43 — Beklenen Fed faiz artışı ve yüksek enflasyon vurgusu kısa vadede altın için baskı oluşturabilir; ancak karar öncesinde fiyatlanmış olması, doların gerilemesi ve altındaki toparlanma bu etkiyi sınırlıyor. Trump’ın faiz indirimi çağrısı da Fed görünümüne dair belirsizlik yaratıyor.
+GPT (gpt-6-luna): puan **-0.65**, güven 0.76 — Fed’in beklenenden şahin faiz artışı ve 2027’de ek artış sinyali doları destekleyip altın üzerinde baskı kuruyor; haber akışında altının gerilediği de belirtiliyor. İran savaşı kaynaklı güvenli liman talebi düşüşü sınırlayabilir, ancak kısa vadede faiz ve dolar etkisi daha ağır basıyor.
 
 Son işlemler:
 
@@ -82,7 +82,7 @@ Son işlemler:
 | Kazanma oranı | %0.0 | %51.9 |
 | Ödenen komisyon/spread | 0.00 $ | 0.00 $ |
 
-**Hesap değeri: 128,646.99 $** (başlangıç 100,000 $, +28646.99 $ / %+28.65)
+**Hesap değeri: 127,432.63 $** (başlangıç 100,000 $, +27432.63 $ / %+27.43)
 
 Açık pozisyonlar: AAPL long @ 346.66 (TP 351.84 / SL 343.17); QQQ long @ 647.15 (TP 656.99 / SL 640.81); SPY short @ 723.78 (TP 712.05 / SL 730.12)
 
@@ -158,8 +158,6 @@ Son işlemler:
 ## Son olaylar
 
 ```
-09.12 16:47 AD  DeepSeek BTC: işlem yok, bekle. FOMC kararı öncesi 4 saatlik trend belirsiz ve fiyat 12 saatlik dirence yakın; 15 dakikalık aşırı alım tek başına gerçek bir kenar değil, be
-09.12 16:58 N  NEWS (13 new) score -0.35 conf 0.55: Piyasa Fed'in faiz artırımı ve güncellenen projeksiyonlarına (dot plot) odaklanmış durumda; dolar endeksi 21 aylık zirveye yakın seyrediyor, bu da altın için baskı yaratır. İran savaşı ve enerji sıkıntısı güvenli liman talebini bir miktar destekliyor, ancak bu etki büyük ölçüde fiyatlanmış görünüyor; Trump'ın faiz indirimi baskısı ise Fed'in sertleşme beklentisini tam olarak değiştirmiyor.
 09.12 16:58 N  GPT  score -0.22 conf 0.48: Fed’in faiz artırmasının geniş ölçüde beklenmesi ve doların 21 ayın zirvesine yakın seyri altın üzerinde kısa vadeli baskı yaratabilir; ancak bu beklentiler büyük ölçüde fiyatlanmış görünüyor. Riyad’a yönelik Husi saldırısı ve süren bölgesel savaşın güvenli liman talebi yaratması düşüşü sınırlayabil
 09.12 16:58 B5  SHORT gold 25000 USD x10 @ 3755.60 (TP 3744.33, SL 3763.11; news -0.28)
 09.12 17:00 A  SHORT BTCUSDT 1714 USD @ 4.955e+04 (1s RSI 71, TP 4.72e+04, SL 5.072e+04)
@@ -173,6 +171,8 @@ Son işlemler:
 09.12 17:33 AF  Fable WTI: işlem yok, bekle. 1 saatlik düşüş trendi zayıflıyor, fiyat EMA50 üstünde ve Hürmüz mayın haberi yukarı risk taşırken stok artışı ve EMA200 direnci aşağı bastı
 09.12 17:33 AG  GPT WTI: işlem yok, bekle. Saatlik düşüş etiketiyle son kapanışlardaki yükseliş çelişiyor; 4 saatlik yön belirsiz ve RSI'ın 65'ten 63'e inmesi tek başına satış teyidi 
 09.12 17:33 AD  DeepSeek cevap vermedi: Expecting value: line 1 column 1 (char 0)
+10.12 07:43 N  NEWS (45 new) score -0.55 conf 0.70: Fed faiz artırdı ve 2027'de iki artış daha sinyali verdi; bu, reel faiz beklentilerini yükselterek ve doları güçlendirerek altın üzerinde baskı yaratıyor. Altın yaklaşık %2 düştü ve üç haftalık zirveden geri çekildi. İran savaşı ve jeopolitik riskler güvenli liman talebini destekliyor, ancak kısa vadede bu etkiyi hawkish Fed ve dolar talebi büyük ölçüde gölgeliyor.
+10.12 07:43 N  GPT  score -0.65 conf 0.76: Fed’in beklenenden şahin faiz artışı ve 2027’de ek artış sinyali doları destekleyip altın üzerinde baskı kuruyor; haber akışında altının gerilediği de belirtiliyor. İran savaşı kaynaklı güvenli liman talebi düşüşü sınırlayabilir, ancak kısa vadede faiz ve dolar etkisi daha ağır basıyor.
 ```
 
 Günlük analiz raporları: `reports/` klasörü. Ayarlar: `config.yaml`.
