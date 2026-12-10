@@ -151,10 +151,6 @@
   },
   "equity_curve": [
    [
-    1796171451,
-    5145.97
-   ],
-   [
     1796171630,
     5145.97
    ],
@@ -12149,6 +12145,10 @@
    [
     1796935481,
     5267.06
+   ],
+   [
+    1796935651,
+    5266.41
    ]
   ],
   "archive": [
@@ -15223,10 +15223,6 @@
   },
   "equity_curve": [
    [
-    1796171451,
-    4868.5
-   ],
-   [
     1796171630,
     4868.5
    ],
@@ -27220,6 +27216,10 @@
    ],
    [
     1796935481,
+    4868.5
+   ],
+   [
+    1796935651,
     4868.5
    ]
   ],
@@ -30004,12 +30004,6 @@
   ]
  },
  "log": [
-  "07.12 12:13 B  NEWS failed: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011Chn7Ht8QsuvTDGtpmnu9X, path: /v1/messages, type: invalid_request_error)",
-  "07.12 12:16 B  NEWS failed: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011Chn7X5inMYeBTaeCFdyRo, path: /v1/messages, type: invalid_request_error)",
-  "07.12 12:19 B  NEWS failed: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011Chn7kLzuMBgw5h2KTpT1B, path: /v1/messages, type: invalid_request_error)",
-  "07.12 12:22 B  NEWS failed: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011Chn7ygCBJKZdMcz97FHZ2, path: /v1/messages, type: invalid_request_error)",
-  "07.12 12:25 B  NEWS failed: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011Chn8CwG9aRGSSWsYr2ayp, path: /v1/messages, type: invalid_request_error)",
-  "07.12 12:28 B  NEWS failed: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011Chn8SCUohJmdi4ndfoUtE, path: /v1/messages, type: invalid_request_error)",
   "07.12 12:29 B  NEWS failed: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011Chn8UaqXBoTfcm3EjJxFC, path: /v1/messages, type: invalid_request_error)",
   "07.12 12:32 B  NEWS failed: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011Chn8hoXNjyf7dHCD9PSLS, path: /v1/messages, type: invalid_request_error)",
   "07.12 12:35 B  NEWS failed: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011Chn8wA8UrBm27TMPNhzus, path: /v1/messages, type: invalid_request_error)",
@@ -30303,7 +30297,13 @@
   "10.12 23:33 N  GPT  score -0.58 conf 0.68: G\u00fc\u00e7l\u00fc dolar, faizlerin y\u00fcksek kalaca\u011f\u0131 beklentisi ve alt\u0131ndaki sert d\u00fc\u015f\u00fc\u015f k\u0131sa vadede a\u015fa\u011f\u0131 y\u00f6nl\u00fc bask\u0131y\u0131 destekliyor. Putin\u2019in sava\u015f\u0131n s\u00fcrece\u011fi mesaj\u0131 g\u00fcvenli liman talebini art\u0131rabilir; ancak bu etki mevcut faiz ve dolar bask\u0131s\u0131n\u0131 \u015fimdilik dengelemiyor.",
   "10.12 23:33 S3  KURUL AAPL: i\u015flem yok, oybirli\u011fi yok (Fable wait, GPT wait, DeepSeek wait)",
   "10.12 23:44 N  NEWS (13 new) score -0.50 conf 0.60: ",
-  "10.12 23:44 N  GPT  score -0.48 conf 0.68: Y\u00fcksek kalan enflasyon, Fed\u2019in faizleri art\u0131rd\u0131\u011f\u0131na dair haberler ve dolar\u0131n y\u0131ll\u0131k zirveleri test etmesi alt\u0131n \u00fczerinde bask\u0131 yarat\u0131yor; alt\u0131ndaki sert d\u00fc\u015f\u00fc\u015f de bu e\u011filimi destekliyor. Sava\u015f haberleri g\u00fcvenli liman talebi sa\u011flayabilir, ancak \u00e7o\u011fu yeni bir t\u0131rman\u0131\u015fa i\u015faret etmiyor."
+  "10.12 23:44 N  GPT  score -0.48 conf 0.68: Y\u00fcksek kalan enflasyon, Fed\u2019in faizleri art\u0131rd\u0131\u011f\u0131na dair haberler ve dolar\u0131n y\u0131ll\u0131k zirveleri test etmesi alt\u0131n \u00fczerinde bask\u0131 yarat\u0131yor; alt\u0131ndaki sert d\u00fc\u015f\u00fc\u015f de bu e\u011filimi destekliyor. Sava\u015f haberleri g\u00fcvenli liman talebi sa\u011flayabilir, ancak \u00e7o\u011fu yeni bir t\u0131rman\u0131\u015fa i\u015faret etmiyor.",
+  "10.12 23:47 B6  CLOSE long AAPL seans sonu: -1746.03 USD",
+  "10.12 23:47 B6  CLOSE long QQQ seans sonu: -2383.36 USD",
+  "10.12 23:47 B6  CLOSE short SPY seans sonu: +3097.50 USD",
+  "10.12 23:47 B6  seans kapan\u0131\u015f\u0131: t\u00fcm pozisyonlar kapat\u0131ld\u0131",
+  "10.12 23:47 AF  KAPANDI GBPUSD short time limit: -0.10 USD (g\u00f6lge hesap, bakiye 8.44)",
+  "10.12 23:47 AD  KAPANDI GBPUSD short time limit: -0.10 USD (g\u00f6lge hesap, bakiye 8.29)"
  ],
  "gold_big": {
   "account": {
@@ -30490,10 +30490,6 @@
   },
   "equity_curve": [
    [
-    1796171451,
-    4963.78
-   ],
-   [
     1796171630,
     4963.78
    ],
@@ -42487,6 +42483,10 @@
    ],
    [
     1796935481,
+    4963.78
+   ],
+   [
+    1796935651,
     4963.78
    ]
   ],
@@ -42602,10 +42602,6 @@
   },
   "equity_curve": [
    [
-    1796171451,
-    4975.18
-   ],
-   [
     1796171630,
     4975.18
    ],
@@ -54599,6 +54595,10 @@
    ],
    [
     1796935481,
+    4975.18
+   ],
+   [
+    1796935651,
     4975.18
    ]
   ],
@@ -54684,10 +54684,6 @@
   },
   "equity_curve": [
    [
-    1796171451,
-    4993.28
-   ],
-   [
     1796171630,
     4993.28
    ],
@@ -66681,6 +66677,10 @@
    ],
    [
     1796935481,
+    4993.28
+   ],
+   [
+    1796935651,
     4993.28
    ]
   ]
@@ -66891,10 +66891,6 @@
   },
   "equity_curve": [
    [
-    1796171451,
-    4969.22
-   ],
-   [
     1796171630,
     4969.22
    ],
@@ -78888,6 +78884,10 @@
    ],
    [
     1796935481,
+    4969.22
+   ],
+   [
+    1796935651,
     4969.22
    ]
   ],
@@ -83170,10 +83170,6 @@
    "last_check_ms": 0
   },
   "equity_curve": [
-   [
-    1796171451,
-    5297.35
-   ],
    [
     1796171630,
     5297.35
@@ -95169,6 +95165,10 @@
    [
     1796935481,
     4827.74
+   ],
+   [
+    1796935651,
+    4826.31
    ]
   ],
   "news_calls": {
@@ -95376,7 +95376,7 @@
  },
  "stocks_ai": {
   "account": {
-   "balance": 125690.92004699999,
+   "balance": 125692.880047,
    "start": 100000.0,
    "positions": [
     {
@@ -95391,7 +95391,7 @@
      "entry_cost": 0.0,
      "friction": 0.0,
      "note": "Claude 0.55: Piyasa d\u00fc\u015ferken g\u00f6receli g\u00fc\u00e7 g\u00f6steriyor ve AI ajan App Store haberi olumlu kataliz\u00f6r sa\u011fl\u0131yor. | GPT 0.56: Zay\u0131f endekslere kar\u015f\u0131 pozitif ayr\u0131\u015fma ve saat i\u00e7i diplerden toparlanma, s\u0131n\u0131rl\u0131 bir al\u0131m avantaj\u0131 sa\u011fl\u0131yor.",
-     "cur": 342.3
+     "cur": 341.83
     },
     {
      "id": "753bdc75-9264-4823-9164-80a69ef97397",
@@ -95405,7 +95405,7 @@
      "entry_cost": 0.0,
      "friction": 0.0,
      "note": "Claude 0.55: G\u00fcn\u00fcn d\u00fc\u015f\u00fc\u015f\u00fcne ra\u011fmen son bir saatte toparlanma ve y\u00fckselen dipler k\u0131sa vadeli bir tepki al\u0131m\u0131na i\u015faret ediyor. | GPT 0.6: Son saatteki y\u00fckseli\u015f ve toparlanan kapan\u0131\u015flar k\u0131sa vadeli tepki al\u0131m\u0131n\u0131 destekliyor.",
-     "cur": 635.34
+     "cur": 635.12
     },
     {
      "id": "e493cba3-bbd9-4515-9d38-64e39fcb9e47",
@@ -95419,7 +95419,7 @@
      "entry_cost": 0.0,
      "friction": 0.0,
      "note": "Claude 0.52: Endeks g\u00fcn i\u00e7inde d\u00fc\u015f\u00fck tepeler yap\u0131yor ve son bir saatte zay\u0131fl\u0131k s\u00fcr\u00fcyor; trend y\u00f6n\u00fcnde \u0131l\u0131ml\u0131 bir k\u0131sa pozisyon. | GPT 0.6: Son kapan\u0131\u015flardaki a\u015fa\u011f\u0131 y\u00f6nl\u00fc yap\u0131 ve zay\u0131f tepki, s\u0131n\u0131rl\u0131 d\u00fc\u015f\u00fc\u015fe ra\u011fmen sat\u0131\u015f devam\u0131 lehine \u0131l\u0131ml\u0131 avantaj sunuyor.",
-     "cur": 705.7
+     "cur": 705.39
     }
    ],
    "trades": [
@@ -96880,22 +96880,72 @@
      "costs": 0.0,
      "pnl": -456.66,
      "entry_cost": 0.0
+    },
+    {
+     "id": "ac0d045c-09c9-40d8-a03f-1a1002ed805c",
+     "symbol": "AAPL",
+     "side": "long",
+     "qty": 363,
+     "entry": 346.64,
+     "tp": 351.84,
+     "sl": 343.17,
+     "opened_ms": 1796663333080,
+     "note": "Claude 0.55: Piyasa d\u00fc\u015ferken g\u00f6receli g\u00fc\u00e7 g\u00f6steriyor ve AI ajan App Store haberi olumlu kataliz\u00f6r sa\u011fl\u0131yor. | GPT 0.56: Zay\u0131f endekslere kar\u015f\u0131 pozitif ayr\u0131\u015fma ve saat i\u00e7i diplerden toparlanma, s\u0131n\u0131rl\u0131 bir al\u0131m avantaj\u0131 sa\u011fl\u0131yor.",
+     "exit": 341.83,
+     "closed_ms": 1796935647086,
+     "reason": "seans sonu",
+     "gross": -1746.03,
+     "costs": 0.0,
+     "pnl": -1746.03,
+     "entry_cost": 0.0
+    },
+    {
+     "id": "753bdc75-9264-4823-9164-80a69ef97397",
+     "symbol": "QQQ",
+     "side": "long",
+     "qty": 196,
+     "entry": 647.28,
+     "tp": 656.99,
+     "sl": 640.81,
+     "opened_ms": 1796656133463,
+     "note": "Claude 0.55: G\u00fcn\u00fcn d\u00fc\u015f\u00fc\u015f\u00fcne ra\u011fmen son bir saatte toparlanma ve y\u00fckselen dipler k\u0131sa vadeli bir tepki al\u0131m\u0131na i\u015faret ediyor. | GPT 0.6: Son saatteki y\u00fckseli\u015f ve toparlanan kapan\u0131\u015flar k\u0131sa vadeli tepki al\u0131m\u0131n\u0131 destekliyor.",
+     "exit": 635.12,
+     "closed_ms": 1796935647114,
+     "reason": "seans sonu",
+     "gross": -2383.36,
+     "costs": 0.0,
+     "pnl": -2383.36,
+     "entry_cost": 0.0
+    },
+    {
+     "id": "e493cba3-bbd9-4515-9d38-64e39fcb9e47",
+     "symbol": "SPY",
+     "side": "short",
+     "qty": 177,
+     "entry": 722.89,
+     "tp": 712.05,
+     "sl": 730.12,
+     "opened_ms": 1796654692138,
+     "note": "Claude 0.52: Endeks g\u00fcn i\u00e7inde d\u00fc\u015f\u00fck tepeler yap\u0131yor ve son bir saatte zay\u0131fl\u0131k s\u00fcr\u00fcyor; trend y\u00f6n\u00fcnde \u0131l\u0131ml\u0131 bir k\u0131sa pozisyon. | GPT 0.6: Son kapan\u0131\u015flardaki a\u015fa\u011f\u0131 y\u00f6nl\u00fc yap\u0131 ve zay\u0131f tepki, s\u0131n\u0131rl\u0131 d\u00fc\u015f\u00fc\u015fe ra\u011fmen sat\u0131\u015f devam\u0131 lehine \u0131l\u0131ml\u0131 avantaj sunuyor.",
+     "exit": 705.39,
+     "closed_ms": 1796935647144,
+     "reason": "seans sonu",
+     "gross": 3097.5,
+     "costs": 0.0,
+     "pnl": 3097.5,
+     "entry_cost": 0.0
     }
    ],
    "day": {
     "date": "2026-12-10",
-    "pnl": -3843.86,
+    "pnl": -4000.76,
     "trades": 0,
     "stopped": false
    },
    "last_check_ms": 0,
-   "equity": 124995.48
+   "equity": 124838.58
   },
   "equity_curve": [
-   [
-    1796171451,
-    128183.18
-   ],
    [
     1796171630,
     128183.18
@@ -108891,43 +108941,13 @@
    [
     1796935481,
     124795.83
+   ],
+   [
+    1796935651,
+    125027.34
    ]
   ],
-  "open": {
-   "SPY": {
-    "order_id": "e493cba3-bbd9-4515-9d38-64e39fcb9e47",
-    "symbol": "SPY",
-    "side": "short",
-    "qty": 177,
-    "entry": 722.89,
-    "tp": 712.05,
-    "sl": 730.12,
-    "opened_ms": 1796654692138,
-    "note": "Claude 0.52: Endeks g\u00fcn i\u00e7inde d\u00fc\u015f\u00fck tepeler yap\u0131yor ve son bir saatte zay\u0131fl\u0131k s\u00fcr\u00fcyor; trend y\u00f6n\u00fcnde \u0131l\u0131ml\u0131 bir k\u0131sa pozisyon. | GPT 0.6: Son kapan\u0131\u015flardaki a\u015fa\u011f\u0131 y\u00f6nl\u00fc yap\u0131 ve zay\u0131f tepki, s\u0131n\u0131rl\u0131 d\u00fc\u015f\u00fc\u015fe ra\u011fmen sat\u0131\u015f devam\u0131 lehine \u0131l\u0131ml\u0131 avantaj sunuyor."
-   },
-   "QQQ": {
-    "order_id": "753bdc75-9264-4823-9164-80a69ef97397",
-    "symbol": "QQQ",
-    "side": "long",
-    "qty": 196,
-    "entry": 647.28,
-    "tp": 656.99,
-    "sl": 640.81,
-    "opened_ms": 1796656133463,
-    "note": "Claude 0.55: G\u00fcn\u00fcn d\u00fc\u015f\u00fc\u015f\u00fcne ra\u011fmen son bir saatte toparlanma ve y\u00fckselen dipler k\u0131sa vadeli bir tepki al\u0131m\u0131na i\u015faret ediyor. | GPT 0.6: Son saatteki y\u00fckseli\u015f ve toparlanan kapan\u0131\u015flar k\u0131sa vadeli tepki al\u0131m\u0131n\u0131 destekliyor."
-   },
-   "AAPL": {
-    "order_id": "ac0d045c-09c9-40d8-a03f-1a1002ed805c",
-    "symbol": "AAPL",
-    "side": "long",
-    "qty": 363,
-    "entry": 346.64,
-    "tp": 351.84,
-    "sl": 343.17,
-    "opened_ms": 1796663333080,
-    "note": "Claude 0.55: Piyasa d\u00fc\u015ferken g\u00f6receli g\u00fc\u00e7 g\u00f6steriyor ve AI ajan App Store haberi olumlu kataliz\u00f6r sa\u011fl\u0131yor. | GPT 0.56: Zay\u0131f endekslere kar\u015f\u0131 pozitif ayr\u0131\u015fma ve saat i\u00e7i diplerden toparlanma, s\u0131n\u0131rl\u0131 bir al\u0131m avantaj\u0131 sa\u011fl\u0131yor."
-   }
-  },
+  "open": {},
   "started": "2026-10-23T14:50:15+00:00",
   "market_open": true,
   "last_decision_ms": 1796826652386,
@@ -108995,7 +109015,7 @@
   "premarket_day": "2026-12-09",
   "alpaca": {
    "multiplier": "4",
-   "buying_power": "51553.39",
+   "buying_power": "51245.76",
    "daytrading_buying_power": null
   },
   "rebuilt": "v2"
@@ -109107,10 +109127,6 @@
    "last_check_ms": 0
   },
   "equity_curve": [
-   [
-    1796171451,
-    4876.96
-   ],
    [
     1796171630,
     4876.96
@@ -121105,6 +121121,10 @@
    ],
    [
     1796935481,
+    4876.96
+   ],
+   [
+    1796935651,
     4876.96
    ]
   ],
@@ -121363,10 +121383,6 @@
   },
   "equity_curve": [
    [
-    1796171451,
-    100
-   ],
-   [
     1796171630,
     100
    ],
@@ -133360,6 +133376,10 @@
    ],
    [
     1796935481,
+    100
+   ],
+   [
+    1796935651,
     100
    ]
   ],
@@ -133795,11 +133815,11 @@
    "councils": 1
   },
   "seen": {
-   "NVDA": 1796933700000,
-   "AAPL": 1796933700000,
-   "TSLA": 1796933700000,
-   "BRENT": 1796933700000,
-   "WTI": 1796933700000
+   "NVDA": 1796934600000,
+   "AAPL": 1796934600000,
+   "TSLA": 1796934600000,
+   "BRENT": 1796934600000,
+   "WTI": 1796934600000
   },
   "cal": {
    "ts": 1796934757776,
@@ -133855,24 +133875,9 @@
  },
  "arena_fable": {
   "account": {
-   "balance": 8.545353143532708,
+   "balance": 8.44079756758497,
    "start": 10,
-   "positions": [
-    {
-     "id": "b1043582",
-     "symbol": "GBPUSD",
-     "side": "short",
-     "qty": 260,
-     "entry": 1.2908462131683827,
-     "tp": 1.2843919821025407,
-     "sl": 1.2947187518078878,
-     "opened_ms": 1796934051579,
-     "entry_cost": 0.0,
-     "max_hold_min": 24,
-     "margin": 3.356200154237795,
-     "note": "Fed faiz art\u0131r\u0131p devam\u0131n\u0131 i\u015faret etti, dolar 20 ay\u0131n zirvesinde ve hisseler sert d\u00fc\u015f\u00fcyor; 1 saatlik ve 15 dakikal\u0131k trend a\u015fa\u011f\u0131, fiyat 5 g\u00fcnl\u00fck dibi k\u0131rd\u0131. A\u015f\u0131r\u0131 sat\u0131m kaynakl\u0131 tepki riskine kar\u015f\u0131 stop 1.2936-1.2948 sal\u0131n\u0131m b\u00f6lgesinin \u00fcst\u00fcn"
-    }
-   ],
+   "positions": [],
    "trades": [
     {
      "id": "16375211",
@@ -133913,12 +133918,32 @@
      "gross": -0.7477,
      "costs": 0.0,
      "pnl": -0.7477
+    },
+    {
+     "id": "b1043582",
+     "symbol": "GBPUSD",
+     "side": "short",
+     "qty": 260,
+     "entry": 1.2908462131683827,
+     "tp": 1.2843919821025407,
+     "sl": 1.2947187518078878,
+     "opened_ms": 1796934051579,
+     "entry_cost": 0.0,
+     "max_hold_min": 24,
+     "margin": 3.356200154237795,
+     "note": "Fed faiz art\u0131r\u0131p devam\u0131n\u0131 i\u015faret etti, dolar 20 ay\u0131n zirvesinde ve hisseler sert d\u00fc\u015f\u00fcyor; 1 saatlik ve 15 dakikal\u0131k trend a\u015fa\u011f\u0131, fiyat 5 g\u00fcnl\u00fck dibi k\u0131rd\u0131. A\u015f\u0131r\u0131 sat\u0131m kaynakl\u0131 tepki riskine kar\u015f\u0131 stop 1.2936-1.2948 sal\u0131n\u0131m b\u00f6lgesinin \u00fcst\u00fcn",
+     "exit": 1.2912483499989509,
+     "closed_ms": 1796935560000,
+     "reason": "time limit",
+     "gross": -0.1046,
+     "costs": 0.0,
+     "pnl": -0.1046
     }
    ],
    "day": {
     "date": "2026-12-10",
     "trades": 1,
-    "pnl": 0.0,
+    "pnl": -0.1045555759477379,
     "stopped": false
    },
    "last_check_ms": 0
@@ -134967,6 +134992,10 @@
    [
     1796935481,
     8.45
+   ],
+   [
+    1796935651,
+    8.44
    ]
   ],
   "day": {
@@ -134974,18 +135003,18 @@
    "asks": 2
   },
   "seen": {
-   "GOLD": 1796933700000,
-   "SILVER": 1796933700000,
-   "EURUSD": 1796933700000,
-   "GBPUSD": 1796933700000,
-   "BRENT": 1796933700000,
-   "WTI": 1796933700000,
-   "US500": 1796933700000,
-   "BTC": 1796933700000,
-   "ETH": 1796933700000,
-   "NVDA": 1796933700000,
-   "AAPL": 1796933700000,
-   "TSLA": 1796933700000
+   "GOLD": 1796934600000,
+   "SILVER": 1796934600000,
+   "EURUSD": 1796934600000,
+   "GBPUSD": 1796934600000,
+   "BRENT": 1796934600000,
+   "WTI": 1796934600000,
+   "US500": 1796934600000,
+   "BTC": 1796934600000,
+   "ETH": 1796934600000,
+   "NVDA": 1796934600000,
+   "AAPL": 1796934600000,
+   "TSLA": 1796934600000
   },
   "last_sym": {
    "BRENT": 1796657455422,
@@ -136146,6 +136175,10 @@
    [
     1796935481,
     10
+   ],
+   [
+    1796935651,
+    10
    ]
   ],
   "day": {
@@ -136153,18 +136186,18 @@
    "asks": 2
   },
   "seen": {
-   "GOLD": 1796933700000,
-   "SILVER": 1796933700000,
-   "EURUSD": 1796933700000,
-   "GBPUSD": 1796933700000,
-   "BRENT": 1796933700000,
-   "WTI": 1796933700000,
-   "US500": 1796933700000,
-   "BTC": 1796933700000,
-   "ETH": 1796933700000,
-   "NVDA": 1796933700000,
-   "AAPL": 1796933700000,
-   "TSLA": 1796933700000
+   "GOLD": 1796934600000,
+   "SILVER": 1796934600000,
+   "EURUSD": 1796934600000,
+   "GBPUSD": 1796934600000,
+   "BRENT": 1796934600000,
+   "WTI": 1796934600000,
+   "US500": 1796934600000,
+   "BTC": 1796934600000,
+   "ETH": 1796934600000,
+   "NVDA": 1796934600000,
+   "AAPL": 1796934600000,
+   "TSLA": 1796934600000
   },
   "last_sym": {
    "BRENT": 1796657465653,
@@ -136224,24 +136257,9 @@
  },
  "arena_deepseek": {
   "account": {
-   "balance": 8.389947567416385,
+   "balance": 8.293434728080012,
    "start": 10,
-   "positions": [
-    {
-     "id": "6401fb7d",
-     "symbol": "GBPUSD",
-     "side": "short",
-     "qty": 240,
-     "entry": 1.2908462131683827,
-     "tp": 1.2841338128599071,
-     "sl": 1.2949769210505215,
-     "opened_ms": 1796934099860,
-     "entry_cost": 0.0,
-     "max_hold_min": 23,
-     "margin": 3.0980309116041185,
-     "note": "FED sonras\u0131 g\u00fc\u00e7l\u00fc dolar ve 1 saatlik/15 dakikal\u0131k net d\u00fc\u015f\u00fc\u015f trendi; 12 saatlik dip k\u0131r\u0131ld\u0131. Stop 1.2950 \u00fczerinde, hedef 1.2842 civar\u0131, risk/kazan\u00e7 uygun."
-    }
-   ],
+   "positions": [],
    "trades": [
     {
      "id": "93c6d084",
@@ -136302,12 +136320,32 @@
      "gross": -0.3772,
      "costs": 0.0,
      "pnl": -0.3772
+    },
+    {
+     "id": "6401fb7d",
+     "symbol": "GBPUSD",
+     "side": "short",
+     "qty": 240,
+     "entry": 1.2908462131683827,
+     "tp": 1.2841338128599071,
+     "sl": 1.2949769210505215,
+     "opened_ms": 1796934099860,
+     "entry_cost": 0.0,
+     "max_hold_min": 23,
+     "margin": 3.0980309116041185,
+     "note": "FED sonras\u0131 g\u00fc\u00e7l\u00fc dolar ve 1 saatlik/15 dakikal\u0131k net d\u00fc\u015f\u00fc\u015f trendi; 12 saatlik dip k\u0131r\u0131ld\u0131. Stop 1.2950 \u00fczerinde, hedef 1.2842 civar\u0131, risk/kazan\u00e7 uygun.",
+     "exit": 1.2912483499989509,
+     "closed_ms": 1796935560000,
+     "reason": "time limit",
+     "gross": -0.0965,
+     "costs": 0.0,
+     "pnl": -0.0965
     }
    ],
    "day": {
     "date": "2026-12-10",
     "trades": 1,
-    "pnl": 0.0,
+    "pnl": -0.09651283933637345,
     "stopped": false
    },
    "last_check_ms": 0
@@ -137356,6 +137394,10 @@
    [
     1796935481,
     8.3
+   ],
+   [
+    1796935651,
+    8.29
    ]
   ],
   "day": {
@@ -137363,18 +137405,18 @@
    "asks": 2
   },
   "seen": {
-   "GOLD": 1796933700000,
-   "SILVER": 1796933700000,
-   "EURUSD": 1796933700000,
-   "GBPUSD": 1796933700000,
-   "BRENT": 1796933700000,
-   "WTI": 1796933700000,
-   "US500": 1796933700000,
-   "BTC": 1796933700000,
-   "ETH": 1796933700000,
-   "NVDA": 1796933700000,
-   "AAPL": 1796933700000,
-   "TSLA": 1796933700000
+   "GOLD": 1796934600000,
+   "SILVER": 1796934600000,
+   "EURUSD": 1796934600000,
+   "GBPUSD": 1796934600000,
+   "BRENT": 1796934600000,
+   "WTI": 1796934600000,
+   "US500": 1796934600000,
+   "BTC": 1796934600000,
+   "ETH": 1796934600000,
+   "NVDA": 1796934600000,
+   "AAPL": 1796934600000,
+   "TSLA": 1796934600000
   },
   "last_sym": {
    "BRENT": 1796642142775,
