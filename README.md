@@ -1,7 +1,7 @@
 # trade-lab — SANAL işlem denemesi
 
 > ⚠️ Bu tamamen **sanal (paper) trading**. Hiçbir borsaya emir gitmez, gerçek para yoktur.
-> Son güncelleme: 10.12.2026 08:07 (İstanbul)
+> Son güncelleme: 10.12.2026 08:10 (İstanbul)
 
 ## Bot A — Kripto 1 saatlik trend (x1)
 
@@ -12,7 +12,7 @@
 | Kazanma oranı | %0.0 | %66.7 |
 | Ödenen komisyon/spread | 0.00 $ | 9.95 $ |
 
-**Hesap değeri: 5,216.86 $** (başlangıç 5,000 $, +216.86 $ / %+4.34)
+**Hesap değeri: 5,220.85 $** (başlangıç 5,000 $, +220.85 $ / %+4.42)
 
 Açık pozisyonlar: BTCUSDT short @ 49549.33 (TP 47203.54 / SL 50722.23)
 
@@ -82,7 +82,7 @@ Son işlemler:
 | Kazanma oranı | %0.0 | %51.9 |
 | Ödenen komisyon/spread | 0.00 $ | 0.00 $ |
 
-**Hesap değeri: 127,110.67 $** (başlangıç 100,000 $, +27110.67 $ / %+27.11)
+**Hesap değeri: 126,986.91 $** (başlangıç 100,000 $, +26986.91 $ / %+26.99)
 
 Açık pozisyonlar: AAPL long @ 346.66 (TP 351.84 / SL 343.17); QQQ long @ 647.15 (TP 656.99 / SL 640.81); SPY short @ 723.78 (TP 712.05 / SL 730.12)
 
@@ -158,7 +158,6 @@ Son işlemler:
 ## Son olaylar
 
 ```
-09.12 17:33 B5  CLOSE short stop: -56.01 USD
 09.12 17:33 B6  karar turu: Claude «Piyasa teknoloji liderliğinde hafif pozitif seyrediyor, ancak tekil hisselerde ayrışma ve göreceli zayıflık öne çıkıyor.» / GPT «Endeksler hafif pozitif fakat yatay seyrederken, dört kat kaldıraç altında seçici davranıp belirgin göreli zayıflığa odaklanıyorum.»
 09.12 17:33 S3  KURUL WTI: işlem yok, oybirliği yok (Fable wait, GPT wait, DeepSeek wait)
 09.12 17:33 AF  Fable WTI: işlem yok, bekle. 1 saatlik düşüş trendi zayıflıyor, fiyat EMA50 üstünde ve Hürmüz mayın haberi yukarı risk taşırken stok artışı ve EMA200 direnci aşağı bastı
@@ -173,6 +172,7 @@ Son işlemler:
 10.12 08:07 N  NEWS (12 new) score -0.40 conf 0.55: Fed faiz artırdı ve piyasalar bunu sertleşen (hawkish) bir duruş olarak yorumladı; dolar güçlendi ve bu, altın için baskılayıcı. İran savaşının jeopolitik risk desteği ve bekleyen ABD CPI verisi bu baskıyı kısmen dengeliyor, bu yüzden tahmin orta güvenle negatif.
 10.12 08:07 N  GPT  score -0.40 conf 0.70: Fed’in şahin faiz artırımı sonrası doların güçlenmesi ve enflasyonun yüksek kalacağı beklentisi, kısa vadede altının taşıma maliyetini artırarak baskı yaratıyor. İran çatışmasının süreceğine dair haberler güvenli liman talebi sağlayabilir; bu nedenle düşüş görünümü kesin değil.
 10.12 08:07 ERROR B5P: No market data for BZ=F: https://query2.finance.yahoo.com: HTTP 200 {"chart":{"result":[{"meta":{"currency":"USD","symbol":"BZ=F","exchangeName":"NYM","isCMEFuture":true,"fullExchangeName"
+10.12 08:10 ERROR B5P: No market data for BZ=F: https://query2.finance.yahoo.com: HTTP 200 {"chart":{"result":[{"meta":{"currency":"USD","symbol":"BZ=F","exchangeName":"NYM","isCMEFuture":true,"fullExchangeName"
 ```
 
 Günlük analiz raporları: `reports/` klasörü. Ayarlar: `config.yaml`.
