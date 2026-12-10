@@ -151,10 +151,6 @@
   },
   "equity_curve": [
    [
-    1796171995,
-    5145.97
-   ],
-   [
     1796172170,
     5145.97
    ],
@@ -12149,6 +12145,10 @@
    [
     1796936010,
     5268.7
+   ],
+   [
+    1796936200,
+    5270.55
    ]
   ],
   "archive": [
@@ -15223,10 +15223,6 @@
   },
   "equity_curve": [
    [
-    1796171995,
-    4868.5
-   ],
-   [
     1796172170,
     4868.5
    ],
@@ -27221,28 +27217,32 @@
    [
     1796936010,
     4868.5
+   ],
+   [
+    1796936200,
+    4868.5
    ]
   ],
   "news": {
    "score": -0.5,
-   "confidence": 0.6,
-   "reason": "Fed faiz art\u0131r\u0131m\u0131 ve enflasyonun y\u00fcksek kalmas\u0131 beklentileri, g\u00fc\u00e7lenen dolar\u0131 (y\u0131ll\u0131k zirveleri test ediyor) ve alt\u0131nda %2,5 civar\u0131 sert d\u00fc\u015f\u00fc\u015f\u00fc destekliyor; bu nedenle k\u0131sa vadede alt\u0131n i\u00e7in belirgin negatif bir g\u00f6r\u00fcn\u00fcm var. Ukrayna ve \u0130ran sava\u015flar\u0131n\u0131n s\u00fcrmesi g\u00fcvenli liman talebini bir miktar destekleyebilir, ancak bu etki zaten fiyatlanm\u0131\u015f g\u00f6r\u00fcn\u00fcyor ve reel faiz/dolar kanal\u0131 bask\u0131n.",
+   "confidence": 0.5,
+   "reason": "Fed'in faiz art\u0131r\u0131m\u0131 (0.25%) ve s\u0131k\u0131 para politikas\u0131 beklentisi alt\u0131n i\u00e7in bask\u0131 yarat\u0131yor; reel faiz ve dolar taraf\u0131 alt\u0131n aleyhine \u00e7al\u0131\u015f\u0131yor. Ancak \"yumu\u015fak ABD enflasyon raporu\" ba\u015fl\u0131\u011f\u0131 ve alt\u0131ndaki d\u00fc\u015f\u00fc\u015f haberi \u00e7eli\u015fkili sinyaller i\u00e7eriyor, sava\u015f kaynakl\u0131 g\u00fcvenli liman talebi ise zay\u0131f kal\u0131yor; bu nedenle g\u00fcven orta seviyede tutuldu.",
    "n": 45,
-   "ts": 1796935477524,
-   "new_headlines": 13,
+   "ts": 1796936195703,
+   "new_headlines": 9,
    "key_events": [
     "Fed faiz art\u0131rd\u0131, Trump'\u0131n indirim talebine ra\u011fmen sert duru\u015f sinyali verdi",
     "Dolar hawkish Fed sonras\u0131 g\u00fc\u00e7lendi",
     "Bekleyen ABD CPI enflasyon verisi ve \u0130ran sava\u015f\u0131 riski"
    ],
    "gpt": {
-    "score": -0.48,
-    "confidence": 0.68,
-    "reason": "Y\u00fcksek kalan enflasyon, Fed\u2019in faizleri art\u0131rd\u0131\u011f\u0131na dair haberler ve dolar\u0131n y\u0131ll\u0131k zirveleri test etmesi alt\u0131n \u00fczerinde bask\u0131 yarat\u0131yor; alt\u0131ndaki sert d\u00fc\u015f\u00fc\u015f de bu e\u011filimi destekliyor. Sava\u015f haberleri g\u00fcvenli liman talebi sa\u011flayabilir, ancak \u00e7o\u011fu yeni bir t\u0131rman\u0131\u015fa i\u015faret etmiyor.",
+    "score": -0.4,
+    "confidence": 0.55,
+    "reason": "Fed\u2019in faiz art\u0131rd\u0131\u011f\u0131 ve enflasyonun y\u00fcksek kald\u0131\u011f\u0131 y\u00f6n\u00fcndeki haberler, faizlerin daha uzun s\u00fcre y\u00fcksek kalaca\u011f\u0131 beklentisini destekleyerek alt\u0131n \u00fczerinde bask\u0131 yarat\u0131yor. Buna kar\u015f\u0131l\u0131k yeni \u201cyumu\u015fak enflasyon\u201d haberi ve s\u00fcregelen sava\u015f riski tabloyu \u00e7eli\u015fkili k\u0131l\u0131yor; k\u0131sa vadeli y\u00f6n konusunda g\u00fcve",
     "key_events": [
-     "Enflasyon y\u00fcksek seyretti; faiz g\u00f6r\u00fcn\u00fcm\u00fc alt\u0131n i\u00e7in olumsuz",
-     "Dolar y\u0131ll\u0131k zirveleri test ediyor, alt\u0131n sert geriledi",
-     "Ukrayna sava\u015f\u0131 s\u00fcr\u00fcyor ancak yeni t\u0131rman\u0131\u015f haberi yok"
+     "Fed\u2019in 0,25 puan faiz art\u0131rd\u0131\u011f\u0131 haberi",
+     "Y\u00fcksek enflasyon ve Fed g\u00f6r\u00fcn\u00fcm\u00fcn\u00fcn alt\u0131ndaki bask\u0131s\u0131",
+     "Ukrayna sava\u015f\u0131n\u0131n s\u00fcrece\u011fine dair a\u00e7\u0131klamalar"
     ],
     "model": "gpt-6-luna"
    },
@@ -27250,15 +27250,6 @@
    "score_note": "none"
   },
   "news_history": [
-   {
-    "ts": 1796061637894,
-    "score": -0.5,
-    "confidence": 0.6,
-    "reason": "Fed faiz art\u0131r\u0131m\u0131 beklentileri, g\u00fc\u00e7lenen dolar ve y\u00fckselen PCE enflasyonu alt\u0131n i\u00e7in bask\u0131lay\u0131c\u0131; alt\u0131n \u00fc\u00e7 ayl\u0131k d\u00fc\u015f\u00fc\u015f e\u011filiminde. \u0130ran sava\u015f\u0131 ve Ukrayna'daki gerilim g\u00fcvenli liman talebini destekliyor olsa da bu etki, faiz ve dolar kaynakl\u0131 bask\u0131n\u0131n gerisinde kal\u0131yor.",
-    "new": 12,
-    "gpt_score": null,
-    "gpt_confidence": null
-   },
    {
     "ts": 1796062358061,
     "score": -0.5,
@@ -29949,23 +29940,36 @@
     "new": 13,
     "gpt_score": -0.48,
     "gpt_confidence": 0.68
+   },
+   {
+    "ts": 1796936195703,
+    "score": -0.5,
+    "confidence": 0.5,
+    "reason": "Fed'in faiz art\u0131r\u0131m\u0131 (0.25%) ve s\u0131k\u0131 para politikas\u0131 beklentisi alt\u0131n i\u00e7in bask\u0131 yarat\u0131yor; reel faiz ve dolar taraf\u0131 alt\u0131n aleyhine \u00e7al\u0131\u015f\u0131yor. Ancak \"yumu\u015fak ABD enflasyon raporu\" ba\u015fl\u0131\u011f\u0131 ve alt\u0131ndaki d\u00fc\u015f\u00fc\u015f haberi \u00e7eli\u015fkili sinyaller i\u00e7eriyor, sava\u015f kaynakl\u0131 g\u00fcvenli liman talebi ise zay\u0131f kal\u0131yor; bu nedenle g\u00fcven orta seviyede tutuldu.",
+    "new": 9,
+    "gpt_score": -0.4,
+    "gpt_confidence": 0.55
    }
   ],
   "news_calls": {
    "date": "2026-12-10",
-   "n": 8
+   "n": 9
   },
   "news_seen": [
+   "Why the Federal Reserve has historically been independent of the White House - Floridian Press",
+   "Reading Simone Weil in a time of war: a symposium - America Magazine",
+   "Fed's Warsh doesn't want to take on his board, Trump says - Reuters",
+   "Gold price slides on soft US inflation report - Mining.com.au",
    "Border War Set for Friday in Moby - Colorado State Athletics",
    "Huang says Nvidia will overhaul chip sales model amid smuggling concerns",
    "Lockheed Martin\u2019s New Low-Cost Missile Completed Initial Interceptor Tests - The National Interest",
    "Gold Prices Await Fed Decision and Inflation Data - U.S. Gold Bureau",
+   "Platinum Shortage Ahead? The 2027 Investment Outlook - U.S. Gold Bureau",
    "Why Trump seized control over plans for a \u2018Global War on Terrorism Memorial\u2019 - MS NOW",
    "Central Banks Continue to Buy Gold in 2026. Should Your Retirement Account Follow? - Fortune",
    "World Gold Council: Limited Downside for Gold in 2027, Prices Could Rebound 10% to 20% if Economy Worsens - BigGo Finance",
    "Gunmen kill teacher and abduct students in Nigeria school raid",
    "It's Never Mattered More That Gold Can't Be Hacked - The Dark Side Of The Boom",
-   "Trump says \u2018almost as though\u2019 Federal Reserve wants to see \u2018our country do badly\u2019 after interest rate hike - Washington Examiner",
    "Putin Says War in Ukraine to Go On While Digging In on Fake Call - Bloomberg",
    "The \u2018Precious\u2019 Metals That Trade More Like Factory Stocks Than Safe Havens - 24/7 Wall St.",
    "Women in Yemen face growing hardship as war rages on - Al Jazeera",
@@ -29975,37 +29979,31 @@
    "U.S. inflation stays elevated in November despite lower energy costs - Xinhua",
    "Inflation remained high despite retreating gas prices, challenger consumers and the Fed - The Iola Register",
    "How a Fed Rate Decision Ripples Through Stocks, Bonds and the Dollar - StoneX",
+   "America\u2019s new anti-drone missile is getting a big upgrade to allow it to hunt targets better - Sandboxx",
    "Putin\u2019s year-end news conference: What are the key takeaways? - Al Jazeera",
    "Federal Reserve Loosens Post-Financial-Crisis Era Banking Regulations - NOTUS",
-   "Cowboys Head to Border War as Cowgirls Welcome Idaho - SweetwaterNOW",
    "Zelensky, Macron discuss work on Freyja anti-ballistic missile system - Ukrinform",
+   "Fed Raises Interest Rates by 0.25% as Inflation Persists - Treasury & Risk",
    "Dow plunges 1,300 points as inflation and rate hikes squeeze AI - The Spokesman-Review",
    "GameChangers 2026: Measuring the Impact of the War on Crime | The InSight Take - InSight Crime",
-   "At Putin\u2019s Q&A, questions ranged from issues of war and peace to the last time he danced - Daily Journal",
+   "At Putin\u2019s Q&A, questions ranged from issues of war and peace to the last time he danced - WSLS",
    "Dow plunges 1,300 points as inflation and rate hikes squeeze AI - USA Today",
    "Metal or Miners? Why Gold Stocks Have Outrun the Gold They Dig Up - The Globe and Mail",
-   "Copper price pulls back on strong dollar, worries of higher rates after US data - Kitco",
    "Local impacts of Vietnam War spotlighted in new museum exhibit in Arlington - ARLnow",
    "Russia's Budget Counts on 1.1 Million More Veterans of Its War in Ukraine by 2029 - UNITED24 Media",
    "Metal or Miners? Why Gold Stocks Have Outrun the Gold They Dig Up - Yahoo Finance",
    "Navy stands up US 9th Fleet to oversee ballistic missile submarines, nuclear facilities - Navy Times",
-   "Which countries and republics fought in the South African War? - Britannica",
-   "Evening digest: Nvidia falls, US inflation fuels Fed bets - Invezz",
+   "Bitcoin Slides Below $48K as US Inflation Weighs on Crypto - Yahoo Finance",
    "Senators Vent Frustration With the Iran War and Those Running It - The New York Times",
    "Gold price set for biggest intraday drop in over one month as Fed outlook weighs - Mining.com",
    "Gold still looks resilient as some fear the Fed\u2019s hyperfocus on inflation is a mistake - Kitco",
    "US lawmakers seek to choke off Iran war ahead of funding deadline - Iran International",
    "AI firms want Australia to change copyright laws - artists are crying foul",
    "To End the Iran War, Congress Needs to Cut Funding for Trump\u2019s Blockade - Foreign Policy",
-   "Weaponisation of hunger in Sudan war is \u2018affront to humanity\u2019, says UK minister - The Guardian",
-   "Oil and gas industry reaps $1 trillion windfall from Iran war, Wood Mackenzie says - Yahoo Finance",
-   "Ukraine war latest: 'We'll see what can be done by tourist season' \u2014 Putin leaves timing of Crimean Bridge repairs unclear - The Kyiv Independent",
-   "Gold (XAUUSD), Silver, Platinum Forecasts \u2013 Gold Dives 2.5% As Dollar Tests Yearly Highs - FXEmpire"
+   "Weaponisation of hunger in Sudan war is \u2018affront to humanity\u2019, says UK minister - The Guardian"
   ]
  },
  "log": [
-  "07.12 12:29 B  NEWS failed: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011Chn8UaqXBoTfcm3EjJxFC, path: /v1/messages, type: invalid_request_error)",
-  "07.12 12:32 B  NEWS failed: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011Chn8hoXNjyf7dHCD9PSLS, path: /v1/messages, type: invalid_request_error)",
   "07.12 12:35 B  NEWS failed: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011Chn8wA8UrBm27TMPNhzus, path: /v1/messages, type: invalid_request_error)",
   "07.12 12:38 B  NEWS failed: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011Chn9AMH4dk5TK8bxxAmJY, path: /v1/messages, type: invalid_request_error)",
   "07.12 12:41 B  NEWS failed: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011Chn9PdAtu9efyff2gZ8DF, path: /v1/messages, type: invalid_request_error)",
@@ -30303,7 +30301,9 @@
   "10.12 23:47 B6  CLOSE short SPY seans sonu: +3097.50 USD",
   "10.12 23:47 B6  seans kapan\u0131\u015f\u0131: t\u00fcm pozisyonlar kapat\u0131ld\u0131",
   "10.12 23:47 AF  KAPANDI GBPUSD short time limit: -0.10 USD (g\u00f6lge hesap, bakiye 8.44)",
-  "10.12 23:47 AD  KAPANDI GBPUSD short time limit: -0.10 USD (g\u00f6lge hesap, bakiye 8.29)"
+  "10.12 23:47 AD  KAPANDI GBPUSD short time limit: -0.10 USD (g\u00f6lge hesap, bakiye 8.29)",
+  "10.12 23:56 N  NEWS (9 new) score -0.50 conf 0.50: Fed'in faiz art\u0131r\u0131m\u0131 (0.25%) ve s\u0131k\u0131 para politikas\u0131 beklentisi alt\u0131n i\u00e7in bask\u0131 yarat\u0131yor; reel faiz ve dolar taraf\u0131 alt\u0131n aleyhine \u00e7al\u0131\u015f\u0131yor. Ancak \"yumu\u015fak ABD enflasyon raporu\" ba\u015fl\u0131\u011f\u0131 ve alt\u0131ndaki d\u00fc\u015f\u00fc\u015f haberi \u00e7eli\u015fkili sinyaller i\u00e7eriyor, sava\u015f kaynakl\u0131 g\u00fcvenli liman talebi ise zay\u0131f kal\u0131yor; bu nedenle g\u00fcven orta seviyede tutuldu.",
+  "10.12 23:56 N  GPT  score -0.40 conf 0.55: Fed\u2019in faiz art\u0131rd\u0131\u011f\u0131 ve enflasyonun y\u00fcksek kald\u0131\u011f\u0131 y\u00f6n\u00fcndeki haberler, faizlerin daha uzun s\u00fcre y\u00fcksek kalaca\u011f\u0131 beklentisini destekleyerek alt\u0131n \u00fczerinde bask\u0131 yarat\u0131yor. Buna kar\u015f\u0131l\u0131k yeni \u201cyumu\u015fak enflasyon\u201d haberi ve s\u00fcregelen sava\u015f riski tabloyu \u00e7eli\u015fkili k\u0131l\u0131yor; k\u0131sa vadeli y\u00f6n konusunda g\u00fcve"
  ],
  "gold_big": {
   "account": {
@@ -30490,10 +30490,6 @@
   },
   "equity_curve": [
    [
-    1796171995,
-    4963.78
-   ],
-   [
     1796172170,
     4963.78
    ],
@@ -42487,6 +42483,10 @@
    ],
    [
     1796936010,
+    4963.78
+   ],
+   [
+    1796936200,
     4963.78
    ]
   ],
@@ -42602,10 +42602,6 @@
   },
   "equity_curve": [
    [
-    1796171995,
-    4975.18
-   ],
-   [
     1796172170,
     4975.18
    ],
@@ -54599,6 +54595,10 @@
    ],
    [
     1796936010,
+    4975.18
+   ],
+   [
+    1796936200,
     4975.18
    ]
   ],
@@ -54684,10 +54684,6 @@
   },
   "equity_curve": [
    [
-    1796171995,
-    4993.28
-   ],
-   [
     1796172170,
     4993.28
    ],
@@ -66681,6 +66677,10 @@
    ],
    [
     1796936010,
+    4993.28
+   ],
+   [
+    1796936200,
     4993.28
    ]
   ]
@@ -66891,10 +66891,6 @@
   },
   "equity_curve": [
    [
-    1796171995,
-    4969.22
-   ],
-   [
     1796172170,
     4969.22
    ],
@@ -78888,6 +78884,10 @@
    ],
    [
     1796936010,
+    4969.22
+   ],
+   [
+    1796936200,
     4969.22
    ]
   ],
@@ -83170,10 +83170,6 @@
    "last_check_ms": 0
   },
   "equity_curve": [
-   [
-    1796171995,
-    5297.35
-   ],
    [
     1796172170,
     5297.35
@@ -95169,6 +95165,10 @@
    [
     1796936010,
     4831.74
+   ],
+   [
+    1796936200,
+    4862.4
    ]
   ],
   "news_calls": {
@@ -96903,10 +96903,6 @@
    "equity": 124828.58
   },
   "equity_curve": [
-   [
-    1796171995,
-    128183.18
-   ],
    [
     1796172170,
     128183.18
@@ -108902,6 +108898,10 @@
    [
     1796936010,
     124828.58
+   ],
+   [
+    1796936200,
+    124828.58
    ]
   ],
   "open": {},
@@ -109084,10 +109084,6 @@
    "last_check_ms": 0
   },
   "equity_curve": [
-   [
-    1796171995,
-    4876.96
-   ],
    [
     1796172170,
     4876.96
@@ -121082,6 +121078,10 @@
    ],
    [
     1796936010,
+    4876.96
+   ],
+   [
+    1796936200,
     4876.96
    ]
   ],
@@ -121340,10 +121340,6 @@
   },
   "equity_curve": [
    [
-    1796171995,
-    100
-   ],
-   [
     1796172170,
     100
    ],
@@ -133337,6 +133333,10 @@
    ],
    [
     1796936010,
+    100
+   ],
+   [
+    1796936200,
     100
    ]
   ],
@@ -134961,6 +134961,10 @@
    [
     1796936010,
     8.44
+   ],
+   [
+    1796936200,
+    8.44
    ]
   ],
   "day": {
@@ -136151,6 +136155,10 @@
    ],
    [
     1796936010,
+    10
+   ],
+   [
+    1796936200,
     10
    ]
   ],
@@ -137378,6 +137386,10 @@
    ],
    [
     1796936010,
+    8.29
+   ],
+   [
+    1796936200,
     8.29
    ]
   ],

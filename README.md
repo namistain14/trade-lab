@@ -1,7 +1,7 @@
 # trade-lab — SANAL işlem denemesi
 
 > ⚠️ Bu tamamen **sanal (paper) trading**. Hiçbir borsaya emir gitmez, gerçek para yoktur.
-> Son güncelleme: 10.12.2026 23:53 (İstanbul)
+> Son güncelleme: 10.12.2026 23:56 (İstanbul)
 
 ## Bot A — Kripto 1 saatlik trend (x1)
 
@@ -12,7 +12,7 @@
 | Kazanma oranı | %0.0 | %66.7 |
 | Ödenen komisyon/spread | 0.00 $ | 9.95 $ |
 
-**Hesap değeri: 5,268.70 $** (başlangıç 5,000 $, +268.70 $ / %+5.37)
+**Hesap değeri: 5,270.55 $** (başlangıç 5,000 $, +270.55 $ / %+5.41)
 
 Açık pozisyonlar: BTCUSDT short @ 49549.33 (TP 47203.54 / SL 50722.23)
 
@@ -35,13 +35,13 @@ Son işlemler:
 | Kazanma oranı | %0.0 | %45.0 |
 | Ödenen komisyon/spread | 0.00 $ | 2415.26 $ |
 
-**Hesap değeri: 4,831.74 $** (başlangıç 5,000 $, -168.26 $ / %-3.37)
+**Hesap değeri: 4,862.40 $** (başlangıç 5,000 $, -137.60 $ / %-2.75)
 
 Açık pozisyonlar: PAXGUSDT short @ 3685.28 (TP 3674.23 / SL 3692.65)
 
-Son haber analizi (10.12 23:44): Claude puan **-0.50**, güven 0.60 — Fed faiz artırımı ve enflasyonun yüksek kalması beklentileri, güçlenen doları (yıllık zirveleri test ediyor) ve altında %2,5 civarı sert düşüşü destekliyor; bu nedenle kısa vadede altın için belirgin negatif bir görünüm var. Ukrayna ve İran savaşlarının sürmesi güvenli liman talebini bir miktar destekleyebilir, ancak bu etki zaten fiyatlanmış görünüyor ve reel faiz/dolar kanalı baskın.
+Son haber analizi (10.12 23:56): Claude puan **-0.50**, güven 0.50 — Fed'in faiz artırımı (0.25%) ve sıkı para politikası beklentisi altın için baskı yaratıyor; reel faiz ve dolar tarafı altın aleyhine çalışıyor. Ancak "yumuşak ABD enflasyon raporu" başlığı ve altındaki düşüş haberi çelişkili sinyaller içeriyor, savaş kaynaklı güvenli liman talebi ise zayıf kalıyor; bu nedenle güven orta seviyede tutuldu.
 
-GPT (gpt-6-luna): puan **-0.48**, güven 0.68 — Yüksek kalan enflasyon, Fed’in faizleri artırdığına dair haberler ve doların yıllık zirveleri test etmesi altın üzerinde baskı yaratıyor; altındaki sert düşüş de bu eğilimi destekliyor. Savaş haberleri güvenli liman talebi sağlayabilir, ancak çoğu yeni bir tırmanışa işaret etmiyor.
+GPT (gpt-6-luna): puan **-0.40**, güven 0.55 — Fed’in faiz artırdığı ve enflasyonun yüksek kaldığı yönündeki haberler, faizlerin daha uzun süre yüksek kalacağı beklentisini destekleyerek altın üzerinde baskı yaratıyor. Buna karşılık yeni “yumuşak enflasyon” haberi ve süregelen savaş riski tabloyu çelişkili kılıyor; kısa vadeli yön konusunda güve
 
 Son işlemler:
 
@@ -160,8 +160,6 @@ Son işlemler:
 ## Son olaylar
 
 ```
-10.12 23:21 B5  SHORT gold 25000 USD x10 @ 3685.28 (TP 3674.23, SL 3692.65; news -0.68)
-10.12 23:21 AF  Fable SİNYAL GBPUSD SATIŞ @ 1.29085 (stop %0.3, hedef %0.5, güven 0.57, risk 1.01 USD): Fed faiz artırıp devamını işaret etti, dolar 20 ayın zirvesinde ve hisseler sert düşüyor; 1 saatlik ve 15 dakikalık trend aşağı, fiyat 5 gün
 10.12 23:21 AG  GPT GBPUSD: işlem yok, bekle. Saatlik düşüş trendi ve Fed faiz artışı haberleri kısa yönü destekliyor; ancak fiyat 1,2908 dibini henüz aşmadı ve saatlik RSI 21 iken mevcu
 10.12 23:21 AD  DeepSeek SİNYAL GBPUSD SATIŞ @ 1.29085 (stop %0.32, hedef %0.52, güven 0.55, risk 0.99 USD): FED sonrası güçlü dolar ve 1 saatlik/15 dakikalık net düşüş trendi; 12 saatlik dip kırıldı. Stop 1.2950 üzerinde, hedef 1.2842 civarı, risk/
 10.12 23:33 N  NEWS (9 new) score -0.60 conf 0.65: Fed faiz artırımı ve enflasyonun yüksek kalması beklentileri, güçlenen doları (yıllık zirveleri test ediyor) ve altında %2,5 civarı sert düşüşü destekliyor; bu nedenle kısa vadede altın için belirgin negatif bir görünüm var. Ukrayna ve İran savaşlarının sürmesi güvenli liman talebini bir miktar destekleyebilir, ancak bu etki zaten fiyatlanmış görünüyor ve reel faiz/dolar kanalı baskın.
@@ -175,6 +173,8 @@ Son işlemler:
 10.12 23:47 B6  seans kapanışı: tüm pozisyonlar kapatıldı
 10.12 23:47 AF  KAPANDI GBPUSD short time limit: -0.10 USD (gölge hesap, bakiye 8.44)
 10.12 23:47 AD  KAPANDI GBPUSD short time limit: -0.10 USD (gölge hesap, bakiye 8.29)
+10.12 23:56 N  NEWS (9 new) score -0.50 conf 0.50: Fed'in faiz artırımı (0.25%) ve sıkı para politikası beklentisi altın için baskı yaratıyor; reel faiz ve dolar tarafı altın aleyhine çalışıyor. Ancak "yumuşak ABD enflasyon raporu" başlığı ve altındaki düşüş haberi çelişkili sinyaller içeriyor, savaş kaynaklı güvenli liman talebi ise zayıf kalıyor; bu nedenle güven orta seviyede tutuldu.
+10.12 23:56 N  GPT  score -0.40 conf 0.55: Fed’in faiz artırdığı ve enflasyonun yüksek kaldığı yönündeki haberler, faizlerin daha uzun süre yüksek kalacağı beklentisini destekleyerek altın üzerinde baskı yaratıyor. Buna karşılık yeni “yumuşak enflasyon” haberi ve süregelen savaş riski tabloyu çelişkili kılıyor; kısa vadeli yön konusunda güve
 ```
 
 Günlük analiz raporları: `reports/` klasörü. Ayarlar: `config.yaml`.
