@@ -1,7 +1,7 @@
 # trade-lab — SANAL işlem denemesi
 
 > ⚠️ Bu tamamen **sanal (paper) trading**. Hiçbir borsaya emir gitmez, gerçek para yoktur.
-> Son güncelleme: 10.12.2026 23:59 (İstanbul)
+> Son güncelleme: 11.12.2026 00:02 (İstanbul)
 
 ## Bot A — Kripto 1 saatlik trend (x1)
 
@@ -12,7 +12,7 @@
 | Kazanma oranı | %0.0 | %66.7 |
 | Ödenen komisyon/spread | 0.00 $ | 9.95 $ |
 
-**Hesap değeri: 5,270.34 $** (başlangıç 5,000 $, +270.34 $ / %+5.41)
+**Hesap değeri: 5,267.11 $** (başlangıç 5,000 $, +267.11 $ / %+5.34)
 
 Açık pozisyonlar: BTCUSDT short @ 49549.33 (TP 47203.54 / SL 50722.23)
 
@@ -35,7 +35,7 @@ Son işlemler:
 | Kazanma oranı | %0.0 | %45.0 |
 | Ödenen komisyon/spread | 0.00 $ | 2415.26 $ |
 
-**Hesap değeri: 4,862.20 $** (başlangıç 5,000 $, -137.80 $ / %-2.76)
+**Hesap değeri: 4,857.65 $** (başlangıç 5,000 $, -142.35 $ / %-2.85)
 
 Açık pozisyonlar: PAXGUSDT short @ 3685.28 (TP 3674.23 / SL 3692.65)
 
@@ -79,9 +79,9 @@ Son işlemler:
 
 | | Bugün | Toplam |
 |---|---|---|
-| Net kâr/zarar | -1031.89 $ | +22641.90 $ |
-| İşlem sayısı | 3 | 84 |
-| Kazanma oranı | %33.3 | %51.2 |
+| Net kâr/zarar | +0.00 $ | +22641.90 $ |
+| İşlem sayısı | 0 | 84 |
+| Kazanma oranı | %0.0 | %51.2 |
 | Ödenen komisyon/spread | 0.00 $ | 0.00 $ |
 
 **Hesap değeri: 124,828.58 $** (başlangıç 100,000 $, +24828.58 $ / %+24.83)
@@ -111,8 +111,8 @@ Son işlemler:
 
 | | Bugün | Toplam |
 |---|---|---|
-| Net kâr/zarar | -0.10 $ | -1.56 $ |
-| İşlem sayısı | 1 | 3 |
+| Net kâr/zarar | +0.00 $ | -1.56 $ |
+| İşlem sayısı | 0 | 3 |
 | Kazanma oranı | %0.0 | %0.0 |
 | Ödenen komisyon/spread | 0.00 $ | 0.00 $ |
 
@@ -141,8 +141,8 @@ Son işlemler:
 
 | | Bugün | Toplam |
 |---|---|---|
-| Net kâr/zarar | -0.10 $ | -1.71 $ |
-| İşlem sayısı | 1 | 4 |
+| Net kâr/zarar | +0.00 $ | -1.71 $ |
+| İşlem sayısı | 0 | 4 |
 | Kazanma oranı | %0.0 | %0.0 |
 | Ödenen komisyon/spread | 0.00 $ | 0.00 $ |
 
