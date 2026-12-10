@@ -1,7 +1,7 @@
 # trade-lab — SANAL işlem denemesi
 
 > ⚠️ Bu tamamen **sanal (paper) trading**. Hiçbir borsaya emir gitmez, gerçek para yoktur.
-> Son güncelleme: 10.12.2026 08:28 (İstanbul)
+> Son güncelleme: 10.12.2026 08:31 (İstanbul)
 
 ## Bot A — Kripto 1 saatlik trend (x1)
 
@@ -12,7 +12,7 @@
 | Kazanma oranı | %0.0 | %66.7 |
 | Ödenen komisyon/spread | 0.00 $ | 9.95 $ |
 
-**Hesap değeri: 5,221.77 $** (başlangıç 5,000 $, +221.77 $ / %+4.44)
+**Hesap değeri: 5,223.21 $** (başlangıç 5,000 $, +223.21 $ / %+4.46)
 
 Açık pozisyonlar: BTCUSDT short @ 49549.33 (TP 47203.54 / SL 50722.23)
 
@@ -37,9 +37,9 @@ Son işlemler:
 
 **Hesap değeri: 4,822.77 $** (başlangıç 5,000 $, -177.23 $ / %-3.54)
 
-Son haber analizi (10.12 08:19): Claude puan **+0.10**, güven 0.35 — Fed'in faiz artırımı ve sert duruş sinyali zaten fiyatlanmış olup altın için baskı yaratıyor, dolar da güçlendi. Buna karşılık yeni gelen benzin fiyatlarındaki düşüşün ABD enflasyonunu hafifletebileceği haberi ve İran savaşı/Lübnan gerilimi kaynaklı hafif güvenli liman talebi altını biraz destekleyebilir; net etki sınırlı ve belirsiz.
+Son haber analizi (10.12 08:31): Claude puan **-0.60**, güven 0.70 — Fed faiz artırdı ve daha fazla artış sinyali verdi; Warsh enflasyonun çok yüksek olduğunu söyledi. Bu şahin tutum reel faizleri ve doları yukarı iterek altın için baskılayıcıdır. İran savaşı kaynaklı güvenli liman talebi ise destekleyici olsa da, şahin Fed etkisinin gerisinde kalıyor; Trump'ın Fed'e faiz indirimi çağrısı kısa vadede etkisi sınırlı bir gürültü.
 
-GPT (gpt-6-luna): puan **-0.15**, güven 0.36 — Fed’in şahin faiz artışı ve doların güçlenmesi altın için baskı oluşturuyor; bunlar büyük ölçüde önceden fiyatlanmış olabilir. Lübnan’daki gerilim güvenli liman talebini desteklerken, düşük benzin fiyatları enflasyon ve faiz görünümünü bir miktar yumuşatabilir; İran kaynaklı petrol arzı riski haberi
+GPT (gpt-6-luna): puan **-0.35**, güven 0.58 — Fed’in faiz artırması ve daha fazla artış sinyali vermesiyle doların güçlenmesi, kısa vadede altın üzerinde aşağı yönlü baskı yaratıyor. İran kaynaklı jeopolitik riskler güvenli liman talebiyle bu baskıyı kısmen dengelese de haberlerin çoğu tekrarlı ve etkisi önceden fiyatlanmış olabilir.
 
 Son işlemler:
 
@@ -82,7 +82,7 @@ Son işlemler:
 | Kazanma oranı | %0.0 | %51.9 |
 | Ödenen komisyon/spread | 0.00 $ | 0.00 $ |
 
-**Hesap değeri: 127,062.69 $** (başlangıç 100,000 $, +27062.69 $ / %+27.06)
+**Hesap değeri: 126,874.59 $** (başlangıç 100,000 $, +26874.59 $ / %+26.87)
 
 Açık pozisyonlar: AAPL long @ 346.66 (TP 351.84 / SL 343.17); QQQ long @ 647.15 (TP 656.99 / SL 640.81); SPY short @ 723.78 (TP 712.05 / SL 730.12)
 
@@ -158,8 +158,6 @@ Son işlemler:
 ## Son olaylar
 
 ```
-10.12 07:43 N  NEWS (45 new) score -0.55 conf 0.70: Fed faiz artırdı ve 2027'de iki artış daha sinyali verdi; bu, reel faiz beklentilerini yükselterek ve doları güçlendirerek altın üzerinde baskı yaratıyor. Altın yaklaşık %2 düştü ve üç haftalık zirveden geri çekildi. İran savaşı ve jeopolitik riskler güvenli liman talebini destekliyor, ancak kısa vadede bu etkiyi hawkish Fed ve dolar talebi büyük ölçüde gölgeliyor.
-10.12 07:43 N  GPT  score -0.65 conf 0.76: Fed’in beklenenden şahin faiz artışı ve 2027’de ek artış sinyali doları destekleyip altın üzerinde baskı kuruyor; haber akışında altının gerilediği de belirtiliyor. İran savaşı kaynaklı güvenli liman talebi düşüşü sınırlayabilir, ancak kısa vadede faiz ve dolar etkisi daha ağır basıyor.
 10.12 07:55 N  NEWS (9 new) score -0.35 conf 0.50: Fed'in faiz artırımı ve Warsh'un sıkı mesajı doların güçlenmesine ve reel faiz beklentilerinin yükselmesine yol açtığı için altın üzerinde kısa vadede baskı oluşturuyor. İran savaşı jeopolitik destek sağlasa da bu etki büyük ölçüde fiyatlanmış durumda; yaklaşan ABD enflasyon verisi (CPI) ise volatilite yaratabilir.
 10.12 07:55 N  GPT  score -0.30 conf 0.58: Fed’in şahin faiz artışı sonrası doların güçlenmesi altın için baskın kısa vadeli negatif unsur. İran savaşının yüksek maliyeti ve Bitcoin’deki düşüş güvenli liman talebini destekleyebilir; ancak bunlar yeni bir tırmanıştan çok mevcut riskleri yansıtıyor ve yaklaşan enflasyon verisi belirsizlik yara
 10.12 08:01 ERROR B5P: No market data for BZ=F: https://query2.finance.yahoo.com: HTTP 200 {"chart":{"result":[{"meta":{"currency":"USD","symbol":"BZ=F","exchangeName":"NYM","isCMEFuture":true,"fullExchangeName"
@@ -173,6 +171,8 @@ Son işlemler:
 10.12 08:17 AD  DeepSeek SILVER: işlem yok, bekle. 4 saatlik trend belirsiz, Fed sonrası şahin ortam ve CPI öncesi net kenar yok; beklemek daha güvenli.
 10.12 08:19 N  NEWS (9 new) score +0.10 conf 0.35: Fed'in faiz artırımı ve sert duruş sinyali zaten fiyatlanmış olup altın için baskı yaratıyor, dolar da güçlendi. Buna karşılık yeni gelen benzin fiyatlarındaki düşüşün ABD enflasyonunu hafifletebileceği haberi ve İran savaşı/Lübnan gerilimi kaynaklı hafif güvenli liman talebi altını biraz destekleyebilir; net etki sınırlı ve belirsiz.
 10.12 08:19 N  GPT  score -0.15 conf 0.36: Fed’in şahin faiz artışı ve doların güçlenmesi altın için baskı oluşturuyor; bunlar büyük ölçüde önceden fiyatlanmış olabilir. Lübnan’daki gerilim güvenli liman talebini desteklerken, düşük benzin fiyatları enflasyon ve faiz görünümünü bir miktar yumuşatabilir; İran kaynaklı petrol arzı riski haberi
+10.12 08:31 N  NEWS (16 new) score -0.60 conf 0.70: Fed faiz artırdı ve daha fazla artış sinyali verdi; Warsh enflasyonun çok yüksek olduğunu söyledi. Bu şahin tutum reel faizleri ve doları yukarı iterek altın için baskılayıcıdır. İran savaşı kaynaklı güvenli liman talebi ise destekleyici olsa da, şahin Fed etkisinin gerisinde kalıyor; Trump'ın Fed'e faiz indirimi çağrısı kısa vadede etkisi sınırlı bir gürültü.
+10.12 08:31 N  GPT  score -0.35 conf 0.58: Fed’in faiz artırması ve daha fazla artış sinyali vermesiyle doların güçlenmesi, kısa vadede altın üzerinde aşağı yönlü baskı yaratıyor. İran kaynaklı jeopolitik riskler güvenli liman talebiyle bu baskıyı kısmen dengelese de haberlerin çoğu tekrarlı ve etkisi önceden fiyatlanmış olabilir.
 ```
 
 Günlük analiz raporları: `reports/` klasörü. Ayarlar: `config.yaml`.
