@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated_ms": 1796987658516,
+ "updated_ms": 1796987910979,
  "start_usd": 10,
  "death_usd": 3,
  "risk_pct": 12,
@@ -137,6 +137,21 @@
      "close_by_ms": 1797013785854,
      "confidence": 0.65,
      "reason": "1 saatlik düşüş trendi içinde 15 dakikalık tepki RSI 77'den dönüyor; güçlü dolar ve şahin Fed gümüşü baskılıyor. Stop son zirve 44.175 üzerinde, hedef 43.45 bölgesi."
+    },
+    {
+     "id": "d531044c",
+     "member": "deepseek",
+     "t_ms": 1796987910979,
+     "expires_ms": 1796988810979,
+     "sym": "EURUSD",
+     "mt5": "EURUSDm#",
+     "side": "short",
+     "ref_price": 1.082954,
+     "stop_pct": 0.28,
+     "target_pct": 0.45,
+     "close_by_ms": 1797021000000,
+     "confidence": 0.62,
+     "reason": "1 saatlik düşüş trendi ve güçlü dolar ortamında 15 dakikalık tepki 1.0850 direncinde zayıflıyor; 1.0860 üzerinde stop ile 1.0780 hedefliyorum."
     }
    ]
   }

@@ -1,7 +1,7 @@
 # trade-lab — SANAL işlem denemesi
 
 > ⚠️ Bu tamamen **sanal (paper) trading**. Hiçbir borsaya emir gitmez, gerçek para yoktur.
-> Son güncelleme: 11.12.2026 14:14 (İstanbul)
+> Son güncelleme: 11.12.2026 14:18 (İstanbul)
 
 ## Bot A — Kripto 1 saatlik trend (x1)
 
@@ -35,9 +35,9 @@ Son işlemler:
 
 **Hesap değeri: 4,891.76 $** (başlangıç 5,000 $, -108.24 $ / %-2.16)
 
-Son haber analizi (11.12 14:05): Claude puan **-0.20**, güven 0.40 — Faiz artırımı beklentileri ve güçlü dolar (üst üste haftalık yükseliş) altın için baskı yaratıyor; inatçı ABD enflasyonu da bu baskıyı destekliyor. Buna karşılık petrol ve tahvil getirilerindeki düşüş ile borsa satışı altını kısmen destekliyor ve jeopolitik risk (Ukrayna, İran) güvenli liman talebini canlı tutuyor, bu nedenle sinyaller çelişkili ve güven düşük.
+Son haber analizi (11.12 14:17): Claude puan **+0.20**, güven 0.40 — Yeni haberler karışık: petrol fiyatlarının İran'daki gerilimin azalacağı beklentisiyle düşmesi ve tahvil getirilerindeki gerileme altını kısa vadede destekliyor, ancak haftalık kayıp, güçlenen dolar ve Fed faiz artırımı beklentileri (eski ve fiyatlanmış haberler) baskı yaratıyor. Bu nedenle hafif pozitif bir eğilim, düşük-orta güven.
 
-GPT (gpt-6-luna): puan **+0.12**, güven 0.35 — Ukrayna ve Tigray’daki çatışma haberleri güvenli liman talebini destekleyebilir; ayrıca petrol ve getirilerdeki düşüş altına kısa vadeli destek sağlıyor. Ancak güçlü dolar ve Fed’in faiz artırımı beklentileri bu desteği sınırlıyor; yeni başlıkların çoğu da fiyatı belirleyecek ölçüde net değil.
+GPT (gpt-6-luna): puan **+0.15**, güven 0.34 — Altın, düşen dolar ve tahvil getirileri ile hisse senedi satışlarının desteğiyle kısa vadede toparlanıyor; ancak güçlü dolar ve Fed’in faiz artırımı beklentileri yükselişi sınırlıyor. İran’da gerilimin azalması ve altının haftalık kayıpta olması görünümü karışık kılıyor.
 
 Son işlemler:
 
@@ -137,19 +137,20 @@ Son işlemler:
 
 | | Bugün | Toplam |
 |---|---|---|
-| Net kâr/zarar | +0.00 $ | -1.71 $ |
-| İşlem sayısı | 0 | 4 |
+| Net kâr/zarar | -1.22 $ | -2.93 $ |
+| İşlem sayısı | 1 | 5 |
 | Kazanma oranı | %0.0 | %0.0 |
 | Ödenen komisyon/spread | 0.00 $ | 0.00 $ |
 
-**Hesap değeri: 7.47 $** (başlangıç 10 $, -2.53 $ / %-25.28)
+**Hesap değeri: 7.06 $** (başlangıç 10 $, -2.94 $ / %-29.42)
 
-Açık pozisyonlar: SILVER short @ 44.01 (TP 43.43 / SL 44.23)
+Açık pozisyonlar: EURUSD short @ 1.08 (TP 1.08 / SL 1.09)
 
 Son işlemler:
 
 | Kapanış | Parite | Yön | Sonuç | Neden |
 |---|---|---|---|---|
+| 11.12 14:06 | SILVER | short | -1.22 $ | stop |
 | 10.12 23:46 | GBPUSD | short | -0.10 $ | time limit |
 | 08.12 15:50 | GBPUSD | short | -0.38 $ | time limit |
 | 07.12 21:04 | EURUSD | short | -0.08 $ | time limit |
@@ -158,10 +159,6 @@ Son işlemler:
 ## Son olaylar
 
 ```
-11.12 13:30 B5  CLOSE short take profit: +69.00 USD
-11.12 13:30 N  NEWS (45 new) score -0.50 conf 0.60: Sıkı enflasyon verisi, Fed faiz artırımı beklentileri ve dolarda haftalık en uzun yükseliş seri altına baskı yapıyor; altın yakın zamanda yaklaşık %4 düştü. Jeopolitik tarafta İran savaşına karşı Kongre oylaması ve petrol fiyatındaki düşüş güvenli liman talebini sınırlıyor, bu nedenle etki belirgin biçimde negatif, ancak bazı başlıklar eski veya çelişkili olduğu için güven orta düzeyde.
-11.12 13:30 N  GPT  score -0.50 conf 0.72: Yapışkan ABD enflasyonu faiz artırımı beklentilerini desteklerken doların güçlenmesi ve altındaki sert düşüşün sürmesi kısa vadede baskın biçimde negatif. Ukrayna’ya yönelik yeni füze saldırısı güvenli liman talebini artırabilir, ancak etkisi bu baskıyı sınırlıyor.
-11.12 13:30 AF  Fable SILVER: işlem yok, bekle. Makro ve 1 saatlik trend aşağıyı gösteriyor ama 15 dakikalık sıçrama henüz gerçekten dönmedi; fiyat 44.5 civarındaki EMA direnç kümesine ula
 11.12 13:30 AG  GPT SILVER: işlem yok, bekle. Saatlik düşüş eğilimi ve güçlü dolar haberleri satış yönünü desteklese de 15 dakikalık kapanışlar hâlâ yükselen bir yapı gösteriyor. RSI'ın 
 11.12 13:30 AD  DeepSeek SİNYAL SILVER SATIŞ @ 44.0058 (stop %0.5, hedef %1.3, güven 0.65, risk 1.10 USD): 1 saatlik düşüş trendi içinde 15 dakikalık tepki RSI 77'den dönüyor; güçlü dolar ve şahin Fed gümüşü baskılıyor. Stop son zirve 44.175 üzeri
 11.12 13:41 N  NEWS (11 new) score -0.50 conf 0.60: Sıkılaşma beklentileri (inflasyonun inatçı kalması, Fed faiz artırım bahisleri) ve yedi haftalık dolar yükselişi altın için baskılayıcı. İran savaşında de-eskalasyon umutları ve petrol fiyatlarının düşüşü de güvenli liman talebini zayıflatıyor; buna karşılık hisse senedi satışı ve tahvil rallisi ile Trump'ın Fed'i eleştirmesi kısmen destekleyici, bu yüzden güven orta düzeyde.
@@ -173,6 +170,10 @@ Son işlemler:
 11.12 14:02 AG  GPT BRENT: işlem yok, bekle. Saatlik ve 15 dakikalık yapı düşüş yönünde, ancak aşırı düşük RSI ve fiyatın 83,03 dibine yakınlığı yeni kısa pozisyonda sert tepki riskini 
 11.12 14:05 N  NEWS (7 new) score -0.20 conf 0.40: Faiz artırımı beklentileri ve güçlü dolar (üst üste haftalık yükseliş) altın için baskı yaratıyor; inatçı ABD enflasyonu da bu baskıyı destekliyor. Buna karşılık petrol ve tahvil getirilerindeki düşüş ile borsa satışı altını kısmen destekliyor ve jeopolitik risk (Ukrayna, İran) güvenli liman talebini canlı tutuyor, bu nedenle sinyaller çelişkili ve güven düşük.
 11.12 14:05 N  GPT  score +0.12 conf 0.35: Ukrayna ve Tigray’daki çatışma haberleri güvenli liman talebini destekleyebilir; ayrıca petrol ve getirilerdeki düşüş altına kısa vadeli destek sağlıyor. Ancak güçlü dolar ve Fed’in faiz artırımı beklentileri bu desteği sınırlıyor; yeni başlıkların çoğu da fiyatı belirleyecek ölçüde net değil.
+11.12 14:18 N  NEWS (11 new) score +0.20 conf 0.40: Yeni haberler karışık: petrol fiyatlarının İran'daki gerilimin azalacağı beklentisiyle düşmesi ve tahvil getirilerindeki gerileme altını kısa vadede destekliyor, ancak haftalık kayıp, güçlenen dolar ve Fed faiz artırımı beklentileri (eski ve fiyatlanmış haberler) baskı yaratıyor. Bu nedenle hafif pozitif bir eğilim, düşük-orta güven.
+11.12 14:18 N  GPT  score +0.15 conf 0.34: Altın, düşen dolar ve tahvil getirileri ile hisse senedi satışlarının desteğiyle kısa vadede toparlanıyor; ancak güçlü dolar ve Fed’in faiz artırımı beklentileri yükselişi sınırlıyor. İran’da gerilimin azalması ve altının haftalık kayıpta olması görünümü karışık kılıyor.
+11.12 14:18 AD  KAPANDI SILVER short stop: -1.22 USD (gölge hesap, bakiye 7.07)
+11.12 14:18 AD  DeepSeek SİNYAL EURUSD SATIŞ @ 1.0829 (stop %0.28, hedef %0.45, güven 0.62, risk 0.82 USD): 1 saatlik düşüş trendi ve güçlü dolar ortamında 15 dakikalık tepki 1.0850 direncinde zayıflıyor; 1.0860 üzerinde stop ile 1.0780 hedefliyoru
 ```
 
 Günlük analiz raporları: `reports/` klasörü. Ayarlar: `config.yaml`.
