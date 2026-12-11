@@ -1,7 +1,7 @@
 # trade-lab — SANAL işlem denemesi
 
 > ⚠️ Bu tamamen **sanal (paper) trading**. Hiçbir borsaya emir gitmez, gerçek para yoktur.
-> Son güncelleme: 11.12.2026 13:38 (İstanbul)
+> Son güncelleme: 11.12.2026 13:41 (İstanbul)
 
 ## Bot A — Kripto 1 saatlik trend (x1)
 
@@ -35,9 +35,9 @@ Son işlemler:
 
 **Hesap değeri: 4,891.76 $** (başlangıç 5,000 $, -108.24 $ / %-2.16)
 
-Son haber analizi (11.12 13:29): Claude puan **-0.50**, güven 0.60 — Sıkı enflasyon verisi, Fed faiz artırımı beklentileri ve dolarda haftalık en uzun yükseliş seri altına baskı yapıyor; altın yakın zamanda yaklaşık %4 düştü. Jeopolitik tarafta İran savaşına karşı Kongre oylaması ve petrol fiyatındaki düşüş güvenli liman talebini sınırlıyor, bu nedenle etki belirgin biçimde negatif, ancak bazı başlıklar eski veya çelişkili olduğu için güven orta düzeyde.
+Son haber analizi (11.12 13:41): Claude puan **-0.50**, güven 0.60 — Sıkılaşma beklentileri (inflasyonun inatçı kalması, Fed faiz artırım bahisleri) ve yedi haftalık dolar yükselişi altın için baskılayıcı. İran savaşında de-eskalasyon umutları ve petrol fiyatlarının düşüşü de güvenli liman talebini zayıflatıyor; buna karşılık hisse senedi satışı ve tahvil rallisi ile Trump'ın Fed'i eleştirmesi kısmen destekleyici, bu yüzden güven orta düzeyde.
 
-GPT (gpt-6-luna): puan **-0.50**, güven 0.72 — Yapışkan ABD enflasyonu faiz artırımı beklentilerini desteklerken doların güçlenmesi ve altındaki sert düşüşün sürmesi kısa vadede baskın biçimde negatif. Ukrayna’ya yönelik yeni füze saldırısı güvenli liman talebini artırabilir, ancak etkisi bu baskıyı sınırlıyor.
+GPT (gpt-6-luna): puan **-0.45**, güven 0.68 — Güçlü dolar ve inatçı ABD enflasyonunun faiz artışı beklentilerini beslemesi altın için baskı yaratıyor; İran savaşında gerilim düşüşü ve petrol fiyatlarındaki gerileme de güvenli liman talebini sınırlayabilir. Tahvil rallisi ve Rusya’nın Ukrayna’ya saldırısı bu baskıyı kısmen dengeliyor.
 
 Son işlemler:
 
@@ -142,7 +142,7 @@ Son işlemler:
 | Kazanma oranı | %0.0 | %0.0 |
 | Ödenen komisyon/spread | 0.00 $ | 0.00 $ |
 
-**Hesap değeri: 8.32 $** (başlangıç 10 $, -1.68 $ / %-16.78)
+**Hesap değeri: 8.12 $** (başlangıç 10 $, -1.88 $ / %-18.78)
 
 Açık pozisyonlar: SILVER short @ 44.01 (TP 43.43 / SL 44.23)
 
@@ -158,8 +158,6 @@ Son işlemler:
 ## Son olaylar
 
 ```
-10.12 23:47 B6  CLOSE short SPY seans sonu: +3097.50 USD
-10.12 23:47 B6  seans kapanışı: tüm pozisyonlar kapatıldı
 10.12 23:47 AF  KAPANDI GBPUSD short time limit: -0.10 USD (gölge hesap, bakiye 8.44)
 10.12 23:47 AD  KAPANDI GBPUSD short time limit: -0.10 USD (gölge hesap, bakiye 8.29)
 10.12 23:56 N  NEWS (9 new) score -0.50 conf 0.50: Fed'in faiz artırımı (0.25%) ve sıkı para politikası beklentisi altın için baskı yaratıyor; reel faiz ve dolar tarafı altın aleyhine çalışıyor. Ancak "yumuşak ABD enflasyon raporu" başlığı ve altındaki düşüş haberi çelişkili sinyaller içeriyor, savaş kaynaklı güvenli liman talebi ise zayıf kalıyor; bu nedenle güven orta seviyede tutuldu.
@@ -173,6 +171,8 @@ Son işlemler:
 11.12 13:30 AF  Fable SILVER: işlem yok, bekle. Makro ve 1 saatlik trend aşağıyı gösteriyor ama 15 dakikalık sıçrama henüz gerçekten dönmedi; fiyat 44.5 civarındaki EMA direnç kümesine ula
 11.12 13:30 AG  GPT SILVER: işlem yok, bekle. Saatlik düşüş eğilimi ve güçlü dolar haberleri satış yönünü desteklese de 15 dakikalık kapanışlar hâlâ yükselen bir yapı gösteriyor. RSI'ın 
 11.12 13:30 AD  DeepSeek SİNYAL SILVER SATIŞ @ 44.0058 (stop %0.5, hedef %1.3, güven 0.65, risk 1.10 USD): 1 saatlik düşüş trendi içinde 15 dakikalık tepki RSI 77'den dönüyor; güçlü dolar ve şahin Fed gümüşü baskılıyor. Stop son zirve 44.175 üzeri
+11.12 13:41 N  NEWS (11 new) score -0.50 conf 0.60: Sıkılaşma beklentileri (inflasyonun inatçı kalması, Fed faiz artırım bahisleri) ve yedi haftalık dolar yükselişi altın için baskılayıcı. İran savaşında de-eskalasyon umutları ve petrol fiyatlarının düşüşü de güvenli liman talebini zayıflatıyor; buna karşılık hisse senedi satışı ve tahvil rallisi ile Trump'ın Fed'i eleştirmesi kısmen destekleyici, bu yüzden güven orta düzeyde.
+11.12 13:41 N  GPT  score -0.45 conf 0.68: Güçlü dolar ve inatçı ABD enflasyonunun faiz artışı beklentilerini beslemesi altın için baskı yaratıyor; İran savaşında gerilim düşüşü ve petrol fiyatlarındaki gerileme de güvenli liman talebini sınırlayabilir. Tahvil rallisi ve Rusya’nın Ukrayna’ya saldırısı bu baskıyı kısmen dengeliyor.
 ```
 
 Günlük analiz raporları: `reports/` klasörü. Ayarlar: `config.yaml`.
