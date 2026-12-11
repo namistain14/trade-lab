@@ -1,7 +1,7 @@
 # trade-lab — SANAL işlem denemesi
 
 > ⚠️ Bu tamamen **sanal (paper) trading**. Hiçbir borsaya emir gitmez, gerçek para yoktur.
-> Son güncelleme: 11.12.2026 13:30 (İstanbul)
+> Son güncelleme: 11.12.2026 13:32 (İstanbul)
 
 ## Bot A — Kripto 1 saatlik trend (x1)
 
@@ -142,7 +142,7 @@ Son işlemler:
 | Kazanma oranı | %0.0 | %0.0 |
 | Ödenen komisyon/spread | 0.00 $ | 0.00 $ |
 
-**Hesap değeri: 8.17 $** (başlangıç 10 $, -1.83 $ / %-18.28)
+**Hesap değeri: 8.37 $** (başlangıç 10 $, -1.63 $ / %-16.28)
 
 Açık pozisyonlar: SILVER short @ 44.01 (TP 43.43 / SL 44.23)
 
