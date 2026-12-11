@@ -1,7 +1,7 @@
 # trade-lab — SANAL işlem denemesi
 
 > ⚠️ Bu tamamen **sanal (paper) trading**. Hiçbir borsaya emir gitmez, gerçek para yoktur.
-> Son güncelleme: 11.12.2026 14:02 (İstanbul)
+> Son güncelleme: 11.12.2026 14:05 (İstanbul)
 
 ## Bot A — Kripto 1 saatlik trend (x1)
 
@@ -35,9 +35,9 @@ Son işlemler:
 
 **Hesap değeri: 4,891.76 $** (başlangıç 5,000 $, -108.24 $ / %-2.16)
 
-Son haber analizi (11.12 13:53): Claude puan **-0.10**, güven 0.35 — Haberler karışık: Fed faiz artırımı beklentileri, inatçı ABD enflasyonu ve güçlü doların yedinci haftalık yükselişi altın üzerinde baskı yaratıyor, ancak petrol ve tahvil getirilerindeki düşüş ile hisse satışı kısa vadede altını destekleyebiliyor. Savaş kaynaklı güvenli liman talebi ise petrol fiyatlarındaki gerilemeyle zayıflıyor; bu nedenle net etki hafif negatif ama belirsiz.
+Son haber analizi (11.12 14:05): Claude puan **-0.20**, güven 0.40 — Faiz artırımı beklentileri ve güçlü dolar (üst üste haftalık yükseliş) altın için baskı yaratıyor; inatçı ABD enflasyonu da bu baskıyı destekliyor. Buna karşılık petrol ve tahvil getirilerindeki düşüş ile borsa satışı altını kısmen destekliyor ve jeopolitik risk (Ukrayna, İran) güvenli liman talebini canlı tutuyor, bu nedenle sinyaller çelişkili ve güven düşük.
 
-GPT (gpt-6-luna): puan **+0.15**, güven 0.43 — Dolar ve tahvil getirilerindeki kısa vadeli geri çekilme, hisse satışları ve Ukrayna’daki saldırılar altına sınırlı destek veriyor. Ancak Fed’in faiz artırımı beklentileri ve doların haftalık güçlenişi bu desteği dengeliyor; haber akışı çelişkili olduğundan görünüm temkinli biçimde hafif pozitif.
+GPT (gpt-6-luna): puan **+0.12**, güven 0.35 — Ukrayna ve Tigray’daki çatışma haberleri güvenli liman talebini destekleyebilir; ayrıca petrol ve getirilerdeki düşüş altına kısa vadeli destek sağlıyor. Ancak güçlü dolar ve Fed’in faiz artırımı beklentileri bu desteği sınırlıyor; yeni başlıkların çoğu da fiyatı belirleyecek ölçüde net değil.
 
 Son işlemler:
 
@@ -142,7 +142,7 @@ Son işlemler:
 | Kazanma oranı | %0.0 | %0.0 |
 | Ödenen komisyon/spread | 0.00 $ | 0.00 $ |
 
-**Hesap değeri: 7.40 $** (başlangıç 10 $, -2.60 $ / %-26.03)
+**Hesap değeri: 7.37 $** (başlangıç 10 $, -2.63 $ / %-26.28)
 
 Açık pozisyonlar: SILVER short @ 44.01 (TP 43.43 / SL 44.23)
 
@@ -158,8 +158,6 @@ Son işlemler:
 ## Son olaylar
 
 ```
-11.12 00:08 N  GPT  score -0.42 conf 0.58: Altın fiyatındaki sert düşüş ve ABD verileri sonrası güçlenen dolar/yüksek faiz beklentileri kısa vadede aşağı yönlü baskı yaratıyor. Putin’in savaşın süreceği açıklaması destekleyici olsa da yeni bir tırmanış değil; enflasyon haberlerinin çelişkili olması güveni sınırlıyor.
-11.12 13:30 A  CLOSE BTCUSDT short take profit: +78.98 USD
 11.12 13:30 B5  CLOSE short take profit: +69.00 USD
 11.12 13:30 N  NEWS (45 new) score -0.50 conf 0.60: Sıkı enflasyon verisi, Fed faiz artırımı beklentileri ve dolarda haftalık en uzun yükseliş seri altına baskı yapıyor; altın yakın zamanda yaklaşık %4 düştü. Jeopolitik tarafta İran savaşına karşı Kongre oylaması ve petrol fiyatındaki düşüş güvenli liman talebini sınırlıyor, bu nedenle etki belirgin biçimde negatif, ancak bazı başlıklar eski veya çelişkili olduğu için güven orta düzeyde.
 11.12 13:30 N  GPT  score -0.50 conf 0.72: Yapışkan ABD enflasyonu faiz artırımı beklentilerini desteklerken doların güçlenmesi ve altındaki sert düşüşün sürmesi kısa vadede baskın biçimde negatif. Ukrayna’ya yönelik yeni füze saldırısı güvenli liman talebini artırabilir, ancak etkisi bu baskıyı sınırlıyor.
@@ -173,6 +171,8 @@ Son işlemler:
 11.12 14:02 S3  KURUL BRENT: işlem yok, oybirliği yok (Fable wait, GPT wait, DeepSeek wait)
 11.12 14:02 AF  Fable BRENT: işlem yok, bekle. Düşüş trendi güçlü ama fiyat 24 saatte %7,5 düşmüş, 1 saatlik RSI 14 ile aşırı satımda ve Hürmüz'de mayın haberleri ani bir tepki yükselişi 
 11.12 14:02 AG  GPT BRENT: işlem yok, bekle. Saatlik ve 15 dakikalık yapı düşüş yönünde, ancak aşırı düşük RSI ve fiyatın 83,03 dibine yakınlığı yeni kısa pozisyonda sert tepki riskini 
+11.12 14:05 N  NEWS (7 new) score -0.20 conf 0.40: Faiz artırımı beklentileri ve güçlü dolar (üst üste haftalık yükseliş) altın için baskı yaratıyor; inatçı ABD enflasyonu da bu baskıyı destekliyor. Buna karşılık petrol ve tahvil getirilerindeki düşüş ile borsa satışı altını kısmen destekliyor ve jeopolitik risk (Ukrayna, İran) güvenli liman talebini canlı tutuyor, bu nedenle sinyaller çelişkili ve güven düşük.
+11.12 14:05 N  GPT  score +0.12 conf 0.35: Ukrayna ve Tigray’daki çatışma haberleri güvenli liman talebini destekleyebilir; ayrıca petrol ve getirilerdeki düşüş altına kısa vadeli destek sağlıyor. Ancak güçlü dolar ve Fed’in faiz artırımı beklentileri bu desteği sınırlıyor; yeni başlıkların çoğu da fiyatı belirleyecek ölçüde net değil.
 ```
 
 Günlük analiz raporları: `reports/` klasörü. Ayarlar: `config.yaml`.
