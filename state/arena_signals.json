@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated_ms": 1796936920946,
+ "updated_ms": 1796985010316,
  "start_usd": 10,
  "death_usd": 3,
  "risk_pct": 12,
@@ -122,6 +122,21 @@
      "close_by_ms": 1796935500000,
      "confidence": 0.55,
      "reason": "FED sonrası güçlü dolar ve 1 saatlik/15 dakikalık net düşüş trendi; 12 saatlik dip kırıldı. Stop 1.2950 üzerinde, hedef 1.2842 civarı, risk/kazanç uygun."
+    },
+    {
+     "id": "65752729",
+     "member": "deepseek",
+     "t_ms": 1796985010315,
+     "expires_ms": 1796985910315,
+     "sym": "SILVER",
+     "mt5": "SILVERm#",
+     "side": "short",
+     "ref_price": 44.029999,
+     "stop_pct": 0.5,
+     "target_pct": 1.3,
+     "close_by_ms": 1797013785854,
+     "confidence": 0.65,
+     "reason": "1 saatlik düşüş trendi içinde 15 dakikalık tepki RSI 77'den dönüyor; güçlü dolar ve şahin Fed gümüşü baskılıyor. Stop son zirve 44.175 üzerinde, hedef 43.45 bölgesi."
     }
    ]
   }
