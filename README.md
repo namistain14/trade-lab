@@ -1,7 +1,7 @@
 # trade-lab — SANAL işlem denemesi
 
 > ⚠️ Bu tamamen **sanal (paper) trading**. Hiçbir borsaya emir gitmez, gerçek para yoktur.
-> Son güncelleme: 12.12.2026 22:38 (İstanbul)
+> Son güncelleme: 12.12.2026 22:41 (İstanbul)
 
 ## Bot A — Kripto 1 saatlik trend (x1)
 
@@ -157,7 +157,6 @@ Son işlemler:
 ## Son olaylar
 
 ```
-11.12 14:18 N  NEWS (11 new) score +0.20 conf 0.40: Yeni haberler karışık: petrol fiyatlarının İran'daki gerilimin azalacağı beklentisiyle düşmesi ve tahvil getirilerindeki gerileme altını kısa vadede destekliyor, ancak haftalık kayıp, güçlenen dolar ve Fed faiz artırımı beklentileri (eski ve fiyatlanmış haberler) baskı yaratıyor. Bu nedenle hafif pozitif bir eğilim, düşük-orta güven.
 11.12 14:18 N  GPT  score +0.15 conf 0.34: Altın, düşen dolar ve tahvil getirileri ile hisse senedi satışlarının desteğiyle kısa vadede toparlanıyor; ancak güçlü dolar ve Fed’in faiz artırımı beklentileri yükselişi sınırlıyor. İran’da gerilimin azalması ve altının haftalık kayıpta olması görünümü karışık kılıyor.
 11.12 14:18 AD  KAPANDI SILVER short stop: -1.22 USD (gölge hesap, bakiye 7.07)
 11.12 14:18 AD  DeepSeek SİNYAL EURUSD SATIŞ @ 1.0829 (stop %0.28, hedef %0.45, güven 0.62, risk 0.82 USD): 1 saatlik düşüş trendi ve güçlü dolar ortamında 15 dakikalık tepki 1.0850 direncinde zayıflıyor; 1.0860 üzerinde stop ile 1.0780 hedefliyoru
@@ -175,6 +174,7 @@ Son işlemler:
 12.12 22:32 ERROR B6: HTTPSConnectionPool(host='paper-api.alpaca.markets', port=443): Max retries exceeded with url: /v2/account (Caused by ConnectTimeoutError(<HTTPSConnection(host='paper-api.alpaca.markets', port=443) at 0x7fe57202d880>, 'Connection to paper-api.alpaca.markets timed out. (connect timeout=30)'))
 12.12 22:35 ERROR B6: HTTPSConnectionPool(host='paper-api.alpaca.markets', port=443): Max retries exceeded with url: /v2/account (Caused by ConnectTimeoutError(<HTTPSConnection(host='paper-api.alpaca.markets', port=443) at 0x7f14e6070c80>, 'Connection to paper-api.alpaca.markets timed out. (connect timeout=30)'))
 12.12 22:38 ERROR B6: HTTPSConnectionPool(host='paper-api.alpaca.markets', port=443): Max retries exceeded with url: /v2/account (Caused by ConnectTimeoutError(<HTTPSConnection(host='paper-api.alpaca.markets', port=443) at 0x7f2757634bc0>, 'Connection to paper-api.alpaca.markets timed out. (connect timeout=30)'))
+12.12 22:41 ERROR B6: HTTPSConnectionPool(host='paper-api.alpaca.markets', port=443): Max retries exceeded with url: /v2/account (Caused by ConnectTimeoutError(<HTTPSConnection(host='paper-api.alpaca.markets', port=443) at 0x7f2e8b0e9a60>, 'Connection to paper-api.alpaca.markets timed out. (connect timeout=30)'))
 ```
 
 Günlük analiz raporları: `reports/` klasörü. Ayarlar: `config.yaml`.
