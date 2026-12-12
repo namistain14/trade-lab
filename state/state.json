@@ -156,10 +156,6 @@
   },
   "equity_curve": [
    [
-    1796179800,
-    5145.97
-   ],
-   [
     1796179985,
     5145.97
    ],
@@ -12154,6 +12150,10 @@
    [
     1797102824,
     5272.52
+   ],
+   [
+    1797103004,
+    5272.52
    ]
   ],
   "archive": [
@@ -15228,10 +15228,6 @@
   },
   "equity_curve": [
    [
-    1796179800,
-    4868.5
-   ],
-   [
     1796179985,
     4868.5
    ],
@@ -27225,6 +27221,10 @@
    ],
    [
     1797102824,
+    4868.5
+   ],
+   [
+    1797103004,
     4868.5
    ]
   ],
@@ -30009,7 +30009,6 @@
   ]
  },
  "log": [
-  "07.12 13:44 N  NEWS (45 new) score -0.35 conf 0.50: Fed'in aral\u0131kta faiz art\u0131rmas\u0131n\u0131n beklendi\u011fi ve ilave art\u0131r\u0131mlar\u0131n gelebilece\u011fi haberleri, dolar endeksinin y\u0131l zirvelerine yak\u0131n seyretmesi ve alt\u0131n\u0131n %0,7 d\u00fc\u015ft\u00fc\u011f\u00fcne dair haber gold i\u00e7in bask\u0131 olu\u015fturuyor. \u0130ran sava\u015f\u0131 ve jeopolitik gerilim g\u00fcvenli liman talebini destekleyebilir, ancak bu etki \u015fu an fiyatlarda k\u0131smen yans\u0131m\u0131\u015f g\u00f6r\u00fcn\u00fcyor; ayr\u0131ca dolar kazan\u00e7lar\u0131n\u0131n bir k\u0131sm\u0131n\u0131n geri verilmesi ve Fed beklentisinin belirsizli\u011fi nedeniyle g\u00fcven orta seviyede tutuldu.",
   "07.12 13:56 N  GPT news failed: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.",
   "07.12 13:56 N  NEWS (9 new) score -0.35 conf 0.50: Fed'in aral\u0131kta faiz art\u0131rmas\u0131n\u0131n beklendi\u011fi ve daha fazla art\u0131r\u0131m ihtimalinin konu\u015fulmas\u0131, g\u00fc\u00e7l\u00fc dolar ve \"alt\u0131n %0,7 d\u00fc\u015ft\u00fc\" haberi alt\u0131n\u0131 bask\u0131l\u0131yor. Hormuz'daki sava\u015f riski ise \"dost ate\u015fi\" a\u00e7\u0131klamas\u0131yla bir miktar yat\u0131\u015ft\u0131; jeopolitik g\u00fcvenli liman talebi zay\u0131f kal\u0131yor. Dolar bir miktar geri verse de Fed beklentisi belirleyici oldu\u011fundan, k\u0131sa vadeli g\u00f6r\u00fcn\u00fcm hafif negatif.",
   "07.12 14:03 S3  GPT: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.",
@@ -30308,7 +30307,8 @@
   "11.12 14:18 AD  DeepSeek S\u0130NYAL EURUSD SATI\u015e @ 1.0829 (stop %0.28, hedef %0.45, g\u00fcven 0.62, risk 0.82 USD): 1 saatlik d\u00fc\u015f\u00fc\u015f trendi ve g\u00fc\u00e7l\u00fc dolar ortam\u0131nda 15 dakikal\u0131k tepki 1.0850 direncinde zay\u0131fl\u0131yor; 1.0860 \u00fczerinde stop ile 1.0780 hedefliyoru",
   "12.12 06:40 AD  KAPANDI EURUSD short take profit: +1.30 USD (g\u00f6lge hesap, bakiye 8.37)",
   "12.12 22:10 ERROR B6: Alpaca GET /v2/account: 503 {\"message\": \"service temporary unavailable.\"}\n",
-  "12.12 22:13 ERROR B6: Alpaca GET /v2/account: 503 {\"message\": \"service temporary unavailable.\"}\n"
+  "12.12 22:13 ERROR B6: Alpaca GET /v2/account: 503 {\"message\": \"service temporary unavailable.\"}\n",
+  "12.12 22:16 ERROR B6: Alpaca GET /v2/account: 503 {\"message\": \"service temporary unavailable.\"}\n"
  ],
  "gold_big": {
   "account": {
@@ -30495,10 +30495,6 @@
   },
   "equity_curve": [
    [
-    1796179800,
-    4963.78
-   ],
-   [
     1796179985,
     4963.78
    ],
@@ -42492,6 +42488,10 @@
    ],
    [
     1797102824,
+    4963.78
+   ],
+   [
+    1797103004,
     4963.78
    ]
   ],
@@ -42607,10 +42607,6 @@
   },
   "equity_curve": [
    [
-    1796179800,
-    4975.18
-   ],
-   [
     1796179985,
     4975.18
    ],
@@ -54604,6 +54600,10 @@
    ],
    [
     1797102824,
+    4975.18
+   ],
+   [
+    1797103004,
     4975.18
    ]
   ],
@@ -54689,10 +54689,6 @@
   },
   "equity_curve": [
    [
-    1796179800,
-    4993.28
-   ],
-   [
     1796179985,
     4993.28
    ],
@@ -66686,6 +66682,10 @@
    ],
    [
     1797102824,
+    4993.28
+   ],
+   [
+    1797103004,
     4993.28
    ]
   ]
@@ -66896,10 +66896,6 @@
   },
   "equity_curve": [
    [
-    1796179800,
-    4969.22
-   ],
-   [
     1796179985,
     4969.22
    ],
@@ -78893,6 +78889,10 @@
    ],
    [
     1797102824,
+    4969.22
+   ],
+   [
+    1797103004,
     4969.22
    ]
   ],
@@ -83180,10 +83180,6 @@
    "last_check_ms": 0
   },
   "equity_curve": [
-   [
-    1796179800,
-    5297.35
-   ],
    [
     1796179985,
     5297.35
@@ -95179,6 +95175,10 @@
    [
     1797102824,
     4891.76
+   ],
+   [
+    1797103004,
+    4891.76
    ]
   ],
   "news_calls": {
@@ -96913,10 +96913,6 @@
    "equity": 124823.44
   },
   "equity_curve": [
-   [
-    1796179800,
-    128183.18
-   ],
    [
     1796179985,
     128183.18
@@ -108912,6 +108908,10 @@
    [
     1797102824,
     124823.44
+   ],
+   [
+    1797103004,
+    124823.44
    ]
   ],
   "open": {},
@@ -109094,10 +109094,6 @@
    "last_check_ms": 0
   },
   "equity_curve": [
-   [
-    1796179800,
-    4876.96
-   ],
    [
     1796179985,
     4876.96
@@ -121092,6 +121088,10 @@
    ],
    [
     1797102824,
+    4876.96
+   ],
+   [
+    1797103004,
     4876.96
    ]
   ],
@@ -121350,10 +121350,6 @@
   },
   "equity_curve": [
    [
-    1796179800,
-    100
-   ],
-   [
     1796179985,
     100
    ],
@@ -133347,6 +133343,10 @@
    ],
    [
     1797102824,
+    100
+   ],
+   [
+    1797103004,
     100
    ]
   ],
@@ -135163,6 +135163,10 @@
    [
     1797102824,
     8.44
+   ],
+   [
+    1797103004,
+    8.44
    ]
   ],
   "day": {
@@ -135177,8 +135181,8 @@
    "BRENT": 1796986800000,
    "WTI": 1796986800000,
    "US500": 1796986800000,
-   "BTC": 1797101100000,
-   "ETH": 1797101100000,
+   "BTC": 1797102000000,
+   "ETH": 1797102000000,
    "NVDA": 1796986800000,
    "AAPL": 1796986800000,
    "TSLA": 1796986800000
@@ -136534,6 +136538,10 @@
    [
     1797102824,
     10
+   ],
+   [
+    1797103004,
+    10
    ]
   ],
   "day": {
@@ -136548,8 +136556,8 @@
    "BRENT": 1796986800000,
    "WTI": 1796986800000,
    "US500": 1796986800000,
-   "BTC": 1797101100000,
-   "ETH": 1797101100000,
+   "BTC": 1797102000000,
+   "ETH": 1797102000000,
    "NVDA": 1796986800000,
    "AAPL": 1796986800000,
    "TSLA": 1796986800000
@@ -137981,6 +137989,10 @@
    [
     1797102824,
     8.37
+   ],
+   [
+    1797103004,
+    8.37
    ]
   ],
   "day": {
@@ -137995,8 +138007,8 @@
    "BRENT": 1796986800000,
    "WTI": 1796986800000,
    "US500": 1796986800000,
-   "BTC": 1797101100000,
-   "ETH": 1797101100000,
+   "BTC": 1797102000000,
+   "ETH": 1797102000000,
    "NVDA": 1796986800000,
    "AAPL": 1796986800000,
    "TSLA": 1796986800000

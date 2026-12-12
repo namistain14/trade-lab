@@ -1,7 +1,7 @@
 # trade-lab — SANAL işlem denemesi
 
 > ⚠️ Bu tamamen **sanal (paper) trading**. Hiçbir borsaya emir gitmez, gerçek para yoktur.
-> Son güncelleme: 12.12.2026 22:13 (İstanbul)
+> Son güncelleme: 12.12.2026 22:16 (İstanbul)
 
 ## Bot A — Kripto 1 saatlik trend (x1)
 
@@ -157,7 +157,6 @@ Son işlemler:
 ## Son olaylar
 
 ```
-11.12 13:41 N  GPT  score -0.45 conf 0.68: Güçlü dolar ve inatçı ABD enflasyonunun faiz artışı beklentilerini beslemesi altın için baskı yaratıyor; İran savaşında gerilim düşüşü ve petrol fiyatlarındaki gerileme de güvenli liman talebini sınırlayabilir. Tahvil rallisi ve Rusya’nın Ukrayna’ya saldırısı bu baskıyı kısmen dengeliyor.
 11.12 13:53 N  NEWS (15 new) score -0.10 conf 0.35: Haberler karışık: Fed faiz artırımı beklentileri, inatçı ABD enflasyonu ve güçlü doların yedinci haftalık yükselişi altın üzerinde baskı yaratıyor, ancak petrol ve tahvil getirilerindeki düşüş ile hisse satışı kısa vadede altını destekleyebiliyor. Savaş kaynaklı güvenli liman talebi ise petrol fiyatlarındaki gerilemeyle zayıflıyor; bu nedenle net etki hafif negatif ama belirsiz.
 11.12 13:53 N  GPT  score +0.15 conf 0.43: Dolar ve tahvil getirilerindeki kısa vadeli geri çekilme, hisse satışları ve Ukrayna’daki saldırılar altına sınırlı destek veriyor. Ancak Fed’in faiz artırımı beklentileri ve doların haftalık güçlenişi bu desteği dengeliyor; haber akışı çelişkili olduğundan görünüm temkinli biçimde hafif pozitif.
 11.12 14:02 S3  KURUL BRENT: işlem yok, oybirliği yok (Fable wait, GPT wait, DeepSeek wait)
@@ -173,6 +172,8 @@ Son işlemler:
 12.12 22:10 ERROR B6: Alpaca GET /v2/account: 503 {"message": "service temporary unavailable."}
 
 12.12 22:13 ERROR B6: Alpaca GET /v2/account: 503 {"message": "service temporary unavailable."}
+
+12.12 22:16 ERROR B6: Alpaca GET /v2/account: 503 {"message": "service temporary unavailable."}
 
 ```
 
