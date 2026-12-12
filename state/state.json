@@ -156,10 +156,6 @@
   },
   "equity_curve": [
    [
-    1796180161,
-    5145.97
-   ],
-   [
     1796180195,
     5145.97
    ],
@@ -12154,6 +12150,10 @@
    [
     1797103214,
     5272.52
+   ],
+   [
+    1797103394,
+    5272.52
    ]
   ],
   "archive": [
@@ -15228,10 +15228,6 @@
   },
   "equity_curve": [
    [
-    1796180161,
-    4868.5
-   ],
-   [
     1796180195,
     4868.5
    ],
@@ -27225,6 +27221,10 @@
    ],
    [
     1797103214,
+    4868.5
+   ],
+   [
+    1797103394,
     4868.5
    ]
   ],
@@ -30009,7 +30009,6 @@
   ]
  },
  "log": [
-  "07.12 13:56 N  NEWS (9 new) score -0.35 conf 0.50: Fed'in aral\u0131kta faiz art\u0131rmas\u0131n\u0131n beklendi\u011fi ve daha fazla art\u0131r\u0131m ihtimalinin konu\u015fulmas\u0131, g\u00fc\u00e7l\u00fc dolar ve \"alt\u0131n %0,7 d\u00fc\u015ft\u00fc\" haberi alt\u0131n\u0131 bask\u0131l\u0131yor. Hormuz'daki sava\u015f riski ise \"dost ate\u015fi\" a\u00e7\u0131klamas\u0131yla bir miktar yat\u0131\u015ft\u0131; jeopolitik g\u00fcvenli liman talebi zay\u0131f kal\u0131yor. Dolar bir miktar geri verse de Fed beklentisi belirleyici oldu\u011fundan, k\u0131sa vadeli g\u00f6r\u00fcn\u00fcm hafif negatif.",
   "07.12 14:03 S3  GPT: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.",
   "07.12 14:03 S3  KURUL BRENT: i\u015flem yok, \u00fc\u00e7 \u00fcyeden biri cevap vermedi",
   "07.12 14:09 N  NEWS (14 new) score -0.30 conf 0.40: Fed'in Aral\u0131k'ta faiz art\u0131rmas\u0131 beklentisi ve yakla\u015fan enflasyon verisi, reel faiz ve dolar taraf\u0131nda alt\u0131n i\u00e7in bask\u0131 yarat\u0131yor; alt\u0131n da iki haftal\u0131k zirveden geri \u00e7ekildi. \u0130ran sava\u015f\u0131 ve jeopolitik gerilim s\u0131n\u0131rl\u0131 bir g\u00fcvenli liman deste\u011fi sa\u011flasa da, bu risk zaten fiyatlanm\u0131\u015f g\u00f6r\u00fcn\u00fcyor ve haberler \u00e7eli\u015fkili oldu\u011fu i\u00e7in g\u00fcven d\u00fc\u015f\u00fck tutuldu.",
@@ -30308,7 +30307,8 @@
   "12.12 22:10 ERROR B6: Alpaca GET /v2/account: 503 {\"message\": \"service temporary unavailable.\"}\n",
   "12.12 22:13 ERROR B6: Alpaca GET /v2/account: 503 {\"message\": \"service temporary unavailable.\"}\n",
   "12.12 22:16 ERROR B6: Alpaca GET /v2/account: 503 {\"message\": \"service temporary unavailable.\"}\n",
-  "12.12 22:20 ERROR B6: HTTPSConnectionPool(host='paper-api.alpaca.markets', port=443): Max retries exceeded with url: /v2/account (Caused by ConnectTimeoutError(<HTTPSConnection(host='paper-api.alpaca.markets', port=443) at 0x7fb3dab299a0>, 'Connection to paper-api.alpaca.markets timed out. (connect timeout=30)'))"
+  "12.12 22:20 ERROR B6: HTTPSConnectionPool(host='paper-api.alpaca.markets', port=443): Max retries exceeded with url: /v2/account (Caused by ConnectTimeoutError(<HTTPSConnection(host='paper-api.alpaca.markets', port=443) at 0x7fb3dab299a0>, 'Connection to paper-api.alpaca.markets timed out. (connect timeout=30)'))",
+  "12.12 22:23 ERROR B6: HTTPSConnectionPool(host='paper-api.alpaca.markets', port=443): Max retries exceeded with url: /v2/account (Caused by ConnectTimeoutError(<HTTPSConnection(host='paper-api.alpaca.markets', port=443) at 0x7ff11b62d8e0>, 'Connection to paper-api.alpaca.markets timed out. (connect timeout=30)'))"
  ],
  "gold_big": {
   "account": {
@@ -30495,10 +30495,6 @@
   },
   "equity_curve": [
    [
-    1796180161,
-    4963.78
-   ],
-   [
     1796180195,
     4963.78
    ],
@@ -42492,6 +42488,10 @@
    ],
    [
     1797103214,
+    4963.78
+   ],
+   [
+    1797103394,
     4963.78
    ]
   ],
@@ -42607,10 +42607,6 @@
   },
   "equity_curve": [
    [
-    1796180161,
-    4975.18
-   ],
-   [
     1796180195,
     4975.18
    ],
@@ -54604,6 +54600,10 @@
    ],
    [
     1797103214,
+    4975.18
+   ],
+   [
+    1797103394,
     4975.18
    ]
   ],
@@ -54689,10 +54689,6 @@
   },
   "equity_curve": [
    [
-    1796180161,
-    4993.28
-   ],
-   [
     1796180195,
     4993.28
    ],
@@ -66686,6 +66682,10 @@
    ],
    [
     1797103214,
+    4993.28
+   ],
+   [
+    1797103394,
     4993.28
    ]
   ]
@@ -66896,10 +66896,6 @@
   },
   "equity_curve": [
    [
-    1796180161,
-    4969.22
-   ],
-   [
     1796180195,
     4969.22
    ],
@@ -78893,6 +78889,10 @@
    ],
    [
     1797103214,
+    4969.22
+   ],
+   [
+    1797103394,
     4969.22
    ]
   ],
@@ -83180,10 +83180,6 @@
    "last_check_ms": 0
   },
   "equity_curve": [
-   [
-    1796180161,
-    5297.35
-   ],
    [
     1796180195,
     5297.35
@@ -95179,6 +95175,10 @@
    [
     1797103214,
     4891.76
+   ],
+   [
+    1797103394,
+    4891.76
    ]
   ],
   "news_calls": {
@@ -96913,10 +96913,6 @@
    "equity": 124823.44
   },
   "equity_curve": [
-   [
-    1796180161,
-    128183.18
-   ],
    [
     1796180195,
     128183.18
@@ -108912,6 +108908,10 @@
    [
     1797103214,
     124823.44
+   ],
+   [
+    1797103394,
+    124823.44
    ]
   ],
   "open": {},
@@ -109094,10 +109094,6 @@
    "last_check_ms": 0
   },
   "equity_curve": [
-   [
-    1796180161,
-    4876.96
-   ],
    [
     1796180195,
     4876.96
@@ -121092,6 +121088,10 @@
    ],
    [
     1797103214,
+    4876.96
+   ],
+   [
+    1797103394,
     4876.96
    ]
   ],
@@ -121350,10 +121350,6 @@
   },
   "equity_curve": [
    [
-    1796180161,
-    100
-   ],
-   [
     1796180195,
     100
    ],
@@ -133347,6 +133343,10 @@
    ],
    [
     1797103214,
+    100
+   ],
+   [
+    1797103394,
     100
    ]
   ],
@@ -135171,6 +135171,10 @@
    [
     1797103214,
     8.44
+   ],
+   [
+    1797103394,
+    8.44
    ]
   ],
   "day": {
@@ -136549,6 +136553,10 @@
    ],
    [
     1797103214,
+    10
+   ],
+   [
+    1797103394,
     10
    ]
   ],
@@ -138004,6 +138012,10 @@
    ],
    [
     1797103214,
+    8.37
+   ],
+   [
+    1797103394,
     8.37
    ]
   ],
