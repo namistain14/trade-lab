@@ -1,16 +1,16 @@
 # trade-lab — SANAL işlem denemesi
 
 > ⚠️ Bu tamamen **sanal (paper) trading**. Hiçbir borsaya emir gitmez, gerçek para yoktur.
-> Son güncelleme: 11.12.2026 14:18 (İstanbul)
+> Son güncelleme: 12.12.2026 06:40 (İstanbul)
 
 ## Bot A — Kripto 1 saatlik trend (x1)
 
 | | Bugün | Toplam |
 |---|---|---|
-| Net kâr/zarar | +78.98 $ | +272.52 $ |
-| İşlem sayısı | 1 | 7 |
-| Kazanma oranı | %100.0 | %71.4 |
-| Ödenen komisyon/spread | 1.67 $ | 11.63 $ |
+| Net kâr/zarar | +0.00 $ | +272.52 $ |
+| İşlem sayısı | 0 | 7 |
+| Kazanma oranı | %0.0 | %71.4 |
+| Ödenen komisyon/spread | 0.00 $ | 11.63 $ |
 
 **Hesap değeri: 5,272.52 $** (başlangıç 5,000 $, +272.52 $ / %+5.45)
 
@@ -28,10 +28,10 @@ Son işlemler:
 
 | | Bugün | Toplam |
 |---|---|---|
-| Net kâr/zarar | +69.00 $ | -108.24 $ |
-| İşlem sayısı | 1 | 203 |
-| Kazanma oranı | %100.0 | %45.3 |
-| Ödenen komisyon/spread | 12.04 $ | 2427.29 $ |
+| Net kâr/zarar | +0.00 $ | -108.24 $ |
+| İşlem sayısı | 0 | 203 |
+| Kazanma oranı | %0.0 | %45.3 |
+| Ödenen komisyon/spread | 0.00 $ | 2427.29 $ |
 
 **Hesap değeri: 4,891.76 $** (başlangıç 5,000 $, -108.24 $ / %-2.16)
 
@@ -137,29 +137,26 @@ Son işlemler:
 
 | | Bugün | Toplam |
 |---|---|---|
-| Net kâr/zarar | -1.22 $ | -2.93 $ |
-| İşlem sayısı | 1 | 5 |
-| Kazanma oranı | %0.0 | %0.0 |
+| Net kâr/zarar | +0.00 $ | -1.63 $ |
+| İşlem sayısı | 0 | 6 |
+| Kazanma oranı | %0.0 | %16.7 |
 | Ödenen komisyon/spread | 0.00 $ | 0.00 $ |
 
-**Hesap değeri: 7.06 $** (başlangıç 10 $, -2.94 $ / %-29.42)
-
-Açık pozisyonlar: EURUSD short @ 1.08 (TP 1.08 / SL 1.09)
+**Hesap değeri: 8.37 $** (başlangıç 10 $, -1.63 $ / %-16.26)
 
 Son işlemler:
 
 | Kapanış | Parite | Yön | Sonuç | Neden |
 |---|---|---|---|---|
+| 11.12 21:30 | EURUSD | short | +1.30 $ | take profit |
 | 11.12 14:06 | SILVER | short | -1.22 $ | stop |
 | 10.12 23:46 | GBPUSD | short | -0.10 $ | time limit |
 | 08.12 15:50 | GBPUSD | short | -0.38 $ | time limit |
 | 07.12 21:04 | EURUSD | short | -0.08 $ | time limit |
-| 07.12 14:39 | BRENT | long | -1.15 $ | stop |
 
 ## Son olaylar
 
 ```
-11.12 13:30 AG  GPT SILVER: işlem yok, bekle. Saatlik düşüş eğilimi ve güçlü dolar haberleri satış yönünü desteklese de 15 dakikalık kapanışlar hâlâ yükselen bir yapı gösteriyor. RSI'ın 
 11.12 13:30 AD  DeepSeek SİNYAL SILVER SATIŞ @ 44.0058 (stop %0.5, hedef %1.3, güven 0.65, risk 1.10 USD): 1 saatlik düşüş trendi içinde 15 dakikalık tepki RSI 77'den dönüyor; güçlü dolar ve şahin Fed gümüşü baskılıyor. Stop son zirve 44.175 üzeri
 11.12 13:41 N  NEWS (11 new) score -0.50 conf 0.60: Sıkılaşma beklentileri (inflasyonun inatçı kalması, Fed faiz artırım bahisleri) ve yedi haftalık dolar yükselişi altın için baskılayıcı. İran savaşında de-eskalasyon umutları ve petrol fiyatlarının düşüşü de güvenli liman talebini zayıflatıyor; buna karşılık hisse senedi satışı ve tahvil rallisi ile Trump'ın Fed'i eleştirmesi kısmen destekleyici, bu yüzden güven orta düzeyde.
 11.12 13:41 N  GPT  score -0.45 conf 0.68: Güçlü dolar ve inatçı ABD enflasyonunun faiz artışı beklentilerini beslemesi altın için baskı yaratıyor; İran savaşında gerilim düşüşü ve petrol fiyatlarındaki gerileme de güvenli liman talebini sınırlayabilir. Tahvil rallisi ve Rusya’nın Ukrayna’ya saldırısı bu baskıyı kısmen dengeliyor.
@@ -174,6 +171,7 @@ Son işlemler:
 11.12 14:18 N  GPT  score +0.15 conf 0.34: Altın, düşen dolar ve tahvil getirileri ile hisse senedi satışlarının desteğiyle kısa vadede toparlanıyor; ancak güçlü dolar ve Fed’in faiz artırımı beklentileri yükselişi sınırlıyor. İran’da gerilimin azalması ve altının haftalık kayıpta olması görünümü karışık kılıyor.
 11.12 14:18 AD  KAPANDI SILVER short stop: -1.22 USD (gölge hesap, bakiye 7.07)
 11.12 14:18 AD  DeepSeek SİNYAL EURUSD SATIŞ @ 1.0829 (stop %0.28, hedef %0.45, güven 0.62, risk 0.82 USD): 1 saatlik düşüş trendi ve güçlü dolar ortamında 15 dakikalık tepki 1.0850 direncinde zayıflıyor; 1.0860 üzerinde stop ile 1.0780 hedefliyoru
+12.12 06:40 AD  KAPANDI EURUSD short take profit: +1.30 USD (gölge hesap, bakiye 8.37)
 ```
 
 Günlük analiz raporları: `reports/` klasörü. Ayarlar: `config.yaml`.

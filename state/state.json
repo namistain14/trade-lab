@@ -147,18 +147,14 @@
     }
    ],
    "day": {
-    "date": "2026-12-11",
+    "date": "2026-12-12",
     "trades": 0,
-    "pnl": 78.97569428364581,
+    "pnl": 0.0,
     "stopped": false
    },
    "last_check_ms": 0
   },
   "equity_curve": [
-   [
-    1796175810,
-    5145.97
-   ],
    [
     1796175990,
     5145.97
@@ -12154,6 +12150,10 @@
    [
     1796987910,
     5272.52
+   ],
+   [
+    1797046849,
+    5272.52
    ]
   ],
   "archive": [
@@ -14006,12 +14006,12 @@
    }
   ],
   "trend_seen": {
-   "BTCUSDT": 1796983200000,
-   "ETHUSDT": 1796983200000,
-   "SOLUSDT": 1796983200000,
-   "BNBUSDT": 1796983200000,
-   "XRPUSDT": 1796983200000,
-   "DOGEUSDT": 1796983200000
+   "BTCUSDT": 1797040800000,
+   "ETHUSDT": 1797040800000,
+   "SOLUSDT": 1797040800000,
+   "BNBUSDT": 1797040800000,
+   "XRPUSDT": 1797040800000,
+   "DOGEUSDT": 1797040800000
   }
  },
  "gold_news": {
@@ -15227,10 +15227,6 @@
    "last_check_ms": 0
   },
   "equity_curve": [
-   [
-    1796175810,
-    4868.5
-   ],
    [
     1796175990,
     4868.5
@@ -27225,6 +27221,10 @@
    ],
    [
     1796987910,
+    4868.5
+   ],
+   [
+    1797046849,
     4868.5
    ]
   ],
@@ -29957,8 +29957,8 @@
    }
   ],
   "news_calls": {
-   "date": "2026-12-11",
-   "n": 6
+   "date": "2026-12-12",
+   "n": 0
   },
   "news_seen": [
    "Huang testimony angers US lawmakers despite vow to overhaul Nvidia's chip sales",
@@ -30009,7 +30009,6 @@
   ]
  },
  "log": [
-  "07.12 13:38 B  NEWS failed: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011ChnDnkSoYEcxPTMQp5T1n, path: /v1/messages, type: invalid_request_error)",
   "07.12 13:41 B  NEWS failed: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011ChnE21TZ7nFdu2AFL3Sfn, path: /v1/messages, type: invalid_request_error)",
   "07.12 13:44 N  GPT news failed: OpenAI account problem: 401 expired_secret_key: Your API key has expired. Create a new API key to continue.",
   "07.12 13:44 N  NEWS (45 new) score -0.35 conf 0.50: Fed'in aral\u0131kta faiz art\u0131rmas\u0131n\u0131n beklendi\u011fi ve ilave art\u0131r\u0131mlar\u0131n gelebilece\u011fi haberleri, dolar endeksinin y\u0131l zirvelerine yak\u0131n seyretmesi ve alt\u0131n\u0131n %0,7 d\u00fc\u015ft\u00fc\u011f\u00fcne dair haber gold i\u00e7in bask\u0131 olu\u015fturuyor. \u0130ran sava\u015f\u0131 ve jeopolitik gerilim g\u00fcvenli liman talebini destekleyebilir, ancak bu etki \u015fu an fiyatlarda k\u0131smen yans\u0131m\u0131\u015f g\u00f6r\u00fcn\u00fcyor; ayr\u0131ca dolar kazan\u00e7lar\u0131n\u0131n bir k\u0131sm\u0131n\u0131n geri verilmesi ve Fed beklentisinin belirsizli\u011fi nedeniyle g\u00fcven orta seviyede tutuldu.",
@@ -30308,7 +30307,8 @@
   "11.12 14:18 N  NEWS (11 new) score +0.20 conf 0.40: Yeni haberler kar\u0131\u015f\u0131k: petrol fiyatlar\u0131n\u0131n \u0130ran'daki gerilimin azalaca\u011f\u0131 beklentisiyle d\u00fc\u015fmesi ve tahvil getirilerindeki gerileme alt\u0131n\u0131 k\u0131sa vadede destekliyor, ancak haftal\u0131k kay\u0131p, g\u00fc\u00e7lenen dolar ve Fed faiz art\u0131r\u0131m\u0131 beklentileri (eski ve fiyatlanm\u0131\u015f haberler) bask\u0131 yarat\u0131yor. Bu nedenle hafif pozitif bir e\u011filim, d\u00fc\u015f\u00fck-orta g\u00fcven.",
   "11.12 14:18 N  GPT  score +0.15 conf 0.34: Alt\u0131n, d\u00fc\u015fen dolar ve tahvil getirileri ile hisse senedi sat\u0131\u015flar\u0131n\u0131n deste\u011fiyle k\u0131sa vadede toparlan\u0131yor; ancak g\u00fc\u00e7l\u00fc dolar ve Fed\u2019in faiz art\u0131r\u0131m\u0131 beklentileri y\u00fckseli\u015fi s\u0131n\u0131rl\u0131yor. \u0130ran\u2019da gerilimin azalmas\u0131 ve alt\u0131n\u0131n haftal\u0131k kay\u0131pta olmas\u0131 g\u00f6r\u00fcn\u00fcm\u00fc kar\u0131\u015f\u0131k k\u0131l\u0131yor.",
   "11.12 14:18 AD  KAPANDI SILVER short stop: -1.22 USD (g\u00f6lge hesap, bakiye 7.07)",
-  "11.12 14:18 AD  DeepSeek S\u0130NYAL EURUSD SATI\u015e @ 1.0829 (stop %0.28, hedef %0.45, g\u00fcven 0.62, risk 0.82 USD): 1 saatlik d\u00fc\u015f\u00fc\u015f trendi ve g\u00fc\u00e7l\u00fc dolar ortam\u0131nda 15 dakikal\u0131k tepki 1.0850 direncinde zay\u0131fl\u0131yor; 1.0860 \u00fczerinde stop ile 1.0780 hedefliyoru"
+  "11.12 14:18 AD  DeepSeek S\u0130NYAL EURUSD SATI\u015e @ 1.0829 (stop %0.28, hedef %0.45, g\u00fcven 0.62, risk 0.82 USD): 1 saatlik d\u00fc\u015f\u00fc\u015f trendi ve g\u00fc\u00e7l\u00fc dolar ortam\u0131nda 15 dakikal\u0131k tepki 1.0850 direncinde zay\u0131fl\u0131yor; 1.0860 \u00fczerinde stop ile 1.0780 hedefliyoru",
+  "12.12 06:40 AD  KAPANDI EURUSD short take profit: +1.30 USD (g\u00f6lge hesap, bakiye 8.37)"
  ],
  "gold_big": {
   "account": {
@@ -30495,10 +30495,6 @@
   },
   "equity_curve": [
    [
-    1796175810,
-    4963.78
-   ],
-   [
     1796175990,
     4963.78
    ],
@@ -42492,6 +42488,10 @@
    ],
    [
     1796987910,
+    4963.78
+   ],
+   [
+    1797046849,
     4963.78
    ]
   ],
@@ -42607,10 +42607,6 @@
   },
   "equity_curve": [
    [
-    1796175810,
-    4975.18
-   ],
-   [
     1796175990,
     4975.18
    ],
@@ -54604,6 +54600,10 @@
    ],
    [
     1796987910,
+    4975.18
+   ],
+   [
+    1797046849,
     4975.18
    ]
   ],
@@ -54689,10 +54689,6 @@
   },
   "equity_curve": [
    [
-    1796175810,
-    4993.28
-   ],
-   [
     1796175990,
     4993.28
    ],
@@ -66686,6 +66682,10 @@
    ],
    [
     1796987910,
+    4993.28
+   ],
+   [
+    1797046849,
     4993.28
    ]
   ]
@@ -66896,10 +66896,6 @@
   },
   "equity_curve": [
    [
-    1796175810,
-    4969.22
-   ],
-   [
     1796175990,
     4969.22
    ],
@@ -78893,6 +78889,10 @@
    ],
    [
     1796987910,
+    4969.22
+   ],
+   [
+    1797046849,
     4969.22
    ]
   ],
@@ -83172,18 +83172,14 @@
     }
    ],
    "day": {
-    "date": "2026-12-11",
+    "date": "2026-12-12",
     "trades": 0,
-    "pnl": 68.9974390045195,
+    "pnl": 0.0,
     "stopped": false
    },
    "last_check_ms": 0
   },
   "equity_curve": [
-   [
-    1796175810,
-    5297.35
-   ],
    [
     1796175990,
     5297.35
@@ -95179,6 +95175,10 @@
    [
     1796987910,
     4891.76
+   ],
+   [
+    1797046849,
+    4891.76
    ]
   ],
   "news_calls": {
@@ -96904,19 +96904,15 @@
     }
    ],
    "day": {
-    "date": "2026-12-11",
+    "date": "2026-12-12",
     "pnl": 0.0,
-    "trades": 3,
+    "trades": 0,
     "stopped": false
    },
    "last_check_ms": 0,
    "equity": 124823.44
   },
   "equity_curve": [
-   [
-    1796175810,
-    128183.18
-   ],
    [
     1796175990,
     128183.18
@@ -108912,6 +108908,10 @@
    [
     1796987910,
     124823.44
+   ],
+   [
+    1797046849,
+    124823.44
    ]
   ],
   "open": {},
@@ -108977,7 +108977,7 @@
     }
    }
   },
-  "next_open": "2026-12-11T09:30:00-05:00",
+  "next_open": "2026-12-14T09:30:00-05:00",
   "state": "uyku (piyasa kapal\u0131)",
   "premarket_day": "2026-12-09",
   "alpaca": {
@@ -109086,7 +109086,7 @@
     }
    ],
    "day": {
-    "date": "2026-12-11",
+    "date": "2026-12-12",
     "trades": 0,
     "pnl": 0.0,
     "stopped": false
@@ -109094,10 +109094,6 @@
    "last_check_ms": 0
   },
   "equity_curve": [
-   [
-    1796175810,
-    4876.96
-   ],
    [
     1796175990,
     4876.96
@@ -121093,6 +121089,10 @@
    [
     1796987910,
     4876.96
+   ],
+   [
+    1797046849,
+    4876.96
    ]
   ],
   "news": {
@@ -121110,7 +121110,7 @@
    ]
   },
   "news_calls": {
-   "date": "2026-12-11",
+   "date": "2026-12-12",
    "n": 0
   },
   "news_seen": [
@@ -121341,7 +121341,7 @@
    "positions": [],
    "trades": [],
    "day": {
-    "date": "2026-12-11",
+    "date": "2026-12-12",
     "trades": 0,
     "pnl": 0.0,
     "stopped": false
@@ -121349,10 +121349,6 @@
    "last_check_ms": 0
   },
   "equity_curve": [
-   [
-    1796175810,
-    100
-   ],
    [
     1796175990,
     100
@@ -133347,6 +133343,10 @@
    ],
    [
     1796987910,
+    100
+   ],
+   [
+    1797046849,
     100
    ]
   ],
@@ -133790,8 +133790,8 @@
   ],
   "block_note": null,
   "day": {
-   "date": "2026-12-11",
-   "councils": 1
+   "date": "2026-12-12",
+   "councils": 0
   },
   "seen": {
    "NVDA": 1796986800000,
@@ -133920,7 +133920,7 @@
     }
    ],
    "day": {
-    "date": "2026-12-11",
+    "date": "2026-12-12",
     "trades": 0,
     "pnl": 0.0,
     "stopped": false
@@ -135071,11 +135071,15 @@
    [
     1796987910,
     8.44
+   ],
+   [
+    1797046849,
+    8.44
    ]
   ],
   "day": {
-   "date": "2026-12-11",
-   "asks": 2
+   "date": "2026-12-12",
+   "asks": 0
   },
   "seen": {
    "GOLD": 1796986800000,
@@ -135085,8 +135089,8 @@
    "BRENT": 1796986800000,
    "WTI": 1796986800000,
    "US500": 1796986800000,
-   "BTC": 1796986800000,
-   "ETH": 1796986800000,
+   "BTC": 1797045300000,
+   "ETH": 1797045300000,
    "NVDA": 1796986800000,
    "AAPL": 1796986800000,
    "TSLA": 1796986800000
@@ -135199,7 +135203,7 @@
    "positions": [],
    "trades": [],
    "day": {
-    "date": "2026-12-11",
+    "date": "2026-12-12",
     "trades": 0,
     "pnl": 0.0,
     "stopped": false
@@ -136350,11 +136354,15 @@
    [
     1796987910,
     10
+   ],
+   [
+    1797046849,
+    10
    ]
   ],
   "day": {
-   "date": "2026-12-11",
-   "asks": 2
+   "date": "2026-12-12",
+   "asks": 0
   },
   "seen": {
    "GOLD": 1796986800000,
@@ -136364,8 +136372,8 @@
    "BRENT": 1796986800000,
    "WTI": 1796986800000,
    "US500": 1796986800000,
-   "BTC": 1796986800000,
-   "ETH": 1796986800000,
+   "BTC": 1797045300000,
+   "ETH": 1797045300000,
    "NVDA": 1796986800000,
    "AAPL": 1796986800000,
    "TSLA": 1796986800000
@@ -136428,24 +136436,9 @@
  },
  "arena_deepseek": {
   "account": {
-   "balance": 7.071669190304551,
+   "balance": 8.374008973330403,
    "start": 10,
-   "positions": [
-    {
-     "id": "7052e119",
-     "symbol": "EURUSD",
-     "side": "short",
-     "qty": 270,
-     "entry": 1.0829044716317653,
-     "tp": 1.0780314015094223,
-     "sl": 1.0859366041523342,
-     "opened_ms": 1796987910979,
-     "entry_cost": 0.0,
-     "max_hold_min": 552,
-     "margin": 2.923842073405766,
-     "note": "1 saatlik d\u00fc\u015f\u00fc\u015f trendi ve g\u00fc\u00e7l\u00fc dolar ortam\u0131nda 15 dakikal\u0131k tepki 1.0850 direncinde zay\u0131fl\u0131yor; 1.0860 \u00fczerinde stop ile 1.0780 hedefliyorum."
-    }
-   ],
+   "positions": [],
    "trades": [
     {
      "id": "93c6d084",
@@ -136546,12 +136539,32 @@
      "gross": -1.2218,
      "costs": 0.0,
      "pnl": -1.2218
+    },
+    {
+     "id": "7052e119",
+     "symbol": "EURUSD",
+     "side": "short",
+     "qty": 270,
+     "entry": 1.0829044716317653,
+     "tp": 1.0780314015094223,
+     "sl": 1.0859366041523342,
+     "opened_ms": 1796987910979,
+     "entry_cost": 0.0,
+     "max_hold_min": 552,
+     "margin": 2.923842073405766,
+     "note": "1 saatlik d\u00fc\u015f\u00fc\u015f trendi ve g\u00fc\u00e7l\u00fc dolar ortam\u0131nda 15 dakikal\u0131k tepki 1.0850 direncinde zay\u0131fl\u0131yor; 1.0860 \u00fczerinde stop ile 1.0780 hedefliyorum.",
+     "exit": 1.0780809909538918,
+     "closed_ms": 1797013800000,
+     "reason": "take profit",
+     "gross": 1.3023,
+     "costs": 0.0,
+     "pnl": 1.3023
     }
    ],
    "day": {
-    "date": "2026-12-11",
-    "trades": 2,
-    "pnl": -1.221765537775461,
+    "date": "2026-12-12",
+    "trades": 0,
+    "pnl": 1.302339783025852,
     "stopped": false
    },
    "last_check_ms": 0
@@ -137700,11 +137713,15 @@
    [
     1796987910,
     7.06
+   ],
+   [
+    1797046849,
+    8.37
    ]
   ],
   "day": {
-   "date": "2026-12-11",
-   "asks": 2
+   "date": "2026-12-12",
+   "asks": 0
   },
   "seen": {
    "GOLD": 1796986800000,
@@ -137714,8 +137731,8 @@
    "BRENT": 1796986800000,
    "WTI": 1796986800000,
    "US500": 1796986800000,
-   "BTC": 1796986800000,
-   "ETH": 1796986800000,
+   "BTC": 1797045300000,
+   "ETH": 1797045300000,
    "NVDA": 1796986800000,
    "AAPL": 1796986800000,
    "TSLA": 1796986800000
