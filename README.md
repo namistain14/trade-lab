@@ -1,7 +1,7 @@
 # trade-lab — SANAL işlem denemesi
 
 > ⚠️ Bu tamamen **sanal (paper) trading**. Hiçbir borsaya emir gitmez, gerçek para yoktur.
-> Son güncelleme: 12.12.2026 22:47 (İstanbul)
+> Son güncelleme: 13.12.2026 10:56 (İstanbul)
 
 ## Bot A — Kripto 1 saatlik trend (x1)
 
@@ -12,7 +12,9 @@
 | Kazanma oranı | %0.0 | %71.4 |
 | Ödenen komisyon/spread | 0.00 $ | 11.63 $ |
 
-**Hesap değeri: 5,272.52 $** (başlangıç 5,000 $, +272.52 $ / %+5.45)
+**Hesap değeri: 5,269.73 $** (başlangıç 5,000 $, +269.73 $ / %+5.39)
+
+Açık pozisyonlar: BNBUSDT short @ 456.82 (TP 446.97 / SL 461.75); XRPUSDT short @ 0.79 (TP 0.77 / SL 0.80)
 
 Son işlemler:
 
@@ -157,10 +159,6 @@ Son işlemler:
 ## Son olaylar
 
 ```
-11.12 14:18 AD  DeepSeek SİNYAL EURUSD SATIŞ @ 1.0829 (stop %0.28, hedef %0.45, güven 0.62, risk 0.82 USD): 1 saatlik düşüş trendi ve güçlü dolar ortamında 15 dakikalık tepki 1.0850 direncinde zayıflıyor; 1.0860 üzerinde stop ile 1.0780 hedefliyoru
-12.12 06:40 AD  KAPANDI EURUSD short take profit: +1.30 USD (gölge hesap, bakiye 8.37)
-12.12 22:10 ERROR B6: Alpaca GET /v2/account: 503 {"message": "service temporary unavailable."}
-
 12.12 22:13 ERROR B6: Alpaca GET /v2/account: 503 {"message": "service temporary unavailable."}
 
 12.12 22:16 ERROR B6: Alpaca GET /v2/account: 503 {"message": "service temporary unavailable."}
@@ -175,6 +173,9 @@ Son işlemler:
 12.12 22:41 ERROR B6: HTTPSConnectionPool(host='paper-api.alpaca.markets', port=443): Max retries exceeded with url: /v2/account (Caused by ConnectTimeoutError(<HTTPSConnection(host='paper-api.alpaca.markets', port=443) at 0x7f2e8b0e9a60>, 'Connection to paper-api.alpaca.markets timed out. (connect timeout=30)'))
 12.12 22:44 ERROR B6: HTTPSConnectionPool(host='paper-api.alpaca.markets', port=443): Max retries exceeded with url: /v2/account (Caused by ConnectTimeoutError(<HTTPSConnection(host='paper-api.alpaca.markets', port=443) at 0x7f329222d970>, 'Connection to paper-api.alpaca.markets timed out. (connect timeout=30)'))
 12.12 22:47 ERROR B6: HTTPSConnectionPool(host='paper-api.alpaca.markets', port=443): Max retries exceeded with url: /v2/account (Caused by ConnectTimeoutError(<HTTPSConnection(host='paper-api.alpaca.markets', port=443) at 0x7f70eeb28c50>, 'Connection to paper-api.alpaca.markets timed out. (connect timeout=30)'))
+13.12 10:56 A  SHORT BNBUSDT 1740 USD @ 456.8 (1s RSI 67, TP 447, SL 461.7)
+13.12 10:56 A  SHORT XRPUSDT 1740 USD @ 0.793 (1s RSI 65, TP 0.7743, SL 0.8023)
+13.12 10:56 ERROR B5P: No market data for BZ=F: https://query2.finance.yahoo.com: HTTP 200 {"chart":{"result":[{"meta":{"currency":"USD","symbol":"BZ=F","exchangeName":"NYM","isCMEFuture":true,"fullExchangeName"
 ```
 
 Günlük analiz raporları: `reports/` klasörü. Ayarlar: `config.yaml`.
