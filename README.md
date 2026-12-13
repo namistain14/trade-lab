@@ -1,7 +1,7 @@
 # trade-lab — SANAL işlem denemesi
 
 > ⚠️ Bu tamamen **sanal (paper) trading**. Hiçbir borsaya emir gitmez, gerçek para yoktur.
-> Son güncelleme: 13.12.2026 11:32 (İstanbul)
+> Son güncelleme: 13.12.2026 11:35 (İstanbul)
 
 ## Bot A — Kripto 1 saatlik trend (x1)
 
@@ -12,7 +12,7 @@
 | Kazanma oranı | %0.0 | %71.4 |
 | Ödenen komisyon/spread | 0.00 $ | 11.63 $ |
 
-**Hesap değeri: 5,280.56 $** (başlangıç 5,000 $, +280.56 $ / %+5.61)
+**Hesap değeri: 5,279.06 $** (başlangıç 5,000 $, +279.06 $ / %+5.58)
 
 Açık pozisyonlar: BNBUSDT short @ 456.82 (TP 446.97 / SL 461.75); XRPUSDT short @ 0.79 (TP 0.77 / SL 0.80)
 
@@ -159,7 +159,6 @@ Son işlemler:
 ## Son olaylar
 
 ```
-13.12 10:56 A  SHORT BNBUSDT 1740 USD @ 456.8 (1s RSI 67, TP 447, SL 461.7)
 13.12 10:56 A  SHORT XRPUSDT 1740 USD @ 0.793 (1s RSI 65, TP 0.7743, SL 0.8023)
 13.12 10:56 ERROR B5P: No market data for BZ=F: https://query2.finance.yahoo.com: HTTP 200 {"chart":{"result":[{"meta":{"currency":"USD","symbol":"BZ=F","exchangeName":"NYM","isCMEFuture":true,"fullExchangeName"
 13.12 10:59 ERROR B5P: No market data for BZ=F: https://query2.finance.yahoo.com: HTTP 200 {"chart":{"result":[{"meta":{"currency":"USD","symbol":"BZ=F","exchangeName":"NYM","isCMEFuture":true,"fullExchangeName"
@@ -174,6 +173,7 @@ Son işlemler:
 13.12 11:26 ERROR B5P: No market data for BZ=F: https://query2.finance.yahoo.com: HTTP 200 {"chart":{"result":[{"meta":{"currency":"USD","symbol":"BZ=F","exchangeName":"NYM","isCMEFuture":true,"fullExchangeName"
 13.12 11:29 ERROR B5P: No market data for BZ=F: https://query2.finance.yahoo.com: HTTP 200 {"chart":{"result":[{"meta":{"currency":"USD","symbol":"BZ=F","exchangeName":"NYM","isCMEFuture":true,"fullExchangeName"
 13.12 11:32 ERROR B5P: No market data for BZ=F: https://query2.finance.yahoo.com: HTTP 200 {"chart":{"result":[{"meta":{"currency":"USD","symbol":"BZ=F","exchangeName":"NYM","isCMEFuture":true,"fullExchangeName"
+13.12 11:35 ERROR B5P: No market data for BZ=F: https://query2.finance.yahoo.com: HTTP 200 {"chart":{"result":[{"meta":{"currency":"USD","symbol":"BZ=F","exchangeName":"NYM","isCMEFuture":true,"fullExchangeName"
 ```
 
 Günlük analiz raporları: `reports/` klasörü. Ayarlar: `config.yaml`.
