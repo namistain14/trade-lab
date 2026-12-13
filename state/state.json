@@ -185,10 +185,6 @@
   },
   "equity_curve": [
    [
-    1796182899,
-    5145.97
-   ],
-   [
     1796183074,
     5145.97
    ],
@@ -12183,6 +12179,10 @@
    [
     1797149675,
     5272.06
+   ],
+   [
+    1797149854,
+    5273.89
    ]
   ],
   "archive": [
@@ -15257,10 +15257,6 @@
   },
   "equity_curve": [
    [
-    1796182899,
-    4868.5
-   ],
-   [
     1796183074,
     4868.5
    ],
@@ -27254,6 +27250,10 @@
    ],
    [
     1797149675,
+    4868.5
+   ],
+   [
+    1797149854,
     4868.5
    ]
   ],
@@ -30038,7 +30038,6 @@
   ]
  },
  "log": [
-  "07.12 14:58 N  GPT  score -0.15 conf 0.30: Fed karar\u0131 ve enflasyon verisi \u00f6ncesinde dolar\u0131n Fed s\u0131k\u0131la\u015fmas\u0131yla desteklenebilece\u011fi beklentisi alt\u0131n i\u00e7in hafif negatif. Ancak yeni ba\u015fl\u0131klar\u0131n \u00e7o\u011fu piyasa a\u00e7\u0131s\u0131ndan etkisiz; \u0130ran sava\u015f\u0131 kaynakl\u0131 g\u00fcvenli liman talebi ve zay\u0131f istihdam s\u00fcrprizi bu g\u00f6r\u00fcn\u00fcm\u00fc dengeliyor.",
   "07.12 15:02 AD  DeepSeek S\u0130NYAL EURUSD SATI\u015e @ 1.08714 (stop %0.12, hedef %0.2, g\u00fcven 0.6, risk 1.06 USD): 1 saatlik d\u00fc\u015f\u00fc\u015f trendinde fiyat 1.0880 direncine yakla\u015ft\u0131, RSI a\u015f\u0131r\u0131 al\u0131m b\u00f6lgesinde ve 15 dakikal\u0131k y\u00fckseli\u015f ivmesi zay\u0131fl\u0131yor; stop son zi",
   "07.12 15:04 B5  CLOSE short take profit: +69.01 USD",
   "07.12 15:10 N  NEWS (10 new) score -0.30 conf 0.50: Haberlerin \u00e7o\u011fu Fed'in faiz art\u0131r\u0131m\u0131na devam edece\u011fi ve dolar\u0131n g\u00fc\u00e7lenece\u011fi y\u00f6n\u00fcnde; bu, alt\u0131n i\u00e7in 1-4 saatlik g\u00f6r\u00fcn\u00fcmde bask\u0131 olu\u015fturuyor. \u00d6te yandan \u0130ran sava\u015f\u0131 gibi jeopolitik riskler g\u00fcvenli liman talebini destekleyebilir ve istihdam verisindeki s\u00fcrpriz zay\u0131fl\u0131k dolar\u0131n pozisyonlar\u0131n\u0131 bozabilir, bu y\u00fczden g\u00fcven s\u0131n\u0131rl\u0131.",
@@ -30337,7 +30336,8 @@
   "13.12 11:05 ERROR B5P: No market data for BZ=F: https://query2.finance.yahoo.com: HTTP 200 {\"chart\":{\"result\":[{\"meta\":{\"currency\":\"USD\",\"symbol\":\"BZ=F\",\"exchangeName\":\"NYM\",\"isCMEFuture\":true,\"fullExchangeName\"",
   "13.12 11:08 ERROR B5P: No market data for BZ=F: https://query2.finance.yahoo.com: HTTP 200 {\"chart\":{\"result\":[{\"meta\":{\"currency\":\"USD\",\"symbol\":\"BZ=F\",\"exchangeName\":\"NYM\",\"isCMEFuture\":true,\"fullExchangeName\"",
   "13.12 11:11 ERROR B5P: No market data for BZ=F: https://query2.finance.yahoo.com: HTTP 200 {\"chart\":{\"result\":[{\"meta\":{\"currency\":\"USD\",\"symbol\":\"BZ=F\",\"exchangeName\":\"NYM\",\"isCMEFuture\":true,\"fullExchangeName\"",
-  "13.12 11:14 ERROR B5P: No market data for BZ=F: https://query2.finance.yahoo.com: HTTP 200 {\"chart\":{\"result\":[{\"meta\":{\"currency\":\"USD\",\"symbol\":\"BZ=F\",\"exchangeName\":\"NYM\",\"isCMEFuture\":true,\"fullExchangeName\""
+  "13.12 11:14 ERROR B5P: No market data for BZ=F: https://query2.finance.yahoo.com: HTTP 200 {\"chart\":{\"result\":[{\"meta\":{\"currency\":\"USD\",\"symbol\":\"BZ=F\",\"exchangeName\":\"NYM\",\"isCMEFuture\":true,\"fullExchangeName\"",
+  "13.12 11:17 ERROR B5P: No market data for BZ=F: https://query2.finance.yahoo.com: HTTP 200 {\"chart\":{\"result\":[{\"meta\":{\"currency\":\"USD\",\"symbol\":\"BZ=F\",\"exchangeName\":\"NYM\",\"isCMEFuture\":true,\"fullExchangeName\""
  ],
  "gold_big": {
   "account": {
@@ -30524,10 +30524,6 @@
   },
   "equity_curve": [
    [
-    1796182899,
-    4963.78
-   ],
-   [
     1796183074,
     4963.78
    ],
@@ -42521,6 +42517,10 @@
    ],
    [
     1797149675,
+    4963.78
+   ],
+   [
+    1797149854,
     4963.78
    ]
   ],
@@ -42636,10 +42636,6 @@
   },
   "equity_curve": [
    [
-    1796182899,
-    4975.18
-   ],
-   [
     1796183074,
     4975.18
    ],
@@ -54633,6 +54629,10 @@
    ],
    [
     1797149675,
+    4975.18
+   ],
+   [
+    1797149854,
     4975.18
    ]
   ],
@@ -54718,10 +54718,6 @@
   },
   "equity_curve": [
    [
-    1796182899,
-    4993.28
-   ],
-   [
     1796183074,
     4993.28
    ],
@@ -66715,6 +66711,10 @@
    ],
    [
     1797149675,
+    4993.28
+   ],
+   [
+    1797149854,
     4993.28
    ]
   ]
@@ -66925,10 +66925,6 @@
   },
   "equity_curve": [
    [
-    1796182899,
-    4969.22
-   ],
-   [
     1796183074,
     4969.22
    ],
@@ -78922,6 +78918,10 @@
    ],
    [
     1797149675,
+    4969.22
+   ],
+   [
+    1797149854,
     4969.22
    ]
   ],
@@ -83209,10 +83209,6 @@
    "last_check_ms": 0
   },
   "equity_curve": [
-   [
-    1796182899,
-    5297.35
-   ],
    [
     1796183074,
     5297.35
@@ -95208,6 +95204,10 @@
    [
     1797149675,
     4891.76
+   ],
+   [
+    1797149854,
+    4891.76
    ]
   ],
   "news_calls": {
@@ -96942,10 +96942,6 @@
    "equity": 124823.44
   },
   "equity_curve": [
-   [
-    1796182899,
-    128183.18
-   ],
    [
     1796183074,
     128183.18
@@ -108941,6 +108937,10 @@
    [
     1797149675,
     124823.44
+   ],
+   [
+    1797149854,
+    124823.44
    ]
   ],
   "open": {},
@@ -109123,10 +109123,6 @@
    "last_check_ms": 0
   },
   "equity_curve": [
-   [
-    1796182899,
-    4876.96
-   ],
    [
     1796183074,
     4876.96
@@ -121121,6 +121117,10 @@
    ],
    [
     1797149675,
+    4876.96
+   ],
+   [
+    1797149854,
     4876.96
    ]
   ],
@@ -121379,10 +121379,6 @@
   },
   "equity_curve": [
    [
-    1796182899,
-    100
-   ],
-   [
     1796183074,
     100
    ],
@@ -133376,6 +133372,10 @@
    ],
    [
     1797149675,
+    100
+   ],
+   [
+    1797149854,
     100
    ]
   ],
@@ -135264,6 +135264,10 @@
    [
     1797149675,
     8.44
+   ],
+   [
+    1797149854,
+    8.44
    ]
   ],
   "day": {
@@ -135278,8 +135282,8 @@
    "BRENT": 1796986800000,
    "WTI": 1796986800000,
    "US500": 1796986800000,
-   "BTC": 1797147900000,
-   "ETH": 1797147900000,
+   "BTC": 1797148800000,
+   "ETH": 1797148800000,
    "NVDA": 1796986800000,
    "AAPL": 1796986800000,
    "TSLA": 1796986800000
@@ -136707,6 +136711,10 @@
    [
     1797149675,
     10
+   ],
+   [
+    1797149854,
+    10
    ]
   ],
   "day": {
@@ -136721,8 +136729,8 @@
    "BRENT": 1796986800000,
    "WTI": 1796986800000,
    "US500": 1796986800000,
-   "BTC": 1797147900000,
-   "ETH": 1797147900000,
+   "BTC": 1797148800000,
+   "ETH": 1797148800000,
    "NVDA": 1796986800000,
    "AAPL": 1796986800000,
    "TSLA": 1796986800000
@@ -138226,6 +138234,10 @@
    [
     1797149675,
     8.37
+   ],
+   [
+    1797149854,
+    8.37
    ]
   ],
   "day": {
@@ -138240,8 +138252,8 @@
    "BRENT": 1796986800000,
    "WTI": 1796986800000,
    "US500": 1796986800000,
-   "BTC": 1797147900000,
-   "ETH": 1797147900000,
+   "BTC": 1797148800000,
+   "ETH": 1797148800000,
    "NVDA": 1796986800000,
    "AAPL": 1796986800000,
    "TSLA": 1796986800000
