@@ -185,10 +185,6 @@
   },
   "equity_curve": [
    [
-    1796181814,
-    5145.97
-   ],
-   [
     1796181994,
     5145.97
    ],
@@ -12183,6 +12179,10 @@
    [
     1797148597,
     5269.73
+   ],
+   [
+    1797148774,
+    5271.48
    ]
   ],
   "archive": [
@@ -15257,10 +15257,6 @@
   },
   "equity_curve": [
    [
-    1796181814,
-    4868.5
-   ],
-   [
     1796181994,
     4868.5
    ],
@@ -27254,6 +27250,10 @@
    ],
    [
     1797148597,
+    4868.5
+   ],
+   [
+    1797148774,
     4868.5
    ]
   ],
@@ -30038,7 +30038,6 @@
   ]
  },
  "log": [
-  "07.12 14:33 N  GPT  score -0.25 conf 0.48: Alt\u0131n\u0131n %0,7 d\u00fc\u015fmesi ve Fed karar\u0131 \u00f6ncesinde dolar\u0131n/faiz beklentilerinin bask\u0131 olu\u015fturmas\u0131 k\u0131sa vadede a\u015fa\u011f\u0131 y\u00f6nl\u00fc sinyal veriyor. \u0130ran sava\u015f\u0131 ve jeopolitik riskler g\u00fcvenli liman talebini destekleyebilir; haber ak\u0131\u015f\u0131 bu nedenle kar\u0131\u015f\u0131k ve Fed karar\u0131 yakla\u015f\u0131rken g\u00fcven s\u0131n\u0131rl\u0131.",
   "07.12 14:45 N  NEWS (7 new) score -0.20 conf 0.40: Fed karar\u0131 ve ABD enflasyon verisi \u00f6ncesinde s\u0131k\u0131la\u015fma beklentisi (SocGen: \"Fed s\u0131k\u0131la\u015fmas\u0131 dolar\u0131 destekliyor\", \"faiz art\u0131r\u0131m\u0131 s\u00fcrecek\") alt\u0131na bask\u0131 yarat\u0131yor; alt\u0131n zaten d\u00fc\u015f\u00fc\u015fte. \u0130ran sava\u015f\u0131 ve jeopolitik gerilim g\u00fcvenli liman talebini destekliyor olsa da, bu etki Fed beklentilerinin g\u00f6lgesinde kal\u0131yor ve haberler \u00e7eli\u015fkili.",
   "07.12 14:45 N  GPT  score -0.18 conf 0.36: \u0130ran sava\u015f\u0131 ve b\u00fct\u00e7e tart\u0131\u015fmalar\u0131 g\u00fcvenli liman talebini destekleyebilir; ancak yeni bir t\u0131rman\u0131\u015f haberi yok. Fed karar\u0131 ve enflasyon verisi \u00f6ncesi dolar/faiz beklentileri ile alt\u0131ndaki yak\u0131n d\u00f6nem d\u00fc\u015f\u00fc\u015f k\u0131sa vadede a\u015fa\u011f\u0131 y\u00f6nl\u00fc bask\u0131y\u0131 biraz daha a\u011f\u0131r basar k\u0131l\u0131yor.",
   "07.12 14:45 AG  GPT EURUSD: i\u015flem yok, bekle. 1 saatlik d\u00fc\u015f\u00fc\u015f etiketi son fiyatlar\u0131n g\u00fc\u00e7l\u00fc y\u00fckseli\u015fiyle \u00e7eli\u015fiyor; 15 dakikal\u0131k RSI\u2019\u0131n 76\u2019da sabit kalmas\u0131 a\u015fa\u011f\u0131 d\u00f6n\u00fc\u015f teyidi de\u011fil. Fiyat",
@@ -30337,7 +30336,8 @@
   "12.12 22:47 ERROR B6: HTTPSConnectionPool(host='paper-api.alpaca.markets', port=443): Max retries exceeded with url: /v2/account (Caused by ConnectTimeoutError(<HTTPSConnection(host='paper-api.alpaca.markets', port=443) at 0x7f70eeb28c50>, 'Connection to paper-api.alpaca.markets timed out. (connect timeout=30)'))",
   "13.12 10:56 A  SHORT BNBUSDT 1740 USD @ 456.8 (1s RSI 67, TP 447, SL 461.7)",
   "13.12 10:56 A  SHORT XRPUSDT 1740 USD @ 0.793 (1s RSI 65, TP 0.7743, SL 0.8023)",
-  "13.12 10:56 ERROR B5P: No market data for BZ=F: https://query2.finance.yahoo.com: HTTP 200 {\"chart\":{\"result\":[{\"meta\":{\"currency\":\"USD\",\"symbol\":\"BZ=F\",\"exchangeName\":\"NYM\",\"isCMEFuture\":true,\"fullExchangeName\""
+  "13.12 10:56 ERROR B5P: No market data for BZ=F: https://query2.finance.yahoo.com: HTTP 200 {\"chart\":{\"result\":[{\"meta\":{\"currency\":\"USD\",\"symbol\":\"BZ=F\",\"exchangeName\":\"NYM\",\"isCMEFuture\":true,\"fullExchangeName\"",
+  "13.12 10:59 ERROR B5P: No market data for BZ=F: https://query2.finance.yahoo.com: HTTP 200 {\"chart\":{\"result\":[{\"meta\":{\"currency\":\"USD\",\"symbol\":\"BZ=F\",\"exchangeName\":\"NYM\",\"isCMEFuture\":true,\"fullExchangeName\""
  ],
  "gold_big": {
   "account": {
@@ -30524,10 +30524,6 @@
   },
   "equity_curve": [
    [
-    1796181814,
-    4963.78
-   ],
-   [
     1796181994,
     4963.78
    ],
@@ -42521,6 +42517,10 @@
    ],
    [
     1797148597,
+    4963.78
+   ],
+   [
+    1797148774,
     4963.78
    ]
   ],
@@ -42636,10 +42636,6 @@
   },
   "equity_curve": [
    [
-    1796181814,
-    4975.18
-   ],
-   [
     1796181994,
     4975.18
    ],
@@ -54633,6 +54629,10 @@
    ],
    [
     1797148597,
+    4975.18
+   ],
+   [
+    1797148774,
     4975.18
    ]
   ],
@@ -54718,10 +54718,6 @@
   },
   "equity_curve": [
    [
-    1796181814,
-    4993.28
-   ],
-   [
     1796181994,
     4993.28
    ],
@@ -66715,6 +66711,10 @@
    ],
    [
     1797148597,
+    4993.28
+   ],
+   [
+    1797148774,
     4993.28
    ]
   ]
@@ -66925,10 +66925,6 @@
   },
   "equity_curve": [
    [
-    1796181814,
-    4969.22
-   ],
-   [
     1796181994,
     4969.22
    ],
@@ -78922,6 +78918,10 @@
    ],
    [
     1797148597,
+    4969.22
+   ],
+   [
+    1797148774,
     4969.22
    ]
   ],
@@ -83209,10 +83209,6 @@
    "last_check_ms": 0
   },
   "equity_curve": [
-   [
-    1796181814,
-    5297.35
-   ],
    [
     1796181994,
     5297.35
@@ -95208,6 +95204,10 @@
    [
     1797148597,
     4891.76
+   ],
+   [
+    1797148774,
+    4891.76
    ]
   ],
   "news_calls": {
@@ -96942,10 +96942,6 @@
    "equity": 124823.44
   },
   "equity_curve": [
-   [
-    1796181814,
-    128183.18
-   ],
    [
     1796181994,
     128183.18
@@ -108941,6 +108937,10 @@
    [
     1797148597,
     124823.44
+   ],
+   [
+    1797148774,
+    124823.44
    ]
   ],
   "open": {},
@@ -109123,10 +109123,6 @@
    "last_check_ms": 0
   },
   "equity_curve": [
-   [
-    1796181814,
-    4876.96
-   ],
    [
     1796181994,
     4876.96
@@ -121121,6 +121117,10 @@
    ],
    [
     1797148597,
+    4876.96
+   ],
+   [
+    1797148774,
     4876.96
    ]
   ],
@@ -121379,10 +121379,6 @@
   },
   "equity_curve": [
    [
-    1796181814,
-    100
-   ],
-   [
     1796181994,
     100
    ],
@@ -133376,6 +133372,10 @@
    ],
    [
     1797148597,
+    100
+   ],
+   [
+    1797148774,
     100
    ]
   ],
@@ -135240,6 +135240,10 @@
    [
     1797148597,
     8.44
+   ],
+   [
+    1797148774,
+    8.44
    ]
   ],
   "day": {
@@ -136658,6 +136662,10 @@
    ],
    [
     1797148597,
+    10
+   ],
+   [
+    1797148774,
     10
    ]
   ],
@@ -138153,6 +138161,10 @@
    ],
    [
     1797148597,
+    8.37
+   ],
+   [
+    1797148774,
     8.37
    ]
   ],

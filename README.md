@@ -1,7 +1,7 @@
 # trade-lab — SANAL işlem denemesi
 
 > ⚠️ Bu tamamen **sanal (paper) trading**. Hiçbir borsaya emir gitmez, gerçek para yoktur.
-> Son güncelleme: 13.12.2026 10:56 (İstanbul)
+> Son güncelleme: 13.12.2026 10:59 (İstanbul)
 
 ## Bot A — Kripto 1 saatlik trend (x1)
 
@@ -12,7 +12,7 @@
 | Kazanma oranı | %0.0 | %71.4 |
 | Ödenen komisyon/spread | 0.00 $ | 11.63 $ |
 
-**Hesap değeri: 5,269.73 $** (başlangıç 5,000 $, +269.73 $ / %+5.39)
+**Hesap değeri: 5,271.48 $** (başlangıç 5,000 $, +271.48 $ / %+5.43)
 
 Açık pozisyonlar: BNBUSDT short @ 456.82 (TP 446.97 / SL 461.75); XRPUSDT short @ 0.79 (TP 0.77 / SL 0.80)
 
@@ -159,8 +159,6 @@ Son işlemler:
 ## Son olaylar
 
 ```
-12.12 22:13 ERROR B6: Alpaca GET /v2/account: 503 {"message": "service temporary unavailable."}
-
 12.12 22:16 ERROR B6: Alpaca GET /v2/account: 503 {"message": "service temporary unavailable."}
 
 12.12 22:20 ERROR B6: HTTPSConnectionPool(host='paper-api.alpaca.markets', port=443): Max retries exceeded with url: /v2/account (Caused by ConnectTimeoutError(<HTTPSConnection(host='paper-api.alpaca.markets', port=443) at 0x7fb3dab299a0>, 'Connection to paper-api.alpaca.markets timed out. (connect timeout=30)'))
@@ -176,6 +174,7 @@ Son işlemler:
 13.12 10:56 A  SHORT BNBUSDT 1740 USD @ 456.8 (1s RSI 67, TP 447, SL 461.7)
 13.12 10:56 A  SHORT XRPUSDT 1740 USD @ 0.793 (1s RSI 65, TP 0.7743, SL 0.8023)
 13.12 10:56 ERROR B5P: No market data for BZ=F: https://query2.finance.yahoo.com: HTTP 200 {"chart":{"result":[{"meta":{"currency":"USD","symbol":"BZ=F","exchangeName":"NYM","isCMEFuture":true,"fullExchangeName"
+13.12 10:59 ERROR B5P: No market data for BZ=F: https://query2.finance.yahoo.com: HTTP 200 {"chart":{"result":[{"meta":{"currency":"USD","symbol":"BZ=F","exchangeName":"NYM","isCMEFuture":true,"fullExchangeName"
 ```
 
 Günlük analiz raporları: `reports/` klasörü. Ayarlar: `config.yaml`.
