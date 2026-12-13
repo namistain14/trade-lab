@@ -185,10 +185,6 @@
   },
   "equity_curve": [
    [
-    1796184380,
-    5145.97
-   ],
-   [
     1796184555,
     5145.97
    ],
@@ -12183,6 +12179,10 @@
    [
     1797151295,
     5281.0
+   ],
+   [
+    1797151474,
+    5281.61
    ]
   ],
   "archive": [
@@ -15257,10 +15257,6 @@
   },
   "equity_curve": [
    [
-    1796184380,
-    4868.5
-   ],
-   [
     1796184555,
     4868.5
    ],
@@ -27254,6 +27250,10 @@
    ],
    [
     1797151295,
+    4868.5
+   ],
+   [
+    1797151474,
     4868.5
    ]
   ],
@@ -30038,7 +30038,6 @@
   ]
  },
  "log": [
-  "07.12 15:34 N  GPT  score -0.22 conf 0.46: Fed karar\u0131 \u00f6ncesi dolar\u0131n g\u00fc\u00e7lenebilece\u011fi ve alt\u0131n\u0131n iki haftal\u0131k zirveden geri \u00e7ekildi\u011fi haberleri k\u0131sa vadede a\u015fa\u011f\u0131 y\u00f6nl\u00fc bask\u0131 yarat\u0131yor. \u0130ran sava\u015f\u0131 kaynakl\u0131 riskler g\u00fcvenli liman talebini desteklese de bu etki k\u0131smen fiyatlanm\u0131\u015f olabilir; Fed belirsizli\u011fi y\u00f6n konusunda g\u00fcveni s\u0131n\u0131rl\u0131yor.",
   "07.12 15:47 N  NEWS (10 new) score +0.05 conf 0.35: Zay\u0131f Kas\u0131m istihdam raporu alt\u0131n\u0131 yukar\u0131 ta\u015f\u0131d\u0131, ancak Fed'in faiz art\u0131r\u0131m\u0131 beklentisi ve g\u00fc\u00e7lenen dolar (DXY k\u0131r\u0131l\u0131m\u0131, Fed \u00f6ncesi pozisyonlanma) k\u0131sa vadede bask\u0131 yarat\u0131yor. Haberler birbiriyle \u00e7eli\u015fiyor ve yakla\u015fan Fed/CPI karar\u0131 belirsizli\u011fi art\u0131rd\u0131\u011f\u0131 i\u00e7in g\u00fcven d\u00fc\u015f\u00fck.",
   "07.12 15:47 N  GPT  score +0.15 conf 0.35: Zay\u0131f istihdam verisinin dolar uzun pozisyonlar\u0131n\u0131 sarsmas\u0131 ve Slok\u2019un enflasyonun zirve yapt\u0131\u011f\u0131, faiz art\u0131\u015f\u0131n\u0131n hata olaca\u011f\u0131 g\u00f6r\u00fc\u015f\u00fc alt\u0131n\u0131 k\u0131sa vadede destekleyebilir. Ancak dolar\u0131n Fed ve enflasyon verileri \u00f6ncesinde g\u00fc\u00e7lenmesi ile alt\u0131n\u0131n son zirvesinden gev\u015femesi bu deste\u011fi s\u0131n\u0131rl\u0131yor; haber ak\u0131",
   "07.12 15:47 S3  KURUL BRENT: i\u015flem yok, oybirli\u011fi yok (Fable wait, GPT wait, DeepSeek wait)",
@@ -30337,7 +30336,8 @@
   "13.12 11:32 ERROR B5P: No market data for BZ=F: https://query2.finance.yahoo.com: HTTP 200 {\"chart\":{\"result\":[{\"meta\":{\"currency\":\"USD\",\"symbol\":\"BZ=F\",\"exchangeName\":\"NYM\",\"isCMEFuture\":true,\"fullExchangeName\"",
   "13.12 11:35 ERROR B5P: No market data for BZ=F: https://query2.finance.yahoo.com: HTTP 200 {\"chart\":{\"result\":[{\"meta\":{\"currency\":\"USD\",\"symbol\":\"BZ=F\",\"exchangeName\":\"NYM\",\"isCMEFuture\":true,\"fullExchangeName\"",
   "13.12 11:38 ERROR B5P: No market data for BZ=F: https://query2.finance.yahoo.com: HTTP 200 {\"chart\":{\"result\":[{\"meta\":{\"currency\":\"USD\",\"symbol\":\"BZ=F\",\"exchangeName\":\"NYM\",\"isCMEFuture\":true,\"fullExchangeName\"",
-  "13.12 11:41 ERROR B5P: No market data for BZ=F: https://query2.finance.yahoo.com: HTTP 200 {\"chart\":{\"result\":[{\"meta\":{\"currency\":\"USD\",\"symbol\":\"BZ=F\",\"exchangeName\":\"NYM\",\"isCMEFuture\":true,\"fullExchangeName\""
+  "13.12 11:41 ERROR B5P: No market data for BZ=F: https://query2.finance.yahoo.com: HTTP 200 {\"chart\":{\"result\":[{\"meta\":{\"currency\":\"USD\",\"symbol\":\"BZ=F\",\"exchangeName\":\"NYM\",\"isCMEFuture\":true,\"fullExchangeName\"",
+  "13.12 11:44 ERROR B5P: No market data for BZ=F: https://query2.finance.yahoo.com: HTTP 200 {\"chart\":{\"result\":[{\"meta\":{\"currency\":\"USD\",\"symbol\":\"BZ=F\",\"exchangeName\":\"NYM\",\"isCMEFuture\":true,\"fullExchangeName\""
  ],
  "gold_big": {
   "account": {
@@ -30524,10 +30524,6 @@
   },
   "equity_curve": [
    [
-    1796184380,
-    4963.78
-   ],
-   [
     1796184555,
     4963.78
    ],
@@ -42521,6 +42517,10 @@
    ],
    [
     1797151295,
+    4963.78
+   ],
+   [
+    1797151474,
     4963.78
    ]
   ],
@@ -42636,10 +42636,6 @@
   },
   "equity_curve": [
    [
-    1796184380,
-    4975.18
-   ],
-   [
     1796184555,
     4975.18
    ],
@@ -54633,6 +54629,10 @@
    ],
    [
     1797151295,
+    4975.18
+   ],
+   [
+    1797151474,
     4975.18
    ]
   ],
@@ -54718,10 +54718,6 @@
   },
   "equity_curve": [
    [
-    1796184380,
-    4993.28
-   ],
-   [
     1796184555,
     4993.28
    ],
@@ -66715,6 +66711,10 @@
    ],
    [
     1797151295,
+    4993.28
+   ],
+   [
+    1797151474,
     4993.28
    ]
   ]
@@ -66925,10 +66925,6 @@
   },
   "equity_curve": [
    [
-    1796184380,
-    4969.22
-   ],
-   [
     1796184555,
     4969.22
    ],
@@ -78922,6 +78918,10 @@
    ],
    [
     1797151295,
+    4969.22
+   ],
+   [
+    1797151474,
     4969.22
    ]
   ],
@@ -83209,10 +83209,6 @@
    "last_check_ms": 0
   },
   "equity_curve": [
-   [
-    1796184380,
-    5297.35
-   ],
    [
     1796184555,
     5297.35
@@ -95208,6 +95204,10 @@
    [
     1797151295,
     4891.76
+   ],
+   [
+    1797151474,
+    4891.76
    ]
   ],
   "news_calls": {
@@ -96942,10 +96942,6 @@
    "equity": 124823.44
   },
   "equity_curve": [
-   [
-    1796184380,
-    128183.18
-   ],
    [
     1796184555,
     128183.18
@@ -108941,6 +108937,10 @@
    [
     1797151295,
     124823.44
+   ],
+   [
+    1797151474,
+    124823.44
    ]
   ],
   "open": {},
@@ -109123,10 +109123,6 @@
    "last_check_ms": 0
   },
   "equity_curve": [
-   [
-    1796184380,
-    4876.96
-   ],
    [
     1796184555,
     4876.96
@@ -121121,6 +121117,10 @@
    ],
    [
     1797151295,
+    4876.96
+   ],
+   [
+    1797151474,
     4876.96
    ]
   ],
@@ -121379,10 +121379,6 @@
   },
   "equity_curve": [
    [
-    1796184380,
-    100
-   ],
-   [
     1796184555,
     100
    ],
@@ -133376,6 +133372,10 @@
    ],
    [
     1797151295,
+    100
+   ],
+   [
+    1797151474,
     100
    ]
   ],
@@ -135300,6 +135300,10 @@
    [
     1797151295,
     8.44
+   ],
+   [
+    1797151474,
+    8.44
    ]
   ],
   "day": {
@@ -136778,6 +136782,10 @@
    ],
    [
     1797151295,
+    10
+   ],
+   [
+    1797151474,
     10
    ]
   ],
@@ -138333,6 +138341,10 @@
    ],
    [
     1797151295,
+    8.37
+   ],
+   [
+    1797151474,
     8.37
    ]
   ],
