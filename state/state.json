@@ -1,24 +1,9 @@
 {
  "crypto_rules": {
   "account": {
-   "balance": 5307.812331801665,
+   "balance": 5346.614470930496,
    "start": 5000.0,
-   "positions": [
-    {
-     "id": "a065235d",
-     "symbol": "XRPUSDT",
-     "side": "short",
-     "qty": 2194.2172977770365,
-     "entry": 0.79296204,
-     "tp": 0.7742622151676622,
-     "sl": 0.8023119524161689,
-     "opened_ms": 1797148589437,
-     "entry_cost": 0.8699655123242832,
-     "max_hold_min": 2880,
-     "margin": 1739.9310246485663,
-     "note": "1 saatlik d\u00fc\u015f\u00fc\u015f trendi, tepki bitti (RSI 65); hedef 4xATR, stop 2xATR"
-    }
-   ],
+   "positions": [],
    "trades": [
     {
      "id": "e757136b",
@@ -179,21 +164,37 @@
      "gross": 37.0155,
      "costs": 1.7214,
      "pnl": 35.2941
+    },
+    {
+     "id": "a065235d",
+     "symbol": "XRPUSDT",
+     "side": "short",
+     "qty": 2194.2172977770365,
+     "entry": 0.79296204,
+     "tp": 0.7742622151676622,
+     "sl": 0.8023119524161689,
+     "opened_ms": 1797148589437,
+     "entry_cost": 0.8699655123242832,
+     "max_hold_min": 2880,
+     "margin": 1739.9310246485663,
+     "note": "1 saatlik d\u00fc\u015f\u00fc\u015f trendi, tepki bitti (RSI 65); hedef 4xATR, stop 2xATR",
+     "exit": 0.7744944938322125,
+     "closed_ms": 1797247140000,
+     "reason": "take profit",
+     "gross": 40.5218,
+     "costs": 1.7197,
+     "pnl": 38.8021
     }
    ],
    "day": {
     "date": "2026-12-14",
     "trades": 0,
-    "pnl": 35.29407529085782,
+    "pnl": 74.09621441968918,
     "stopped": false
    },
    "last_check_ms": 0
   },
   "equity_curve": [
-   [
-    1796188559,
-    5145.97
-   ],
    [
     1796188743,
     5145.97
@@ -12189,6 +12190,10 @@
    [
     1797247042,
     5346.79
+   ],
+   [
+    1797247219,
+    5346.61
    ]
   ],
   "archive": [
@@ -14045,7 +14050,7 @@
    "ETHUSDT": 1797242400000,
    "SOLUSDT": 1797242400000,
    "BNBUSDT": 1797242400000,
-   "XRPUSDT": 1797141600000,
+   "XRPUSDT": 1797242400000,
    "DOGEUSDT": 1797242400000
   }
  },
@@ -15262,10 +15267,6 @@
    "last_check_ms": 0
   },
   "equity_curve": [
-   [
-    1796188559,
-    4868.5
-   ],
    [
     1796188743,
     4868.5
@@ -27260,6 +27261,10 @@
    ],
    [
     1797247042,
+    4868.5
+   ],
+   [
+    1797247219,
     4868.5
    ]
   ],
@@ -30004,7 +30009,6 @@
   ]
  },
  "log": [
-  "07.12 16:10 N  NEWS (12 new) score -0.10 conf 0.35: Piyasa, yakla\u015fan Fed toplant\u0131s\u0131 ve CPI verisi \u00f6ncesinde s\u0131k\u0131la\u015fma (faiz art\u0131r\u0131m\u0131) beklentisine odakl\u0131; bu, alt\u0131n i\u00e7in k\u0131sa vadede bask\u0131 olu\u015fturuyor. Buna kar\u015f\u0131n ABD tahvil getirilerinin d\u00fc\u015fmesi ve dolar\u0131n hafif geri \u00e7ekilmesi alt\u0131n\u0131 destekliyor, bu y\u00fczden etki s\u0131n\u0131rl\u0131 ve y\u00f6n belirsiz.",
   "07.12 16:10 N  GPT  score +0.24 conf 0.38: ABD dolar\u0131ndaki geri \u00e7ekilme ve Hazine tahvil getirilerindeki d\u00fc\u015f\u00fc\u015f k\u0131sa vadede alt\u0131n\u0131 destekliyor; Rusya\u2019n\u0131n sava\u015f\u0131 yak\u0131n zamanda bitirmesinin beklenmemesi de g\u00fcvenli liman talebine katk\u0131 sa\u011flayabilir. Ancak Fed ve enflasyon verisi \u00f6ncesindeki belirsizlik ile olas\u0131 s\u0131k\u0131la\u015fma beklentileri y\u00fckseli\u015fi ",
   "07.12 16:16 AG  GPT SILVER: i\u015flem yok, bekle. Saatlik trend etiketi yukar\u0131 olsa da fiyat hem saatlik EMA50'nin hem de 15 dakikal\u0131k ortalamalar\u0131n alt\u0131nda; d\u00fc\u015fen kapan\u0131\u015flar kar\u015f\u0131s\u0131nda RSI'",
   "07.12 16:22 N  NEWS (4 new) score +0.15 conf 0.45: Zay\u0131f ABD istihdam verisi sonras\u0131 alt\u0131n y\u00fckseldi, dolar geriledi ve ABD tahvil getirileri d\u00fc\u015ft\u00fc; \u00c7in'in resmi alt\u0131n rezervlerini art\u0131rmas\u0131 yap\u0131sal olarak destekleyici. Buna kar\u015f\u0131n Fed'in bu hafta faiz art\u0131rmas\u0131 beklentisi ve Warsh'un s\u0131k\u0131la\u015ft\u0131rma y\u00f6nl\u00fc beklentileri alt\u0131na bask\u0131 yapabilir; bu beklentiler b\u00fcy\u00fck \u00f6l\u00e7\u00fcde fiyatlanm\u0131\u015f oldu\u011fu i\u00e7in net etki s\u0131n\u0131rl\u0131 ve y\u00f6n belirsiz kal\u0131yor.",
@@ -30303,7 +30307,8 @@
   "14.12 03:17 AD  DeepSeek GOLD: long dedi ama en k\u00fc\u00e7\u00fck i\u015flem bile risk s\u0131n\u0131r\u0131n\u0131 a\u015f\u0131yor, a\u00e7\u0131lmad\u0131",
   "14.12 14:02 A  CLOSE BNBUSDT short take profit: +35.29 USD",
   "14.12 14:02 N  GPT news failed: OpenAI account problem: 429 credit_balance_exhausted: You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settin",
-  "14.12 14:02 N  NEWS (15 new) score +0.05 conf 0.30: Yeni ba\u015fl\u0131klar\u0131n \u00e7o\u011fu alt\u0131n fiyat\u0131n\u0131 do\u011frudan etkileyecek nitelikte de\u011fil; \u00c7in depremi, BP'nin Kuzey Denizi'nden \u00e7\u0131k\u0131\u015f\u0131, havayolu aksakl\u0131klar\u0131 ve Nijerya \u00e7at\u0131\u015fma raporu gibi haberler s\u0131n\u0131rl\u0131 etki yarat\u0131r. Merkez bankas\u0131, enflasyon, Fed beklentileri veya dolar \u00fczerine yeni bir sinyal bulunmad\u0131\u011f\u0131ndan hafif pozitif-n\u00f6tr bir g\u00f6r\u00fcn\u00fcm \u00e7ok zay\u0131f bir g\u00fcvenli liman etkisiyle s\u0131n\u0131rl\u0131 kal\u0131r."
+  "14.12 14:02 N  NEWS (15 new) score +0.05 conf 0.30: Yeni ba\u015fl\u0131klar\u0131n \u00e7o\u011fu alt\u0131n fiyat\u0131n\u0131 do\u011frudan etkileyecek nitelikte de\u011fil; \u00c7in depremi, BP'nin Kuzey Denizi'nden \u00e7\u0131k\u0131\u015f\u0131, havayolu aksakl\u0131klar\u0131 ve Nijerya \u00e7at\u0131\u015fma raporu gibi haberler s\u0131n\u0131rl\u0131 etki yarat\u0131r. Merkez bankas\u0131, enflasyon, Fed beklentileri veya dolar \u00fczerine yeni bir sinyal bulunmad\u0131\u011f\u0131ndan hafif pozitif-n\u00f6tr bir g\u00f6r\u00fcn\u00fcm \u00e7ok zay\u0131f bir g\u00fcvenli liman etkisiyle s\u0131n\u0131rl\u0131 kal\u0131r.",
+  "14.12 14:20 A  CLOSE XRPUSDT short take profit: +38.80 USD"
  ],
  "gold_big": {
   "account": {
@@ -30490,10 +30495,6 @@
   },
   "equity_curve": [
    [
-    1796188559,
-    4963.78
-   ],
-   [
     1796188743,
     4963.78
    ],
@@ -42487,6 +42488,10 @@
    ],
    [
     1797247042,
+    4963.78
+   ],
+   [
+    1797247219,
     4963.78
    ]
   ],
@@ -42602,10 +42607,6 @@
   },
   "equity_curve": [
    [
-    1796188559,
-    4975.18
-   ],
-   [
     1796188743,
     4975.18
    ],
@@ -54599,6 +54600,10 @@
    ],
    [
     1797247042,
+    4975.18
+   ],
+   [
+    1797247219,
     4975.18
    ]
   ],
@@ -54684,10 +54689,6 @@
   },
   "equity_curve": [
    [
-    1796188559,
-    4993.28
-   ],
-   [
     1796188743,
     4993.28
    ],
@@ -66681,6 +66682,10 @@
    ],
    [
     1797247042,
+    4993.28
+   ],
+   [
+    1797247219,
     4993.28
    ]
   ]
@@ -66891,10 +66896,6 @@
   },
   "equity_curve": [
    [
-    1796188559,
-    4969.22
-   ],
-   [
     1796188743,
     4969.22
    ],
@@ -78888,6 +78889,10 @@
    ],
    [
     1797247042,
+    4969.22
+   ],
+   [
+    1797247219,
     4969.22
    ]
   ],
@@ -83175,10 +83180,6 @@
    "last_check_ms": 0
   },
   "equity_curve": [
-   [
-    1796188559,
-    5297.35
-   ],
    [
     1796188743,
     5297.35
@@ -95174,6 +95175,10 @@
    [
     1797247042,
     4891.76
+   ],
+   [
+    1797247219,
+    4891.76
    ]
   ],
   "news_calls": {
@@ -96908,10 +96913,6 @@
    "equity": 124823.44
   },
   "equity_curve": [
-   [
-    1796188559,
-    128183.18
-   ],
    [
     1796188743,
     128183.18
@@ -108907,6 +108908,10 @@
    [
     1797247042,
     124823.44
+   ],
+   [
+    1797247219,
+    124823.44
    ]
   ],
   "open": {},
@@ -109089,10 +109094,6 @@
    "last_check_ms": 0
   },
   "equity_curve": [
-   [
-    1796188559,
-    4876.96
-   ],
    [
     1796188743,
     4876.96
@@ -121087,6 +121088,10 @@
    ],
    [
     1797247042,
+    4876.96
+   ],
+   [
+    1797247219,
     4876.96
    ]
   ],
@@ -121345,10 +121350,6 @@
   },
   "equity_curve": [
    [
-    1796188559,
-    100
-   ],
-   [
     1796188743,
     100
    ],
@@ -133342,6 +133343,10 @@
    ],
    [
     1797247042,
+    100
+   ],
+   [
+    1797247219,
     100
    ]
   ],
@@ -135364,6 +135369,10 @@
    [
     1797247042,
     8.44
+   ],
+   [
+    1797247219,
+    8.44
    ]
   ],
   "day": {
@@ -136922,6 +136931,10 @@
    ],
    [
     1797247042,
+    10
+   ],
+   [
+    1797247219,
     10
    ]
   ],
@@ -138557,6 +138570,10 @@
    ],
    [
     1797247042,
+    8.37
+   ],
+   [
+    1797247219,
     8.37
    ]
   ],

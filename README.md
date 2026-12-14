@@ -1,30 +1,28 @@
 # trade-lab — SANAL işlem denemesi
 
 > ⚠️ Bu tamamen **sanal (paper) trading**. Hiçbir borsaya emir gitmez, gerçek para yoktur.
-> Son güncelleme: 14.12.2026 14:17 (İstanbul)
+> Son güncelleme: 14.12.2026 14:20 (İstanbul)
 
 ## Bot A — Kripto 1 saatlik trend (x1)
 
 | | Bugün | Toplam |
 |---|---|---|
-| Net kâr/zarar | +35.29 $ | +307.81 $ |
-| İşlem sayısı | 1 | 8 |
-| Kazanma oranı | %100.0 | %75.0 |
-| Ödenen komisyon/spread | 1.72 $ | 13.35 $ |
+| Net kâr/zarar | +74.10 $ | +346.61 $ |
+| İşlem sayısı | 2 | 9 |
+| Kazanma oranı | %100.0 | %77.8 |
+| Ödenen komisyon/spread | 3.44 $ | 15.07 $ |
 
-**Hesap değeri: 5,346.79 $** (başlangıç 5,000 $, +346.79 $ / %+6.94)
-
-Açık pozisyonlar: XRPUSDT short @ 0.79 (TP 0.77 / SL 0.80)
+**Hesap değeri: 5,346.61 $** (başlangıç 5,000 $, +346.61 $ / %+6.93)
 
 Son işlemler:
 
 | Kapanış | Parite | Yön | Sonuç | Neden |
 |---|---|---|---|---|
+| 14.12 14:19 | XRPUSDT | short | +38.80 $ | take profit |
 | 14.12 10:21 | BNBUSDT | short | +35.29 $ | take profit |
 | 11.12 09:31 | BTCUSDT | short | +78.98 $ | take profit |
 | 09.12 12:47 | ETHUSDT | short | +59.32 $ | time limit |
 | 09.12 12:47 | BTCUSDT | short | -11.75 $ | time limit |
-| 24.11 06:06 | BNBUSDT | short | +72.47 $ | take profit |
 
 ## Bot B5 — Altın: Claude + GPT hemfikir (x10, 25.000 $ pozisyon)
 
@@ -157,7 +155,6 @@ Son işlemler:
 ## Son olaylar
 
 ```
-13.12 11:20 ERROR B5P: No market data for BZ=F: https://query2.finance.yahoo.com: HTTP 200 {"chart":{"result":[{"meta":{"currency":"USD","symbol":"BZ=F","exchangeName":"NYM","isCMEFuture":true,"fullExchangeName"
 13.12 11:23 ERROR B5P: No market data for BZ=F: https://query2.finance.yahoo.com: HTTP 200 {"chart":{"result":[{"meta":{"currency":"USD","symbol":"BZ=F","exchangeName":"NYM","isCMEFuture":true,"fullExchangeName"
 13.12 11:26 ERROR B5P: No market data for BZ=F: https://query2.finance.yahoo.com: HTTP 200 {"chart":{"result":[{"meta":{"currency":"USD","symbol":"BZ=F","exchangeName":"NYM","isCMEFuture":true,"fullExchangeName"
 13.12 11:29 ERROR B5P: No market data for BZ=F: https://query2.finance.yahoo.com: HTTP 200 {"chart":{"result":[{"meta":{"currency":"USD","symbol":"BZ=F","exchangeName":"NYM","isCMEFuture":true,"fullExchangeName"
@@ -172,6 +169,7 @@ Son işlemler:
 14.12 14:02 A  CLOSE BNBUSDT short take profit: +35.29 USD
 14.12 14:02 N  GPT news failed: OpenAI account problem: 429 credit_balance_exhausted: You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settin
 14.12 14:02 N  NEWS (15 new) score +0.05 conf 0.30: Yeni başlıkların çoğu altın fiyatını doğrudan etkileyecek nitelikte değil; Çin depremi, BP'nin Kuzey Denizi'nden çıkışı, havayolu aksaklıkları ve Nijerya çatışma raporu gibi haberler sınırlı etki yaratır. Merkez bankası, enflasyon, Fed beklentileri veya dolar üzerine yeni bir sinyal bulunmadığından hafif pozitif-nötr bir görünüm çok zayıf bir güvenli liman etkisiyle sınırlı kalır.
+14.12 14:20 A  CLOSE XRPUSDT short take profit: +38.80 USD
 ```
 
 Günlük analiz raporları: `reports/` klasörü. Ayarlar: `config.yaml`.
