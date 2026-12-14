@@ -1,7 +1,7 @@
 # trade-lab — SANAL işlem denemesi
 
 > ⚠️ Bu tamamen **sanal (paper) trading**. Hiçbir borsaya emir gitmez, gerçek para yoktur.
-> Son güncelleme: 14.12.2026 14:11 (İstanbul)
+> Son güncelleme: 14.12.2026 14:14 (İstanbul)
 
 ## Bot A — Kripto 1 saatlik trend (x1)
 
@@ -12,7 +12,7 @@
 | Kazanma oranı | %100.0 | %75.0 |
 | Ödenen komisyon/spread | 1.72 $ | 13.35 $ |
 
-**Hesap değeri: 5,344.16 $** (başlangıç 5,000 $, +344.16 $ / %+6.88)
+**Hesap değeri: 5,346.35 $** (başlangıç 5,000 $, +346.35 $ / %+6.93)
 
 Açık pozisyonlar: XRPUSDT short @ 0.79 (TP 0.77 / SL 0.80)
 
