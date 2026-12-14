@@ -1,7 +1,7 @@
 # trade-lab — SANAL işlem denemesi
 
 > ⚠️ Bu tamamen **sanal (paper) trading**. Hiçbir borsaya emir gitmez, gerçek para yoktur.
-> Son güncelleme: 14.12.2026 14:29 (İstanbul)
+> Son güncelleme: 14.12.2026 14:35 (İstanbul)
 
 ## Bot A — Kripto 1 saatlik trend (x1)
 
@@ -140,7 +140,9 @@ Son işlemler:
 | Kazanma oranı | %0.0 | %16.7 |
 | Ödenen komisyon/spread | 0.00 $ | 0.00 $ |
 
-**Hesap değeri: 8.37 $** (başlangıç 10 $, -1.63 $ / %-16.26)
+**Hesap değeri: 8.36 $** (başlangıç 10 $, -1.64 $ / %-16.40)
+
+Açık pozisyonlar: BRENT short @ 85.78 (TP 84.23 / SL 86.29)
 
 Son işlemler:
 
@@ -155,11 +157,6 @@ Son işlemler:
 ## Son olaylar
 
 ```
-13.12 11:23 ERROR B5P: No market data for BZ=F: https://query2.finance.yahoo.com: HTTP 200 {"chart":{"result":[{"meta":{"currency":"USD","symbol":"BZ=F","exchangeName":"NYM","isCMEFuture":true,"fullExchangeName"
-13.12 11:26 ERROR B5P: No market data for BZ=F: https://query2.finance.yahoo.com: HTTP 200 {"chart":{"result":[{"meta":{"currency":"USD","symbol":"BZ=F","exchangeName":"NYM","isCMEFuture":true,"fullExchangeName"
-13.12 11:29 ERROR B5P: No market data for BZ=F: https://query2.finance.yahoo.com: HTTP 200 {"chart":{"result":[{"meta":{"currency":"USD","symbol":"BZ=F","exchangeName":"NYM","isCMEFuture":true,"fullExchangeName"
-13.12 11:32 ERROR B5P: No market data for BZ=F: https://query2.finance.yahoo.com: HTTP 200 {"chart":{"result":[{"meta":{"currency":"USD","symbol":"BZ=F","exchangeName":"NYM","isCMEFuture":true,"fullExchangeName"
-13.12 11:35 ERROR B5P: No market data for BZ=F: https://query2.finance.yahoo.com: HTTP 200 {"chart":{"result":[{"meta":{"currency":"USD","symbol":"BZ=F","exchangeName":"NYM","isCMEFuture":true,"fullExchangeName"
 13.12 11:38 ERROR B5P: No market data for BZ=F: https://query2.finance.yahoo.com: HTTP 200 {"chart":{"result":[{"meta":{"currency":"USD","symbol":"BZ=F","exchangeName":"NYM","isCMEFuture":true,"fullExchangeName"
 13.12 11:41 ERROR B5P: No market data for BZ=F: https://query2.finance.yahoo.com: HTTP 200 {"chart":{"result":[{"meta":{"currency":"USD","symbol":"BZ=F","exchangeName":"NYM","isCMEFuture":true,"fullExchangeName"
 13.12 11:44 ERROR B5P: No market data for BZ=F: https://query2.finance.yahoo.com: HTTP 200 {"chart":{"result":[{"meta":{"currency":"USD","symbol":"BZ=F","exchangeName":"NYM","isCMEFuture":true,"fullExchangeName"
@@ -170,6 +167,11 @@ Son işlemler:
 14.12 14:02 N  GPT news failed: OpenAI account problem: 429 credit_balance_exhausted: You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settin
 14.12 14:02 N  NEWS (15 new) score +0.05 conf 0.30: Yeni başlıkların çoğu altın fiyatını doğrudan etkileyecek nitelikte değil; Çin depremi, BP'nin Kuzey Denizi'nden çıkışı, havayolu aksaklıkları ve Nijerya çatışma raporu gibi haberler sınırlı etki yaratır. Merkez bankası, enflasyon, Fed beklentileri veya dolar üzerine yeni bir sinyal bulunmadığından hafif pozitif-nötr bir görünüm çok zayıf bir güvenli liman etkisiyle sınırlı kalır.
 14.12 14:20 A  CLOSE XRPUSDT short take profit: +38.80 USD
+14.12 14:35 S3  GPT: OpenAI account problem: 429 credit_balance_exhausted: You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settin
+14.12 14:35 S3  KURUL BRENT: işlem yok, üç üyeden biri cevap vermedi
+14.12 14:35 AF  Fable WTI: işlem yok, bekle. 1 saatlik trend aşağı olsa da 15 dakikalıkta yükselen dipler sürüyor ve dönüş teyit edilmedi; fiyat 79.0 civarındaki asıl dirence (1s EMA50)
+14.12 14:35 AG  GPT cevap vermedi: OpenAI account problem: 429 credit_balance_exhausted: You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settin
+14.12 14:35 AD  DeepSeek SİNYAL BRENT SATIŞ @ 85.7763 (stop %0.6, hedef %1.8, güven 0.55, risk 0.51 USD): 1 saatlik düşüş trendi içinde 15 dakikalık RSI 79'dan 75'e dönerek aşırı alım sonrası zayıflama gösteriyor; fiyat 86.13 direncinin hemen alt
 ```
 
 Günlük analiz raporları: `reports/` klasörü. Ayarlar: `config.yaml`.

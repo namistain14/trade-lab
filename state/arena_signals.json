@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated_ms": 1797247764121,
+ "updated_ms": 1797248115192,
  "start_usd": 10,
  "death_usd": 3,
  "risk_pct": 12,
@@ -152,6 +152,21 @@
      "close_by_ms": 1797021000000,
      "confidence": 0.62,
      "reason": "1 saatlik düşüş trendi ve güçlü dolar ortamında 15 dakikalık tepki 1.0850 direncinde zayıflıyor; 1.0860 üzerinde stop ile 1.0780 hedefliyorum."
+    },
+    {
+     "id": "32e1dc13",
+     "member": "deepseek",
+     "t_ms": 1797248115191,
+     "expires_ms": 1797249015191,
+     "sym": "BRENT",
+     "mt5": "BRENTCash#",
+     "side": "short",
+     "ref_price": 85.790001,
+     "stop_pct": 0.6,
+     "target_pct": 1.8,
+     "close_by_ms": 1797281100000,
+     "confidence": 0.55,
+     "reason": "1 saatlik düşüş trendi içinde 15 dakikalık RSI 79'dan 75'e dönerek aşırı alım sonrası zayıflama gösteriyor; fiyat 86.13 direncinin hemen altında. Stop 86.30 üzerine, hedef 84.25 bölgesine."
     }
    ]
   }
