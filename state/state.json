@@ -196,10 +196,6 @@
   },
   "equity_curve": [
    [
-    1796190027,
-    5145.97
-   ],
-   [
     1796190213,
     5145.97
    ],
@@ -12194,6 +12190,10 @@
    [
     1797248671,
     5346.61
+   ],
+   [
+    1797248878,
+    5346.61
    ]
   ],
   "archive": [
@@ -15268,10 +15268,6 @@
   },
   "equity_curve": [
    [
-    1796190027,
-    4868.5
-   ],
-   [
     1796190213,
     4868.5
    ],
@@ -27266,34 +27262,29 @@
    [
     1797248671,
     4868.5
+   ],
+   [
+    1797248878,
+    4868.5
    ]
   ],
   "news": {
    "score": 0.05,
    "confidence": 0.2,
-   "reason": "Yeni ba\u015fl\u0131klar\u0131n \u00e7o\u011fu alt\u0131n fiyat\u0131n\u0131 do\u011frudan etkileyecek nitelikte de\u011fil: \u00c7in depremi, Hindistan maden kazas\u0131, BP'nin Kuzey Denizi'nden \u00e7\u0131k\u0131\u015f\u0131 ve Trump-\u0130srail g\u00f6r\u00fc\u015fmesi gibi haberler jeopolitik risk, Fed beklentileri, dolar veya enflasyon kanal\u0131yla belirgin bir etki yaratm\u0131yor. Hafif pozitif e\u011filim yaln\u0131zca genel risk-ka\u00e7\u0131nma alg\u0131s\u0131ndan kaynaklanabilir, bu y\u00fczden skor s\u0131f\u0131ra yak\u0131n tutuldu ve g\u00fcven d\u00fc\u015f\u00fck.",
-   "n": 15,
-   "ts": 1797248155374,
-   "new_headlines": 0,
+   "reason": "Son ba\u015fl\u0131klar\u0131n \u00e7o\u011fu alt\u0131n fiyat\u0131yla do\u011frudan ilgisi olmayan olaylar (deprem, u\u00e7u\u015f iptalleri, \u015firket anla\u015fmalar\u0131). Fed beklentisi, dolar, enflasyon veya yeni bir sava\u015f t\u0131rman\u0131\u015f\u0131 i\u00e7eren \u00f6nemli bir haber yok; \u0130srail kabinesinin soru\u015fturma onay\u0131 ve Fas\u2013\u0130srail diplomasisi s\u0131n\u0131rl\u0131 bir jeopolitik etki ta\u015f\u0131yor, bu da hafif bir g\u00fcvenli liman talebi yaratabilir ama beklenen etki \u00e7ok k\u00fc\u00e7\u00fck.",
+   "n": 16,
+   "ts": 1797248874513,
+   "new_headlines": 1,
    "key_events": [
-    "\u00c7in'de deprem: 61 \u00f6l\u00fc (jeopolitik etkisi s\u0131n\u0131rl\u0131)",
-    "Trump'\u0131n \u0130srail Ba\u015fbakan\u0131'n\u0131 Florida'da a\u011f\u0131rlamas\u0131 (k\u00fc\u00e7\u00fck jeopolitik gerilim)",
-    "Jeopolitik/makro a\u00e7\u0131dan \u00f6nemli yeni geli\u015fme yok"
+    "\u00c7in'de depremde 61 ki\u015fi \u00f6ld\u00fc (alt\u0131n \u00fczerinde etkisi s\u0131n\u0131rl\u0131)",
+    "\u0130srail kabinesi 7 Ekim sald\u0131r\u0131s\u0131 soru\u015fturmas\u0131n\u0131 onaylad\u0131 (jeopolitik, d\u00fc\u015f\u00fck etki)",
+    "Trump'\u0131n \u0130srail ba\u015fbakan\u0131n\u0131 Florida'da a\u011f\u0131rlamas\u0131 (d\u00fc\u015f\u00fck etki)"
    ],
    "gpt": null,
    "score_placeholder": "none",
    "score_note": "none"
   },
   "news_history": [
-   {
-    "ts": 1796068185459,
-    "score": -0.4,
-    "confidence": 0.55,
-    "reason": "Dolar 20 ayl\u0131k zirvesine \u00e7\u0131karken alt\u0131n 3.700 dolar\u0131n alt\u0131na geriledi ve Fed faiz art\u0131r\u0131m\u0131 beklentileri \u00e7ok y\u00fcksek (%95 olas\u0131l\u0131k) g\u00f6r\u00fcn\u00fcyor; bu, alt\u0131n i\u00e7in k\u0131sa vadede bask\u0131 yarat\u0131yor. \u0130ran sava\u015f\u0131 ve jeopolitik gerilim g\u00fcvenli liman talebini destekliyor, ancak bu etki haberlerde b\u00fcy\u00fck \u00f6l\u00e7\u00fcde fiyatlanm\u0131\u015f durumda; yinelenen dolar haberleri de yeni bir etki getirmiyor.",
-    "new": 10,
-    "gpt_score": null,
-    "gpt_confidence": null
-   },
    {
     "ts": 1796068906171,
     "score": -0.6,
@@ -29984,16 +29975,26 @@
     "new": 0,
     "gpt_score": null,
     "gpt_confidence": null
+   },
+   {
+    "ts": 1797248874513,
+    "score": 0.05,
+    "confidence": 0.2,
+    "reason": "Son ba\u015fl\u0131klar\u0131n \u00e7o\u011fu alt\u0131n fiyat\u0131yla do\u011frudan ilgisi olmayan olaylar (deprem, u\u00e7u\u015f iptalleri, \u015firket anla\u015fmalar\u0131). Fed beklentisi, dolar, enflasyon veya yeni bir sava\u015f t\u0131rman\u0131\u015f\u0131 i\u00e7eren \u00f6nemli bir haber yok; \u0130srail kabinesinin soru\u015fturma onay\u0131 ve Fas\u2013\u0130srail diplomasisi s\u0131n\u0131rl\u0131 bir jeopolitik etki ta\u015f\u0131yor, bu da hafif bir g\u00fcvenli liman talebi yaratabilir ama beklenen etki \u00e7ok k\u00fc\u00e7\u00fck.",
+    "new": 1,
+    "gpt_score": null,
+    "gpt_confidence": null
    }
   ],
   "news_calls": {
    "date": "2026-12-14",
-   "n": 2
+   "n": 3
   },
   "news_seen": [
    "BP agrees $3.6bn deal to exit North Sea after 60 years",
    "In pictures: Lagos holds fancy pet carnival in bid for Guinness World Record",
    "Israel's new cabinet approves inquiry into 7 October 2023 attack",
+   "King Mohammed welcomes first Israeli prime minister with Moroccan roots",
    "Nigeria is world's second-deadliest conflict nation after Ukraine - report",
    "Meta resolves outage after Instagram, Facebook and WhatsApp go down",
    "China earthquake kills 61 as rescuers search for survivors in freezing weather",
@@ -30009,8 +30010,6 @@
   ]
  },
  "log": [
-  "07.12 16:47 N  NEWS (16 new) score -0.10 conf 0.40: ",
-  "07.12 16:47 N  GPT  score -0.18 conf 0.36: \u00dc\u00e7 ard\u0131\u015f\u0131k Fed faiz art\u0131\u015f\u0131 beklentisi ve yakla\u015fan Fed/CPI g\u00fcndemi k\u0131sa vadede alt\u0131n i\u00e7in bask\u0131 olu\u015fturabilir; ancak bu haberler tahmin niteli\u011finde ve b\u00fcy\u00fck \u00f6l\u00e7\u00fcde beklentilere yans\u0131m\u0131\u015f olabilir. Tahvil getirilerindeki d\u00fc\u015f\u00fc\u015f, \u00c7in\u2019in alt\u0131n rezervlerindeki art\u0131\u015f haberi ve b\u00f6lgesel gerilimler a\u015fa\u011f\u0131 y\u00f6nl",
   "07.12 16:50 B5  CLOSE short stop: -56.01 USD",
   "07.12 16:59 N  NEWS (9 new) score -0.30 conf 0.40: ",
   "07.12 16:59 N  GPT  score -0.35 conf 0.48: Alt\u0131n fiyat\u0131n\u0131n g\u00fc\u00e7l\u00fc dolar ve Fed\u2019in art arda faiz art\u0131rabilece\u011fi beklentisiyle geriledi\u011fi haberi k\u0131sa vadede bask\u0131 yarat\u0131yor. Jeopolitik riskler destekleyici olsa da ba\u015fl\u0131klar \u00e7eli\u015fkili ve \u00e7o\u011fu yeni bir t\u0131rman\u0131\u015f de\u011fil; bu nedenle d\u00fc\u015f\u00fc\u015f e\u011filimi s\u0131n\u0131rl\u0131 g\u00fcven ta\u015f\u0131yor.",
@@ -30308,7 +30307,9 @@
   "14.12 14:35 AG  GPT cevap vermedi: OpenAI account problem: 429 credit_balance_exhausted: You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settin",
   "14.12 14:35 AD  DeepSeek S\u0130NYAL BRENT SATI\u015e @ 85.7763 (stop %0.6, hedef %1.8, g\u00fcven 0.55, risk 0.51 USD): 1 saatlik d\u00fc\u015f\u00fc\u015f trendi i\u00e7inde 15 dakikal\u0131k RSI 79'dan 75'e d\u00f6nerek a\u015f\u0131r\u0131 al\u0131m sonras\u0131 zay\u0131flama g\u00f6steriyor; fiyat 86.13 direncinin hemen alt",
   "14.12 14:35 N  GPT news failed: OpenAI account problem: 429 credit_balance_exhausted: You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settin",
-  "14.12 14:35 N  NEWS (0 new) score +0.05 conf 0.20: Yeni ba\u015fl\u0131klar\u0131n \u00e7o\u011fu alt\u0131n fiyat\u0131n\u0131 do\u011frudan etkileyecek nitelikte de\u011fil: \u00c7in depremi, Hindistan maden kazas\u0131, BP'nin Kuzey Denizi'nden \u00e7\u0131k\u0131\u015f\u0131 ve Trump-\u0130srail g\u00f6r\u00fc\u015fmesi gibi haberler jeopolitik risk, Fed beklentileri, dolar veya enflasyon kanal\u0131yla belirgin bir etki yaratm\u0131yor. Hafif pozitif e\u011filim yaln\u0131zca genel risk-ka\u00e7\u0131nma alg\u0131s\u0131ndan kaynaklanabilir, bu y\u00fczden skor s\u0131f\u0131ra yak\u0131n tutuldu ve g\u00fcven d\u00fc\u015f\u00fck."
+  "14.12 14:35 N  NEWS (0 new) score +0.05 conf 0.20: Yeni ba\u015fl\u0131klar\u0131n \u00e7o\u011fu alt\u0131n fiyat\u0131n\u0131 do\u011frudan etkileyecek nitelikte de\u011fil: \u00c7in depremi, Hindistan maden kazas\u0131, BP'nin Kuzey Denizi'nden \u00e7\u0131k\u0131\u015f\u0131 ve Trump-\u0130srail g\u00f6r\u00fc\u015fmesi gibi haberler jeopolitik risk, Fed beklentileri, dolar veya enflasyon kanal\u0131yla belirgin bir etki yaratm\u0131yor. Hafif pozitif e\u011filim yaln\u0131zca genel risk-ka\u00e7\u0131nma alg\u0131s\u0131ndan kaynaklanabilir, bu y\u00fczden skor s\u0131f\u0131ra yak\u0131n tutuldu ve g\u00fcven d\u00fc\u015f\u00fck.",
+  "14.12 14:47 N  GPT news failed: OpenAI account problem: 429 credit_balance_exhausted: You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settin",
+  "14.12 14:47 N  NEWS (1 new) score +0.05 conf 0.20: Son ba\u015fl\u0131klar\u0131n \u00e7o\u011fu alt\u0131n fiyat\u0131yla do\u011frudan ilgisi olmayan olaylar (deprem, u\u00e7u\u015f iptalleri, \u015firket anla\u015fmalar\u0131). Fed beklentisi, dolar, enflasyon veya yeni bir sava\u015f t\u0131rman\u0131\u015f\u0131 i\u00e7eren \u00f6nemli bir haber yok; \u0130srail kabinesinin soru\u015fturma onay\u0131 ve Fas\u2013\u0130srail diplomasisi s\u0131n\u0131rl\u0131 bir jeopolitik etki ta\u015f\u0131yor, bu da hafif bir g\u00fcvenli liman talebi yaratabilir ama beklenen etki \u00e7ok k\u00fc\u00e7\u00fck."
  ],
  "gold_big": {
   "account": {
@@ -30495,10 +30496,6 @@
   },
   "equity_curve": [
    [
-    1796190027,
-    4963.78
-   ],
-   [
     1796190213,
     4963.78
    ],
@@ -42492,6 +42489,10 @@
    ],
    [
     1797248671,
+    4963.78
+   ],
+   [
+    1797248878,
     4963.78
    ]
   ],
@@ -42607,10 +42608,6 @@
   },
   "equity_curve": [
    [
-    1796190027,
-    4975.18
-   ],
-   [
     1796190213,
     4975.18
    ],
@@ -54604,6 +54601,10 @@
    ],
    [
     1797248671,
+    4975.18
+   ],
+   [
+    1797248878,
     4975.18
    ]
   ],
@@ -54689,10 +54690,6 @@
   },
   "equity_curve": [
    [
-    1796190027,
-    4993.28
-   ],
-   [
     1796190213,
     4993.28
    ],
@@ -66686,6 +66683,10 @@
    ],
    [
     1797248671,
+    4993.28
+   ],
+   [
+    1797248878,
     4993.28
    ]
   ]
@@ -66896,10 +66897,6 @@
   },
   "equity_curve": [
    [
-    1796190027,
-    4969.22
-   ],
-   [
     1796190213,
     4969.22
    ],
@@ -78893,6 +78890,10 @@
    ],
    [
     1797248671,
+    4969.22
+   ],
+   [
+    1797248878,
     4969.22
    ]
   ],
@@ -83180,10 +83181,6 @@
    "last_check_ms": 0
   },
   "equity_curve": [
-   [
-    1796190027,
-    5297.35
-   ],
    [
     1796190213,
     5297.35
@@ -95179,6 +95176,10 @@
    [
     1797248671,
     4891.76
+   ],
+   [
+    1797248878,
+    4891.76
    ]
   ],
   "news_calls": {
@@ -96913,10 +96914,6 @@
    "equity": 124823.44
   },
   "equity_curve": [
-   [
-    1796190027,
-    128183.18
-   ],
    [
     1796190213,
     128183.18
@@ -108912,6 +108909,10 @@
    [
     1797248671,
     124823.44
+   ],
+   [
+    1797248878,
+    124823.44
    ]
   ],
   "open": {},
@@ -109094,10 +109095,6 @@
    "last_check_ms": 0
   },
   "equity_curve": [
-   [
-    1796190027,
-    4876.96
-   ],
    [
     1796190213,
     4876.96
@@ -121092,6 +121089,10 @@
    ],
    [
     1797248671,
+    4876.96
+   ],
+   [
+    1797248878,
     4876.96
    ]
   ],
@@ -121350,10 +121351,6 @@
   },
   "equity_curve": [
    [
-    1796190027,
-    100
-   ],
-   [
     1796190213,
     100
    ],
@@ -133347,6 +133344,10 @@
    ],
    [
     1797248671,
+    100
+   ],
+   [
+    1797248878,
     100
    ]
   ],
@@ -133805,11 +133806,11 @@
    "councils": 1
   },
   "seen": {
-   "NVDA": 1797246900000,
-   "AAPL": 1797246900000,
-   "TSLA": 1797246900000,
-   "BRENT": 1797246900000,
-   "WTI": 1797246900000
+   "NVDA": 1797247800000,
+   "AAPL": 1797247800000,
+   "TSLA": 1797247800000,
+   "BRENT": 1797247800000,
+   "WTI": 1797247800000
   },
   "cal": {
    "ts": 1797247945815,
@@ -135398,6 +135399,10 @@
    [
     1797248671,
     8.44
+   ],
+   [
+    1797248878,
+    8.44
    ]
   ],
   "day": {
@@ -135405,18 +135410,18 @@
    "asks": 2
   },
   "seen": {
-   "GOLD": 1797246900000,
-   "SILVER": 1797246900000,
-   "EURUSD": 1797246900000,
-   "GBPUSD": 1797246900000,
-   "BRENT": 1797246900000,
-   "WTI": 1797246900000,
-   "US500": 1797246900000,
-   "BTC": 1797246900000,
-   "ETH": 1797246900000,
-   "NVDA": 1797246900000,
-   "AAPL": 1797246900000,
-   "TSLA": 1797246900000
+   "GOLD": 1797247800000,
+   "SILVER": 1797247800000,
+   "EURUSD": 1797247800000,
+   "GBPUSD": 1797247800000,
+   "BRENT": 1797247800000,
+   "WTI": 1797247800000,
+   "US500": 1797247800000,
+   "BTC": 1797247800000,
+   "ETH": 1797247800000,
+   "NVDA": 1797247800000,
+   "AAPL": 1797247800000,
+   "TSLA": 1797247800000
   },
   "last_sym": {
    "BRENT": 1796986967474,
@@ -136993,6 +136998,10 @@
    [
     1797248671,
     10
+   ],
+   [
+    1797248878,
+    10
    ]
   ],
   "day": {
@@ -137000,18 +137009,18 @@
    "asks": 2
   },
   "seen": {
-   "GOLD": 1797246900000,
-   "SILVER": 1797246900000,
-   "EURUSD": 1797246900000,
-   "GBPUSD": 1797246900000,
-   "BRENT": 1797246900000,
-   "WTI": 1797246900000,
-   "US500": 1797246900000,
-   "BTC": 1797246900000,
-   "ETH": 1797246900000,
-   "NVDA": 1797246900000,
-   "AAPL": 1797246900000,
-   "TSLA": 1797246900000
+   "GOLD": 1797247800000,
+   "SILVER": 1797247800000,
+   "EURUSD": 1797247800000,
+   "GBPUSD": 1797247800000,
+   "BRENT": 1797247800000,
+   "WTI": 1797247800000,
+   "US500": 1797247800000,
+   "BTC": 1797247800000,
+   "ETH": 1797247800000,
+   "NVDA": 1797247800000,
+   "AAPL": 1797247800000,
+   "TSLA": 1797247800000
   },
   "last_sym": {
    "BRENT": 1796986970013,
@@ -138679,6 +138688,10 @@
    [
     1797248671,
     8.15
+   ],
+   [
+    1797248878,
+    8.14
    ]
   ],
   "day": {
@@ -138686,18 +138699,18 @@
    "asks": 2
   },
   "seen": {
-   "GOLD": 1797246900000,
-   "SILVER": 1797246900000,
-   "EURUSD": 1797246900000,
-   "GBPUSD": 1797246900000,
-   "BRENT": 1797246900000,
-   "WTI": 1797246900000,
-   "US500": 1797246900000,
-   "BTC": 1797246900000,
-   "ETH": 1797246900000,
-   "NVDA": 1797246900000,
-   "AAPL": 1797246900000,
-   "TSLA": 1797246900000
+   "GOLD": 1797247800000,
+   "SILVER": 1797247800000,
+   "EURUSD": 1797247800000,
+   "GBPUSD": 1797247800000,
+   "BRENT": 1797247800000,
+   "WTI": 1797247800000,
+   "US500": 1797247800000,
+   "BTC": 1797247800000,
+   "ETH": 1797247800000,
+   "NVDA": 1797247800000,
+   "AAPL": 1797247800000,
+   "TSLA": 1797247800000
   },
   "last_sym": {
    "BRENT": 1797248046559,

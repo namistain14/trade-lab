@@ -1,7 +1,7 @@
 # trade-lab — SANAL işlem denemesi
 
 > ⚠️ Bu tamamen **sanal (paper) trading**. Hiçbir borsaya emir gitmez, gerçek para yoktur.
-> Son güncelleme: 14.12.2026 14:44 (İstanbul)
+> Son güncelleme: 14.12.2026 14:47 (İstanbul)
 
 ## Bot A — Kripto 1 saatlik trend (x1)
 
@@ -35,7 +35,7 @@ Son işlemler:
 
 **Hesap değeri: 4,891.76 $** (başlangıç 5,000 $, -108.24 $ / %-2.16)
 
-Son haber analizi (14.12 14:35): Claude puan **+0.05**, güven 0.20 — Yeni başlıkların çoğu altın fiyatını doğrudan etkileyecek nitelikte değil: Çin depremi, Hindistan maden kazası, BP'nin Kuzey Denizi'nden çıkışı ve Trump-İsrail görüşmesi gibi haberler jeopolitik risk, Fed beklentileri, dolar veya enflasyon kanalıyla belirgin bir etki yaratmıyor. Hafif pozitif eğilim yalnızca genel risk-kaçınma algısından kaynaklanabilir, bu yüzden skor sıfıra yakın tutuldu ve güven düşük.
+Son haber analizi (14.12 14:47): Claude puan **+0.05**, güven 0.20 — Son başlıkların çoğu altın fiyatıyla doğrudan ilgisi olmayan olaylar (deprem, uçuş iptalleri, şirket anlaşmaları). Fed beklentisi, dolar, enflasyon veya yeni bir savaş tırmanışı içeren önemli bir haber yok; İsrail kabinesinin soruşturma onayı ve Fas–İsrail diplomasisi sınırlı bir jeopolitik etki taşıyor, bu da hafif bir güvenli liman talebi yaratabilir ama beklenen etki çok küçük.
 
 Son işlemler:
 
@@ -140,7 +140,7 @@ Son işlemler:
 | Kazanma oranı | %0.0 | %16.7 |
 | Ödenen komisyon/spread | 0.00 $ | 0.00 $ |
 
-**Hesap değeri: 8.15 $** (başlangıç 10 $, -1.85 $ / %-18.50)
+**Hesap değeri: 8.14 $** (başlangıç 10 $, -1.86 $ / %-18.60)
 
 Açık pozisyonlar: BRENT short @ 85.78 (TP 84.23 / SL 86.29)
 
@@ -157,8 +157,6 @@ Son işlemler:
 ## Son olaylar
 
 ```
-13.12 11:44 ERROR B5P: No market data for BZ=F: https://query2.finance.yahoo.com: HTTP 200 {"chart":{"result":[{"meta":{"currency":"USD","symbol":"BZ=F","exchangeName":"NYM","isCMEFuture":true,"fullExchangeName"
-14.12 03:17 AF  Fable GOLD: işlem yok, bekle. Hafta açılışının ince likiditesinde gelen kırılım zayıf; 4 saatlik trend belirsiz, 1 saatlik yapı dalgalı ve 15 dakikalık RSI şişmiş. Haber 
 14.12 03:17 AG  GPT cevap vermedi: OpenAI account problem: 429 credit_balance_exhausted: You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settin
 14.12 03:17 AD  DeepSeek GOLD: long dedi ama en küçük işlem bile risk sınırını aşıyor, açılmadı
 14.12 14:02 A  CLOSE BNBUSDT short take profit: +35.29 USD
@@ -172,6 +170,8 @@ Son işlemler:
 14.12 14:35 AD  DeepSeek SİNYAL BRENT SATIŞ @ 85.7763 (stop %0.6, hedef %1.8, güven 0.55, risk 0.51 USD): 1 saatlik düşüş trendi içinde 15 dakikalık RSI 79'dan 75'e dönerek aşırı alım sonrası zayıflama gösteriyor; fiyat 86.13 direncinin hemen alt
 14.12 14:35 N  GPT news failed: OpenAI account problem: 429 credit_balance_exhausted: You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settin
 14.12 14:35 N  NEWS (0 new) score +0.05 conf 0.20: Yeni başlıkların çoğu altın fiyatını doğrudan etkileyecek nitelikte değil: Çin depremi, Hindistan maden kazası, BP'nin Kuzey Denizi'nden çıkışı ve Trump-İsrail görüşmesi gibi haberler jeopolitik risk, Fed beklentileri, dolar veya enflasyon kanalıyla belirgin bir etki yaratmıyor. Hafif pozitif eğilim yalnızca genel risk-kaçınma algısından kaynaklanabilir, bu yüzden skor sıfıra yakın tutuldu ve güven düşük.
+14.12 14:47 N  GPT news failed: OpenAI account problem: 429 credit_balance_exhausted: You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settin
+14.12 14:47 N  NEWS (1 new) score +0.05 conf 0.20: Son başlıkların çoğu altın fiyatıyla doğrudan ilgisi olmayan olaylar (deprem, uçuş iptalleri, şirket anlaşmaları). Fed beklentisi, dolar, enflasyon veya yeni bir savaş tırmanışı içeren önemli bir haber yok; İsrail kabinesinin soruşturma onayı ve Fas–İsrail diplomasisi sınırlı bir jeopolitik etki taşıyor, bu da hafif bir güvenli liman talebi yaratabilir ama beklenen etki çok küçük.
 ```
 
 Günlük analiz raporları: `reports/` klasörü. Ayarlar: `config.yaml`.
