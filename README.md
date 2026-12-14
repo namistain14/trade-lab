@@ -35,7 +35,7 @@ Son işlemler:
 
 **Hesap değeri: 4,891.76 $** (başlangıç 5,000 $, -108.24 $ / %-2.16)
 
-Son haber analizi (14.12 14:02): Claude puan **+0.05**, güven 0.30 — Yeni başlıkların çoğu altın fiyatını doğrudan etkileyecek nitelikte değil; Çin depremi, BP'nin Kuzey Denizi'nden çıkışı, havayolu aksaklıkları ve Nijerya çatışma raporu gibi haberler sınırlı etki yaratır. Merkez bankası, enflasyon, Fed beklentileri veya dolar üzerine yeni bir sinyal bulunmadığından hafif pozitif-nötr bir görünüm çok zayıf bir güvenli liman etkisiyle sınırlı kalır.
+Son haber analizi (14.12 14:35): Claude puan **+0.05**, güven 0.20 — Yeni başlıkların çoğu altın fiyatını doğrudan etkileyecek nitelikte değil: Çin depremi, Hindistan maden kazası, BP'nin Kuzey Denizi'nden çıkışı ve Trump-İsrail görüşmesi gibi haberler jeopolitik risk, Fed beklentileri, dolar veya enflasyon kanalıyla belirgin bir etki yaratmıyor. Hafif pozitif eğilim yalnızca genel risk-kaçınma algısından kaynaklanabilir, bu yüzden skor sıfıra yakın tutuldu ve güven düşük.
 
 Son işlemler:
 
@@ -157,8 +157,6 @@ Son işlemler:
 ## Son olaylar
 
 ```
-13.12 11:38 ERROR B5P: No market data for BZ=F: https://query2.finance.yahoo.com: HTTP 200 {"chart":{"result":[{"meta":{"currency":"USD","symbol":"BZ=F","exchangeName":"NYM","isCMEFuture":true,"fullExchangeName"
-13.12 11:41 ERROR B5P: No market data for BZ=F: https://query2.finance.yahoo.com: HTTP 200 {"chart":{"result":[{"meta":{"currency":"USD","symbol":"BZ=F","exchangeName":"NYM","isCMEFuture":true,"fullExchangeName"
 13.12 11:44 ERROR B5P: No market data for BZ=F: https://query2.finance.yahoo.com: HTTP 200 {"chart":{"result":[{"meta":{"currency":"USD","symbol":"BZ=F","exchangeName":"NYM","isCMEFuture":true,"fullExchangeName"
 14.12 03:17 AF  Fable GOLD: işlem yok, bekle. Hafta açılışının ince likiditesinde gelen kırılım zayıf; 4 saatlik trend belirsiz, 1 saatlik yapı dalgalı ve 15 dakikalık RSI şişmiş. Haber 
 14.12 03:17 AG  GPT cevap vermedi: OpenAI account problem: 429 credit_balance_exhausted: You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settin
@@ -172,6 +170,8 @@ Son işlemler:
 14.12 14:35 AF  Fable WTI: işlem yok, bekle. 1 saatlik trend aşağı olsa da 15 dakikalıkta yükselen dipler sürüyor ve dönüş teyit edilmedi; fiyat 79.0 civarındaki asıl dirence (1s EMA50)
 14.12 14:35 AG  GPT cevap vermedi: OpenAI account problem: 429 credit_balance_exhausted: You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settin
 14.12 14:35 AD  DeepSeek SİNYAL BRENT SATIŞ @ 85.7763 (stop %0.6, hedef %1.8, güven 0.55, risk 0.51 USD): 1 saatlik düşüş trendi içinde 15 dakikalık RSI 79'dan 75'e dönerek aşırı alım sonrası zayıflama gösteriyor; fiyat 86.13 direncinin hemen alt
+14.12 14:35 N  GPT news failed: OpenAI account problem: 429 credit_balance_exhausted: You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settin
+14.12 14:35 N  NEWS (0 new) score +0.05 conf 0.20: Yeni başlıkların çoğu altın fiyatını doğrudan etkileyecek nitelikte değil: Çin depremi, Hindistan maden kazası, BP'nin Kuzey Denizi'nden çıkışı ve Trump-İsrail görüşmesi gibi haberler jeopolitik risk, Fed beklentileri, dolar veya enflasyon kanalıyla belirgin bir etki yaratmıyor. Hafif pozitif eğilim yalnızca genel risk-kaçınma algısından kaynaklanabilir, bu yüzden skor sıfıra yakın tutuldu ve güven düşük.
 ```
 
 Günlük analiz raporları: `reports/` klasörü. Ayarlar: `config.yaml`.
