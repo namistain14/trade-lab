@@ -1,30 +1,30 @@
 # trade-lab — SANAL işlem denemesi
 
 > ⚠️ Bu tamamen **sanal (paper) trading**. Hiçbir borsaya emir gitmez, gerçek para yoktur.
-> Son güncelleme: 14.12.2026 03:30 (İstanbul)
+> Son güncelleme: 14.12.2026 14:02 (İstanbul)
 
 ## Bot A — Kripto 1 saatlik trend (x1)
 
 | | Bugün | Toplam |
 |---|---|---|
-| Net kâr/zarar | +0.00 $ | +272.52 $ |
-| İşlem sayısı | 0 | 7 |
-| Kazanma oranı | %0.0 | %71.4 |
-| Ödenen komisyon/spread | 0.00 $ | 11.63 $ |
+| Net kâr/zarar | +35.29 $ | +307.81 $ |
+| İşlem sayısı | 1 | 8 |
+| Kazanma oranı | %100.0 | %75.0 |
+| Ödenen komisyon/spread | 1.72 $ | 13.35 $ |
 
-**Hesap değeri: 5,294.71 $** (başlangıç 5,000 $, +294.71 $ / %+5.89)
+**Hesap değeri: 5,345.26 $** (başlangıç 5,000 $, +345.26 $ / %+6.91)
 
-Açık pozisyonlar: BNBUSDT short @ 456.82 (TP 446.97 / SL 461.75); XRPUSDT short @ 0.79 (TP 0.77 / SL 0.80)
+Açık pozisyonlar: XRPUSDT short @ 0.79 (TP 0.77 / SL 0.80)
 
 Son işlemler:
 
 | Kapanış | Parite | Yön | Sonuç | Neden |
 |---|---|---|---|---|
+| 14.12 10:21 | BNBUSDT | short | +35.29 $ | take profit |
 | 11.12 09:31 | BTCUSDT | short | +78.98 $ | take profit |
 | 09.12 12:47 | ETHUSDT | short | +59.32 $ | time limit |
 | 09.12 12:47 | BTCUSDT | short | -11.75 $ | time limit |
 | 24.11 06:06 | BNBUSDT | short | +72.47 $ | take profit |
-| 23.11 16:57 | SOLUSDT | short | -31.47 $ | stop |
 
 ## Bot B5 — Altın: Claude + GPT hemfikir (x10, 25.000 $ pozisyon)
 
@@ -37,9 +37,7 @@ Son işlemler:
 
 **Hesap değeri: 4,891.76 $** (başlangıç 5,000 $, -108.24 $ / %-2.16)
 
-Son haber analizi (11.12 14:17): Claude puan **+0.20**, güven 0.40 — Yeni haberler karışık: petrol fiyatlarının İran'daki gerilimin azalacağı beklentisiyle düşmesi ve tahvil getirilerindeki gerileme altını kısa vadede destekliyor, ancak haftalık kayıp, güçlenen dolar ve Fed faiz artırımı beklentileri (eski ve fiyatlanmış haberler) baskı yaratıyor. Bu nedenle hafif pozitif bir eğilim, düşük-orta güven.
-
-GPT (gpt-6-luna): puan **+0.15**, güven 0.34 — Altın, düşen dolar ve tahvil getirileri ile hisse senedi satışlarının desteğiyle kısa vadede toparlanıyor; ancak güçlü dolar ve Fed’in faiz artırımı beklentileri yükselişi sınırlıyor. İran’da gerilimin azalması ve altının haftalık kayıpta olması görünümü karışık kılıyor.
+Son haber analizi (14.12 14:02): Claude puan **+0.05**, güven 0.30 — Yeni başlıkların çoğu altın fiyatını doğrudan etkileyecek nitelikte değil; Çin depremi, BP'nin Kuzey Denizi'nden çıkışı, havayolu aksaklıkları ve Nijerya çatışma raporu gibi haberler sınırlı etki yaratır. Merkez bankası, enflasyon, Fed beklentileri veya dolar üzerine yeni bir sinyal bulunmadığından hafif pozitif-nötr bir görünüm çok zayıf bir güvenli liman etkisiyle sınırlı kalır.
 
 Son işlemler:
 
@@ -159,9 +157,6 @@ Son işlemler:
 ## Son olaylar
 
 ```
-13.12 11:11 ERROR B5P: No market data for BZ=F: https://query2.finance.yahoo.com: HTTP 200 {"chart":{"result":[{"meta":{"currency":"USD","symbol":"BZ=F","exchangeName":"NYM","isCMEFuture":true,"fullExchangeName"
-13.12 11:14 ERROR B5P: No market data for BZ=F: https://query2.finance.yahoo.com: HTTP 200 {"chart":{"result":[{"meta":{"currency":"USD","symbol":"BZ=F","exchangeName":"NYM","isCMEFuture":true,"fullExchangeName"
-13.12 11:17 ERROR B5P: No market data for BZ=F: https://query2.finance.yahoo.com: HTTP 200 {"chart":{"result":[{"meta":{"currency":"USD","symbol":"BZ=F","exchangeName":"NYM","isCMEFuture":true,"fullExchangeName"
 13.12 11:20 ERROR B5P: No market data for BZ=F: https://query2.finance.yahoo.com: HTTP 200 {"chart":{"result":[{"meta":{"currency":"USD","symbol":"BZ=F","exchangeName":"NYM","isCMEFuture":true,"fullExchangeName"
 13.12 11:23 ERROR B5P: No market data for BZ=F: https://query2.finance.yahoo.com: HTTP 200 {"chart":{"result":[{"meta":{"currency":"USD","symbol":"BZ=F","exchangeName":"NYM","isCMEFuture":true,"fullExchangeName"
 13.12 11:26 ERROR B5P: No market data for BZ=F: https://query2.finance.yahoo.com: HTTP 200 {"chart":{"result":[{"meta":{"currency":"USD","symbol":"BZ=F","exchangeName":"NYM","isCMEFuture":true,"fullExchangeName"
@@ -174,6 +169,9 @@ Son işlemler:
 14.12 03:17 AF  Fable GOLD: işlem yok, bekle. Hafta açılışının ince likiditesinde gelen kırılım zayıf; 4 saatlik trend belirsiz, 1 saatlik yapı dalgalı ve 15 dakikalık RSI şişmiş. Haber 
 14.12 03:17 AG  GPT cevap vermedi: OpenAI account problem: 429 credit_balance_exhausted: You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settin
 14.12 03:17 AD  DeepSeek GOLD: long dedi ama en küçük işlem bile risk sınırını aşıyor, açılmadı
+14.12 14:02 A  CLOSE BNBUSDT short take profit: +35.29 USD
+14.12 14:02 N  GPT news failed: OpenAI account problem: 429 credit_balance_exhausted: You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settin
+14.12 14:02 N  NEWS (15 new) score +0.05 conf 0.30: Yeni başlıkların çoğu altın fiyatını doğrudan etkileyecek nitelikte değil; Çin depremi, BP'nin Kuzey Denizi'nden çıkışı, havayolu aksaklıkları ve Nijerya çatışma raporu gibi haberler sınırlı etki yaratır. Merkez bankası, enflasyon, Fed beklentileri veya dolar üzerine yeni bir sinyal bulunmadığından hafif pozitif-nötr bir görünüm çok zayıf bir güvenli liman etkisiyle sınırlı kalır.
 ```
 
 Günlük analiz raporları: `reports/` klasörü. Ayarlar: `config.yaml`.
