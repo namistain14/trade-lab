@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated_ms": 1797325079605,
+ "updated_ms": 1797325346672,
  "start_usd": 10,
  "death_usd": 3,
  "risk_pct": 12,
@@ -53,6 +53,21 @@
      "close_by_ms": 1796935500000,
      "confidence": 0.57,
      "reason": "Fed faiz artırıp devamını işaret etti, dolar 20 ayın zirvesinde ve hisseler sert düşüyor; 1 saatlik ve 15 dakikalık trend aşağı, fiyat 5 günlük dibi kırdı. Aşırı satım kaynaklı tepki riskine karşı sto"
+    },
+    {
+     "id": "1f92c7b5",
+     "member": "fable",
+     "t_ms": 1797325265649,
+     "expires_ms": 1797326165649,
+     "sym": "EURUSD",
+     "mt5": "EURUSDm#",
+     "side": "short",
+     "ref_price": 1.074229,
+     "stop_pct": 0.12,
+     "target_pct": 0.2,
+     "close_by_ms": 1797346850896,
+     "confidence": 0.56,
+     "reason": "Dolar 21 ayın zirvesinde, 1 saatlik ve 4 saatlik eğilim aşağı; 15 dakikalık tepki 1.0747-1.0749 direncinden geri döndü. Stop 12 saatlik zirvenin üstünde (yaklaşık 1.0755), hedef 1.0728 dibinin altında"
     }
    ]
   },
@@ -167,6 +182,21 @@
      "close_by_ms": 1797281100000,
      "confidence": 0.55,
      "reason": "1 saatlik düşüş trendi içinde 15 dakikalık RSI 79'dan 75'e dönerek aşırı alım sonrası zayıflama gösteriyor; fiyat 86.13 direncinin hemen altında. Stop 86.30 üzerine, hedef 84.25 bölgesine."
+    },
+    {
+     "id": "93354c3f",
+     "member": "deepseek",
+     "t_ms": 1797325346672,
+     "expires_ms": 1797326246672,
+     "sym": "SILVER",
+     "mt5": "SILVERm#",
+     "side": "short",
+     "ref_price": 42.875,
+     "stop_pct": 0.64,
+     "target_pct": 2.04,
+     "close_by_ms": 1797354066712,
+     "confidence": 0.62,
+     "reason": "1 saatlik ve 4 saatlik göstergeler düşüş eğiliminde; 15 dakikalık sıçrama 43.05 direncinden döndü ve dolar gücü gümüşü baskılıyor. Kısa pozisyon için stop 43.15 üzeri, hedef 42.00 seviyesi."
     }
    ]
   }

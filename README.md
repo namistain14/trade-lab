@@ -1,7 +1,7 @@
 # trade-lab — SANAL işlem denemesi
 
 > ⚠️ Bu tamamen **sanal (paper) trading**. Hiçbir borsaya emir gitmez, gerçek para yoktur.
-> Son güncelleme: 15.12.2026 11:57 (İstanbul)
+> Son güncelleme: 15.12.2026 12:02 (İstanbul)
 
 ## Bot A — Kripto 1 saatlik trend (x1)
 
@@ -110,7 +110,9 @@ Son işlemler:
 | Kazanma oranı | %0.0 | %0.0 |
 | Ödenen komisyon/spread | 0.00 $ | 0.00 $ |
 
-**Hesap değeri: 8.44 $** (başlangıç 10 $, -1.56 $ / %-15.59)
+**Hesap değeri: 8.40 $** (başlangıç 10 $, -1.60 $ / %-15.98)
+
+Açık pozisyonlar: EURUSD short @ 1.07 (TP 1.07 / SL 1.08)
 
 Son işlemler:
 
@@ -140,7 +142,9 @@ Son işlemler:
 | Kazanma oranı | %100.0 | %28.6 |
 | Ödenen komisyon/spread | 0.00 $ | 0.00 $ |
 
-**Hesap değeri: 9.08 $** (başlangıç 10 $, -0.92 $ / %-9.23)
+**Hesap değeri: 8.96 $** (başlangıç 10 $, -1.04 $ / %-10.41)
+
+Açık pozisyonlar: SILVER short @ 42.85 (TP 41.98 / SL 43.13)
 
 Son işlemler:
 
@@ -155,9 +159,6 @@ Son işlemler:
 ## Son olaylar
 
 ```
-14.12 14:35 AD  DeepSeek SİNYAL BRENT SATIŞ @ 85.7763 (stop %0.6, hedef %1.8, güven 0.55, risk 0.51 USD): 1 saatlik düşüş trendi içinde 15 dakikalık RSI 79'dan 75'e dönerek aşırı alım sonrası zayıflama gösteriyor; fiyat 86.13 direncinin hemen alt
-14.12 14:35 N  GPT news failed: OpenAI account problem: 429 credit_balance_exhausted: You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settin
-14.12 14:35 N  NEWS (0 new) score +0.05 conf 0.20: Yeni başlıkların çoğu altın fiyatını doğrudan etkileyecek nitelikte değil: Çin depremi, Hindistan maden kazası, BP'nin Kuzey Denizi'nden çıkışı ve Trump-İsrail görüşmesi gibi haberler jeopolitik risk, Fed beklentileri, dolar veya enflasyon kanalıyla belirgin bir etki yaratmıyor. Hafif pozitif eğilim yalnızca genel risk-kaçınma algısından kaynaklanabilir, bu yüzden skor sıfıra yakın tutuldu ve güven düşük.
 14.12 14:47 N  GPT news failed: OpenAI account problem: 429 credit_balance_exhausted: You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settin
 14.12 14:47 N  NEWS (1 new) score +0.05 conf 0.20: Son başlıkların çoğu altın fiyatıyla doğrudan ilgisi olmayan olaylar (deprem, uçuş iptalleri, şirket anlaşmaları). Fed beklentisi, dolar, enflasyon veya yeni bir savaş tırmanışı içeren önemli bir haber yok; İsrail kabinesinin soruşturma onayı ve Fas–İsrail diplomasisi sınırlı bir jeopolitik etki taşıyor, bu da hafif bir güvenli liman talebi yaratabilir ama beklenen etki çok küçük.
 15.12 11:35 N  GPT news failed: OpenAI account problem: 429 credit_balance_exhausted: You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settin
@@ -170,6 +171,9 @@ Son işlemler:
 15.12 11:46 N  NEWS (7 new) score -0.25 conf 0.40: Dolar 21 aylık zirveye yakın (106) ve Fed'i şahin gösteren haberler altın için baskı yaratıyor; Avustralya Merkez Bankası'nın altının yaklaşık yarısını satması arz tarafında da negatif. Buna karşılık petrol fiyatlarının düşmesinin enflasyon endişelerini azaltması ve risk-off ortamındaki jeopolitik gerginlikler (Ukrayna, Orta Doğu) kısmen destekleyici; bu nedenle sinyal karışık ve güven düşük.
 15.12 11:57 N  GPT news failed: OpenAI account problem: 429 credit_balance_exhausted: You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settin
 15.12 11:57 N  NEWS (6 new) score -0.30 conf 0.50: Dolar endeksi 21 aylık zirveye (yaklaşık 106) yükselirken ve Fed'in şahin olduğu yönünde haberler gelirken altın üzerindeki baskı artıyor; ayrıca Avustralya merkez bankasının altın satışı sentiment'i zayıflatıyor. Buna karşılık petrol fiyatlarının düşmesi enflasyon kaygısını azaltıyor ve Ukrayna/Orta Doğu gerilimleri jeopolitik talebi destekliyor; ancak bu unsurlar dolar gücü tarafından sınırlanıyor ve ABD PPI verisi yaklaşırken yön belirsiz.
+15.12 12:02 AF  Fable SİNYAL EURUSD SATIŞ @ 1.07418 (stop %0.12, hedef %0.2, güven 0.56, risk 1.01 USD): Dolar 21 ayın zirvesinde, 1 saatlik ve 4 saatlik eğilim aşağı; 15 dakikalık tepki 1.0747-1.0749 direncinden geri döndü. Stop 12 saatlik zirv
+15.12 12:02 AG  GPT cevap vermedi: OpenAI account problem: 429 credit_balance_exhausted: You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settin
+15.12 12:02 AD  DeepSeek SİNYAL SILVER SATIŞ @ 42.8514 (stop %0.64, hedef %2.04, güven 0.62, risk 1.37 USD): 1 saatlik ve 4 saatlik göstergeler düşüş eğiliminde; 15 dakikalık sıçrama 43.05 direncinden döndü ve dolar gücü gümüşü baskılıyor. Kısa pozi
 ```
 
 Günlük analiz raporları: `reports/` klasörü. Ayarlar: `config.yaml`.

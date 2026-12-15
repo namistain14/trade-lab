@@ -196,10 +196,6 @@
   },
   "equity_curve": [
    [
-    1796191862,
-    5145.97
-   ],
-   [
     1796192041,
     5145.97
    ],
@@ -12194,6 +12190,10 @@
    [
     1797325079,
     5346.61
+   ],
+   [
+    1797325346,
+    5346.61
    ]
   ],
   "archive": [
@@ -14046,12 +14046,12 @@
    }
   ],
   "trend_seen": {
-   "BTCUSDT": 1797318000000,
-   "ETHUSDT": 1797318000000,
-   "SOLUSDT": 1797318000000,
-   "BNBUSDT": 1797318000000,
-   "XRPUSDT": 1797318000000,
-   "DOGEUSDT": 1797318000000
+   "BTCUSDT": 1797321600000,
+   "ETHUSDT": 1797321600000,
+   "SOLUSDT": 1797321600000,
+   "BNBUSDT": 1797321600000,
+   "XRPUSDT": 1797321600000,
+   "DOGEUSDT": 1797321600000
   }
  },
  "gold_news": {
@@ -15267,10 +15267,6 @@
    "last_check_ms": 0
   },
   "equity_curve": [
-   [
-    1796191862,
-    4868.5
-   ],
    [
     1796192041,
     4868.5
@@ -27265,6 +27261,10 @@
    ],
    [
     1797325079,
+    4868.5
+   ],
+   [
+    1797325346,
     4868.5
    ]
   ],
@@ -30039,9 +30039,6 @@
   ]
  },
  "log": [
-  "07.12 17:33 B6  karar turu: Claude \u00abPiyasa NVDA ve TSLA \u00f6nc\u00fcl\u00fc\u011f\u00fcnde teknoloji a\u011f\u0131rl\u0131kl\u0131 sat\u0131\u015f bask\u0131s\u0131 alt\u0131nda; g\u00f6reli g\u00fc\u00e7l\u00fc kalan AAPL d\u0131\u015f\u0131nda yeni pozisyon i\u00e7in kovalamaktan ka\u00e7\u0131nmak mant\u0131kl\u0131.\u00bb / GPT \u00abPiyasa genelinde savunmac\u0131 g\u00f6r\u00fcn\u00fcm bask\u0131n; d\u00f6rt kat kald\u0131ra\u00e7ta uzam\u0131\u015f d\u00fc\u015f\u00fc\u015fleri kovalamadan se\u00e7ici i\u015flem tercih ediyorum.\u00bb",
-  "07.12 17:33 B6  ALI\u015e AAPL 367 adet \u2248 128,153 $ (1:4) @ 349.19 (TP 354.43, SL 345.7; ikisi de hemfikir, g\u00fcven 0.55)",
-  "07.12 17:36 N  NEWS (12 new) score -0.10 conf 0.40: Alt\u0131n iki haftal\u0131k zirveden geri \u00e7ekildi ve piyasa Fed'in faiz art\u0131r\u0131m\u0131n\u0131 fiyatl\u0131yor (TD: \u00fcst \u00fcste \u00fc\u00e7 art\u0131r\u0131m bekleniyor), bu da k\u0131sa vadede alt\u0131n i\u00e7in bask\u0131lay\u0131c\u0131. Buna kar\u015f\u0131n ABD tar\u0131m d\u0131\u015f\u0131 istihdam\u0131n\u0131n beklenmedik \u015fekilde d\u00fc\u015fmesi, \u00c7in Merkez Bankas\u0131'n\u0131n alt\u0131n al\u0131m\u0131 ve Ortado\u011fu'daki gerilim gibi destekleyici unsurlar mevcut; sonu\u00e7 olarak sinyaller kar\u0131\u015f\u0131k ve Fed karar\u0131 belirleyici olacak.",
   "07.12 17:36 N  GPT  score -0.20 conf 0.35: Fed \u00f6ncesi alt\u0131n\u0131n iki haftal\u0131k zirveden geri \u00e7ekilmesi ve faiz s\u0131k\u0131la\u015ft\u0131rmas\u0131n\u0131n fiyatlanm\u0131\u015f olmas\u0131 k\u0131sa vadede bask\u0131 yaratabilir. Zay\u0131f istihdam verisi ile dolar\u0131n kazan\u0131mlar\u0131n\u0131 geri vermesi ve \u00c7in merkez bankas\u0131n\u0131n alt\u0131n al\u0131m\u0131 bu g\u00f6r\u00fcn\u00fcm\u00fc dengeliyor.",
   "07.12 17:45 B6  karar turu: Claude \u00abTeknoloji a\u011f\u0131rl\u0131kl\u0131 sert sat\u0131\u015f piyasay\u0131 a\u015fa\u011f\u0131 \u00e7ekiyor ve endekslerde zay\u0131fl\u0131k s\u00fcr\u00fcyor; ancak b\u00fcy\u00fck d\u00fc\u015f\u00fc\u015fler ger\u00e7ekle\u015fmi\u015f oldu\u011fundan se\u00e7ici davranmak gerekiyor.\u00bb / GPT \u00abGenel e\u011filim a\u015fa\u011f\u0131 olsa da sert d\u00fc\u015fen hisselerde tepki riski y\u00fcksek; yeni i\u015flem i\u00e7in daha s\u0131n\u0131rl\u0131 gerileyen SPY'da sat\u0131\u015f taraf\u0131n\u0131 tercih ediyorum.\u00bb",
   "07.12 17:45 B6  A\u00c7I\u011eA SATI\u015e SPY 177 adet \u2248 127,952 $ (1:4) @ 722.89 (TP 712.05, SL 730.12; ikisi de hemfikir, g\u00fcven 0.52)",
@@ -30338,7 +30335,10 @@
   "15.12 11:46 N  GPT news failed: OpenAI account problem: 429 credit_balance_exhausted: You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settin",
   "15.12 11:46 N  NEWS (7 new) score -0.25 conf 0.40: Dolar 21 ayl\u0131k zirveye yak\u0131n (106) ve Fed'i \u015fahin g\u00f6steren haberler alt\u0131n i\u00e7in bask\u0131 yarat\u0131yor; Avustralya Merkez Bankas\u0131'n\u0131n alt\u0131n\u0131n yakla\u015f\u0131k yar\u0131s\u0131n\u0131 satmas\u0131 arz taraf\u0131nda da negatif. Buna kar\u015f\u0131l\u0131k petrol fiyatlar\u0131n\u0131n d\u00fc\u015fmesinin enflasyon endi\u015felerini azaltmas\u0131 ve risk-off ortam\u0131ndaki jeopolitik gerginlikler (Ukrayna, Orta Do\u011fu) k\u0131smen destekleyici; bu nedenle sinyal kar\u0131\u015f\u0131k ve g\u00fcven d\u00fc\u015f\u00fck.",
   "15.12 11:57 N  GPT news failed: OpenAI account problem: 429 credit_balance_exhausted: You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settin",
-  "15.12 11:57 N  NEWS (6 new) score -0.30 conf 0.50: Dolar endeksi 21 ayl\u0131k zirveye (yakla\u015f\u0131k 106) y\u00fckselirken ve Fed'in \u015fahin oldu\u011fu y\u00f6n\u00fcnde haberler gelirken alt\u0131n \u00fczerindeki bask\u0131 art\u0131yor; ayr\u0131ca Avustralya merkez bankas\u0131n\u0131n alt\u0131n sat\u0131\u015f\u0131 sentiment'i zay\u0131flat\u0131yor. Buna kar\u015f\u0131l\u0131k petrol fiyatlar\u0131n\u0131n d\u00fc\u015fmesi enflasyon kayg\u0131s\u0131n\u0131 azalt\u0131yor ve Ukrayna/Orta Do\u011fu gerilimleri jeopolitik talebi destekliyor; ancak bu unsurlar dolar g\u00fcc\u00fc taraf\u0131ndan s\u0131n\u0131rlan\u0131yor ve ABD PPI verisi yakla\u015f\u0131rken y\u00f6n belirsiz."
+  "15.12 11:57 N  NEWS (6 new) score -0.30 conf 0.50: Dolar endeksi 21 ayl\u0131k zirveye (yakla\u015f\u0131k 106) y\u00fckselirken ve Fed'in \u015fahin oldu\u011fu y\u00f6n\u00fcnde haberler gelirken alt\u0131n \u00fczerindeki bask\u0131 art\u0131yor; ayr\u0131ca Avustralya merkez bankas\u0131n\u0131n alt\u0131n sat\u0131\u015f\u0131 sentiment'i zay\u0131flat\u0131yor. Buna kar\u015f\u0131l\u0131k petrol fiyatlar\u0131n\u0131n d\u00fc\u015fmesi enflasyon kayg\u0131s\u0131n\u0131 azalt\u0131yor ve Ukrayna/Orta Do\u011fu gerilimleri jeopolitik talebi destekliyor; ancak bu unsurlar dolar g\u00fcc\u00fc taraf\u0131ndan s\u0131n\u0131rlan\u0131yor ve ABD PPI verisi yakla\u015f\u0131rken y\u00f6n belirsiz.",
+  "15.12 12:02 AF  Fable S\u0130NYAL EURUSD SATI\u015e @ 1.07418 (stop %0.12, hedef %0.2, g\u00fcven 0.56, risk 1.01 USD): Dolar 21 ay\u0131n zirvesinde, 1 saatlik ve 4 saatlik e\u011filim a\u015fa\u011f\u0131; 15 dakikal\u0131k tepki 1.0747-1.0749 direncinden geri d\u00f6nd\u00fc. Stop 12 saatlik zirv",
+  "15.12 12:02 AG  GPT cevap vermedi: OpenAI account problem: 429 credit_balance_exhausted: You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settin",
+  "15.12 12:02 AD  DeepSeek S\u0130NYAL SILVER SATI\u015e @ 42.8514 (stop %0.64, hedef %2.04, g\u00fcven 0.62, risk 1.37 USD): 1 saatlik ve 4 saatlik g\u00f6stergeler d\u00fc\u015f\u00fc\u015f e\u011filiminde; 15 dakikal\u0131k s\u0131\u00e7rama 43.05 direncinden d\u00f6nd\u00fc ve dolar g\u00fcc\u00fc g\u00fcm\u00fc\u015f\u00fc bask\u0131l\u0131yor. K\u0131sa pozi"
  ],
  "gold_big": {
   "account": {
@@ -30525,10 +30525,6 @@
   },
   "equity_curve": [
    [
-    1796191862,
-    4963.78
-   ],
-   [
     1796192041,
     4963.78
    ],
@@ -42522,6 +42518,10 @@
    ],
    [
     1797325079,
+    4963.78
+   ],
+   [
+    1797325346,
     4963.78
    ]
   ],
@@ -42637,10 +42637,6 @@
   },
   "equity_curve": [
    [
-    1796191862,
-    4975.18
-   ],
-   [
     1796192041,
     4975.18
    ],
@@ -54634,6 +54630,10 @@
    ],
    [
     1797325079,
+    4975.18
+   ],
+   [
+    1797325346,
     4975.18
    ]
   ],
@@ -54719,10 +54719,6 @@
   },
   "equity_curve": [
    [
-    1796191862,
-    4993.28
-   ],
-   [
     1796192041,
     4993.28
    ],
@@ -66716,6 +66712,10 @@
    ],
    [
     1797325079,
+    4993.28
+   ],
+   [
+    1797325346,
     4993.28
    ]
   ]
@@ -66926,10 +66926,6 @@
   },
   "equity_curve": [
    [
-    1796191862,
-    4969.22
-   ],
-   [
     1796192041,
     4969.22
    ],
@@ -78923,6 +78919,10 @@
    ],
    [
     1797325079,
+    4969.22
+   ],
+   [
+    1797325346,
     4969.22
    ]
   ],
@@ -83210,10 +83210,6 @@
    "last_check_ms": 0
   },
   "equity_curve": [
-   [
-    1796191862,
-    5297.35
-   ],
    [
     1796192041,
     5297.35
@@ -95209,6 +95205,10 @@
    [
     1797325079,
     4891.76
+   ],
+   [
+    1797325346,
+    4891.76
    ]
   ],
   "news_calls": {
@@ -96943,10 +96943,6 @@
    "equity": 124823.44
   },
   "equity_curve": [
-   [
-    1796191862,
-    128183.18
-   ],
    [
     1796192041,
     128183.18
@@ -108942,6 +108938,10 @@
    [
     1797325079,
     124823.44
+   ],
+   [
+    1797325346,
+    124823.44
    ]
   ],
   "open": {},
@@ -109124,10 +109124,6 @@
    "last_check_ms": 0
   },
   "equity_curve": [
-   [
-    1796191862,
-    4876.96
-   ],
    [
     1796192041,
     4876.96
@@ -121122,6 +121118,10 @@
    ],
    [
     1797325079,
+    4876.96
+   ],
+   [
+    1797325346,
     4876.96
    ]
   ],
@@ -121380,10 +121380,6 @@
   },
   "equity_curve": [
    [
-    1796191862,
-    100
-   ],
-   [
     1796192041,
     100
    ],
@@ -133377,6 +133373,10 @@
    ],
    [
     1797325079,
+    100
+   ],
+   [
+    1797325346,
     100
    ]
   ],
@@ -133840,8 +133840,8 @@
    "NVDA": 1797247800000,
    "AAPL": 1797247800000,
    "TSLA": 1797247800000,
-   "BRENT": 1797323400000,
-   "WTI": 1797323400000
+   "BRENT": 1797324300000,
+   "WTI": 1797324300000
   },
   "cal": {
    "ts": 1797247945815,
@@ -133883,7 +133883,22 @@
   "account": {
    "balance": 8.44079756758497,
    "start": 10,
-   "positions": [],
+   "positions": [
+    {
+     "id": "8029e5cc",
+     "symbol": "EURUSD",
+     "side": "short",
+     "qty": 780,
+     "entry": 1.0741798258724213,
+     "tp": 1.0720314662206765,
+     "sl": 1.0754688416634683,
+     "opened_ms": 1797325265649,
+     "entry_cost": 0.0,
+     "max_hold_min": 360,
+     "margin": 8.378602641804887,
+     "note": "Dolar 21 ay\u0131n zirvesinde, 1 saatlik ve 4 saatlik e\u011filim a\u015fa\u011f\u0131; 15 dakikal\u0131k tepki 1.0747-1.0749 direncinden geri d\u00f6nd\u00fc. Stop 12 saatlik zirvenin \u00fcst\u00fcnde (yakla\u015f\u0131k 1.0755), hedef 1.0728 dibinin alt\u0131nda yakla\u015f\u0131k 1.0720; PPI verisi risk oldu\u011fu"
+    }
+   ],
    "trades": [
     {
      "id": "16375211",
@@ -133948,7 +133963,7 @@
    ],
    "day": {
     "date": "2026-12-15",
-    "trades": 0,
+    "trades": 1,
     "pnl": 0.0,
     "stopped": false
    },
@@ -135474,22 +135489,26 @@
    [
     1797325079,
     8.44
+   ],
+   [
+    1797325346,
+    8.4
    ]
   ],
   "day": {
    "date": "2026-12-15",
-   "asks": 1
+   "asks": 2
   },
   "seen": {
-   "GOLD": 1797323400000,
-   "SILVER": 1797323400000,
-   "EURUSD": 1797323400000,
-   "GBPUSD": 1797323400000,
-   "BRENT": 1797323400000,
-   "WTI": 1797323400000,
-   "US500": 1797323400000,
-   "BTC": 1797323400000,
-   "ETH": 1797323400000,
+   "GOLD": 1797324300000,
+   "SILVER": 1797324300000,
+   "EURUSD": 1797324300000,
+   "GBPUSD": 1797324300000,
+   "BRENT": 1797324300000,
+   "WTI": 1797324300000,
+   "US500": 1797324300000,
+   "BTC": 1797324300000,
+   "ETH": 1797324300000,
    "NVDA": 1797247800000,
    "AAPL": 1797247800000,
    "TSLA": 1797247800000
@@ -135501,7 +135520,8 @@
    "BTC": 1796823980043,
    "GBPUSD": 1796934042862,
    "GOLD": 1797323641811,
-   "WTI": 1797248008715
+   "WTI": 1797248008715,
+   "EURUSD": 1797325256573
   },
   "cal": {
    "ts": 1797323640909,
@@ -135525,10 +135545,10 @@
    ],
    "ok": true
   },
-  "last_ask": 1797323641811,
+  "last_ask": 1797325256573,
   "view": {
-   "ts": 1797323650526,
-   "claude": "Gold \u2014 short (0.56): Dolar 21 ay\u0131n zirvesinde, Fed faiz art\u0131r\u0131m\u0131 beklentisi ve merkez bankas\u0131 alt\u0131n sat\u0131\u015f\u0131 alt\u0131n\u0131 bask\u0131l\u0131yor; fiyat 3733-3735 direncine (4s EMA50, 1s EMA200) yapt\u0131\u011f\u0131 tepki y\u00fckseli\u015finden a\u015fa\u011f\u0131 d\u00f6n\u00fcyor. Stop direncin ve son tepenin \u00fcst\u00fcnde, hedef ",
+   "ts": 1797325265648,
+   "claude": "EUR/USD \u2014 short (0.56): Dolar 21 ay\u0131n zirvesinde, 1 saatlik ve 4 saatlik e\u011filim a\u015fa\u011f\u0131; 15 dakikal\u0131k tepki 1.0747-1.0749 direncinden geri d\u00f6nd\u00fc. Stop 12 saatlik zirvenin \u00fcst\u00fcnde (yakla\u015f\u0131k 1.0755), hedef 1.0728 dibinin alt\u0131nda yakla\u015f\u0131k 1.0720; PPI verisi risk oldu\u011fu",
    "gpt": "claude-fable-5-2"
   },
   "signals": [
@@ -135576,6 +135596,21 @@
     "close_by_ms": 1796935500000,
     "confidence": 0.57,
     "reason": "Fed faiz art\u0131r\u0131p devam\u0131n\u0131 i\u015faret etti, dolar 20 ay\u0131n zirvesinde ve hisseler sert d\u00fc\u015f\u00fcyor; 1 saatlik ve 15 dakikal\u0131k trend a\u015fa\u011f\u0131, fiyat 5 g\u00fcnl\u00fck dibi k\u0131rd\u0131. A\u015f\u0131r\u0131 sat\u0131m kaynakl\u0131 tepki riskine kar\u015f\u0131 sto"
+   },
+   {
+    "id": "1f92c7b5",
+    "member": "fable",
+    "t_ms": 1797325265649,
+    "expires_ms": 1797326165649,
+    "sym": "EURUSD",
+    "mt5": "EURUSDm#",
+    "side": "short",
+    "ref_price": 1.074229,
+    "stop_pct": 0.12,
+    "target_pct": 0.2,
+    "close_by_ms": 1797346850896,
+    "confidence": 0.56,
+    "reason": "Dolar 21 ay\u0131n zirvesinde, 1 saatlik ve 4 saatlik e\u011filim a\u015fa\u011f\u0131; 15 dakikal\u0131k tepki 1.0747-1.0749 direncinden geri d\u00f6nd\u00fc. Stop 12 saatlik zirvenin \u00fcst\u00fcnde (yakla\u015f\u0131k 1.0755), hedef 1.0728 dibinin alt\u0131nda"
    }
   ]
  },
@@ -137113,29 +137148,33 @@
    [
     1797325079,
     10
+   ],
+   [
+    1797325346,
+    10
    ]
   ],
   "day": {
    "date": "2026-12-15",
-   "asks": 1
+   "asks": 2
   },
   "seen": {
-   "GOLD": 1797323400000,
-   "SILVER": 1797323400000,
-   "EURUSD": 1797323400000,
-   "GBPUSD": 1797323400000,
-   "BRENT": 1797323400000,
-   "WTI": 1797323400000,
-   "US500": 1797323400000,
-   "BTC": 1797323400000,
-   "ETH": 1797323400000,
+   "GOLD": 1797324300000,
+   "SILVER": 1797324300000,
+   "EURUSD": 1797324300000,
+   "GBPUSD": 1797324300000,
+   "BRENT": 1797324300000,
+   "WTI": 1797324300000,
+   "US500": 1797324300000,
+   "BTC": 1797324300000,
+   "ETH": 1797324300000,
    "NVDA": 1797247800000,
    "AAPL": 1797247800000,
    "TSLA": 1797247800000
   },
   "last_sym": {
    "BRENT": 1796986970013,
-   "EURUSD": 1796652145939,
+   "EURUSD": 1797325266326,
    "GOLD": 1797323651077,
    "SILVER": 1796984979033,
    "AAPL": 1796655611784,
@@ -137166,7 +137205,7 @@
    ],
    "ok": true
   },
-  "last_ask": 1797323651077,
+  "last_ask": 1797325266326,
   "view": {
    "ts": 1796986977007,
    "claude": "Brent crude oil \u2014 wait (0.90): Saatlik ve 15 dakikal\u0131k yap\u0131 d\u00fc\u015f\u00fc\u015f y\u00f6n\u00fcnde, ancak a\u015f\u0131r\u0131 d\u00fc\u015f\u00fck RSI ve fiyat\u0131n 83,03 dibine yak\u0131nl\u0131\u011f\u0131 yeni k\u0131sa pozisyonda sert tepki riskini art\u0131r\u0131yor. H\u00fcrm\u00fcz'deki tanker sald\u0131r\u0131s\u0131 haberleri arz riski yaratarak d\u00fc\u015f\u00fc\u015f tezine ters d\u00fc\u015f\u00fcyor; k\u0131r",
@@ -137177,7 +137216,22 @@
   "account": {
    "balance": 9.076676330508134,
    "start": 10,
-   "positions": [],
+   "positions": [
+    {
+     "id": "eb992252",
+     "symbol": "SILVER",
+     "side": "short",
+     "qty": 5,
+     "entry": 42.85141875,
+     "tp": 41.9772498075,
+     "sl": 43.12566783,
+     "opened_ms": 1797325346672,
+     "entry_cost": 0.0,
+     "max_hold_min": 480,
+     "margin": 2.1425709375,
+     "note": "1 saatlik ve 4 saatlik g\u00f6stergeler d\u00fc\u015f\u00fc\u015f e\u011filiminde; 15 dakikal\u0131k s\u0131\u00e7rama 43.05 direncinden d\u00f6nd\u00fc ve dolar g\u00fcc\u00fc g\u00fcm\u00fc\u015f\u00fc bask\u0131l\u0131yor. K\u0131sa pozisyon i\u00e7in stop 43.15 \u00fczeri, hedef 42.00 seviyesi."
+    }
+   ],
    "trades": [
     {
      "id": "93c6d084",
@@ -137322,7 +137376,7 @@
    ],
    "day": {
     "date": "2026-12-15",
-    "trades": 0,
+    "trades": 1,
     "pnl": 0.7026673571777309,
     "stopped": false
    },
@@ -138848,22 +138902,26 @@
    [
     1797325079,
     9.08
+   ],
+   [
+    1797325346,
+    8.96
    ]
   ],
   "day": {
    "date": "2026-12-15",
-   "asks": 1
+   "asks": 2
   },
   "seen": {
-   "GOLD": 1797323400000,
-   "SILVER": 1797323400000,
-   "EURUSD": 1797323400000,
-   "GBPUSD": 1797323400000,
-   "BRENT": 1797323400000,
-   "WTI": 1797323400000,
-   "US500": 1797323400000,
-   "BTC": 1797323400000,
-   "ETH": 1797323400000,
+   "GOLD": 1797324300000,
+   "SILVER": 1797324300000,
+   "EURUSD": 1797324300000,
+   "GBPUSD": 1797324300000,
+   "BRENT": 1797324300000,
+   "WTI": 1797324300000,
+   "US500": 1797324300000,
+   "BTC": 1797324300000,
+   "ETH": 1797324300000,
    "NVDA": 1797247800000,
    "AAPL": 1797247800000,
    "TSLA": 1797247800000
@@ -138871,7 +138929,7 @@
   "last_sym": {
    "BRENT": 1797248046559,
    "EURUSD": 1796987848597,
-   "SILVER": 1796984986022,
+   "SILVER": 1797325267319,
    "BTC": 1796823993576,
    "GBPUSD": 1796934061245,
    "US500": 1796745421759,
@@ -138916,10 +138974,10 @@
    ],
    "ok": false
   },
-  "last_ask": 1797323651951,
+  "last_ask": 1797325267319,
   "view": {
-   "ts": 1797323737190,
-   "claude": "Gold \u2014 wait (0.15): 4 saatlik trend belirsiz, 1 saatlik d\u00fc\u015f\u00fc\u015fe ra\u011fmen haberler kar\u0131\u015f\u0131k ve fiyat dirence yak\u0131n de\u011fil; ger\u00e7ek bir kenar yok, bekliyorum.",
+   "ts": 1797325346672,
+   "claude": "Silver \u2014 short (0.62): 1 saatlik ve 4 saatlik g\u00f6stergeler d\u00fc\u015f\u00fc\u015f e\u011filiminde; 15 dakikal\u0131k s\u0131\u00e7rama 43.05 direncinden d\u00f6nd\u00fc ve dolar g\u00fcc\u00fc g\u00fcm\u00fc\u015f\u00fc bask\u0131l\u0131yor. K\u0131sa pozisyon i\u00e7in stop 43.15 \u00fczeri, hedef 42.00 seviyesi.",
    "gpt": "deepseek-v4-pro"
   },
   "signals": [
@@ -139027,6 +139085,21 @@
     "close_by_ms": 1797281100000,
     "confidence": 0.55,
     "reason": "1 saatlik d\u00fc\u015f\u00fc\u015f trendi i\u00e7inde 15 dakikal\u0131k RSI 79'dan 75'e d\u00f6nerek a\u015f\u0131r\u0131 al\u0131m sonras\u0131 zay\u0131flama g\u00f6steriyor; fiyat 86.13 direncinin hemen alt\u0131nda. Stop 86.30 \u00fczerine, hedef 84.25 b\u00f6lgesine."
+   },
+   {
+    "id": "93354c3f",
+    "member": "deepseek",
+    "t_ms": 1797325346672,
+    "expires_ms": 1797326246672,
+    "sym": "SILVER",
+    "mt5": "SILVERm#",
+    "side": "short",
+    "ref_price": 42.875,
+    "stop_pct": 0.64,
+    "target_pct": 2.04,
+    "close_by_ms": 1797354066712,
+    "confidence": 0.62,
+    "reason": "1 saatlik ve 4 saatlik g\u00f6stergeler d\u00fc\u015f\u00fc\u015f e\u011filiminde; 15 dakikal\u0131k s\u0131\u00e7rama 43.05 direncinden d\u00f6nd\u00fc ve dolar g\u00fcc\u00fc g\u00fcm\u00fc\u015f\u00fc bask\u0131l\u0131yor. K\u0131sa pozisyon i\u00e7in stop 43.15 \u00fczeri, hedef 42.00 seviyesi."
    }
   ]
  }
