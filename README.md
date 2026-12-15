@@ -1,16 +1,16 @@
 # trade-lab — SANAL işlem denemesi
 
 > ⚠️ Bu tamamen **sanal (paper) trading**. Hiçbir borsaya emir gitmez, gerçek para yoktur.
-> Son güncelleme: 14.12.2026 14:50 (İstanbul)
+> Son güncelleme: 15.12.2026 11:35 (İstanbul)
 
 ## Bot A — Kripto 1 saatlik trend (x1)
 
 | | Bugün | Toplam |
 |---|---|---|
-| Net kâr/zarar | +74.10 $ | +346.61 $ |
-| İşlem sayısı | 2 | 9 |
-| Kazanma oranı | %100.0 | %77.8 |
-| Ödenen komisyon/spread | 3.44 $ | 15.07 $ |
+| Net kâr/zarar | +0.00 $ | +346.61 $ |
+| İşlem sayısı | 0 | 9 |
+| Kazanma oranı | %0.0 | %77.8 |
+| Ödenen komisyon/spread | 0.00 $ | 15.07 $ |
 
 **Hesap değeri: 5,346.61 $** (başlangıç 5,000 $, +346.61 $ / %+6.93)
 
@@ -35,7 +35,7 @@ Son işlemler:
 
 **Hesap değeri: 4,891.76 $** (başlangıç 5,000 $, -108.24 $ / %-2.16)
 
-Son haber analizi (14.12 14:47): Claude puan **+0.05**, güven 0.20 — Son başlıkların çoğu altın fiyatıyla doğrudan ilgisi olmayan olaylar (deprem, uçuş iptalleri, şirket anlaşmaları). Fed beklentisi, dolar, enflasyon veya yeni bir savaş tırmanışı içeren önemli bir haber yok; İsrail kabinesinin soruşturma onayı ve Fas–İsrail diplomasisi sınırlı bir jeopolitik etki taşıyor, bu da hafif bir güvenli liman talebi yaratabilir ama beklenen etki çok küçük.
+Son haber analizi (15.12 11:33): Claude puan **-0.50**, güven 0.60 — Dolar endeksi 21 aylık zirveye yakın (~106) ve "hawkish Fed" vurgusu altın için baskı oluşturuyor; Avustralya Merkez Bankası'nın altınının yaklaşık yarısını satması da arz yönlü olumsuz bir sinyal. Jeopolitik haberler (Ukrayna, Husi füzesi, G20) büyük ölçüde bilinen gelişmeler olduğu için güvenli liman talebini belirgin biçimde artırmıyor; ancak bugünkü ABD PPI verisi kısa vadede oynaklık yaratabileceğinden güveni sınırlı tutuyorum.
 
 Son işlemler:
 
@@ -135,34 +135,26 @@ Son işlemler:
 
 | | Bugün | Toplam |
 |---|---|---|
-| Net kâr/zarar | +0.00 $ | -1.63 $ |
-| İşlem sayısı | 0 | 6 |
-| Kazanma oranı | %0.0 | %16.7 |
+| Net kâr/zarar | +0.70 $ | -0.92 $ |
+| İşlem sayısı | 1 | 7 |
+| Kazanma oranı | %100.0 | %28.6 |
 | Ödenen komisyon/spread | 0.00 $ | 0.00 $ |
 
-**Hesap değeri: 8.14 $** (başlangıç 10 $, -1.86 $ / %-18.60)
-
-Açık pozisyonlar: BRENT short @ 85.78 (TP 84.23 / SL 86.29)
+**Hesap değeri: 9.08 $** (başlangıç 10 $, -0.92 $ / %-9.23)
 
 Son işlemler:
 
 | Kapanış | Parite | Yön | Sonuç | Neden |
 |---|---|---|---|---|
+| 15.12 08:07 | BRENT | short | +0.70 $ | time limit |
 | 11.12 21:30 | EURUSD | short | +1.30 $ | take profit |
 | 11.12 14:06 | SILVER | short | -1.22 $ | stop |
 | 10.12 23:46 | GBPUSD | short | -0.10 $ | time limit |
 | 08.12 15:50 | GBPUSD | short | -0.38 $ | time limit |
-| 07.12 21:04 | EURUSD | short | -0.08 $ | time limit |
 
 ## Son olaylar
 
 ```
-14.12 03:17 AG  GPT cevap vermedi: OpenAI account problem: 429 credit_balance_exhausted: You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settin
-14.12 03:17 AD  DeepSeek GOLD: long dedi ama en küçük işlem bile risk sınırını aşıyor, açılmadı
-14.12 14:02 A  CLOSE BNBUSDT short take profit: +35.29 USD
-14.12 14:02 N  GPT news failed: OpenAI account problem: 429 credit_balance_exhausted: You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settin
-14.12 14:02 N  NEWS (15 new) score +0.05 conf 0.30: Yeni başlıkların çoğu altın fiyatını doğrudan etkileyecek nitelikte değil; Çin depremi, BP'nin Kuzey Denizi'nden çıkışı, havayolu aksaklıkları ve Nijerya çatışma raporu gibi haberler sınırlı etki yaratır. Merkez bankası, enflasyon, Fed beklentileri veya dolar üzerine yeni bir sinyal bulunmadığından hafif pozitif-nötr bir görünüm çok zayıf bir güvenli liman etkisiyle sınırlı kalır.
-14.12 14:20 A  CLOSE XRPUSDT short take profit: +38.80 USD
 14.12 14:35 S3  GPT: OpenAI account problem: 429 credit_balance_exhausted: You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settin
 14.12 14:35 S3  KURUL BRENT: işlem yok, üç üyeden biri cevap vermedi
 14.12 14:35 AF  Fable WTI: işlem yok, bekle. 1 saatlik trend aşağı olsa da 15 dakikalıkta yükselen dipler sürüyor ve dönüş teyit edilmedi; fiyat 79.0 civarındaki asıl dirence (1s EMA50)
@@ -172,6 +164,12 @@ Son işlemler:
 14.12 14:35 N  NEWS (0 new) score +0.05 conf 0.20: Yeni başlıkların çoğu altın fiyatını doğrudan etkileyecek nitelikte değil: Çin depremi, Hindistan maden kazası, BP'nin Kuzey Denizi'nden çıkışı ve Trump-İsrail görüşmesi gibi haberler jeopolitik risk, Fed beklentileri, dolar veya enflasyon kanalıyla belirgin bir etki yaratmıyor. Hafif pozitif eğilim yalnızca genel risk-kaçınma algısından kaynaklanabilir, bu yüzden skor sıfıra yakın tutuldu ve güven düşük.
 14.12 14:47 N  GPT news failed: OpenAI account problem: 429 credit_balance_exhausted: You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settin
 14.12 14:47 N  NEWS (1 new) score +0.05 conf 0.20: Son başlıkların çoğu altın fiyatıyla doğrudan ilgisi olmayan olaylar (deprem, uçuş iptalleri, şirket anlaşmaları). Fed beklentisi, dolar, enflasyon veya yeni bir savaş tırmanışı içeren önemli bir haber yok; İsrail kabinesinin soruşturma onayı ve Fas–İsrail diplomasisi sınırlı bir jeopolitik etki taşıyor, bu da hafif bir güvenli liman talebi yaratabilir ama beklenen etki çok küçük.
+15.12 11:35 N  GPT news failed: OpenAI account problem: 429 credit_balance_exhausted: You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settin
+15.12 11:35 N  NEWS (45 new) score -0.50 conf 0.60: Dolar endeksi 21 aylık zirveye yakın (~106) ve "hawkish Fed" vurgusu altın için baskı oluşturuyor; Avustralya Merkez Bankası'nın altınının yaklaşık yarısını satması da arz yönlü olumsuz bir sinyal. Jeopolitik haberler (Ukrayna, Husi füzesi, G20) büyük ölçüde bilinen gelişmeler olduğu için güvenli liman talebini belirgin biçimde artırmıyor; ancak bugünkü ABD PPI verisi kısa vadede oynaklık yaratabileceğinden güveni sınırlı tutuyorum.
+15.12 11:35 AF  Fable GOLD: short dedi ama en küçük işlem bile risk sınırını aşıyor, açılmadı
+15.12 11:35 AG  GPT cevap vermedi: OpenAI account problem: 429 credit_balance_exhausted: You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settin
+15.12 11:35 AD  KAPANDI BRENT short time limit: +0.70 USD (gölge hesap, bakiye 9.08)
+15.12 11:35 AD  DeepSeek GOLD: işlem yok, bekle. 4 saatlik trend belirsiz, 1 saatlik düşüşe rağmen haberler karışık ve fiyat dirence yakın değil; gerçek bir kenar yok, bekliyorum.
 ```
 
 Günlük analiz raporları: `reports/` klasörü. Ayarlar: `config.yaml`.
