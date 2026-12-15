@@ -1,7 +1,7 @@
 # trade-lab — SANAL işlem denemesi
 
 > ⚠️ Bu tamamen **sanal (paper) trading**. Hiçbir borsaya emir gitmez, gerçek para yoktur.
-> Son güncelleme: 15.12.2026 11:54 (İstanbul)
+> Son güncelleme: 15.12.2026 11:57 (İstanbul)
 
 ## Bot A — Kripto 1 saatlik trend (x1)
 
@@ -35,7 +35,7 @@ Son işlemler:
 
 **Hesap değeri: 4,891.76 $** (başlangıç 5,000 $, -108.24 $ / %-2.16)
 
-Son haber analizi (15.12 11:45): Claude puan **-0.25**, güven 0.40 — Dolar 21 aylık zirveye yakın (106) ve Fed'i şahin gösteren haberler altın için baskı yaratıyor; Avustralya Merkez Bankası'nın altının yaklaşık yarısını satması arz tarafında da negatif. Buna karşılık petrol fiyatlarının düşmesinin enflasyon endişelerini azaltması ve risk-off ortamındaki jeopolitik gerginlikler (Ukrayna, Orta Doğu) kısmen destekleyici; bu nedenle sinyal karışık ve güven düşük.
+Son haber analizi (15.12 11:57): Claude puan **-0.30**, güven 0.50 — Dolar endeksi 21 aylık zirveye (yaklaşık 106) yükselirken ve Fed'in şahin olduğu yönünde haberler gelirken altın üzerindeki baskı artıyor; ayrıca Avustralya merkez bankasının altın satışı sentiment'i zayıflatıyor. Buna karşılık petrol fiyatlarının düşmesi enflasyon kaygısını azaltıyor ve Ukrayna/Orta Doğu gerilimleri jeopolitik talebi destekliyor; ancak bu unsurlar dolar gücü tarafından sınırlanıyor ve ABD PPI verisi yaklaşırken yön belirsiz.
 
 Son işlemler:
 
@@ -155,8 +155,6 @@ Son işlemler:
 ## Son olaylar
 
 ```
-14.12 14:35 AF  Fable WTI: işlem yok, bekle. 1 saatlik trend aşağı olsa da 15 dakikalıkta yükselen dipler sürüyor ve dönüş teyit edilmedi; fiyat 79.0 civarındaki asıl dirence (1s EMA50)
-14.12 14:35 AG  GPT cevap vermedi: OpenAI account problem: 429 credit_balance_exhausted: You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settin
 14.12 14:35 AD  DeepSeek SİNYAL BRENT SATIŞ @ 85.7763 (stop %0.6, hedef %1.8, güven 0.55, risk 0.51 USD): 1 saatlik düşüş trendi içinde 15 dakikalık RSI 79'dan 75'e dönerek aşırı alım sonrası zayıflama gösteriyor; fiyat 86.13 direncinin hemen alt
 14.12 14:35 N  GPT news failed: OpenAI account problem: 429 credit_balance_exhausted: You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settin
 14.12 14:35 N  NEWS (0 new) score +0.05 conf 0.20: Yeni başlıkların çoğu altın fiyatını doğrudan etkileyecek nitelikte değil: Çin depremi, Hindistan maden kazası, BP'nin Kuzey Denizi'nden çıkışı ve Trump-İsrail görüşmesi gibi haberler jeopolitik risk, Fed beklentileri, dolar veya enflasyon kanalıyla belirgin bir etki yaratmıyor. Hafif pozitif eğilim yalnızca genel risk-kaçınma algısından kaynaklanabilir, bu yüzden skor sıfıra yakın tutuldu ve güven düşük.
@@ -170,6 +168,8 @@ Son işlemler:
 15.12 11:35 AD  DeepSeek GOLD: işlem yok, bekle. 4 saatlik trend belirsiz, 1 saatlik düşüşe rağmen haberler karışık ve fiyat dirence yakın değil; gerçek bir kenar yok, bekliyorum.
 15.12 11:46 N  GPT news failed: OpenAI account problem: 429 credit_balance_exhausted: You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settin
 15.12 11:46 N  NEWS (7 new) score -0.25 conf 0.40: Dolar 21 aylık zirveye yakın (106) ve Fed'i şahin gösteren haberler altın için baskı yaratıyor; Avustralya Merkez Bankası'nın altının yaklaşık yarısını satması arz tarafında da negatif. Buna karşılık petrol fiyatlarının düşmesinin enflasyon endişelerini azaltması ve risk-off ortamındaki jeopolitik gerginlikler (Ukrayna, Orta Doğu) kısmen destekleyici; bu nedenle sinyal karışık ve güven düşük.
+15.12 11:57 N  GPT news failed: OpenAI account problem: 429 credit_balance_exhausted: You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settin
+15.12 11:57 N  NEWS (6 new) score -0.30 conf 0.50: Dolar endeksi 21 aylık zirveye (yaklaşık 106) yükselirken ve Fed'in şahin olduğu yönünde haberler gelirken altın üzerindeki baskı artıyor; ayrıca Avustralya merkez bankasının altın satışı sentiment'i zayıflatıyor. Buna karşılık petrol fiyatlarının düşmesi enflasyon kaygısını azaltıyor ve Ukrayna/Orta Doğu gerilimleri jeopolitik talebi destekliyor; ancak bu unsurlar dolar gücü tarafından sınırlanıyor ve ABD PPI verisi yaklaşırken yön belirsiz.
 ```
 
 Günlük analiz raporları: `reports/` klasörü. Ayarlar: `config.yaml`.
