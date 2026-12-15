@@ -1,7 +1,7 @@
 # trade-lab — SANAL işlem denemesi
 
 > ⚠️ Bu tamamen **sanal (paper) trading**. Hiçbir borsaya emir gitmez, gerçek para yoktur.
-> Son güncelleme: 15.12.2026 12:18 (İstanbul)
+> Son güncelleme: 15.12.2026 12:22 (İstanbul)
 
 ## Bot A — Kripto 1 saatlik trend (x1)
 
@@ -35,7 +35,7 @@ Son işlemler:
 
 **Hesap değeri: 4,891.76 $** (başlangıç 5,000 $, -108.24 $ / %-2.16)
 
-Son haber analizi (15.12 12:09): Claude puan **-0.35**, güven 0.50 — Dolar endeksi 21 aylık zirveye (yaklaşık 106) yükselirken ve Fed'in şahin olduğu yönünde haberler gelirken altın üzerindeki baskı artıyor; ayrıca Avustralya merkez bankasının altın satışı sentiment'i zayıflatıyor. Buna karşılık petrol fiyatlarının düşmesi enflasyon kaygısını azaltıyor ve Ukrayna/Orta Doğu gerilimleri jeopolitik talebi destekliyor; ancak bu unsurlar dolar gücü tarafından sınırlanıyor ve ABD PPI verisi yaklaşırken yön belirsiz.
+Son haber analizi (15.12 12:21): Claude puan **-0.55**, güven 0.60 — Yeni haberlerde Fed Başkanı Warsh'un faiz artırımlarının süreceğine işaret etmesi ve iki ek artırım beklentisi, dolar endeksinin 21 aylık zirvede (~106) olması altın için baskılayıcı. Avustralya merkez bankasının altınının yaklaşık yarısını satması da arz yönünden olumsuz; buna karşılık lehte kalan tek sinyal eski bir haberdeki petrol fiyatı düşüşünün enflasyon kaygısını azaltması ve güvenli liman talebini artıran jeopolitik gerilimlerin sürmesi, bu yüzden güveni sınırlı tutuyorum.
 
 Son işlemler:
 
@@ -142,7 +142,7 @@ Son işlemler:
 | Kazanma oranı | %100.0 | %28.6 |
 | Ödenen komisyon/spread | 0.00 $ | 0.00 $ |
 
-**Hesap değeri: 8.96 $** (başlangıç 10 $, -1.04 $ / %-10.41)
+**Hesap değeri: 9.01 $** (başlangıç 10 $, -0.99 $ / %-9.91)
 
 Açık pozisyonlar: SILVER short @ 42.85 (TP 41.98 / SL 43.13)
 
@@ -159,8 +159,6 @@ Son işlemler:
 ## Son olaylar
 
 ```
-15.12 11:35 N  GPT news failed: OpenAI account problem: 429 credit_balance_exhausted: You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settin
-15.12 11:35 N  NEWS (45 new) score -0.50 conf 0.60: Dolar endeksi 21 aylık zirveye yakın (~106) ve "hawkish Fed" vurgusu altın için baskı oluşturuyor; Avustralya Merkez Bankası'nın altınının yaklaşık yarısını satması da arz yönlü olumsuz bir sinyal. Jeopolitik haberler (Ukrayna, Husi füzesi, G20) büyük ölçüde bilinen gelişmeler olduğu için güvenli liman talebini belirgin biçimde artırmıyor; ancak bugünkü ABD PPI verisi kısa vadede oynaklık yaratabileceğinden güveni sınırlı tutuyorum.
 15.12 11:35 AF  Fable GOLD: short dedi ama en küçük işlem bile risk sınırını aşıyor, açılmadı
 15.12 11:35 AG  GPT cevap vermedi: OpenAI account problem: 429 credit_balance_exhausted: You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settin
 15.12 11:35 AD  KAPANDI BRENT short time limit: +0.70 USD (gölge hesap, bakiye 9.08)
@@ -174,6 +172,8 @@ Son işlemler:
 15.12 12:02 AD  DeepSeek SİNYAL SILVER SATIŞ @ 42.8514 (stop %0.64, hedef %2.04, güven 0.62, risk 1.37 USD): 1 saatlik ve 4 saatlik göstergeler düşüş eğiliminde; 15 dakikalık sıçrama 43.05 direncinden döndü ve dolar gücü gümüşü baskılıyor. Kısa pozi
 15.12 12:10 N  GPT news failed: OpenAI account problem: 429 credit_balance_exhausted: You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settin
 15.12 12:10 N  NEWS (8 new) score -0.35 conf 0.50: 
+15.12 12:22 N  GPT news failed: OpenAI account problem: 429 credit_balance_exhausted: You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settin
+15.12 12:22 N  NEWS (7 new) score -0.55 conf 0.60: Yeni haberlerde Fed Başkanı Warsh'un faiz artırımlarının süreceğine işaret etmesi ve iki ek artırım beklentisi, dolar endeksinin 21 aylık zirvede (~106) olması altın için baskılayıcı. Avustralya merkez bankasının altınının yaklaşık yarısını satması da arz yönünden olumsuz; buna karşılık lehte kalan tek sinyal eski bir haberdeki petrol fiyatı düşüşünün enflasyon kaygısını azaltması ve güvenli liman talebini artıran jeopolitik gerilimlerin sürmesi, bu yüzden güveni sınırlı tutuyorum.
 ```
 
 Günlük analiz raporları: `reports/` klasörü. Ayarlar: `config.yaml`.
