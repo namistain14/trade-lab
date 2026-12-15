@@ -1,7 +1,7 @@
 # trade-lab — SANAL işlem denemesi
 
 > ⚠️ Bu tamamen **sanal (paper) trading**. Hiçbir borsaya emir gitmez, gerçek para yoktur.
-> Son güncelleme: 15.12.2026 11:42 (İstanbul)
+> Son güncelleme: 15.12.2026 11:46 (İstanbul)
 
 ## Bot A — Kripto 1 saatlik trend (x1)
 
@@ -35,7 +35,7 @@ Son işlemler:
 
 **Hesap değeri: 4,891.76 $** (başlangıç 5,000 $, -108.24 $ / %-2.16)
 
-Son haber analizi (15.12 11:33): Claude puan **-0.50**, güven 0.60 — Dolar endeksi 21 aylık zirveye yakın (~106) ve "hawkish Fed" vurgusu altın için baskı oluşturuyor; Avustralya Merkez Bankası'nın altınının yaklaşık yarısını satması da arz yönlü olumsuz bir sinyal. Jeopolitik haberler (Ukrayna, Husi füzesi, G20) büyük ölçüde bilinen gelişmeler olduğu için güvenli liman talebini belirgin biçimde artırmıyor; ancak bugünkü ABD PPI verisi kısa vadede oynaklık yaratabileceğinden güveni sınırlı tutuyorum.
+Son haber analizi (15.12 11:45): Claude puan **-0.25**, güven 0.40 — Dolar 21 aylık zirveye yakın (106) ve Fed'i şahin gösteren haberler altın için baskı yaratıyor; Avustralya Merkez Bankası'nın altının yaklaşık yarısını satması arz tarafında da negatif. Buna karşılık petrol fiyatlarının düşmesinin enflasyon endişelerini azaltması ve risk-off ortamındaki jeopolitik gerginlikler (Ukrayna, Orta Doğu) kısmen destekleyici; bu nedenle sinyal karışık ve güven düşük.
 
 Son işlemler:
 
@@ -155,8 +155,6 @@ Son işlemler:
 ## Son olaylar
 
 ```
-14.12 14:35 S3  GPT: OpenAI account problem: 429 credit_balance_exhausted: You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settin
-14.12 14:35 S3  KURUL BRENT: işlem yok, üç üyeden biri cevap vermedi
 14.12 14:35 AF  Fable WTI: işlem yok, bekle. 1 saatlik trend aşağı olsa da 15 dakikalıkta yükselen dipler sürüyor ve dönüş teyit edilmedi; fiyat 79.0 civarındaki asıl dirence (1s EMA50)
 14.12 14:35 AG  GPT cevap vermedi: OpenAI account problem: 429 credit_balance_exhausted: You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settin
 14.12 14:35 AD  DeepSeek SİNYAL BRENT SATIŞ @ 85.7763 (stop %0.6, hedef %1.8, güven 0.55, risk 0.51 USD): 1 saatlik düşüş trendi içinde 15 dakikalık RSI 79'dan 75'e dönerek aşırı alım sonrası zayıflama gösteriyor; fiyat 86.13 direncinin hemen alt
@@ -170,6 +168,8 @@ Son işlemler:
 15.12 11:35 AG  GPT cevap vermedi: OpenAI account problem: 429 credit_balance_exhausted: You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settin
 15.12 11:35 AD  KAPANDI BRENT short time limit: +0.70 USD (gölge hesap, bakiye 9.08)
 15.12 11:35 AD  DeepSeek GOLD: işlem yok, bekle. 4 saatlik trend belirsiz, 1 saatlik düşüşe rağmen haberler karışık ve fiyat dirence yakın değil; gerçek bir kenar yok, bekliyorum.
+15.12 11:46 N  GPT news failed: OpenAI account problem: 429 credit_balance_exhausted: You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settin
+15.12 11:46 N  NEWS (7 new) score -0.25 conf 0.40: Dolar 21 aylık zirveye yakın (106) ve Fed'i şahin gösteren haberler altın için baskı yaratıyor; Avustralya Merkez Bankası'nın altının yaklaşık yarısını satması arz tarafında da negatif. Buna karşılık petrol fiyatlarının düşmesinin enflasyon endişelerini azaltması ve risk-off ortamındaki jeopolitik gerginlikler (Ukrayna, Orta Doğu) kısmen destekleyici; bu nedenle sinyal karışık ve güven düşük.
 ```
 
 Günlük analiz raporları: `reports/` klasörü. Ayarlar: `config.yaml`.
