@@ -1,7 +1,7 @@
 # trade-lab — SANAL işlem denemesi
 
 > ⚠️ Bu tamamen **sanal (paper) trading**. Hiçbir borsaya emir gitmez, gerçek para yoktur.
-> Son güncelleme: 16.12.2026 18:49 (İstanbul)
+> Son güncelleme: 16.12.2026 18:52 (İstanbul)
 
 ## Bot A — Kripto 1 saatlik trend (x1)
 
@@ -35,7 +35,7 @@ Son işlemler:
 
 **Hesap değeri: 4,891.76 $** (başlangıç 5,000 $, -108.24 $ / %-2.16)
 
-Son haber analizi (16.12 18:40): Claude puan **-0.40**, güven 0.50 — Yeni haberlerde dolar ve getiriler yükseldiği için altın üzerinde baskı var; ABD'de imalat ve iş aktivitesinin yavaşlaması ise sınırlı bir destek sağlıyor. Jeopolitik haberler çoğunlukla eski ve fiyatlanmış olduğundan güvenli liman etkisi zayıf.
+Son haber analizi (16.12 18:52): Claude puan **-0.50**, güven 0.60 — Dolar 21 aylık zirvesine yakın seyrediyor ve tahvil getirileri yükseldiği için altın ve gümüş baskı altında; Fed'in faiz artırımı riski de konuşuluyor. Jeopolitik haberler (İran, Ukrayna, Riyad) güvenli liman talebini destekleyebilir, ancak bunlar büyük ölçüde eski ve fiyatlanmış olduğundan etkisi sınırlı kalır.
 
 Son işlemler:
 
@@ -110,7 +110,7 @@ Son işlemler:
 | Kazanma oranı | %0.0 | %0.0 |
 | Ödenen komisyon/spread | 0.00 $ | 0.00 $ |
 
-**Hesap değeri: 6.73 $** (başlangıç 10 $, -3.27 $ / %-32.68)
+**Hesap değeri: 6.84 $** (başlangıç 10 $, -3.16 $ / %-31.65)
 
 Açık pozisyonlar: ETH short @ 1330.05 (TP 1295.47 / SL 1348.68)
 
@@ -144,7 +144,7 @@ Son işlemler:
 | Kazanma oranı | %50.0 | %33.3 |
 | Ödenen komisyon/spread | 0.00 $ | 0.00 $ |
 
-**Hesap değeri: 9.36 $** (başlangıç 10 $, -0.64 $ / %-6.43)
+**Hesap değeri: 9.54 $** (başlangıç 10 $, -0.46 $ / %-4.63)
 
 Açık pozisyonlar: ETH short @ 1330.05 (TP 1299.20 / SL 1344.15)
 
@@ -161,10 +161,6 @@ Son işlemler:
 ## Son olaylar
 
 ```
-16.12 18:17 B6  karar turu: Claude «Endeksler günü artıda tutuyor ancak son bir saatte yatay-hafif zayıf bir seyir var; teknoloji tarafında kâr realizasyonu riski bulunuyor.» / GPT «-»
-16.12 18:17 AF  KAPANDI BRENT short stop (gap): -0.52 USD (gölge hesap, bakiye 6.31)
-16.12 18:17 AF  Fable SİNYAL ETH SATIŞ @ 1330.05 (stop %1.4, hedef %2.6, güven 0.58, risk 0.74 USD): 1 saatlik ve 15 dakikalık trend aşağı, 12 saatlik dip kırıldı ve kırılım sonrası tepki gelmeden satış sürüyor; güçlü dolar, Fed faiz artışı 
-16.12 18:17 AG  GPT cevap vermedi: OpenAI account problem: 429 credit_balance_exhausted: You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settin
 16.12 18:17 AD  KAPANDI WTI short stop (gap): -1.04 USD (gölge hesap, bakiye 8.63)
 16.12 18:17 AD  DeepSeek SİNYAL ETH SATIŞ @ 1330.05 (stop %1.06, hedef %2.32, güven 0.65, risk 0.99 USD): 1 saatlik ve 15 dakikalık trendler aşağı yönlü; fiyat 12 saatlik ve 5 günlük dip seviyelerini kırdı, haber akışı da kripto için negatif. Sto
 16.12 18:28 N  GPT news failed: OpenAI account problem: 429 credit_balance_exhausted: You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settin
@@ -176,6 +172,10 @@ Son işlemler:
 16.12 18:40 B6  GPT cevap vermedi: OpenAI account problem: 429 credit_balance_exhausted: You have no credits remaining. Add credits to continue using the A
 16.12 18:40 B6  karar turu: Claude «Piyasa öğle saatlerinde hafif zayıflıyor; teknoloji tarafında NVDA'daki negatif haber akışı satış baskısını öne çıkarıyor.» / GPT «-»
 16.12 18:46 AG  GPT cevap vermedi: OpenAI account problem: 429 credit_balance_exhausted: You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settin
+16.12 18:52 N  GPT news failed: OpenAI account problem: 429 credit_balance_exhausted: You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settin
+16.12 18:52 N  NEWS (11 new) score -0.50 conf 0.60: Dolar 21 aylık zirvesine yakın seyrediyor ve tahvil getirileri yükseldiği için altın ve gümüş baskı altında; Fed'in faiz artırımı riski de konuşuluyor. Jeopolitik haberler (İran, Ukrayna, Riyad) güvenli liman talebini destekleyebilir, ancak bunlar büyük ölçüde eski ve fiyatlanmış olduğundan etkisi sınırlı kalır.
+16.12 18:52 B6  GPT cevap vermedi: OpenAI account problem: 429 credit_balance_exhausted: You have no credits remaining. Add credits to continue using the A
+16.12 18:52 B6  karar turu: Claude «Teknoloji ağırlıklı ılımlı yükseliş sabah zirvesinden sonra yatay seyre döndü. Seçici kalmak ve şirkete özgü olumsuz haberlere odaklanmak daha mantıklı.» / GPT «-»
 ```
 
 Günlük analiz raporları: `reports/` klasörü. Ayarlar: `config.yaml`.
