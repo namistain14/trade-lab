@@ -1,7 +1,7 @@
 # trade-lab — SANAL işlem denemesi
 
 > ⚠️ Bu tamamen **sanal (paper) trading**. Hiçbir borsaya emir gitmez, gerçek para yoktur.
-> Son güncelleme: 16.12.2026 19:04 (İstanbul)
+> Son güncelleme: 17.12.2026 01:41 (İstanbul)
 
 ## Bot A — Kripto 1 saatlik trend (x1)
 
@@ -35,7 +35,7 @@ Son işlemler:
 
 **Hesap değeri: 4,891.76 $** (başlangıç 5,000 $, -108.24 $ / %-2.16)
 
-Son haber analizi (16.12 19:04): Claude puan **-0.50**, güven 0.60 — Dolar 21 aylık zirvesinde seyrediyor ve Fed'de sıkılaştırma (faiz artışı) beklentileri öne çıkıyor; bu ortam altın için net olarak negatif. Jeopolitik başlıklar (Kuzey Kore füzesi, Orta Doğu ve Ukrayna çatışmaları) güvenli liman talebini sınırlı da olsa destekleyebilir, ancak bunların çoğu eski veya zaten fiyatlanmış haberler.
+Son haber analizi (17.12 01:41): Claude puan **-0.60**, güven 0.65 — Şahin Fed açıklamaları, Cleveland Fed'den Hammack'in ek faiz artırımı sinyali ve güçlü perakende satış verisinin ardından dolar yıllık zirvelere yaklaşırken altın sert düştü; bu ortam kısa vadede altın için baskılayıcı. İran savaşına ilişkin haberlerin güvenli liman talebini artırmadığı görülüyor, bu yüzden etkisi sınırlı kalıyor.
 
 Son işlemler:
 
@@ -105,24 +105,22 @@ Son işlemler:
 
 | | Bugün | Toplam |
 |---|---|---|
-| Net kâr/zarar | -2.13 $ | -3.69 $ |
-| İşlem sayısı | 2 | 5 |
+| Net kâr/zarar | +0.00 $ | -4.47 $ |
+| İşlem sayısı | 0 | 6 |
 | Kazanma oranı | %0.0 | %0.0 |
 | Ödenen komisyon/spread | 0.00 $ | 0.00 $ |
 
-**Hesap değeri: 6.95 $** (başlangıç 10 $, -3.05 $ / %-30.50)
-
-Açık pozisyonlar: ETH short @ 1330.05 (TP 1295.47 / SL 1348.68)
+**Hesap değeri: 5.53 $** (başlangıç 10 $, -4.47 $ / %-44.66)
 
 Son işlemler:
 
 | Kapanış | Parite | Yön | Sonuç | Neden |
 |---|---|---|---|---|
+| 16.12 22:50 | ETH | short | -0.78 $ | stop |
 | 16.12 15:07 | BRENT | short | -0.52 $ | stop (gap) |
 | 16.12 03:01 | EURUSD | short | -1.61 $ | stop (gap) |
 | 10.12 23:46 | GBPUSD | short | -0.10 $ | time limit |
 | 07.12 19:33 | BRENT | long | -0.75 $ | stop |
-| 07.12 18:10 | BRENT | long | -0.71 $ | stop |
 
 ## Arena — GPT-6 Astra (kendi 10 $'ı, tek başına karar)
 
@@ -139,32 +137,26 @@ Son işlemler:
 
 | | Bugün | Toplam |
 |---|---|---|
-| Net kâr/zarar | -0.45 $ | -1.37 $ |
-| İşlem sayısı | 2 | 9 |
-| Kazanma oranı | %50.0 | %33.3 |
+| Net kâr/zarar | +0.00 $ | -2.42 $ |
+| İşlem sayısı | 0 | 10 |
+| Kazanma oranı | %0.0 | %30.0 |
 | Ödenen komisyon/spread | 0.00 $ | 0.00 $ |
 
-**Hesap değeri: 9.74 $** (başlangıç 10 $, -0.26 $ / %-2.61)
-
-Açık pozisyonlar: ETH short @ 1330.05 (TP 1299.20 / SL 1344.15)
+**Hesap değeri: 7.58 $** (başlangıç 10 $, -2.42 $ / %-24.22)
 
 Son işlemler:
 
 | Kapanış | Parite | Yön | Sonuç | Neden |
 |---|---|---|---|---|
+| 16.12 21:54 | ETH | short | -1.05 $ | stop |
 | 16.12 14:09 | WTI | short | -1.04 $ | stop (gap) |
 | 16.12 02:46 | SILVER | short | +0.59 $ | time limit |
 | 15.12 08:07 | BRENT | short | +0.70 $ | time limit |
 | 11.12 21:30 | EURUSD | short | +1.30 $ | take profit |
-| 11.12 14:06 | SILVER | short | -1.22 $ | stop |
 
 ## Son olaylar
 
 ```
-16.12 18:40 N  GPT news failed: OpenAI account problem: 429 credit_balance_exhausted: You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settin
-16.12 18:40 N  NEWS (9 new) score -0.40 conf 0.50: Yeni haberlerde dolar ve getiriler yükseldiği için altın üzerinde baskı var; ABD'de imalat ve iş aktivitesinin yavaşlaması ise sınırlı bir destek sağlıyor. Jeopolitik haberler çoğunlukla eski ve fiyatlanmış olduğundan güvenli liman etkisi zayıf.
-16.12 18:40 B6  GPT cevap vermedi: OpenAI account problem: 429 credit_balance_exhausted: You have no credits remaining. Add credits to continue using the A
-16.12 18:40 B6  karar turu: Claude «Piyasa öğle saatlerinde hafif zayıflıyor; teknoloji tarafında NVDA'daki negatif haber akışı satış baskısını öne çıkarıyor.» / GPT «-»
 16.12 18:46 AG  GPT cevap vermedi: OpenAI account problem: 429 credit_balance_exhausted: You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settin
 16.12 18:52 N  GPT news failed: OpenAI account problem: 429 credit_balance_exhausted: You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settin
 16.12 18:52 N  NEWS (11 new) score -0.50 conf 0.60: Dolar 21 aylık zirvesine yakın seyrediyor ve tahvil getirileri yükseldiği için altın ve gümüş baskı altında; Fed'in faiz artırımı riski de konuşuluyor. Jeopolitik haberler (İran, Ukrayna, Riyad) güvenli liman talebini destekleyebilir, ancak bunlar büyük ölçüde eski ve fiyatlanmış olduğundan etkisi sınırlı kalır.
@@ -176,6 +168,10 @@ Son işlemler:
 16.12 19:04 N  NEWS (9 new) score -0.50 conf 0.60: Dolar 21 aylık zirvesinde seyrediyor ve Fed'de sıkılaştırma (faiz artışı) beklentileri öne çıkıyor; bu ortam altın için net olarak negatif. Jeopolitik başlıklar (Kuzey Kore füzesi, Orta Doğu ve Ukrayna çatışmaları) güvenli liman talebini sınırlı da olsa destekleyebilir, ancak bunların çoğu eski veya zaten fiyatlanmış haberler.
 16.12 19:04 B6  GPT cevap vermedi: OpenAI account problem: 429 credit_balance_exhausted: You have no credits remaining. Add credits to continue using the A
 16.12 19:04 B6  karar turu: Claude «QQQ son bir saatte belirgin şekilde zayıflıyor; teknoloji liderliğinde öğle saatlerinde aşağı yönlü momentum hakim.» / GPT «-»
+17.12 01:41 N  GPT news failed: OpenAI account problem: 429 credit_balance_exhausted: You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settin
+17.12 01:41 N  NEWS (45 new) score -0.60 conf 0.65: Şahin Fed açıklamaları, Cleveland Fed'den Hammack'in ek faiz artırımı sinyali ve güçlü perakende satış verisinin ardından dolar yıllık zirvelere yaklaşırken altın sert düştü; bu ortam kısa vadede altın için baskılayıcı. İran savaşına ilişkin haberlerin güvenli liman talebini artırmadığı görülüyor, bu yüzden etkisi sınırlı kalıyor.
+17.12 01:41 AF  KAPANDI ETH short stop: -0.78 USD (gölge hesap, bakiye 5.53)
+17.12 01:41 AD  KAPANDI ETH short stop: -1.05 USD (gölge hesap, bakiye 7.58)
 ```
 
 Günlük analiz raporları: `reports/` klasörü. Ayarlar: `config.yaml`.
