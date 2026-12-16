@@ -1,7 +1,7 @@
 # trade-lab — SANAL işlem denemesi
 
 > ⚠️ Bu tamamen **sanal (paper) trading**. Hiçbir borsaya emir gitmez, gerçek para yoktur.
-> Son güncelleme: 17.12.2026 02:14 (İstanbul)
+> Son güncelleme: 17.12.2026 02:18 (İstanbul)
 
 ## Bot A — Kripto 1 saatlik trend (x1)
 
@@ -35,7 +35,7 @@ Son işlemler:
 
 **Hesap değeri: 4,891.76 $** (başlangıç 5,000 $, -108.24 $ / %-2.16)
 
-Son haber analizi (17.12 02:05): Claude puan **-0.50**, güven 0.70 — Yeni haberler altının iki haftanın en düşük seviyesine geriledğini, doların ve tahvil getirilerinin yükseldiğini gösteriyor; bu da kısa vadede altın için baskılayıcı. Jeopolitik haberlerin (Ukrayna esir takası, Kuzey Kore, Tayvan) yeni bir güvenli liman talebi yaratacak nitelikte olmaması ve Fed'in sert tonu nedeniyle skor negatif, ancak Fed'in sertliği zaten fiyatlanmış olabileceği için güven orta düzeyde.
+Son haber analizi (17.12 02:17): Claude puan **-0.50**, güven 0.60 — Perakende satış verisinin ardından dolar güçlendi, ABD tahvil getirileri yükseldi ve altın iki haftanın en düşük seviyesine geriledi. Fed beklentilerinin sıkılaşma yönünde olması altın için baskı oluşturuyor. İran savaşı ve jeopolitik haberler güvenli liman talebini destekleyebilir, ancak bu etki haberlerde belirgin biçimde fiyatlanmamış görünüyor.
 
 Son işlemler:
 
@@ -157,8 +157,6 @@ Son işlemler:
 ## Son olaylar
 
 ```
-16.12 18:52 B6  karar turu: Claude «Teknoloji ağırlıklı ılımlı yükseliş sabah zirvesinden sonra yatay seyre döndü. Seçici kalmak ve şirkete özgü olumsuz haberlere odaklanmak daha mantıklı.» / GPT «-»
-16.12 19:01 S3  GPT: OpenAI account problem: 429 credit_balance_exhausted: You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settin
 16.12 19:01 S3  KURUL BRENT: işlem yok, üç üyeden biri cevap vermedi
 16.12 19:04 N  GPT news failed: OpenAI account problem: 429 credit_balance_exhausted: You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settin
 16.12 19:04 N  NEWS (9 new) score -0.50 conf 0.60: Dolar 21 aylık zirvesinde seyrediyor ve Fed'de sıkılaştırma (faiz artışı) beklentileri öne çıkıyor; bu ortam altın için net olarak negatif. Jeopolitik başlıklar (Kuzey Kore füzesi, Orta Doğu ve Ukrayna çatışmaları) güvenli liman talebini sınırlı da olsa destekleyebilir, ancak bunların çoğu eski veya zaten fiyatlanmış haberler.
@@ -172,6 +170,8 @@ Son işlemler:
 17.12 01:53 N  NEWS (6 new) score -0.40 conf 0.60: Altın üzerindeki baskı ağırlıklı olarak Fed'in sıkılaştırıcı tonundan ve doların yıllık zirvelere yaklaşmasından geliyor; Cleveland Fed'den Hammack'in ek faiz artırımı sinyali ve güçlü perakende satışların ardından dolar yükseldi ve altın %2'den fazla düştü. İran savaşı ve Ukrayna haberleri güvenli liman talebini destekleyecek yeni bir tırmanma içermiyor, bu nedenle jeopolitik etkisi sınırlı kalıyor; yeni gelen başlıkların çoğu da altı doğrudan etkilemeyen askeri tedarik ve yerel haberlerden oluşuyor.
 17.12 02:05 N  GPT news failed: OpenAI account problem: 429 credit_balance_exhausted: You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settin
 17.12 02:05 N  NEWS (11 new) score -0.50 conf 0.70: Yeni haberler altının iki haftanın en düşük seviyesine geriledğini, doların ve tahvil getirilerinin yükseldiğini gösteriyor; bu da kısa vadede altın için baskılayıcı. Jeopolitik haberlerin (Ukrayna esir takası, Kuzey Kore, Tayvan) yeni bir güvenli liman talebi yaratacak nitelikte olmaması ve Fed'in sert tonu nedeniyle skor negatif, ancak Fed'in sertliği zaten fiyatlanmış olabileceği için güven orta düzeyde.
+17.12 02:18 N  GPT news failed: OpenAI account problem: 429 credit_balance_exhausted: You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settin
+17.12 02:18 N  NEWS (4 new) score -0.50 conf 0.60: Perakende satış verisinin ardından dolar güçlendi, ABD tahvil getirileri yükseldi ve altın iki haftanın en düşük seviyesine geriledi. Fed beklentilerinin sıkılaşma yönünde olması altın için baskı oluşturuyor. İran savaşı ve jeopolitik haberler güvenli liman talebini destekleyebilir, ancak bu etki haberlerde belirgin biçimde fiyatlanmamış görünüyor.
 ```
 
 Günlük analiz raporları: `reports/` klasörü. Ayarlar: `config.yaml`.
