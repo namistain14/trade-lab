@@ -1,7 +1,7 @@
 # trade-lab — SANAL işlem denemesi
 
 > ⚠️ Bu tamamen **sanal (paper) trading**. Hiçbir borsaya emir gitmez, gerçek para yoktur.
-> Son güncelleme: 16.12.2026 07:29 (İstanbul)
+> Son güncelleme: 16.12.2026 07:32 (İstanbul)
 
 ## Bot A — Kripto 1 saatlik trend (x1)
 
@@ -35,7 +35,7 @@ Son işlemler:
 
 **Hesap değeri: 4,891.76 $** (başlangıç 5,000 $, -108.24 $ / %-2.16)
 
-Son haber analizi (16.12 07:20): Claude puan **-0.50**, güven 0.60 — Fed faiz artırımı beklentileri güçleniyor (Williams: daha fazla artış gelebilir, sıcak çekirdek enflasyon) ve dolar endeksi yükseliyor; bu, altın için 1-4 saatlik vadede baskılayıcı. Ukrayna savaşına ilişkin haberler ise yeni bir kaçış talebi yaratacak nitelikte bir tırmanış içermiyor ve büyük ölçüde fiyatlanmış durumda, bu nedenle güvenli liman etkisi sınırlı.
+Son haber analizi (16.12 07:32): Claude puan **-0.50**, güven 0.60 — Fed faiz artırımı beklentileri, güçlü dolar ve sıkı ABD enflasyonu altın üzerinde baskı yaratıyor; Ukrayna'daki füze saldırıları jeopolitik risk kaynaklı sınırlı bir güvenli liman talebi sağlasa da, bu etki dolar ve faiz kanalının gerisinde kalıyor. Haberlerin çoğu zaten fiyatlanmış olduğu için güven orta düzeyde.
 
 Son işlemler:
 
@@ -110,7 +110,7 @@ Son işlemler:
 | Kazanma oranı | %0.0 | %0.0 |
 | Ödenen komisyon/spread | 0.00 $ | 0.00 $ |
 
-**Hesap değeri: 6.80 $** (başlangıç 10 $, -3.20 $ / %-32.02)
+**Hesap değeri: 6.75 $** (başlangıç 10 $, -3.25 $ / %-32.52)
 
 Açık pozisyonlar: BRENT short @ 82.48 (TP 81.61 / SL 82.97)
 
@@ -143,7 +143,7 @@ Son işlemler:
 | Kazanma oranı | %100.0 | %37.5 |
 | Ödenen komisyon/spread | 0.00 $ | 0.00 $ |
 
-**Hesap değeri: 9.55 $** (başlangıç 10 $, -0.45 $ / %-4.49)
+**Hesap değeri: 9.46 $** (başlangıç 10 $, -0.54 $ / %-5.39)
 
 Açık pozisyonlar: WTI short @ 76.62 (TP 75.70 / SL 76.93)
 
@@ -160,8 +160,6 @@ Son işlemler:
 ## Son olaylar
 
 ```
-16.12 06:59 S3  GPT: OpenAI account problem: 429 credit_balance_exhausted: You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settin
-16.12 06:59 S3  KURUL WTI: işlem yok, üç üyeden biri cevap vermedi
 16.12 06:59 AF  KAPANDI EURUSD short stop (gap): -1.61 USD (gölge hesap, bakiye 6.83)
 16.12 06:59 AF  Fable GBPUSD: işlem yok, bekle. Trend aşağı ama kırılım sadece 1 pip, Asya seansı sessiz, 15dk RSI 27 ile aşırı satımda ve 5 günlük dip 1.2814 hemen altta; dipten short kov
 16.12 06:59 AG  GPT cevap vermedi: OpenAI account problem: 429 credit_balance_exhausted: You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settin
@@ -175,6 +173,8 @@ Son işlemler:
 16.12 07:18 AG  GPT cevap vermedi: OpenAI account problem: 429 credit_balance_exhausted: You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settin
 16.12 07:20 N  GPT news failed: OpenAI account problem: 429 credit_balance_exhausted: You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settin
 16.12 07:20 N  NEWS (8 new) score -0.50 conf 0.60: Fed faiz artırımı beklentileri güçleniyor (Williams: daha fazla artış gelebilir, sıcak çekirdek enflasyon) ve dolar endeksi yükseliyor; bu, altın için 1-4 saatlik vadede baskılayıcı. Ukrayna savaşına ilişkin haberler ise yeni bir kaçış talebi yaratacak nitelikte bir tırmanış içermiyor ve büyük ölçüde fiyatlanmış durumda, bu nedenle güvenli liman etkisi sınırlı.
+16.12 07:32 N  GPT news failed: OpenAI account problem: 429 credit_balance_exhausted: You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settin
+16.12 07:32 N  NEWS (6 new) score -0.50 conf 0.60: Fed faiz artırımı beklentileri, güçlü dolar ve sıkı ABD enflasyonu altın üzerinde baskı yaratıyor; Ukrayna'daki füze saldırıları jeopolitik risk kaynaklı sınırlı bir güvenli liman talebi sağlasa da, bu etki dolar ve faiz kanalının gerisinde kalıyor. Haberlerin çoğu zaten fiyatlanmış olduğu için güven orta düzeyde.
 ```
 
 Günlük analiz raporları: `reports/` klasörü. Ayarlar: `config.yaml`.
