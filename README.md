@@ -1,7 +1,7 @@
 # trade-lab — SANAL işlem denemesi
 
 > ⚠️ Bu tamamen **sanal (paper) trading**. Hiçbir borsaya emir gitmez, gerçek para yoktur.
-> Son güncelleme: 17.12.2026 01:50 (İstanbul)
+> Son güncelleme: 17.12.2026 01:53 (İstanbul)
 
 ## Bot A — Kripto 1 saatlik trend (x1)
 
@@ -35,7 +35,7 @@ Son işlemler:
 
 **Hesap değeri: 4,891.76 $** (başlangıç 5,000 $, -108.24 $ / %-2.16)
 
-Son haber analizi (17.12 01:41): Claude puan **-0.60**, güven 0.65 — Şahin Fed açıklamaları, Cleveland Fed'den Hammack'in ek faiz artırımı sinyali ve güçlü perakende satış verisinin ardından dolar yıllık zirvelere yaklaşırken altın sert düştü; bu ortam kısa vadede altın için baskılayıcı. İran savaşına ilişkin haberlerin güvenli liman talebini artırmadığı görülüyor, bu yüzden etkisi sınırlı kalıyor.
+Son haber analizi (17.12 01:53): Claude puan **-0.40**, güven 0.60 — Altın üzerindeki baskı ağırlıklı olarak Fed'in sıkılaştırıcı tonundan ve doların yıllık zirvelere yaklaşmasından geliyor; Cleveland Fed'den Hammack'in ek faiz artırımı sinyali ve güçlü perakende satışların ardından dolar yükseldi ve altın %2'den fazla düştü. İran savaşı ve Ukrayna haberleri güvenli liman talebini destekleyecek yeni bir tırmanma içermiyor, bu nedenle jeopolitik etkisi sınırlı kalıyor; yeni gelen başlıkların çoğu da altı doğrudan etkilemeyen askeri tedarik ve yerel haberlerden oluşuyor.
 
 Son işlemler:
 
@@ -157,8 +157,6 @@ Son işlemler:
 ## Son olaylar
 
 ```
-16.12 18:46 AG  GPT cevap vermedi: OpenAI account problem: 429 credit_balance_exhausted: You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settin
-16.12 18:52 N  GPT news failed: OpenAI account problem: 429 credit_balance_exhausted: You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settin
 16.12 18:52 N  NEWS (11 new) score -0.50 conf 0.60: Dolar 21 aylık zirvesine yakın seyrediyor ve tahvil getirileri yükseldiği için altın ve gümüş baskı altında; Fed'in faiz artırımı riski de konuşuluyor. Jeopolitik haberler (İran, Ukrayna, Riyad) güvenli liman talebini destekleyebilir, ancak bunlar büyük ölçüde eski ve fiyatlanmış olduğundan etkisi sınırlı kalır.
 16.12 18:52 B6  GPT cevap vermedi: OpenAI account problem: 429 credit_balance_exhausted: You have no credits remaining. Add credits to continue using the A
 16.12 18:52 B6  karar turu: Claude «Teknoloji ağırlıklı ılımlı yükseliş sabah zirvesinden sonra yatay seyre döndü. Seçici kalmak ve şirkete özgü olumsuz haberlere odaklanmak daha mantıklı.» / GPT «-»
@@ -172,6 +170,8 @@ Son işlemler:
 17.12 01:41 N  NEWS (45 new) score -0.60 conf 0.65: Şahin Fed açıklamaları, Cleveland Fed'den Hammack'in ek faiz artırımı sinyali ve güçlü perakende satış verisinin ardından dolar yıllık zirvelere yaklaşırken altın sert düştü; bu ortam kısa vadede altın için baskılayıcı. İran savaşına ilişkin haberlerin güvenli liman talebini artırmadığı görülüyor, bu yüzden etkisi sınırlı kalıyor.
 17.12 01:41 AF  KAPANDI ETH short stop: -0.78 USD (gölge hesap, bakiye 5.53)
 17.12 01:41 AD  KAPANDI ETH short stop: -1.05 USD (gölge hesap, bakiye 7.58)
+17.12 01:53 N  GPT news failed: OpenAI account problem: 429 credit_balance_exhausted: You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settin
+17.12 01:53 N  NEWS (6 new) score -0.40 conf 0.60: Altın üzerindeki baskı ağırlıklı olarak Fed'in sıkılaştırıcı tonundan ve doların yıllık zirvelere yaklaşmasından geliyor; Cleveland Fed'den Hammack'in ek faiz artırımı sinyali ve güçlü perakende satışların ardından dolar yükseldi ve altın %2'den fazla düştü. İran savaşı ve Ukrayna haberleri güvenli liman talebini destekleyecek yeni bir tırmanma içermiyor, bu nedenle jeopolitik etkisi sınırlı kalıyor; yeni gelen başlıkların çoğu da altı doğrudan etkilemeyen askeri tedarik ve yerel haberlerden oluşuyor.
 ```
 
 Günlük analiz raporları: `reports/` klasörü. Ayarlar: `config.yaml`.
