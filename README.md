@@ -141,7 +141,7 @@ Son işlemler:
 | Kazanma oranı | %100.0 | %37.5 |
 | Ödenen komisyon/spread | 0.00 $ | 0.00 $ |
 
-**Hesap değeri: 9.61 $** (başlangıç 10 $, -0.39 $ / %-3.89)
+**Hesap değeri: 9.70 $** (başlangıç 10 $, -0.30 $ / %-2.99)
 
 Açık pozisyonlar: WTI short @ 76.62 (TP 75.70 / SL 76.93)
 
