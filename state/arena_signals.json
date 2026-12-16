@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated_ms": 1797396284062,
+ "updated_ms": 1797434256324,
  "start_usd": 10,
  "death_usd": 3,
  "risk_pct": 12,
@@ -83,6 +83,21 @@
      "close_by_ms": 1797430708150,
      "confidence": 0.55,
      "reason": "4 saatlik ve 1 saatlik trend aşağı, arz fazlası haberleri baskın; fiyat kırılan 82.5-82.9 bölgesini alttan test edip duraksıyor. Stop 82.9 direncinin üstünde, hedef 81.6 civarındaki dip bölgesi; Hürmü"
+    },
+    {
+     "id": "f147a303",
+     "member": "fable",
+     "t_ms": 1797434200355,
+     "expires_ms": 1797435100355,
+     "sym": "ETH",
+     "mt5": "ETHUSD#",
+     "side": "short",
+     "ref_price": 1330.920044,
+     "stop_pct": 1.4,
+     "target_pct": 2.6,
+     "close_by_ms": 1797453900000,
+     "confidence": 0.58,
+     "reason": "1 saatlik ve 15 dakikalık trend aşağı, 12 saatlik dip kırıldı ve kırılım sonrası tepki gelmeden satış sürüyor; güçlü dolar, Fed faiz artışı endişesi ve kripto genelindeki satış haberleri aynı yönü des"
     }
    ]
   },
@@ -227,6 +242,21 @@
      "close_by_ms": 1797436705401,
      "confidence": 0.6,
      "reason": "1 saatlik düşüş trendi ve arz fazlası haberleri satışı destekliyor; 15 dakikalık tepki 76.87 zirvesi altında zayıflıyor. Stop son zirvenin üzerinde, hedef alt destekte."
+    },
+    {
+     "id": "a9bc6235",
+     "member": "deepseek",
+     "t_ms": 1797434256324,
+     "expires_ms": 1797435156324,
+     "sym": "ETH",
+     "mt5": "ETHUSD#",
+     "side": "short",
+     "ref_price": 1330.920044,
+     "stop_pct": 1.06,
+     "target_pct": 2.32,
+     "close_by_ms": 1797453900000,
+     "confidence": 0.65,
+     "reason": "1 saatlik ve 15 dakikalık trendler aşağı yönlü; fiyat 12 saatlik ve 5 günlük dip seviyelerini kırdı, haber akışı da kripto için negatif. Stop son salınımın üzerine, hedef ise 1300 psikolojik destek se"
     }
    ]
   }

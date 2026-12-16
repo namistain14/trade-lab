@@ -196,10 +196,6 @@
   },
   "equity_curve": [
    [
-    1796196213,
-    5145.97
-   ],
-   [
     1796196393,
     5145.97
    ],
@@ -12194,6 +12190,10 @@
    [
     1797396284,
     5346.61
+   ],
+   [
+    1797434256,
+    5346.61
    ]
   ],
   "archive": [
@@ -14046,12 +14046,12 @@
    }
   ],
   "trend_seen": {
-   "BTCUSDT": 1797390000000,
-   "ETHUSDT": 1797390000000,
-   "SOLUSDT": 1797390000000,
-   "BNBUSDT": 1797390000000,
-   "XRPUSDT": 1797390000000,
-   "DOGEUSDT": 1797390000000
+   "BTCUSDT": 1797429600000,
+   "ETHUSDT": 1797429600000,
+   "SOLUSDT": 1797429600000,
+   "BNBUSDT": 1797429600000,
+   "XRPUSDT": 1797429600000,
+   "DOGEUSDT": 1797429600000
   }
  },
  "gold_news": {
@@ -15267,10 +15267,6 @@
    "last_check_ms": 0
   },
   "equity_curve": [
-   [
-    1796196213,
-    4868.5
-   ],
    [
     1796196393,
     4868.5
@@ -27266,15 +27262,19 @@
    [
     1797396284,
     4868.5
+   ],
+   [
+    1797434256,
+    4868.5
    ]
   ],
   "news": {
-   "score": -0.45,
+   "score": -0.4,
    "confidence": 0.6,
-   "reason": "Fed faiz art\u0131r\u0131m\u0131 beklentileri, s\u0131cak \u00e7ekirdek enflasyon ve g\u00fc\u00e7lenen dolar alt\u0131n \u00fczerinde bask\u0131 yarat\u0131yor; Fed'in Williams'\u0131n daha fazla art\u0131r\u0131m uyar\u0131s\u0131 da bu y\u00f6n\u00fc destekliyor. Ukrayna'daki f\u00fcze sald\u0131r\u0131lar\u0131 ve \u0130ran sava\u015f\u0131 jeopolitik risk \u00fcretse de g\u00fcvenli liman talebi belirgin bi\u00e7imde g\u00f6r\u00fcnm\u00fcyor, bu nedenle genel etki d\u00fc\u015f\u00fc\u015f y\u00f6nl\u00fc.",
+   "reason": "Alt\u0131n \u00fczerindeki bask\u0131 a\u011f\u0131rl\u0131kl\u0131 olarak dolar ve faiz kaynakl\u0131: ABD dolar\u0131 52 haftal\u0131k zirvede, tahviller y\u00fckseliyor ve Fed'de faiz art\u0131r\u0131m\u0131 endi\u015feleri \u00f6ne \u00e7\u0131k\u0131yor; ABD'nin g\u00fc\u00e7l\u00fc dolar politikas\u0131na y\u00f6neldi\u011fi haberi de negatif. Ukrayna ve di\u011fer sava\u015f haberleri jeopolitik risk primi sa\u011fl\u0131yor ancak bu prim yeni bir kriz sinyali vermedi\u011fi i\u00e7in s\u0131n\u0131rl\u0131 kal\u0131yor.",
    "n": 45,
-   "ts": 1797396280343,
-   "new_headlines": 5,
+   "ts": 1797434172719,
+   "new_headlines": 45,
    "key_events": [
     "Fed faiz art\u0131r\u0131m\u0131 beklentileri alt\u0131n\u0131 bask\u0131l\u0131yor (Williams: daha fazla art\u0131r\u0131m geliyor)",
     "S\u0131cak \u00e7ekirdek enflasyon dolarda y\u00fckseli\u015fi destekliyor (DXY)",
@@ -27285,15 +27285,6 @@
    "score_note": "none"
   },
   "news_history": [
-   {
-    "ts": 1796076232784,
-    "score": -0.4,
-    "confidence": 0.5,
-    "reason": "Piyasa, Aral\u0131k'ta Fed faiz art\u0131r\u0131m\u0131 olas\u0131l\u0131\u011f\u0131n\u0131n %100 fiyatlanmas\u0131yla ve dolar\u0131n g\u00fc\u00e7lenmesiyle alt\u0131n \u00fczerinde bask\u0131 yarat\u0131yor; bu, k\u0131sa vadede alt\u0131n i\u00e7in negatif bir sinyal. Jeopolitik ba\u015fl\u0131klar (\u0130ran riyali, Ukrayna, Yemen) ise \u00e7o\u011funlukla eski veya zaten fiyatlanm\u0131\u015f haberler, bu nedenle g\u00fcvenli liman talebini belirgin bi\u00e7imde art\u0131rm\u0131yor.",
-    "new": 8,
-    "gpt_score": null,
-    "gpt_confidence": null
-   },
    {
     "ts": 1796076952731,
     "score": -0.5,
@@ -29984,70 +29975,70 @@
     "new": 5,
     "gpt_score": null,
     "gpt_confidence": null
+   },
+   {
+    "ts": 1797434172719,
+    "score": -0.4,
+    "confidence": 0.6,
+    "reason": "Alt\u0131n \u00fczerindeki bask\u0131 a\u011f\u0131rl\u0131kl\u0131 olarak dolar ve faiz kaynakl\u0131: ABD dolar\u0131 52 haftal\u0131k zirvede, tahviller y\u00fckseliyor ve Fed'de faiz art\u0131r\u0131m\u0131 endi\u015feleri \u00f6ne \u00e7\u0131k\u0131yor; ABD'nin g\u00fc\u00e7l\u00fc dolar politikas\u0131na y\u00f6neldi\u011fi haberi de negatif. Ukrayna ve di\u011fer sava\u015f haberleri jeopolitik risk primi sa\u011fl\u0131yor ancak bu prim yeni bir kriz sinyali vermedi\u011fi i\u00e7in s\u0131n\u0131rl\u0131 kal\u0131yor.",
+    "new": 45,
+    "gpt_score": null,
+    "gpt_confidence": null
    }
   ],
   "news_calls": {
    "date": "2026-12-16",
-   "n": 5
+   "n": 6
   },
   "news_seen": [
-   "Gold price in India: Rates on December 16 - FXStreet",
-   "Japan's November oil import price in yen hits record as Iran war drags on - Reuters",
-   "Tech firms say they busted recruitment campaign for Russia\u2019s war in Ukraine - Al Jazeera",
-   "Gold and Silver Price Forecast: Strong Dollar Keeps Sellers in Control - FXEmpire",
-   "Seven killed, 20 injured in Russian missile attack on Kyiv on Dec 15 - Ukrinform",
-   "Malaysian ringgit inches higher against US dollar - VnExpress International",
-   "Russian missile strikes kill at least seven in Kiev - A News",
-   "Gold drifts lower as Fed hike bets and geopolitical risks revive USD demand - FXStreet",
-   "Today's gold price update (December 16th) shows a green trend, suggesting the downward cycle may be gradually ending and a support level is emerging to establish equilibrium. - Vietnam.vn",
-   "China\u2019s holdings of US Treasuries hit 18-year low amid debt concerns - South China Morning Post",
-   "Gold and silver price today, December 16: Check rates of 24K, 22K gold in Delhi, Mumbai, Kolkata other... - Moneycontrol.com",
-   "Gold prices slip as dollar strengthens on Fed hike expectations - Investing.com",
-   "Trump says Putin wants to end Ukraine war and Zelensky doesn\u2019t - The Washington Post",
-   "In Jordan, International Conference Highlights Duty To Protect Civilians in War - Peace News Network",
-   "Trump claims Putin wants to end Ukraine war but Zelenskyy doesn't - ABC News - Breaking News, Latest News and Videos",
-   "Gold, silver prices today, 16 December: Check retail rates of 24K, 22K gold, 999 silver in Delhi, Mumbai and Kolkata - Livemint",
-   "Gold slips on Fed rate-hike bets - CNBC",
-   "Gold steadies as traders weigh lower oil prices, potential Fed rate hikes - Crypto Briefing",
-   "$3,650: Has Gold found a temporary floor? - FXStreet",
-   "Gold Price Analysis Today | Forex Gold Analysis | XAU/USD Analysis - December 16, 2026 - Mitrade",
-   "Ballistic missile strikes kill at least 7 in Ukraine's capital - chinadailyhk",
-   "621-mile US strike missile completes first flight test with new ramjet propulsion - Interesting Engineering",
-   "Asian stocks fall sharply as worries over AI trade, US rate hikes swirl - The Mighty 790 KFGO",
-   "Beshear Brings Allies to Kentucky for War Room as 2028 Bid Looms - The New York Times",
-   "DW News. . Multiple people were killed and more than 10 injured in a Russian missile attack on Kyiv, according to the city's mayor. The attack came as Ukraine and Russia were carrying out their largest prisoner exchange since the start of the full-scale war. #dwnews - Facebook",
-   "EU Targets Iranian Cyber Unit After Attacks Disrupted Refrigeration at 700 French Sites - Latin Times",
-   "China has been prepping for a full-blown trade war with the US, says Economist Andy Xie - CNBC",
-   "Dollar holds ground as traders brace for more rate rises - SRN News",
-   "Kourtney Kardashian Barker's Lemme supplement brand sold in reported $1bn deal",
-   "US government presses forward with deportations to Iran amid ongoing war - LAist",
-   "Gold Rate In Kolkata Today, December 16: Check 24K, 22K And 18K Gold Prices In West Bengal Cities - NDTV Profit",
-   "Australian Dollar softens below 0.6450 on hawkish Fed stance - FXStreet",
-   "Gold Steadies as Traders Weigh Lower Oil and Sticky US Inflation - Bloomberg",
-   "Krugerrand Coin Values - How Much is a Krugerrand worth? - SD Bullion",
-   "Gold Rate Today In Maharashtra Cities, December 16: Check 18K, 22K And 24K Prices In Mumbai, Thane, Kolhapur, Chhatrapati Sambhajinagar And More - NDTV Profit",
-   "EXCLUSIVE: Zelenskiy says he would be willing to step down if Russia ends the war - Reuters",
-   "Trump closes G20 summit saying Putin wants a deal, but Zelensky does not",
-   "Fund managers flip on gold: record share now say it is undervalued, BofA survey shows - investingLive",
-   "Gold Rate Today In Delhi-NCR, December 16: Check 24K, 22K And 18K Gold Prices - NDTV Profit",
-   "Fed\u2019s Williams Warns More Rate Hikes Are Coming As AI Fuels Inflation - www.thewealthadvisor.com",
-   "Putin says war in Ukraine is \u2018not an invasion\u2019 - Fox Business",
-   "Asian Stocks Fall on AI Jitters, Inflation Worries - WSJ",
-   "Deadly Russian air strikes hit Kyiv amid prisoner exchange - Al Jazeera",
-   "Gold (XAU/USD) Price Forecast: Bearish Wedge Breakdown Puts Recovery at Risk - FXEmpire",
-   "United States Dollar Index gains as hot core inflation reinforces Fed rate hike bets - FXStreet"
+   "Federal Reserve official warns about AI - KSDK",
+   "G20 Summit, Ukraine War & the \u201cLong-Overdue Shift\u201d Needed in U.S. Foreign Policy: Matt Duss - Democracy Now!",
+   "Opinion | Trump\u2019s treatment of the military reveals his warped priorities - The Washington Post",
+   "Supreme Court agrees to hear Trump's appeal in E Jean Carroll case",
+   "Russia launches daytime missile, drone attacks on Kharkiv, killing at least 3, injuring over 20 - The Kyiv Independent",
+   "Washington Signals Embrace of a Strong Dollar, Now Fueled by AI - Bloomberg.com",
+   "British Pound drops to 20-month low on weak UK data, stronger US Dollar - FXStreet",
+   "US Dollar ETF (UUP) Hits New 52-Week High - Zacks Investment Research",
+   "Mexico 2027: Cognitive War Against Democracy - Mexico Solidarity Media",
+   "Macron rebukes Trump over his Ukraine remarks as Zelensky seeks missile defense help in Paris - Los Angeles Times",
+   "Gold could hit a record in 2027, but investors 'may not like' what gets it there \u2013 Peter Schiff - Kitco",
+   "Breaking: US S&P Global Manufacturing PMI declines to 52.2 in December, Services PMI falls to 51.7 - FXStreet",
+   "Wesdome Gold Mines hole cuts 6.8 g/t gold over 29.7 metres below Mishi pit shell - Mugglehead Investment Magazine",
+   "7 Takeaways as Silver and Copper Credits Cut Tudor Gold's Gold Cost to US$1,358 - Crux Investor",
+   "Russia Ukraine War - WV News",
+   "Sudan army gains, RSF defections reshape course of war - Anadolu Ajans\u0131",
+   "Iran: How war fears, poverty, and ideology are militarizing classrooms - DW.com",
+   "Syria, Saudi Arabia to begin military training as Yemen war intensifies - Al-Monitor",
+   "Macron says first test of new missile interceptor for Ukraine in early 2027 - Arab News",
+   "Why has Australia sold half of its gold reserves? - Al Jazeera",
+   "EU lawmakers push for tougher Myanmar sanctions after genocide verdict - TRT World",
+   "Gold dips to two-week low as dollar, yields rise; Fed hike concerns loom - Reuters",
+   "US Futures Rise as Tech Leads Fresh Recovery Bid: Markets Wrap - Bloomberg.com",
+   "U.S. Envoys Oversee Largest Ukraine-Russia Prisoner Swap - WSJ",
+   "Riskiest US junk bonds signal mounting distress, fuel broader credit fears - Reuters",
+   "\u2018This isn\u2019t what I want to be a part of\u2019: Air Force officer leaves military over Iran war - MS NOW",
+   "The key questions US Commerce Secretary Lutnick could face over Nvidia scandal",
+   "Is Virginia losing its grip on Data Center Alley? New research points to a shift - WUSA9",
+   "'Absolutely critical': Kushner on ending Ukraine war as more POWs go home - Reuters",
+   "Our Warriors Deserve the Best Equipment\u2014Delivered at the Speed of War - MilitaryNews.com",
+   "Macron rebukes Trump over his Ukraine remarks as Zelenskyy seeks missile defense help in Paris - The Killeen Daily Herald",
+   "EU Ambassadors Agree to Temporarily Extend Venezuela Sanctions - U.S. News & World Report",
+   "US envoys Kushner and Witkoff attend largest Ukraine-Russia prisoner swap",
+   "France's National Rally rejects appeal not to attend Auschwitz survivor tribute",
+   "Macron backs Zelenskiy in rebuke to Trump, touts anti-ballistic missile progress - Reuters",
+   "Lebanese president says reforms on right track despite Israeli war - Anadolu Ajans\u0131",
+   "The Stain of Sanctions: A Judge\u2019s Warning on AI in Court Filings - Law.com",
+   "Gold and silver prices slide as as markets digest mixed U.S. retail sales \u2013 Kitco AM Report - Kitco",
+   "Ending Ukraine War Dominates Media Coverage of G20 - CBN News",
+   "COMMENTARY: Fed rate cuts in 2027 may be extremely under-priced - Reuters",
+   "Travelodge criticised for ending bookings for rough sleepers",
+   "Ukraine, 10 European Allies Advance Freyja Project - Kyiv Post",
+   "Florida couple charged after pet raccoon kills baby at nursery",
+   "France's Macron says first Freyja missile test to take place in early 2027 - TVP World",
+   "Turkey's Erdogan says in talks with Indonesia, Russia over S-400 missile systems - Reuters"
   ]
  },
  "log": [
-  "07.12 18:46 B6  karar turu: Claude \u00abEndeksler teknoloji a\u011f\u0131rl\u0131kl\u0131 sat\u0131\u015fla ekside ancak son saatte yatay seyrediyor; sert d\u00fc\u015fen isimlerde tepki al\u0131mlar\u0131 g\u00f6r\u00fcl\u00fcyor.\u00bb / GPT \u00abEndeksler g\u00fcnl\u00fck kay\u0131plar\u0131n\u0131 koruyup son saatte yatay seyrederken Tesla\u2019daki toparlanma s\u0131n\u0131rl\u0131 bir al\u0131m avantaj\u0131 sunuyor; eski haberler ve 1:4 kald\u0131ra\u00e7 temkin gerektiriyor.\u00bb",
-  "07.12 18:49 N  NEWS (11 new) score -0.20 conf 0.40: Piyasalar bu hafta Fed faiz art\u0131r\u0131m\u0131 bekliyor ve enflasyon bask\u0131s\u0131 g\u00fc\u00e7leniyor; bu, alt\u0131n i\u00e7in k\u0131sa vadede bask\u0131lay\u0131c\u0131 bir fakt\u00f6r. Jeopolitik riskler (Ukrayna'da uzayan sava\u015f, \u0130ran'\u0131n ABD deniz ablukas\u0131) g\u00fcvenli liman talebini destekleyebilir, ancak bunlar b\u00fcy\u00fck \u00f6l\u00e7\u00fcde fiyatlanm\u0131\u015f durumda ve dolar zay\u0131flamas\u0131na ra\u011fmen alt\u0131n geri kal\u0131yor.",
-  "07.12 18:49 N  GPT  score -0.08 conf 0.28: Fed faiz art\u0131r\u0131m\u0131 beklentisi ve enflasyon bask\u0131s\u0131 alt\u0131n i\u00e7in hafif negatif; dolar\u0131n gev\u015femesi ve Ukrayna sava\u015f\u0131n\u0131n s\u00fcrece\u011fine dair haberler bunu k\u0131smen dengeliyor. Haberlerin \u00e7o\u011fu yeni bir geli\u015fmeden ziyade beklenti veya tekrar niteli\u011finde oldu\u011fundan k\u0131sa vadeli y\u00f6n sinyali zay\u0131f.",
-  "07.12 18:58 B6  karar turu: Claude \u00abEndeksler teknoloji a\u011f\u0131rl\u0131kl\u0131 sat\u0131\u015fla ekside ama son bir saatte yatay seyrediyor; sert d\u00fc\u015fen isimlerde k\u0131sa vadeli tepki al\u0131mlar\u0131 \u00f6ne \u00e7\u0131k\u0131yor.\u00bb / GPT \u00abEndekslerde g\u00fcn i\u00e7i zay\u0131fl\u0131k s\u00fcrerken son saatte yatayla\u015fma g\u00f6r\u00fcl\u00fcyor; y\u00fcksek kald\u0131ra\u00e7 ve haberlerin g\u00fcncelli\u011fini yitirmesi temkin gerektiriyor.\u00bb",
-  "07.12 19:02 N  NEWS (11 new) score -0.20 conf 0.40: Piyasalar bu hafta bir Fed faiz art\u0131r\u0131m\u0131n\u0131 fiyatl\u0131yor ve bu, reel faiz beklentilerini y\u00fckselterek alt\u0131n i\u00e7in k\u0131sa vadede bask\u0131 olu\u015fturuyor. Dolar ise baz\u0131 haberlerde zay\u0131f seyrediyor ve \u0130ran-ABD sava\u015f\u0131 gibi jeopolitik gerilimler s\u0131n\u0131rl\u0131 bir g\u00fcvenli liman talebi yaratabilir; ancak bu unsurlar b\u00fcy\u00fck \u00f6l\u00e7\u00fcde fiyatlanm\u0131\u015f durumda oldu\u011fundan etkisi s\u0131n\u0131rl\u0131 kalacakt\u0131r.",
-  "07.12 19:02 N  GPT  score +0.08 conf 0.30: Trump\u2019\u0131n Fed\u2019den faiz indirimi istemesi alt\u0131n i\u00e7in hafif destekleyici olsa da bu, Fed politikas\u0131nda somut bir de\u011fi\u015fiklik de\u011fil. Enflasyon bask\u0131s\u0131 ve g\u00fc\u00e7l\u00fc perakende sat\u0131\u015flar\u0131na ili\u015fkin haberler bu etkiyi dengeliyor; k\u0131sa vadeli g\u00f6r\u00fcn\u00fcm belirsiz.",
-  "07.12 19:02 AG  GPT US500: i\u015flem yok, bekle. 1 saatlik ve 15 dakikal\u0131k yap\u0131 d\u00fc\u015f\u00fc\u015f y\u00f6n\u00fcnde; ancak fiyat 5 g\u00fcnl\u00fck dibin hemen \u00fczerinde, RSI d\u00fc\u015f\u00fck ve haberler net bir y\u00f6n teyidi vermiyor. ",
-  "07.12 19:11 B6  karar turu: Claude \u00abTeknoloji a\u011f\u0131rl\u0131kl\u0131 sat\u0131\u015f bask\u0131s\u0131 s\u00fcr\u00fcyor; endeksler g\u00fcn dibine yak\u0131n, yatay ve zay\u0131f bir seyir izliyor.\u00bb / GPT \u00abEndekslerde zay\u0131fl\u0131k s\u00fcrerken hisseler ayr\u0131\u015f\u0131yor; TSLA'daki sert g\u00fcnl\u00fck kay\u0131p nedeniyle tepki y\u00fckseli\u015fi riski y\u00fcksek.\u00bb",
-  "07.12 19:14 N  NEWS (12 new) score -0.20 conf 0.35: Yeni ba\u015fl\u0131klar kar\u0131\u015f\u0131k: Fed'in aral\u0131kta faiz art\u0131rabilece\u011fi beklentisi ve dolarda toparlanma alt\u0131n \u00fczerinde k\u0131sa vadeli bask\u0131 yarat\u0131yor. Buna kar\u015f\u0131n NY Fed'in y\u0131ll\u0131k enflasyon beklentisinin 3.5%'e gerilemesi reel faiz bask\u0131s\u0131n\u0131 hafifletebilir ve \u0130ran sava\u015f\u0131 ile ilgili jeopolitik gerilim s\u0131n\u0131rl\u0131 bir g\u00fcvenli liman talebi destekleyebilir. Haberlerin \u00e7eli\u015fkili olmas\u0131 ve bir\u00e7o\u011funun zaten fiyatlanm\u0131\u015f olmas\u0131 g\u00fcveni d\u00fc\u015f\u00fcr\u00fcyor.",
   "07.12 19:14 N  GPT  score -0.20 conf 0.43: Dolar\u0131n g\u00fc\u00e7lenmesi ve Fed\u2019in faiz art\u0131r\u0131m\u0131 beklentisi alt\u0131n\u0131 k\u0131sa vadede bask\u0131l\u0131yor. NY Fed\u2019in gerileyen enflasyon beklentileri bu etkiyi k\u0131smen dengelese de y\u00f6n\u00fc net bi\u00e7imde tersine \u00e7evirmiyor.",
   "07.12 19:23 B6  karar turu: Claude \u00abPiyasa teknoloji a\u011f\u0131rl\u0131kl\u0131 sat\u0131\u015f bask\u0131s\u0131yla zay\u0131f seyrediyor; QQQ'daki d\u00fc\u015f\u00fc\u015f s\u00fcr\u00fcyor, bu y\u00fczden pozisyonlarda temkinli olmak gerekiyor.\u00bb / GPT \u00abEndekslerde g\u00fcn i\u00e7i sat\u0131\u015f bask\u0131s\u0131 s\u00fcr\u00fcyor ancak Tesla\u2019da sert d\u00fc\u015f\u00fc\u015f\u00fcn ard\u0131ndan yeni bir y\u00f6nl\u00fc i\u015flemi destekleyecek taze kataliz\u00f6r bulunmuyor.\u00bb",
   "07.12 19:25 N  NEWS (8 new) score -0.05 conf 0.35: Yeni ba\u015fl\u0131klar\u0131n \u00e7o\u011fu jeopolitik g\u00fcr\u00fclt\u00fc ve piyasay\u0131 etkilemeyen haberler; NY Fed beklenen enflasyonun d\u00fc\u015fmesi alt\u0131n i\u00e7in hafif olumlu, ancak Aral\u0131k'ta Fed faiz art\u0131r\u0131m\u0131 beklentisi ve g\u00fc\u00e7lenen dolar bask\u0131 yarat\u0131yor. Net etki s\u0131n\u0131rl\u0131 ve kar\u0131\u015f\u0131k oldu\u011fu i\u00e7in skor s\u0131f\u0131ra yak\u0131n, g\u00fcven d\u00fc\u015f\u00fck.",
@@ -30338,7 +30329,16 @@
   "16.12 07:32 N  GPT news failed: OpenAI account problem: 429 credit_balance_exhausted: You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settin",
   "16.12 07:32 N  NEWS (6 new) score -0.50 conf 0.60: Fed faiz art\u0131r\u0131m\u0131 beklentileri, g\u00fc\u00e7l\u00fc dolar ve s\u0131k\u0131 ABD enflasyonu alt\u0131n \u00fczerinde bask\u0131 yarat\u0131yor; Ukrayna'daki f\u00fcze sald\u0131r\u0131lar\u0131 jeopolitik risk kaynakl\u0131 s\u0131n\u0131rl\u0131 bir g\u00fcvenli liman talebi sa\u011flasa da, bu etki dolar ve faiz kanal\u0131n\u0131n gerisinde kal\u0131yor. Haberlerin \u00e7o\u011fu zaten fiyatlanm\u0131\u015f oldu\u011fu i\u00e7in g\u00fcven orta d\u00fczeyde.",
   "16.12 07:44 N  GPT news failed: OpenAI account problem: 429 credit_balance_exhausted: You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settin",
-  "16.12 07:44 N  NEWS (5 new) score -0.45 conf 0.60: Fed faiz art\u0131r\u0131m\u0131 beklentileri, s\u0131cak \u00e7ekirdek enflasyon ve g\u00fc\u00e7lenen dolar alt\u0131n \u00fczerinde bask\u0131 yarat\u0131yor; Fed'in Williams'\u0131n daha fazla art\u0131r\u0131m uyar\u0131s\u0131 da bu y\u00f6n\u00fc destekliyor. Ukrayna'daki f\u00fcze sald\u0131r\u0131lar\u0131 ve \u0130ran sava\u015f\u0131 jeopolitik risk \u00fcretse de g\u00fcvenli liman talebi belirgin bi\u00e7imde g\u00f6r\u00fcnm\u00fcyor, bu nedenle genel etki d\u00fc\u015f\u00fc\u015f y\u00f6nl\u00fc."
+  "16.12 07:44 N  NEWS (5 new) score -0.45 conf 0.60: Fed faiz art\u0131r\u0131m\u0131 beklentileri, s\u0131cak \u00e7ekirdek enflasyon ve g\u00fc\u00e7lenen dolar alt\u0131n \u00fczerinde bask\u0131 yarat\u0131yor; Fed'in Williams'\u0131n daha fazla art\u0131r\u0131m uyar\u0131s\u0131 da bu y\u00f6n\u00fc destekliyor. Ukrayna'daki f\u00fcze sald\u0131r\u0131lar\u0131 ve \u0130ran sava\u015f\u0131 jeopolitik risk \u00fcretse de g\u00fcvenli liman talebi belirgin bi\u00e7imde g\u00f6r\u00fcnm\u00fcyor, bu nedenle genel etki d\u00fc\u015f\u00fc\u015f y\u00f6nl\u00fc.",
+  "16.12 18:17 N  GPT news failed: OpenAI account problem: 429 credit_balance_exhausted: You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settin",
+  "16.12 18:17 N  NEWS (45 new) score -0.40 conf 0.60: Alt\u0131n \u00fczerindeki bask\u0131 a\u011f\u0131rl\u0131kl\u0131 olarak dolar ve faiz kaynakl\u0131: ABD dolar\u0131 52 haftal\u0131k zirvede, tahviller y\u00fckseliyor ve Fed'de faiz art\u0131r\u0131m\u0131 endi\u015feleri \u00f6ne \u00e7\u0131k\u0131yor; ABD'nin g\u00fc\u00e7l\u00fc dolar politikas\u0131na y\u00f6neldi\u011fi haberi de negatif. Ukrayna ve di\u011fer sava\u015f haberleri jeopolitik risk primi sa\u011fl\u0131yor ancak bu prim yeni bir kriz sinyali vermedi\u011fi i\u00e7in s\u0131n\u0131rl\u0131 kal\u0131yor.",
+  "16.12 18:17 B6  GPT cevap vermedi: OpenAI account problem: 429 credit_balance_exhausted: You have no credits remaining. Add credits to continue using the A",
+  "16.12 18:17 B6  karar turu: Claude \u00abEndeksler g\u00fcn\u00fc art\u0131da tutuyor ancak son bir saatte yatay-hafif zay\u0131f bir seyir var; teknoloji taraf\u0131nda k\u00e2r realizasyonu riski bulunuyor.\u00bb / GPT \u00ab-\u00bb",
+  "16.12 18:17 AF  KAPANDI BRENT short stop (gap): -0.52 USD (g\u00f6lge hesap, bakiye 6.31)",
+  "16.12 18:17 AF  Fable S\u0130NYAL ETH SATI\u015e @ 1330.05 (stop %1.4, hedef %2.6, g\u00fcven 0.58, risk 0.74 USD): 1 saatlik ve 15 dakikal\u0131k trend a\u015fa\u011f\u0131, 12 saatlik dip k\u0131r\u0131ld\u0131 ve k\u0131r\u0131l\u0131m sonras\u0131 tepki gelmeden sat\u0131\u015f s\u00fcr\u00fcyor; g\u00fc\u00e7l\u00fc dolar, Fed faiz art\u0131\u015f\u0131 ",
+  "16.12 18:17 AG  GPT cevap vermedi: OpenAI account problem: 429 credit_balance_exhausted: You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settin",
+  "16.12 18:17 AD  KAPANDI WTI short stop (gap): -1.04 USD (g\u00f6lge hesap, bakiye 8.63)",
+  "16.12 18:17 AD  DeepSeek S\u0130NYAL ETH SATI\u015e @ 1330.05 (stop %1.06, hedef %2.32, g\u00fcven 0.65, risk 0.99 USD): 1 saatlik ve 15 dakikal\u0131k trendler a\u015fa\u011f\u0131 y\u00f6nl\u00fc; fiyat 12 saatlik ve 5 g\u00fcnl\u00fck dip seviyelerini k\u0131rd\u0131, haber ak\u0131\u015f\u0131 da kripto i\u00e7in negatif. Sto"
  ],
  "gold_big": {
   "account": {
@@ -30525,10 +30525,6 @@
   },
   "equity_curve": [
    [
-    1796196213,
-    4963.78
-   ],
-   [
     1796196393,
     4963.78
    ],
@@ -42522,6 +42518,10 @@
    ],
    [
     1797396284,
+    4963.78
+   ],
+   [
+    1797434256,
     4963.78
    ]
   ],
@@ -42637,10 +42637,6 @@
   },
   "equity_curve": [
    [
-    1796196213,
-    4975.18
-   ],
-   [
     1796196393,
     4975.18
    ],
@@ -54634,6 +54630,10 @@
    ],
    [
     1797396284,
+    4975.18
+   ],
+   [
+    1797434256,
     4975.18
    ]
   ],
@@ -54719,10 +54719,6 @@
   },
   "equity_curve": [
    [
-    1796196213,
-    4993.28
-   ],
-   [
     1796196393,
     4993.28
    ],
@@ -66716,6 +66712,10 @@
    ],
    [
     1797396284,
+    4993.28
+   ],
+   [
+    1797434256,
     4993.28
    ]
   ]
@@ -66926,10 +66926,6 @@
   },
   "equity_curve": [
    [
-    1796196213,
-    4969.22
-   ],
-   [
     1796196393,
     4969.22
    ],
@@ -78923,6 +78919,10 @@
    ],
    [
     1797396284,
+    4969.22
+   ],
+   [
+    1797434256,
     4969.22
    ]
   ],
@@ -83210,10 +83210,6 @@
    "last_check_ms": 0
   },
   "equity_curve": [
-   [
-    1796196213,
-    5297.35
-   ],
    [
     1796196393,
     5297.35
@@ -95209,6 +95205,10 @@
    [
     1797396284,
     4891.76
+   ],
+   [
+    1797434256,
+    4891.76
    ]
   ],
   "news_calls": {
@@ -96943,10 +96943,6 @@
    "equity": 124823.44
   },
   "equity_curve": [
-   [
-    1796196213,
-    128183.18
-   ],
    [
     1796196393,
     128183.18
@@ -108942,17 +108938,21 @@
    [
     1797396284,
     124823.44
+   ],
+   [
+    1797434256,
+    124823.44
    ]
   ],
   "open": {},
   "started": "2026-10-23T14:50:15+00:00",
-  "market_open": false,
-  "last_decision_ms": 1796826652386,
+  "market_open": true,
+  "last_decision_ms": 1797434173467,
   "view": {
-   "ts": 1796826652386,
-   "claude": "Piyasa teknoloji liderli\u011finde hafif pozitif seyrediyor, ancak tekil hisselerde ayr\u0131\u015fma ve g\u00f6receli zay\u0131fl\u0131k \u00f6ne \u00e7\u0131k\u0131yor.",
-   "gpt": "Endeksler hafif pozitif fakat yatay seyrederken, d\u00f6rt kat kald\u0131ra\u00e7 alt\u0131nda se\u00e7ici davran\u0131p belirgin g\u00f6reli zay\u0131fl\u0131\u011fa odaklan\u0131yorum.",
-   "gpt_model": "gpt-6.1-sol",
+   "ts": 1797434173467,
+   "claude": "Endeksler g\u00fcn\u00fc art\u0131da tutuyor ancak son bir saatte yatay-hafif zay\u0131f bir seyir var; teknoloji taraf\u0131nda k\u00e2r realizasyonu riski bulunuyor.",
+   "gpt": "",
+   "gpt_model": null,
    "claude_model": "claude-opus-5-5",
    "picks": {
     "SPY": {
@@ -108977,18 +108977,18 @@
     },
     "NVDA": {
      "claude": [
-      "none",
-      0.35
+      "short",
+      0.55
      ],
      "gpt": [
-      "short",
-      0.64
+      null,
+      null
      ]
     },
     "AAPL": {
      "claude": [
-      null,
-      null
+      "none",
+      0.4
      ],
      "gpt": [
       null,
@@ -108997,18 +108997,18 @@
     },
     "TSLA": {
      "claude": [
-      "short",
-      0.45
+      "none",
+      0.35
      ],
      "gpt": [
-      "none",
-      0.72
+      null,
+      null
      ]
     }
    }
   },
   "next_open": "2026-12-16T09:30:00-05:00",
-  "state": "uyku (piyasa kapal\u0131)",
+  "state": "aktif (seans a\u00e7\u0131k)",
   "premarket_day": "2026-12-09",
   "alpaca": {
    "multiplier": "4",
@@ -109124,10 +109124,6 @@
    "last_check_ms": 0
   },
   "equity_curve": [
-   [
-    1796196213,
-    4876.96
-   ],
    [
     1796196393,
     4876.96
@@ -121122,6 +121118,10 @@
    ],
    [
     1797396284,
+    4876.96
+   ],
+   [
+    1797434256,
     4876.96
    ]
   ],
@@ -121380,10 +121380,6 @@
   },
   "equity_curve": [
    [
-    1796196213,
-    100
-   ],
-   [
     1796196393,
     100
    ],
@@ -133377,6 +133373,10 @@
    ],
    [
     1797396284,
+    100
+   ],
+   [
+    1797434256,
     100
    ]
   ],
@@ -133837,7 +133837,9 @@
     "votes": {
      "fable": "wait",
      "deepseek": "wait"
-    }
+    },
+    "scored": true,
+    "move_pct": 1.45
    },
    {
     "t": 1797394708150,
@@ -133846,7 +133848,9 @@
     "votes": {
      "fable": "wait",
      "deepseek": "wait"
-    }
+    },
+    "scored": true,
+    "move_pct": 1.56
    }
   ],
   "block_note": null,
@@ -133855,11 +133859,11 @@
    "councils": 2
   },
   "seen": {
-   "NVDA": 1797325200000,
-   "AAPL": 1797325200000,
-   "TSLA": 1797325200000,
-   "BRENT": 1797394500000,
-   "WTI": 1797394500000
+   "NVDA": 1797433200000,
+   "AAPL": 1797433200000,
+   "TSLA": 1797433200000,
+   "BRENT": 1797433200000,
+   "WTI": 1797433200000
   },
   "cal": {
    "ts": 1797393403439,
@@ -133899,22 +133903,22 @@
  },
  "arena_fable": {
   "account": {
-   "balance": 6.830718571813556,
+   "balance": 6.314237878454186,
    "start": 10,
    "positions": [
     {
-     "id": "5846b1d9",
-     "symbol": "BRENT",
+     "id": "29b1b56a",
+     "symbol": "ETH",
      "side": "short",
-     "qty": 1,
-     "entry": 82.47679946411132,
-     "tp": 81.61079306973816,
-     "sl": 82.97166026089599,
-     "opened_ms": 1797394721597,
+     "qty": 0.04,
+     "entry": 1330.054945916748,
+     "tp": 1295.4735173229126,
+     "sl": 1348.6757151595825,
+     "opened_ms": 1797434200355,
      "entry_cost": 0.0,
-     "max_hold_min": 600,
-     "margin": 0.8247679946411133,
-     "note": "4 saatlik ve 1 saatlik trend a\u015fa\u011f\u0131, arz fazlas\u0131 haberleri bask\u0131n; fiyat k\u0131r\u0131lan 82.5-82.9 b\u00f6lgesini alttan test edip duraks\u0131yor. Stop 82.9 direncinin \u00fcst\u00fcnde, hedef 81.6 civar\u0131ndaki dip b\u00f6lgesi; H\u00fcrm\u00fcz haberleri yukar\u0131 y\u00f6nl\u00fc risk."
+     "max_hold_min": 328,
+     "margin": 0.5320219783666993,
+     "note": "1 saatlik ve 15 dakikal\u0131k trend a\u015fa\u011f\u0131, 12 saatlik dip k\u0131r\u0131ld\u0131 ve k\u0131r\u0131l\u0131m sonras\u0131 tepki gelmeden sat\u0131\u015f s\u00fcr\u00fcyor; g\u00fc\u00e7l\u00fc dolar, Fed faiz art\u0131\u015f\u0131 endi\u015fesi ve kripto genelindeki sat\u0131\u015f haberleri ayn\u0131 y\u00f6n\u00fc destekliyor. Stop k\u0131r\u0131l\u0131m sonras\u0131 konsolida"
     }
    ],
    "trades": [
@@ -133997,12 +134001,32 @@
      "gross": -1.6101,
      "costs": 0.0,
      "pnl": -1.6101
+    },
+    {
+     "id": "5846b1d9",
+     "symbol": "BRENT",
+     "side": "short",
+     "qty": 1,
+     "entry": 82.47679946411132,
+     "tp": 81.61079306973816,
+     "sl": 82.97166026089599,
+     "opened_ms": 1797394721597,
+     "entry_cost": 0.0,
+     "max_hold_min": 600,
+     "margin": 0.8247679946411133,
+     "note": "4 saatlik ve 1 saatlik trend a\u015fa\u011f\u0131, arz fazlas\u0131 haberleri bask\u0131n; fiyat k\u0131r\u0131lan 82.5-82.9 b\u00f6lgesini alttan test edip duraks\u0131yor. Stop 82.9 direncinin \u00fcst\u00fcnde, hedef 81.6 civar\u0131ndaki dip b\u00f6lgesi; H\u00fcrm\u00fcz haberleri yukar\u0131 y\u00f6nl\u00fc risk.",
+     "exit": 82.99328015747069,
+     "closed_ms": 1797422820000,
+     "reason": "stop (gap)",
+     "gross": -0.5165,
+     "costs": 0.0,
+     "pnl": -0.5165
     }
    ],
    "day": {
     "date": "2026-12-16",
-    "trades": 1,
-    "pnl": -1.6100789957714134,
+    "trades": 2,
+    "pnl": -2.126559689130783,
     "stopped": false
    },
    "last_check_ms": 0
@@ -135627,25 +135651,29 @@
    [
     1797396284,
     6.75
+   ],
+   [
+    1797434256,
+    6.28
    ]
   ],
   "day": {
    "date": "2026-12-16",
-   "asks": 2
+   "asks": 3
   },
   "seen": {
-   "GOLD": 1797394500000,
-   "SILVER": 1797394500000,
-   "EURUSD": 1797394500000,
-   "GBPUSD": 1797394500000,
-   "BRENT": 1797394500000,
-   "WTI": 1797394500000,
-   "US500": 1797394500000,
-   "BTC": 1797394500000,
-   "ETH": 1797394500000,
-   "NVDA": 1797325200000,
-   "AAPL": 1797325200000,
-   "TSLA": 1797325200000
+   "GOLD": 1797433200000,
+   "SILVER": 1797433200000,
+   "EURUSD": 1797433200000,
+   "GBPUSD": 1797433200000,
+   "BRENT": 1797433200000,
+   "WTI": 1797433200000,
+   "US500": 1797433200000,
+   "BTC": 1797433200000,
+   "ETH": 1797433200000,
+   "NVDA": 1797433200000,
+   "AAPL": 1797433200000,
+   "TSLA": 1797433200000
   },
   "last_sym": {
    "BRENT": 1797394710595,
@@ -135655,10 +135683,11 @@
    "GBPUSD": 1797393496125,
    "GOLD": 1797323641811,
    "WTI": 1797248008715,
-   "EURUSD": 1797325256573
+   "EURUSD": 1797325256573,
+   "ETH": 1797434190784
   },
   "cal": {
-   "ts": 1797393495214,
+   "ts": 1797434189588,
    "events": [
     {
      "t": 1797341400000,
@@ -135679,10 +135708,10 @@
    ],
    "ok": true
   },
-  "last_ask": 1797394710595,
+  "last_ask": 1797434190784,
   "view": {
-   "ts": 1797394721597,
-   "claude": "Brent crude oil \u2014 short (0.55): 4 saatlik ve 1 saatlik trend a\u015fa\u011f\u0131, arz fazlas\u0131 haberleri bask\u0131n; fiyat k\u0131r\u0131lan 82.5-82.9 b\u00f6lgesini alttan test edip duraks\u0131yor. Stop 82.9 direncinin \u00fcst\u00fcnde, hedef 81.6 civar\u0131ndaki dip b\u00f6lgesi; H\u00fcrm\u00fcz haberleri yukar\u0131 y\u00f6nl\u00fc risk.",
+   "ts": 1797434200354,
+   "claude": "Ethereum \u2014 short (0.58): 1 saatlik ve 15 dakikal\u0131k trend a\u015fa\u011f\u0131, 12 saatlik dip k\u0131r\u0131ld\u0131 ve k\u0131r\u0131l\u0131m sonras\u0131 tepki gelmeden sat\u0131\u015f s\u00fcr\u00fcyor; g\u00fc\u00e7l\u00fc dolar, Fed faiz art\u0131\u015f\u0131 endi\u015fesi ve kripto genelindeki sat\u0131\u015f haberleri ayn\u0131 y\u00f6n\u00fc destekliyor. Stop k\u0131r\u0131l\u0131m sonras\u0131 konsolida",
    "gpt": "claude-fable-5-2"
   },
   "signals": [
@@ -135760,6 +135789,21 @@
     "close_by_ms": 1797430708150,
     "confidence": 0.55,
     "reason": "4 saatlik ve 1 saatlik trend a\u015fa\u011f\u0131, arz fazlas\u0131 haberleri bask\u0131n; fiyat k\u0131r\u0131lan 82.5-82.9 b\u00f6lgesini alttan test edip duraks\u0131yor. Stop 82.9 direncinin \u00fcst\u00fcnde, hedef 81.6 civar\u0131ndaki dip b\u00f6lgesi; H\u00fcrm\u00fc"
+   },
+   {
+    "id": "f147a303",
+    "member": "fable",
+    "t_ms": 1797434200355,
+    "expires_ms": 1797435100355,
+    "sym": "ETH",
+    "mt5": "ETHUSD#",
+    "side": "short",
+    "ref_price": 1330.920044,
+    "stop_pct": 1.4,
+    "target_pct": 2.6,
+    "close_by_ms": 1797453900000,
+    "confidence": 0.58,
+    "reason": "1 saatlik ve 15 dakikal\u0131k trend a\u015fa\u011f\u0131, 12 saatlik dip k\u0131r\u0131ld\u0131 ve k\u0131r\u0131l\u0131m sonras\u0131 tepki gelmeden sat\u0131\u015f s\u00fcr\u00fcyor; g\u00fc\u00e7l\u00fc dolar, Fed faiz art\u0131\u015f\u0131 endi\u015fesi ve kripto genelindeki sat\u0131\u015f haberleri ayn\u0131 y\u00f6n\u00fc des"
    }
   ]
  },
@@ -137397,25 +137441,29 @@
    [
     1797396284,
     10
+   ],
+   [
+    1797434256,
+    10
    ]
   ],
   "day": {
    "date": "2026-12-16",
-   "asks": 2
+   "asks": 3
   },
   "seen": {
-   "GOLD": 1797394500000,
-   "SILVER": 1797394500000,
-   "EURUSD": 1797394500000,
-   "GBPUSD": 1797394500000,
-   "BRENT": 1797394500000,
-   "WTI": 1797394500000,
-   "US500": 1797394500000,
-   "BTC": 1797394500000,
-   "ETH": 1797394500000,
-   "NVDA": 1797325200000,
-   "AAPL": 1797325200000,
-   "TSLA": 1797325200000
+   "GOLD": 1797433200000,
+   "SILVER": 1797433200000,
+   "EURUSD": 1797433200000,
+   "GBPUSD": 1797433200000,
+   "BRENT": 1797433200000,
+   "WTI": 1797433200000,
+   "US500": 1797433200000,
+   "BTC": 1797433200000,
+   "ETH": 1797433200000,
+   "NVDA": 1797433200000,
+   "AAPL": 1797433200000,
+   "TSLA": 1797433200000
   },
   "last_sym": {
    "BRENT": 1797394721751,
@@ -137426,10 +137474,11 @@
    "US500": 1796659318072,
    "GBPUSD": 1797393504556,
    "BTC": 1796823983373,
-   "WTI": 1797248031417
+   "WTI": 1797248031417,
+   "ETH": 1797434200654
   },
   "cal": {
-   "ts": 1797393504439,
+   "ts": 1797434200418,
    "events": [
     {
      "t": 1797341400000,
@@ -137448,9 +137497,9 @@
      "title": "Retail Sales m/m"
     }
    ],
-   "ok": false
+   "ok": true
   },
-  "last_ask": 1797394721751,
+  "last_ask": 1797434200654,
   "view": {
    "ts": 1796986977007,
    "claude": "Brent crude oil \u2014 wait (0.90): Saatlik ve 15 dakikal\u0131k yap\u0131 d\u00fc\u015f\u00fc\u015f y\u00f6n\u00fcnde, ancak a\u015f\u0131r\u0131 d\u00fc\u015f\u00fck RSI ve fiyat\u0131n 83,03 dibine yak\u0131nl\u0131\u011f\u0131 yeni k\u0131sa pozisyonda sert tepki riskini art\u0131r\u0131yor. H\u00fcrm\u00fcz'deki tanker sald\u0131r\u0131s\u0131 haberleri arz riski yaratarak d\u00fc\u015f\u00fc\u015f tezine ters d\u00fc\u015f\u00fcyor; k\u0131r",
@@ -137459,22 +137508,22 @@
  },
  "arena_deepseek": {
   "account": {
-   "balance": 9.666322160662551,
+   "balance": 8.625744687518013,
    "start": 10,
    "positions": [
     {
-     "id": "aabcbde0",
-     "symbol": "WTI",
+     "id": "af62b2a7",
+     "symbol": "ETH",
      "side": "short",
-     "qty": 3,
-     "entry": 76.62160578979493,
-     "tp": 75.70214652031738,
-     "sl": 76.92809221295411,
-     "opened_ms": 1797393558339,
+     "qty": 0.07,
+     "entry": 1330.054945916748,
+     "tp": 1299.1976711714794,
+     "sl": 1344.1535283434655,
+     "opened_ms": 1797434256324,
      "entry_cost": 0.0,
-     "max_hold_min": 720,
-     "margin": 2.2986481736938478,
-     "note": "1 saatlik d\u00fc\u015f\u00fc\u015f trendi ve arz fazlas\u0131 haberleri sat\u0131\u015f\u0131 destekliyor; 15 dakikal\u0131k tepki 76.87 zirvesi alt\u0131nda zay\u0131fl\u0131yor. Stop son zirvenin \u00fczerinde, hedef alt destekte."
+     "max_hold_min": 328,
+     "margin": 0.9310384621417237,
+     "note": "1 saatlik ve 15 dakikal\u0131k trendler a\u015fa\u011f\u0131 y\u00f6nl\u00fc; fiyat 12 saatlik ve 5 g\u00fcnl\u00fck dip seviyelerini k\u0131rd\u0131, haber ak\u0131\u015f\u0131 da kripto i\u00e7in negatif. Stop son sal\u0131n\u0131m\u0131n \u00fczerine, hedef ise 1300 psikolojik destek seviyesi olarak belirlendi."
     }
    ],
    "trades": [
@@ -137637,12 +137686,32 @@
      "gross": 0.5896,
      "costs": 0.0,
      "pnl": 0.5896
+    },
+    {
+     "id": "aabcbde0",
+     "symbol": "WTI",
+     "side": "short",
+     "qty": 3,
+     "entry": 76.62160578979493,
+     "tp": 75.70214652031738,
+     "sl": 76.92809221295411,
+     "opened_ms": 1797393558339,
+     "entry_cost": 0.0,
+     "max_hold_min": 720,
+     "margin": 2.2986481736938478,
+     "note": "1 saatlik d\u00fc\u015f\u00fc\u015f trendi ve arz fazlas\u0131 haberleri sat\u0131\u015f\u0131 destekliyor; 15 dakikal\u0131k tepki 76.87 zirvesi alt\u0131nda zay\u0131fl\u0131yor. Stop son zirvenin \u00fczerinde, hedef alt destekte.",
+     "exit": 76.96846494750977,
+     "closed_ms": 1797419340000,
+     "reason": "stop (gap)",
+     "gross": -1.0406,
+     "costs": 0.0,
+     "pnl": -1.0406
     }
    ],
    "day": {
     "date": "2026-12-16",
-    "trades": 1,
-    "pnl": 0.5896458301544172,
+    "trades": 2,
+    "pnl": -0.45093164299012045,
     "stopped": false
    },
    "last_check_ms": 0
@@ -139267,25 +139336,29 @@
    [
     1797396284,
     9.67
+   ],
+   [
+    1797434256,
+    8.57
    ]
   ],
   "day": {
    "date": "2026-12-16",
-   "asks": 1
+   "asks": 2
   },
   "seen": {
-   "GOLD": 1797394500000,
-   "SILVER": 1797394500000,
-   "EURUSD": 1797394500000,
-   "GBPUSD": 1797394500000,
-   "BRENT": 1797394500000,
-   "WTI": 1797394500000,
-   "US500": 1797394500000,
-   "BTC": 1797394500000,
-   "ETH": 1797394500000,
-   "NVDA": 1797325200000,
-   "AAPL": 1797325200000,
-   "TSLA": 1797325200000
+   "GOLD": 1797433200000,
+   "SILVER": 1797433200000,
+   "EURUSD": 1797433200000,
+   "GBPUSD": 1797433200000,
+   "BRENT": 1797433200000,
+   "WTI": 1797433200000,
+   "US500": 1797433200000,
+   "BTC": 1797433200000,
+   "ETH": 1797433200000,
+   "NVDA": 1797433200000,
+   "AAPL": 1797433200000,
+   "TSLA": 1797433200000
   },
   "last_sym": {
    "BRENT": 1797248046559,
@@ -139295,10 +139368,11 @@
    "GBPUSD": 1796934061245,
    "US500": 1796745421759,
    "GOLD": 1797323651951,
-   "WTI": 1797393505668
+   "WTI": 1797393505668,
+   "ETH": 1797434201469
   },
   "cal": {
-   "ts": 1797393505557,
+   "ts": 1797434201238,
    "events": [
     {
      "t": 1796842800000,
@@ -139335,10 +139409,10 @@
    ],
    "ok": false
   },
-  "last_ask": 1797393505668,
+  "last_ask": 1797434201469,
   "view": {
-   "ts": 1797393558338,
-   "claude": "WTI crude oil \u2014 short (0.60): 1 saatlik d\u00fc\u015f\u00fc\u015f trendi ve arz fazlas\u0131 haberleri sat\u0131\u015f\u0131 destekliyor; 15 dakikal\u0131k tepki 76.87 zirvesi alt\u0131nda zay\u0131fl\u0131yor. Stop son zirvenin \u00fczerinde, hedef alt destekte.",
+   "ts": 1797434256323,
+   "claude": "Ethereum \u2014 short (0.65): 1 saatlik ve 15 dakikal\u0131k trendler a\u015fa\u011f\u0131 y\u00f6nl\u00fc; fiyat 12 saatlik ve 5 g\u00fcnl\u00fck dip seviyelerini k\u0131rd\u0131, haber ak\u0131\u015f\u0131 da kripto i\u00e7in negatif. Stop son sal\u0131n\u0131m\u0131n \u00fczerine, hedef ise 1300 psikolojik destek seviyesi olarak belirlendi.",
    "gpt": "deepseek-v4-pro"
   },
   "signals": [
@@ -139476,6 +139550,21 @@
     "close_by_ms": 1797436705401,
     "confidence": 0.6,
     "reason": "1 saatlik d\u00fc\u015f\u00fc\u015f trendi ve arz fazlas\u0131 haberleri sat\u0131\u015f\u0131 destekliyor; 15 dakikal\u0131k tepki 76.87 zirvesi alt\u0131nda zay\u0131fl\u0131yor. Stop son zirvenin \u00fczerinde, hedef alt destekte."
+   },
+   {
+    "id": "a9bc6235",
+    "member": "deepseek",
+    "t_ms": 1797434256324,
+    "expires_ms": 1797435156324,
+    "sym": "ETH",
+    "mt5": "ETHUSD#",
+    "side": "short",
+    "ref_price": 1330.920044,
+    "stop_pct": 1.06,
+    "target_pct": 2.32,
+    "close_by_ms": 1797453900000,
+    "confidence": 0.65,
+    "reason": "1 saatlik ve 15 dakikal\u0131k trendler a\u015fa\u011f\u0131 y\u00f6nl\u00fc; fiyat 12 saatlik ve 5 g\u00fcnl\u00fck dip seviyelerini k\u0131rd\u0131, haber ak\u0131\u015f\u0131 da kripto i\u00e7in negatif. Stop son sal\u0131n\u0131m\u0131n \u00fczerine, hedef ise 1300 psikolojik destek se"
    }
   ]
  }
