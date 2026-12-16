@@ -1,7 +1,7 @@
 # trade-lab — SANAL işlem denemesi
 
 > ⚠️ Bu tamamen **sanal (paper) trading**. Hiçbir borsaya emir gitmez, gerçek para yoktur.
-> Son güncelleme: 16.12.2026 07:05 (İstanbul)
+> Son güncelleme: 16.12.2026 07:08 (İstanbul)
 
 ## Bot A — Kripto 1 saatlik trend (x1)
 
@@ -35,7 +35,7 @@ Son işlemler:
 
 **Hesap değeri: 4,891.76 $** (başlangıç 5,000 $, -108.24 $ / %-2.16)
 
-Son haber analizi (16.12 06:56): Claude puan **-0.40**, güven 0.55 — Fed'in faiz artırımı beklentileri güçleniyor (Williams, sıcak çekirdek enflasyon, dolar endeksi yükselişi) ve bu gram altın için baskılayıcı. Jeopolitik gerilim (Kiev'e füze saldırıları) güvenli liman talebini destekliyor olsa da etkisi sınırlı kalıyor; altın bu nedenle 3.650-3.700 dolar civarında sınırlı toparlanma gösteriyor. Doların yıllık zirveden geri çekilmesi ve düşük petrol kısmen destek sağlıyor, bu yüzden düşüş beklentisi orta düzeyde tutuldu.
+Son haber analizi (16.12 07:08): Claude puan **-0.45**, güven 0.60 — Baskın tema Fed faiz artırımı beklentilerinin güçlenmesi, sıcak çekirdek enflasyon ve buna bağlı dolar güçlenmesi; bunlar altın için 1-4 saatlik dönemde baskılayıcıdır. Ukrayna-Rusya saldırıları jeopolitik risk sağlasa da bu haberler büyük ölçüde fiyatlanmış ve eskidir, güvenli liman talebini belirgin biçimde artırmamaktadır.
 
 Son işlemler:
 
@@ -158,8 +158,6 @@ Son işlemler:
 ## Son olaylar
 
 ```
-15.12 12:02 AG  GPT cevap vermedi: OpenAI account problem: 429 credit_balance_exhausted: You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settin
-15.12 12:02 AD  DeepSeek SİNYAL SILVER SATIŞ @ 42.8514 (stop %0.64, hedef %2.04, güven 0.62, risk 1.37 USD): 1 saatlik ve 4 saatlik göstergeler düşüş eğiliminde; 15 dakikalık sıçrama 43.05 direncinden döndü ve dolar gücü gümüşü baskılıyor. Kısa pozi
 15.12 12:10 N  GPT news failed: OpenAI account problem: 429 credit_balance_exhausted: You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settin
 15.12 12:10 N  NEWS (8 new) score -0.35 conf 0.50: 
 15.12 12:22 N  GPT news failed: OpenAI account problem: 429 credit_balance_exhausted: You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settin
@@ -173,6 +171,8 @@ Son işlemler:
 16.12 06:59 AG  GPT cevap vermedi: OpenAI account problem: 429 credit_balance_exhausted: You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settin
 16.12 06:59 AD  KAPANDI SILVER short time limit: +0.59 USD (gölge hesap, bakiye 9.67)
 16.12 06:59 AD  DeepSeek SİNYAL WTI SATIŞ @ 76.6216 (stop %0.4, hedef %1.2, güven 0.6, risk 0.92 USD): 1 saatlik düşüş trendi ve arz fazlası haberleri satışı destekliyor; 15 dakikalık tepki 76.87 zirvesi altında zayıflıyor. Stop son zirvenin ü
+16.12 07:08 N  GPT news failed: OpenAI account problem: 429 credit_balance_exhausted: You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settin
+16.12 07:08 N  NEWS (7 new) score -0.45 conf 0.60: Baskın tema Fed faiz artırımı beklentilerinin güçlenmesi, sıcak çekirdek enflasyon ve buna bağlı dolar güçlenmesi; bunlar altın için 1-4 saatlik dönemde baskılayıcıdır. Ukrayna-Rusya saldırıları jeopolitik risk sağlasa da bu haberler büyük ölçüde fiyatlanmış ve eskidir, güvenli liman talebini belirgin biçimde artırmamaktadır.
 ```
 
 Günlük analiz raporları: `reports/` klasörü. Ayarlar: `config.yaml`.
