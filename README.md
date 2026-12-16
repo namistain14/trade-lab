@@ -1,7 +1,7 @@
 # trade-lab — SANAL işlem denemesi
 
 > ⚠️ Bu tamamen **sanal (paper) trading**. Hiçbir borsaya emir gitmez, gerçek para yoktur.
-> Son güncelleme: 16.12.2026 18:43 (İstanbul)
+> Son güncelleme: 16.12.2026 18:46 (İstanbul)
 
 ## Bot A — Kripto 1 saatlik trend (x1)
 
@@ -110,7 +110,7 @@ Son işlemler:
 | Kazanma oranı | %0.0 | %0.0 |
 | Ödenen komisyon/spread | 0.00 $ | 0.00 $ |
 
-**Hesap değeri: 7.04 $** (başlangıç 10 $, -2.96 $ / %-29.58)
+**Hesap değeri: 6.81 $** (başlangıç 10 $, -3.19 $ / %-31.91)
 
 Açık pozisyonlar: ETH short @ 1330.05 (TP 1295.47 / SL 1348.68)
 
@@ -144,7 +144,7 @@ Son işlemler:
 | Kazanma oranı | %50.0 | %33.3 |
 | Ödenen komisyon/spread | 0.00 $ | 0.00 $ |
 
-**Hesap değeri: 9.90 $** (başlangıç 10 $, -0.10 $ / %-1.01)
+**Hesap değeri: 9.49 $** (başlangıç 10 $, -0.51 $ / %-5.08)
 
 Açık pozisyonlar: ETH short @ 1330.05 (TP 1299.20 / SL 1344.15)
 
@@ -161,7 +161,6 @@ Son işlemler:
 ## Son olaylar
 
 ```
-16.12 18:17 B6  GPT cevap vermedi: OpenAI account problem: 429 credit_balance_exhausted: You have no credits remaining. Add credits to continue using the A
 16.12 18:17 B6  karar turu: Claude «Endeksler günü artıda tutuyor ancak son bir saatte yatay-hafif zayıf bir seyir var; teknoloji tarafında kâr realizasyonu riski bulunuyor.» / GPT «-»
 16.12 18:17 AF  KAPANDI BRENT short stop (gap): -0.52 USD (gölge hesap, bakiye 6.31)
 16.12 18:17 AF  Fable SİNYAL ETH SATIŞ @ 1330.05 (stop %1.4, hedef %2.6, güven 0.58, risk 0.74 USD): 1 saatlik ve 15 dakikalık trend aşağı, 12 saatlik dip kırıldı ve kırılım sonrası tepki gelmeden satış sürüyor; güçlü dolar, Fed faiz artışı 
@@ -176,6 +175,7 @@ Son işlemler:
 16.12 18:40 N  NEWS (9 new) score -0.40 conf 0.50: Yeni haberlerde dolar ve getiriler yükseldiği için altın üzerinde baskı var; ABD'de imalat ve iş aktivitesinin yavaşlaması ise sınırlı bir destek sağlıyor. Jeopolitik haberler çoğunlukla eski ve fiyatlanmış olduğundan güvenli liman etkisi zayıf.
 16.12 18:40 B6  GPT cevap vermedi: OpenAI account problem: 429 credit_balance_exhausted: You have no credits remaining. Add credits to continue using the A
 16.12 18:40 B6  karar turu: Claude «Piyasa öğle saatlerinde hafif zayıflıyor; teknoloji tarafında NVDA'daki negatif haber akışı satış baskısını öne çıkarıyor.» / GPT «-»
+16.12 18:46 AG  GPT cevap vermedi: OpenAI account problem: 429 credit_balance_exhausted: You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settin
 ```
 
 Günlük analiz raporları: `reports/` klasörü. Ayarlar: `config.yaml`.
