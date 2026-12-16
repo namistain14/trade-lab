@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated_ms": 1797326520154,
+ "updated_ms": 1797393558339,
  "start_usd": 10,
  "death_usd": 3,
  "risk_pct": 12,
@@ -197,6 +197,21 @@
      "close_by_ms": 1797354066712,
      "confidence": 0.62,
      "reason": "1 saatlik ve 4 saatlik göstergeler düşüş eğiliminde; 15 dakikalık sıçrama 43.05 direncinden döndü ve dolar gücü gümüşü baskılıyor. Kısa pozisyon için stop 43.15 üzeri, hedef 42.00 seviyesi."
+    },
+    {
+     "id": "dbc71bfc",
+     "member": "deepseek",
+     "t_ms": 1797393558339,
+     "expires_ms": 1797394458339,
+     "sym": "WTI",
+     "mt5": "OILCash#",
+     "side": "short",
+     "ref_price": 76.639999,
+     "stop_pct": 0.4,
+     "target_pct": 1.2,
+     "close_by_ms": 1797436705401,
+     "confidence": 0.6,
+     "reason": "1 saatlik düşüş trendi ve arz fazlası haberleri satışı destekliyor; 15 dakikalık tepki 76.87 zirvesi altında zayıflıyor. Stop son zirvenin üzerinde, hedef alt destekte."
     }
    ]
   }
