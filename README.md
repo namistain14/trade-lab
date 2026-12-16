@@ -1,7 +1,7 @@
 # trade-lab — SANAL işlem denemesi
 
 > ⚠️ Bu tamamen **sanal (paper) trading**. Hiçbir borsaya emir gitmez, gerçek para yoktur.
-> Son güncelleme: 16.12.2026 07:18 (İstanbul)
+> Son güncelleme: 16.12.2026 07:20 (İstanbul)
 
 ## Bot A — Kripto 1 saatlik trend (x1)
 
@@ -35,7 +35,7 @@ Son işlemler:
 
 **Hesap değeri: 4,891.76 $** (başlangıç 5,000 $, -108.24 $ / %-2.16)
 
-Son haber analizi (16.12 07:08): Claude puan **-0.45**, güven 0.60 — Baskın tema Fed faiz artırımı beklentilerinin güçlenmesi, sıcak çekirdek enflasyon ve buna bağlı dolar güçlenmesi; bunlar altın için 1-4 saatlik dönemde baskılayıcıdır. Ukrayna-Rusya saldırıları jeopolitik risk sağlasa da bu haberler büyük ölçüde fiyatlanmış ve eskidir, güvenli liman talebini belirgin biçimde artırmamaktadır.
+Son haber analizi (16.12 07:20): Claude puan **-0.50**, güven 0.60 — Fed faiz artırımı beklentileri güçleniyor (Williams: daha fazla artış gelebilir, sıcak çekirdek enflasyon) ve dolar endeksi yükseliyor; bu, altın için 1-4 saatlik vadede baskılayıcı. Ukrayna savaşına ilişkin haberler ise yeni bir kaçış talebi yaratacak nitelikte bir tırmanış içermiyor ve büyük ölçüde fiyatlanmış durumda, bu nedenle güvenli liman etkisi sınırlı.
 
 Son işlemler:
 
@@ -110,7 +110,7 @@ Son işlemler:
 | Kazanma oranı | %0.0 | %0.0 |
 | Ödenen komisyon/spread | 0.00 $ | 0.00 $ |
 
-**Hesap değeri: 6.82 $** (başlangıç 10 $, -3.18 $ / %-31.82)
+**Hesap değeri: 6.80 $** (başlangıç 10 $, -3.20 $ / %-32.02)
 
 Açık pozisyonlar: BRENT short @ 82.48 (TP 81.61 / SL 82.97)
 
@@ -143,7 +143,7 @@ Son işlemler:
 | Kazanma oranı | %100.0 | %37.5 |
 | Ödenen komisyon/spread | 0.00 $ | 0.00 $ |
 
-**Hesap değeri: 9.70 $** (başlangıç 10 $, -0.30 $ / %-2.99)
+**Hesap değeri: 9.58 $** (başlangıç 10 $, -0.42 $ / %-4.19)
 
 Açık pozisyonlar: WTI short @ 76.62 (TP 75.70 / SL 76.93)
 
@@ -160,8 +160,6 @@ Son işlemler:
 ## Son olaylar
 
 ```
-16.12 06:59 N  GPT news failed: OpenAI account problem: 429 credit_balance_exhausted: You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settin
-16.12 06:59 N  NEWS (45 new) score -0.40 conf 0.55: Fed'in faiz artırımı beklentileri güçleniyor (Williams, sıcak çekirdek enflasyon, dolar endeksi yükselişi) ve bu gram altın için baskılayıcı. Jeopolitik gerilim (Kiev'e füze saldırıları) güvenli liman talebini destekliyor olsa da etkisi sınırlı kalıyor; altın bu nedenle 3.650-3.700 dolar civarında sınırlı toparlanma gösteriyor. Doların yıllık zirveden geri çekilmesi ve düşük petrol kısmen destek sağlıyor, bu yüzden düşüş beklentisi orta düzeyde tutuldu.
 16.12 06:59 S3  GPT: OpenAI account problem: 429 credit_balance_exhausted: You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settin
 16.12 06:59 S3  KURUL WTI: işlem yok, üç üyeden biri cevap vermedi
 16.12 06:59 AF  KAPANDI EURUSD short stop (gap): -1.61 USD (gölge hesap, bakiye 6.83)
@@ -175,6 +173,8 @@ Son işlemler:
 16.12 07:18 S3  KURUL BRENT: işlem yok, üç üyeden biri cevap vermedi
 16.12 07:18 AF  Fable SİNYAL BRENT SATIŞ @ 82.4768 (stop %0.6, hedef %1.05, güven 0.55, risk 0.49 USD): 4 saatlik ve 1 saatlik trend aşağı, arz fazlası haberleri baskın; fiyat kırılan 82.5-82.9 bölgesini alttan test edip duraksıyor. Stop 82.9 d
 16.12 07:18 AG  GPT cevap vermedi: OpenAI account problem: 429 credit_balance_exhausted: You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settin
+16.12 07:20 N  GPT news failed: OpenAI account problem: 429 credit_balance_exhausted: You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settin
+16.12 07:20 N  NEWS (8 new) score -0.50 conf 0.60: Fed faiz artırımı beklentileri güçleniyor (Williams: daha fazla artış gelebilir, sıcak çekirdek enflasyon) ve dolar endeksi yükseliyor; bu, altın için 1-4 saatlik vadede baskılayıcı. Ukrayna savaşına ilişkin haberler ise yeni bir kaçış talebi yaratacak nitelikte bir tırmanış içermiyor ve büyük ölçüde fiyatlanmış durumda, bu nedenle güvenli liman etkisi sınırlı.
 ```
 
 Günlük analiz raporları: `reports/` klasörü. Ayarlar: `config.yaml`.
