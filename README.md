@@ -1,7 +1,7 @@
 # trade-lab — SANAL işlem denemesi
 
 > ⚠️ Bu tamamen **sanal (paper) trading**. Hiçbir borsaya emir gitmez, gerçek para yoktur.
-> Son güncelleme: 16.12.2026 18:58 (İstanbul)
+> Son güncelleme: 16.12.2026 19:01 (İstanbul)
 
 ## Bot A — Kripto 1 saatlik trend (x1)
 
@@ -110,7 +110,7 @@ Son işlemler:
 | Kazanma oranı | %0.0 | %0.0 |
 | Ödenen komisyon/spread | 0.00 $ | 0.00 $ |
 
-**Hesap değeri: 7.01 $** (başlangıç 10 $, -2.99 $ / %-29.90)
+**Hesap değeri: 7.06 $** (başlangıç 10 $, -2.94 $ / %-29.38)
 
 Açık pozisyonlar: ETH short @ 1330.05 (TP 1295.47 / SL 1348.68)
 
@@ -144,7 +144,7 @@ Son işlemler:
 | Kazanma oranı | %50.0 | %33.3 |
 | Ödenen komisyon/spread | 0.00 $ | 0.00 $ |
 
-**Hesap değeri: 9.84 $** (başlangıç 10 $, -0.16 $ / %-1.57)
+**Hesap değeri: 9.93 $** (başlangıç 10 $, -0.07 $ / %-0.66)
 
 Açık pozisyonlar: ETH short @ 1330.05 (TP 1299.20 / SL 1344.15)
 
@@ -161,8 +161,6 @@ Son işlemler:
 ## Son olaylar
 
 ```
-16.12 18:17 AD  KAPANDI WTI short stop (gap): -1.04 USD (gölge hesap, bakiye 8.63)
-16.12 18:17 AD  DeepSeek SİNYAL ETH SATIŞ @ 1330.05 (stop %1.06, hedef %2.32, güven 0.65, risk 0.99 USD): 1 saatlik ve 15 dakikalık trendler aşağı yönlü; fiyat 12 saatlik ve 5 günlük dip seviyelerini kırdı, haber akışı da kripto için negatif. Sto
 16.12 18:28 N  GPT news failed: OpenAI account problem: 429 credit_balance_exhausted: You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settin
 16.12 18:28 N  NEWS (12 new) score -0.30 conf 0.50: Baskın etki negatif: dolar endeksi/UUP 52 haftanın zirvesinde, Fed'in faiz artırımı riski tartışılıyor ve altın iki haftanın en düşük seviyesinden geri döndü. Jeopolitik haberler (Ukrayna, Sudan, Yemen) güvenli liman talebini artırabilir, ancak bunlar zaten fiyatlanmış ve etkileri sınırlı; ayrıca altın 3.700$ üzerine tekrar çıktığı için sinyaller karışık.
 16.12 18:28 B6  GPT cevap vermedi: OpenAI account problem: 429 credit_balance_exhausted: You have no credits remaining. Add credits to continue using the A
@@ -176,6 +174,8 @@ Son işlemler:
 16.12 18:52 N  NEWS (11 new) score -0.50 conf 0.60: Dolar 21 aylık zirvesine yakın seyrediyor ve tahvil getirileri yükseldiği için altın ve gümüş baskı altında; Fed'in faiz artırımı riski de konuşuluyor. Jeopolitik haberler (İran, Ukrayna, Riyad) güvenli liman talebini destekleyebilir, ancak bunlar büyük ölçüde eski ve fiyatlanmış olduğundan etkisi sınırlı kalır.
 16.12 18:52 B6  GPT cevap vermedi: OpenAI account problem: 429 credit_balance_exhausted: You have no credits remaining. Add credits to continue using the A
 16.12 18:52 B6  karar turu: Claude «Teknoloji ağırlıklı ılımlı yükseliş sabah zirvesinden sonra yatay seyre döndü. Seçici kalmak ve şirkete özgü olumsuz haberlere odaklanmak daha mantıklı.» / GPT «-»
+16.12 19:01 S3  GPT: OpenAI account problem: 429 credit_balance_exhausted: You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settin
+16.12 19:01 S3  KURUL BRENT: işlem yok, üç üyeden biri cevap vermedi
 ```
 
 Günlük analiz raporları: `reports/` klasörü. Ayarlar: `config.yaml`.
