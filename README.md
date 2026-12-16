@@ -1,7 +1,7 @@
 # trade-lab — SANAL işlem denemesi
 
 > ⚠️ Bu tamamen **sanal (paper) trading**. Hiçbir borsaya emir gitmez, gerçek para yoktur.
-> Son güncelleme: 16.12.2026 07:41 (İstanbul)
+> Son güncelleme: 16.12.2026 07:44 (İstanbul)
 
 ## Bot A — Kripto 1 saatlik trend (x1)
 
@@ -35,7 +35,7 @@ Son işlemler:
 
 **Hesap değeri: 4,891.76 $** (başlangıç 5,000 $, -108.24 $ / %-2.16)
 
-Son haber analizi (16.12 07:32): Claude puan **-0.50**, güven 0.60 — Fed faiz artırımı beklentileri, güçlü dolar ve sıkı ABD enflasyonu altın üzerinde baskı yaratıyor; Ukrayna'daki füze saldırıları jeopolitik risk kaynaklı sınırlı bir güvenli liman talebi sağlasa da, bu etki dolar ve faiz kanalının gerisinde kalıyor. Haberlerin çoğu zaten fiyatlanmış olduğu için güven orta düzeyde.
+Son haber analizi (16.12 07:44): Claude puan **-0.45**, güven 0.60 — Fed faiz artırımı beklentileri, sıcak çekirdek enflasyon ve güçlenen dolar altın üzerinde baskı yaratıyor; Fed'in Williams'ın daha fazla artırım uyarısı da bu yönü destekliyor. Ukrayna'daki füze saldırıları ve İran savaşı jeopolitik risk üretse de güvenli liman talebi belirgin biçimde görünmüyor, bu nedenle genel etki düşüş yönlü.
 
 Son işlemler:
 
@@ -160,8 +160,6 @@ Son işlemler:
 ## Son olaylar
 
 ```
-16.12 06:59 AF  KAPANDI EURUSD short stop (gap): -1.61 USD (gölge hesap, bakiye 6.83)
-16.12 06:59 AF  Fable GBPUSD: işlem yok, bekle. Trend aşağı ama kırılım sadece 1 pip, Asya seansı sessiz, 15dk RSI 27 ile aşırı satımda ve 5 günlük dip 1.2814 hemen altta; dipten short kov
 16.12 06:59 AG  GPT cevap vermedi: OpenAI account problem: 429 credit_balance_exhausted: You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settin
 16.12 06:59 AD  KAPANDI SILVER short time limit: +0.59 USD (gölge hesap, bakiye 9.67)
 16.12 06:59 AD  DeepSeek SİNYAL WTI SATIŞ @ 76.6216 (stop %0.4, hedef %1.2, güven 0.6, risk 0.92 USD): 1 saatlik düşüş trendi ve arz fazlası haberleri satışı destekliyor; 15 dakikalık tepki 76.87 zirvesi altında zayıflıyor. Stop son zirvenin ü
@@ -175,6 +173,8 @@ Son işlemler:
 16.12 07:20 N  NEWS (8 new) score -0.50 conf 0.60: Fed faiz artırımı beklentileri güçleniyor (Williams: daha fazla artış gelebilir, sıcak çekirdek enflasyon) ve dolar endeksi yükseliyor; bu, altın için 1-4 saatlik vadede baskılayıcı. Ukrayna savaşına ilişkin haberler ise yeni bir kaçış talebi yaratacak nitelikte bir tırmanış içermiyor ve büyük ölçüde fiyatlanmış durumda, bu nedenle güvenli liman etkisi sınırlı.
 16.12 07:32 N  GPT news failed: OpenAI account problem: 429 credit_balance_exhausted: You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settin
 16.12 07:32 N  NEWS (6 new) score -0.50 conf 0.60: Fed faiz artırımı beklentileri, güçlü dolar ve sıkı ABD enflasyonu altın üzerinde baskı yaratıyor; Ukrayna'daki füze saldırıları jeopolitik risk kaynaklı sınırlı bir güvenli liman talebi sağlasa da, bu etki dolar ve faiz kanalının gerisinde kalıyor. Haberlerin çoğu zaten fiyatlanmış olduğu için güven orta düzeyde.
+16.12 07:44 N  GPT news failed: OpenAI account problem: 429 credit_balance_exhausted: You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settin
+16.12 07:44 N  NEWS (5 new) score -0.45 conf 0.60: Fed faiz artırımı beklentileri, sıcak çekirdek enflasyon ve güçlenen dolar altın üzerinde baskı yaratıyor; Fed'in Williams'ın daha fazla artırım uyarısı da bu yönü destekliyor. Ukrayna'daki füze saldırıları ve İran savaşı jeopolitik risk üretse de güvenli liman talebi belirgin biçimde görünmüyor, bu nedenle genel etki düşüş yönlü.
 ```
 
 Günlük analiz raporları: `reports/` klasörü. Ayarlar: `config.yaml`.
