@@ -1,7 +1,7 @@
 # trade-lab — SANAL işlem denemesi
 
 > ⚠️ Bu tamamen **sanal (paper) trading**. Hiçbir borsaya emir gitmez, gerçek para yoktur.
-> Son güncelleme: 16.12.2026 07:14 (İstanbul)
+> Son güncelleme: 16.12.2026 07:18 (İstanbul)
 
 ## Bot A — Kripto 1 saatlik trend (x1)
 
@@ -110,7 +110,9 @@ Son işlemler:
 | Kazanma oranı | %0.0 | %0.0 |
 | Ödenen komisyon/spread | 0.00 $ | 0.00 $ |
 
-**Hesap değeri: 6.83 $** (başlangıç 10 $, -3.17 $ / %-31.69)
+**Hesap değeri: 6.82 $** (başlangıç 10 $, -3.18 $ / %-31.82)
+
+Açık pozisyonlar: BRENT short @ 82.48 (TP 81.61 / SL 82.97)
 
 Son işlemler:
 
@@ -141,7 +143,7 @@ Son işlemler:
 | Kazanma oranı | %100.0 | %37.5 |
 | Ödenen komisyon/spread | 0.00 $ | 0.00 $ |
 
-**Hesap değeri: 9.64 $** (başlangıç 10 $, -0.36 $ / %-3.59)
+**Hesap değeri: 9.70 $** (başlangıç 10 $, -0.30 $ / %-2.99)
 
 Açık pozisyonlar: WTI short @ 76.62 (TP 75.70 / SL 76.93)
 
@@ -158,10 +160,6 @@ Son işlemler:
 ## Son olaylar
 
 ```
-15.12 12:10 N  GPT news failed: OpenAI account problem: 429 credit_balance_exhausted: You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settin
-15.12 12:10 N  NEWS (8 new) score -0.35 conf 0.50: 
-15.12 12:22 N  GPT news failed: OpenAI account problem: 429 credit_balance_exhausted: You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settin
-15.12 12:22 N  NEWS (7 new) score -0.55 conf 0.60: Yeni haberlerde Fed Başkanı Warsh'un faiz artırımlarının süreceğine işaret etmesi ve iki ek artırım beklentisi, dolar endeksinin 21 aylık zirvede (~106) olması altın için baskılayıcı. Avustralya merkez bankasının altınının yaklaşık yarısını satması da arz yönünden olumsuz; buna karşılık lehte kalan tek sinyal eski bir haberdeki petrol fiyatı düşüşünün enflasyon kaygısını azaltması ve güvenli liman talebini artıran jeopolitik gerilimlerin sürmesi, bu yüzden güveni sınırlı tutuyorum.
 16.12 06:59 N  GPT news failed: OpenAI account problem: 429 credit_balance_exhausted: You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settin
 16.12 06:59 N  NEWS (45 new) score -0.40 conf 0.55: Fed'in faiz artırımı beklentileri güçleniyor (Williams, sıcak çekirdek enflasyon, dolar endeksi yükselişi) ve bu gram altın için baskılayıcı. Jeopolitik gerilim (Kiev'e füze saldırıları) güvenli liman talebini destekliyor olsa da etkisi sınırlı kalıyor; altın bu nedenle 3.650-3.700 dolar civarında sınırlı toparlanma gösteriyor. Doların yıllık zirveden geri çekilmesi ve düşük petrol kısmen destek sağlıyor, bu yüzden düşüş beklentisi orta düzeyde tutuldu.
 16.12 06:59 S3  GPT: OpenAI account problem: 429 credit_balance_exhausted: You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settin
@@ -173,6 +171,10 @@ Son işlemler:
 16.12 06:59 AD  DeepSeek SİNYAL WTI SATIŞ @ 76.6216 (stop %0.4, hedef %1.2, güven 0.6, risk 0.92 USD): 1 saatlik düşüş trendi ve arz fazlası haberleri satışı destekliyor; 15 dakikalık tepki 76.87 zirvesi altında zayıflıyor. Stop son zirvenin ü
 16.12 07:08 N  GPT news failed: OpenAI account problem: 429 credit_balance_exhausted: You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settin
 16.12 07:08 N  NEWS (7 new) score -0.45 conf 0.60: Baskın tema Fed faiz artırımı beklentilerinin güçlenmesi, sıcak çekirdek enflasyon ve buna bağlı dolar güçlenmesi; bunlar altın için 1-4 saatlik dönemde baskılayıcıdır. Ukrayna-Rusya saldırıları jeopolitik risk sağlasa da bu haberler büyük ölçüde fiyatlanmış ve eskidir, güvenli liman talebini belirgin biçimde artırmamaktadır.
+16.12 07:18 S3  GPT: OpenAI account problem: 429 credit_balance_exhausted: You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settin
+16.12 07:18 S3  KURUL BRENT: işlem yok, üç üyeden biri cevap vermedi
+16.12 07:18 AF  Fable SİNYAL BRENT SATIŞ @ 82.4768 (stop %0.6, hedef %1.05, güven 0.55, risk 0.49 USD): 4 saatlik ve 1 saatlik trend aşağı, arz fazlası haberleri baskın; fiyat kırılan 82.5-82.9 bölgesini alttan test edip duraksıyor. Stop 82.9 d
+16.12 07:18 AG  GPT cevap vermedi: OpenAI account problem: 429 credit_balance_exhausted: You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settin
 ```
 
 Günlük analiz raporları: `reports/` klasörü. Ayarlar: `config.yaml`.

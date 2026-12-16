@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated_ms": 1797394478364,
+ "updated_ms": 1797394722210,
  "start_usd": 10,
  "death_usd": 3,
  "risk_pct": 12,
@@ -68,6 +68,21 @@
      "close_by_ms": 1797346850896,
      "confidence": 0.56,
      "reason": "Dolar 21 ayın zirvesinde, 1 saatlik ve 4 saatlik eğilim aşağı; 15 dakikalık tepki 1.0747-1.0749 direncinden geri döndü. Stop 12 saatlik zirvenin üstünde (yaklaşık 1.0755), hedef 1.0728 dibinin altında"
+    },
+    {
+     "id": "f3299869",
+     "member": "fable",
+     "t_ms": 1797394721597,
+     "expires_ms": 1797395621597,
+     "sym": "BRENT",
+     "mt5": "BRENTCash#",
+     "side": "short",
+     "ref_price": 82.489998,
+     "stop_pct": 0.6,
+     "target_pct": 1.05,
+     "close_by_ms": 1797430708150,
+     "confidence": 0.55,
+     "reason": "4 saatlik ve 1 saatlik trend aşağı, arz fazlası haberleri baskın; fiyat kırılan 82.5-82.9 bölgesini alttan test edip duraksıyor. Stop 82.9 direncinin üstünde, hedef 81.6 civarındaki dip bölgesi; Hürmü"
     }
    ]
   },
