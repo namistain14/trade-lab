@@ -1,7 +1,7 @@
 # trade-lab — SANAL işlem denemesi
 
 > ⚠️ Bu tamamen **sanal (paper) trading**. Hiçbir borsaya emir gitmez, gerçek para yoktur.
-> Son güncelleme: 17.12.2026 05:58 (İstanbul)
+> Son güncelleme: 17.12.2026 06:02 (İstanbul)
 
 ## Bot A — Kripto 1 saatlik trend (x1)
 
@@ -157,8 +157,6 @@ Son işlemler:
 ## Son olaylar
 
 ```
-17.12 01:41 AF  KAPANDI ETH short stop: -0.78 USD (gölge hesap, bakiye 5.53)
-17.12 01:41 AD  KAPANDI ETH short stop: -1.05 USD (gölge hesap, bakiye 7.58)
 17.12 01:53 N  GPT news failed: OpenAI account problem: 429 credit_balance_exhausted: You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settin
 17.12 01:53 N  NEWS (6 new) score -0.40 conf 0.60: Altın üzerindeki baskı ağırlıklı olarak Fed'in sıkılaştırıcı tonundan ve doların yıllık zirvelere yaklaşmasından geliyor; Cleveland Fed'den Hammack'in ek faiz artırımı sinyali ve güçlü perakende satışların ardından dolar yükseldi ve altın %2'den fazla düştü. İran savaşı ve Ukrayna haberleri güvenli liman talebini destekleyecek yeni bir tırmanma içermiyor, bu nedenle jeopolitik etkisi sınırlı kalıyor; yeni gelen başlıkların çoğu da altı doğrudan etkilemeyen askeri tedarik ve yerel haberlerden oluşuyor.
 17.12 02:05 N  GPT news failed: OpenAI account problem: 429 credit_balance_exhausted: You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settin
@@ -172,6 +170,8 @@ Son işlemler:
 17.12 05:53 AF  Fable SILVER: işlem yok, bekle. Makro (güçlü dolar, şahin Fed) düşüşü destekliyor ama 15 dakikalık tepki henüz aşağı dönmedi ve fiyat 1 saatlik EMA50'nin üzerinde. Tepki 43
 17.12 05:53 AG  GPT cevap vermedi: OpenAI account problem: 429 credit_balance_exhausted: You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settin
 17.12 05:53 AD  DeepSeek GOLD: short dedi ama en küçük işlem bile risk sınırını aşıyor, açılmadı
+17.12 06:02 S3  GPT: OpenAI account problem: 429 credit_balance_exhausted: You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settin
+17.12 06:02 S3  KURUL BRENT: işlem yok, üç üyeden biri cevap vermedi
 ```
 
 Günlük analiz raporları: `reports/` klasörü. Ayarlar: `config.yaml`.
