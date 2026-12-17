@@ -236,10 +236,6 @@
   },
   "equity_curve": [
    [
-    1796210799,
-    5145.97
-   ],
-   [
     1796210979,
     5145.97
    ],
@@ -12234,6 +12230,10 @@
    [
     1797525801,
     5276.87
+   ],
+   [
+    1797539129,
+    5276.87
    ]
   ],
   "archive": [
@@ -14086,12 +14086,12 @@
    }
   ],
   "trend_seen": {
-   "BTCUSDT": 1797519600000,
-   "ETHUSDT": 1797519600000,
-   "SOLUSDT": 1797519600000,
-   "BNBUSDT": 1797519600000,
-   "XRPUSDT": 1797519600000,
-   "DOGEUSDT": 1797519600000
+   "BTCUSDT": 1797534000000,
+   "ETHUSDT": 1797534000000,
+   "SOLUSDT": 1797534000000,
+   "BNBUSDT": 1797534000000,
+   "XRPUSDT": 1797534000000,
+   "DOGEUSDT": 1797534000000
   }
  },
  "gold_news": {
@@ -15307,10 +15307,6 @@
    "last_check_ms": 0
   },
   "equity_curve": [
-   [
-    1796210799,
-    4868.5
-   ],
    [
     1796210979,
     4868.5
@@ -27306,34 +27302,29 @@
    [
     1797525801,
     4868.5
+   ],
+   [
+    1797539129,
+    4868.5
    ]
   ],
   "news": {
-   "score": -0.3,
-   "confidence": 0.5,
-   "reason": "Haberlerin a\u011f\u0131rl\u0131\u011f\u0131 alt\u0131n i\u00e7in hafif negatif: ECB'nin faiz art\u0131rmas\u0131 ve Fed yetkililerinin 2027'de daha fazla faiz art\u0131r\u0131m\u0131na i\u015faret etmesi reel faiz beklentilerini y\u00fckseltiyor, DXY'deki toparlanma ise alt\u0131n\u0131 bask\u0131l\u0131yor. \u0130ran sava\u015f\u0131 ve jeopolitik gerilim gibi g\u00fcvenli liman destekleyicileri var, ancak bunlar\u0131n \u00e7o\u011fu zaten fiyatlanm\u0131\u015f ve yeni bir t\u0131rmanma haberi g\u00f6r\u00fcnm\u00fcyor.",
+   "score": 0.12,
+   "confidence": 0.4,
+   "reason": "Haberler kar\u0131\u015f\u0131k: zay\u0131flayan dolar ve short kapan\u0131\u015f\u0131 alt\u0131n\u0131 destekliyor, \u0130ran'\u0131n tanker sald\u0131r\u0131lar\u0131 ise g\u00fcvenli liman talebini art\u0131rabilir. Buna kar\u015f\u0131n Fed'in enflasyon odakl\u0131 tutumu (Goolsbee) ve Avustralya'n\u0131n alt\u0131n sat\u0131\u015f\u0131 kazan\u00e7lar\u0131 s\u0131n\u0131rl\u0131yor; bir\u00e7ok haber de zaten fiyatlanm\u0131\u015f durumda oldu\u011fu i\u00e7in g\u00fcven d\u00fc\u015f\u00fck.",
    "n": 45,
-   "ts": 1797525787054,
-   "new_headlines": 10,
+   "ts": 1797539125110,
+   "new_headlines": 44,
    "key_events": [
-    "ABD dolar endeksi 21 ayl\u0131k zirveye yak\u0131n; g\u00fc\u00e7l\u00fc dolar alt\u0131n i\u00e7in bask\u0131",
-    "Fed \u015fahin kal\u0131yor, faiz art\u0131r\u0131m\u0131 bahisleri alt\u0131n\u0131 s\u0131n\u0131rl\u0131yor",
-    "XAU/USD i\u00e7in 'sat\u0131\u015f-y\u00fckseli\u015f' g\u00f6r\u00fcn\u00fcm\u00fc; alt\u0131n y\u00fckseli\u015fleri zay\u0131f momentum ile s\u0131n\u0131rl\u0131"
+    "Gold rebounds on weaker dollar and short-covering (Mining.com, Reuters)",
+    "Iran attacks most tankers in a single day since war began (Al Jazeera)",
+    "Fed's Goolsbee: rate path hinges on inflation returning to 2%; Australia sells 36 t of gold"
    ],
    "gpt": null,
    "score_placeholder": "none",
    "score_note": "none"
   },
   "news_history": [
-   {
-    "ts": 1796094453429,
-    "score": -0.5,
-    "confidence": 0.6,
-    "reason": "Yeni ba\u015fl\u0131klar a\u011f\u0131rl\u0131kl\u0131 olarak alt\u0131n i\u00e7in bask\u0131lay\u0131c\u0131: g\u00fc\u00e7l\u00fc dolar, Fed faiz art\u0131r\u0131m\u0131 beklentileri ve dolar endeksinin 20 ayl\u0131k zirvelere yak\u0131n seyri alt\u0131n\u0131 a\u015fa\u011f\u0131 \u00e7ekiyor. Jeopolitik tarafta (\u0130ran, Ukrayna, Karadeniz) g\u00fcvenli liman talebini destekleyecek yeni bir t\u0131rman\u0131\u015f g\u00f6r\u00fcnm\u00fcyor; ayr\u0131ca bir\u00e7ok haber zaten fiyatlanm\u0131\u015f veya tekrar niteli\u011finde oldu\u011fu i\u00e7in g\u00fcveni s\u0131n\u0131rl\u0131yorum.",
-    "new": 16,
-    "gpt_score": null,
-    "gpt_confidence": null
-   },
    {
     "ts": 1796095172430,
     "score": -0.5,
@@ -30024,63 +30015,70 @@
     "new": 10,
     "gpt_score": null,
     "gpt_confidence": null
+   },
+   {
+    "ts": 1797539125110,
+    "score": 0.12,
+    "confidence": 0.4,
+    "reason": "Haberler kar\u0131\u015f\u0131k: zay\u0131flayan dolar ve short kapan\u0131\u015f\u0131 alt\u0131n\u0131 destekliyor, \u0130ran'\u0131n tanker sald\u0131r\u0131lar\u0131 ise g\u00fcvenli liman talebini art\u0131rabilir. Buna kar\u015f\u0131n Fed'in enflasyon odakl\u0131 tutumu (Goolsbee) ve Avustralya'n\u0131n alt\u0131n sat\u0131\u015f\u0131 kazan\u00e7lar\u0131 s\u0131n\u0131rl\u0131yor; bir\u00e7ok haber de zaten fiyatlanm\u0131\u015f durumda oldu\u011fu i\u00e7in g\u00fcven d\u00fc\u015f\u00fck.",
+    "new": 44,
+    "gpt_score": null,
+    "gpt_confidence": null
    }
   ],
   "news_calls": {
    "date": "2026-12-17",
-   "n": 20
+   "n": 21
   },
   "news_seen": [
-   "Bombs, Hunger and Repression: Yemen\u2019s Widening War Doubles Women\u2019s Suffering - Truthdig",
-   "Israel\u2019s Elbit, Germany\u2019s Diehl to set up missile shop as part of $5 billion deal - Breaking Defense",
-   "What Would Make Keith McCullough Bullish on Gold Again? - GoldSilver",
-   "US lawmakers vote to ban Chinese EV sales until 2042",
-   "The Money Supply and Its Evolving Role in Viewing Inflation - Federal Reserve Bank of Atlanta",
-   "Dollar's Big DXY Rebound Cuts Gold's 15% Annual Loss in Half for UK, Euro Investors - BullionVault",
-   "South Africa\u2019s MTN admits Iran sanctions dealings - Semafor",
-   "Federal Reserve Ends Enforcement Action Against Peoples-Marion Bancorp and Peoples Bank - Mirage News",
-   "Wheat Markets Search for a Bottom as Strong Dollar and E15 Uncertainty Weigh on Grains - Oklahoma Farm Report",
-   "EU cuts off Kyrgyzstan\u2019s entire crypto sector in latest Russia sanctions package - CoinDesk",
-   "Counsel Watch: A festive flurry of sanctions delisting work - Global Investigations Review",
-   "RBC expects gold to grind higher in 2027 despite rate headwinds - Proactive financial news",
-   "Israel's new government condemned for advancing plans for 3,000 settler homes",
-   "Sicily to offer \u20ac500 a month to stop young people leaving",
-   "EU Expands Russia Sanctions, Adding Athletes and Crypto to Target List - Modern Diplomacy",
-   "Mass graves, battered bodies: Death behind bars in Bukele's war on gangs - AFP.com",
-   "Gold prices today, December 18, 2026, are struggling to maintain their upward momentum, but could surpass the record of $5,500 in 2027? - Vietnam.vn",
-   "Frogs O\u2019 War Reacts Survey: How would you rate TCU\u2019s hiring of Jason Eck as the next head football coach? - Frogs O' War",
-   "Interest rates held at 4% in knife-edge vote but February rise possible",
-   "Chicago Fed president warns AI spending is fueling persistent inflation - Quartz",
-   "ECB Raises Rates; Boosted Inflation Forecast Strengthens Case for Further Hikes - Morningstar",
-   "European Central Bank raises rates again amid crippling inflation from Iran war - New York Post",
-   "Israel, Elbit sign $5 billion missile deal with Germany - JNS",
-   "EU adopts new Russia sanctions package targeting athletes and crypto - Reuters",
+   "CFOs Plan 4.4% Price Increases in 2027 as Inflation Concerns Persist - PYMNTS.com",
+   "Iran War Day 293: Iranian Economy Shrinks by Nearly 11 Percent - The American Conservative",
+   "Kevin Cronin of REO Speedwagon, The War And Treaty highlight Sunday's gameday entertainment - Raiders.com",
+   "Investors shouldn\u2019t want to wait too long to buy gold in 2027 - Britannia Bullion - Kitco",
+   "Germany tasks Airbus, OHB with building GEO missile-warning satellites - SpaceNews",
+   "Ukraine disrupts production of 250 Russian Iskander missiles, all planned Yars missiles, General Staff says - The Kyiv Independent",
+   "Iran attacks most tankers in single day since start of war - Al Jazeera",
+   "The Second Seminole War in Flagler County: The Winter the Plantations Burned - AskFlagler",
+   "Australia Sells 45% of Its Gold Reserves. Time to Buy? - U.S. Gold Bureau",
+   "Oregon man who boasted he was \u2018ready for World War III\u2019 sold homemade explosives to strangers - OregonLive.com",
+   "Gold price rebounds on weaker dollar, short-covering - Mining.com.au",
+   "Micron\u2019s Stock Is Caught Between Hot Growth and AI \u2018Tug-of-War\u2019 - Bloomberg.com",
+   "Bessent: Dollar Stays World Reserve Currency 25 More Years - Hoodline",
+   "EU Targets Sports, Crypto, and Ex-Combatants with 22nd Sanctions Package Against Russia - Kharon",
+   "Gold could reach $5,000/oz in 2027, silver could reclaim $75/oz, but PGMs will remain under pressure \u2013 Heraeus - Kitco",
+   "EU locks sanctions on Russia's war economy until 2029 and closes crypto loophole for first time - Euromaidan Press",
+   "Lutnick faces calls to quit as he rejects blame for Nvidia chip smuggling in fiery hearing",
+   "Foreign Affairs Council: Press remarks by High Representative Kaja Kallas upon arrival - EEAS",
+   "Historic shift in Australia: central bank offloads 36 tons of gold after nearly three decades and moves all proceeds into foreign currency - El Cronista",
+   "EU Sanctions Russian Boxing Chief Who Reportedly Helped Fund Trump Jr.\u2018s Wedding - UNITED24 Media",
+   "IDF pushes back against UN war crimes report, cites years of restraint - The Jerusalem Post",
+   "Gold Price Today on December 17, 2026 - USA Today",
+   "Gold rises from two-week low as dollar eases, Fed outlook caps gains - Reuters",
+   "Gold (XAUUSD), Silver, Platinum Forecasts \u2013 Gold Rebounds As BoE Leaves Interest Rate Unchanged - FXEmpire",
+   "New Director Seeks to Build Upon War Media Agency's Information Advantage - U.S. Department of War (.gov)",
+   "US unlawfully hid troops in Gulf hotels, offices during Iran war, Amnesty says - Middle East Eye",
+   "How did the Creek War increase Andrew Jackson\u2019s national reputation? - Britannica",
+   "Silver\u2019s next surge could come from China, says Peter Krauth - Mining.com",
+   "Fed's Goolsbee: Rate Path Hinges on Returning Inflation to 2% - Briefs Finance",
+   "Strait of Hormuz \u2018volume war\u2019 could send oil to $140 or below $60 - TradeWinds News",
+   "EU sanctions Russian billionaire who helped fund Trump Jr.'s wedding - upi",
+   "U.S. Sanctions Bahamas Drug Network Accused of Using Commercial Ships to Move Cocaine - gCaptain",
+   "European Union Hits Donald Trump Jr.\u2019s Wedding Benefactor With Sanctions - ProPublica",
+   "Copper price surges back above $12,000 as short sellers retreat - Mining.com",
+   "Gold Edges Higher on Dip-Buying After Falling on Dollar Strength - Bloomberg.com",
+   "Exclusive | How a Bungled Attack on a U.K. Air Base Signaled a New Phase in Iran\u2019s Covert War - WSJ",
+   "The average US 30-year mortgage rate eased to 7.15%, the lowest level since mid-November - San Diego Union-Tribune",
+   "Zelensky ready to step down if Russia agrees to end Ukraine war - The Hill",
+   "Christmas joy for Poundland workers after jobs are saved",
+   "Ivanhoe shares rebound with copper price despite Congo order to scrap Kamoa-Kakula tender - Mining.com",
+   "Indonesian Rupiah: Recovery may be limited against US Dollar - OCBC - FXStreet",
+   "EU expands sanctions on Russian energy sector, shadow fleet - Oil & Gas Journal",
    "\u2018Life\u2019s victory over death\u2019: the IVF children born after their fathers died in Ukraine war - The Guardian",
-   "Fed 'loosened tremendously' the same week it raised rates, and inflation is 'baked in the cake' \u2013 Steve Hanke - Kitco",
-   "KuCoin Global to challenge EU transaction ban over Russia sanctions, urges affected users to withdraw funds - The Block",
-   "Gold Rate Today in Hyderabad, 17 Dec 2026 - Live 18K, 22K & 24K Gold Prices - Kotak Neo",
-   "Rep. Marie Gluesenkamp Perez Statement on NDAA Vote - House.gov",
-   "Gold: The Bears Haven't Won Yet - Seeking Alpha",
-   "European Central Bank raises interest rates as Israeli-US war on Iran fuels inflation - Middle East Eye",
-   "Mining Americas boosts Gold Rock resource 17% - The Northern Miner",
-   "Libya Becomes an Arena for Geopolitical Competition - The Soufan Center",
-   "Umar Kremlev: EU sanctions Russian businessman who helped fund Trump Jr.\u2019s wedding celebration - CNN",
-   "What a chimp war reveals about humans - The Economist",
-   "US Air Force officer first to be discharged for opposing Iran war - Al Jazeera",
-   "ECB raises interest rates for third time in 2026 amid Iran war energy inflation - DW.com",
-   "Congressional Leaders Should Make the Moral Case Against the Iran War - Foreign Policy",
-   "Deadly Russian Missile Strikes Overshadow Record Ukraine Prisoner Exchange - Crude Oil Prices Today | OilPrice.com",
-   "Gold Rate Today in India, 17 Dec 2026 - Live 18K, 22K & 24K Gold Prices - Kotak Neo",
-   "EU, Ukraine Sign Defense Industry Pact to Scale Up Drone and Missile Defenses - The Defense Post",
-   "Trump saying Ukraine doesn't want peace deal is 'nonsense', Zelensky says",
-   "Fed's Hammack sees more 2027 rate hikes - mpamag.com",
-   "Iranian Army: Preparing for 'War Beyond the Region' on Supreme Leader\u2019s Orders - ASHARQ AL-AWSAT English",
-   "Ramjet Precision Strike Missile Flies From HIMARS for First Time - The Defense Post"
+   "Santiment: Bitcoin Could Bottom Before the Fed Starts Cutting Rates - Bitcoin News",
+   "Putin outlines plans to modernize Russia\u2019s military and vows to meet war goals in Ukraine - Los Angeles Times"
   ]
  },
  "log": [
-  "08.12 19:17 AF  Fable SILVER: i\u015flem yok, bekle. 1 saatlik yap\u0131 d\u00fc\u015fen tepeler ve yeni diplerle bozuluyor, fiyat EMA50'lerin alt\u0131nda; Fed faiz art\u0131r\u0131m\u0131 beklentisi, g\u00fc\u00e7l\u00fc dolar ve %5 \u00fcst\u00fc tah",
-  "08.12 19:17 AG  GPT GBPUSD: i\u015flem yok, bekle. Saatlik d\u00fc\u015f\u00fc\u015f etiketiyle fiyat yap\u0131s\u0131 uyu\u015fmuyor: fiyat saatlik EMA50 \u00fczerinde, 15 dakikal\u0131k trend yukar\u0131 ve 4 saatlik y\u00f6n belirsiz; RSI geri",
   "08.12 19:17 AD  DeepSeek SILVER: i\u015flem yok, bekle. 4 saatlik y\u00f6n belirsiz ve Fed \u00f6ncesi haber ak\u0131\u015f\u0131 g\u00fcm\u00fc\u015f i\u00e7in bask\u0131 yarat\u0131yor; 1 saatlik y\u00fckseli\u015f tek ba\u015f\u0131na kenar sa\u011flam\u0131yor. Beklemede kalma",
   "08.12 19:20 N  NEWS (7 new) score +0.08 conf 0.30: Haberlerin \u00e7o\u011fu \u0130ran yapt\u0131r\u0131mlar\u0131 ve bilinen jeopolitik geli\u015fmeler olup b\u00fcy\u00fck \u00f6l\u00e7\u00fcde fiyatlanm\u0131\u015f durumda; a\u011f\u0131rl\u0131kl\u0131 etki zay\u0131f. Trump'\u0131n Fed'e faiz indirimi talebi ve \"ger\u00e7ek enflasyon yok\" s\u00f6ylemi alt\u0131n i\u00e7in hafif bo\u011fa, buna kar\u015f\u0131l\u0131k \"Dollar positive US economic news\" ba\u015fl\u0131\u011f\u0131 dolar g\u00fcc\u00fc \u00fczerinden hafif ay\u0131 etkisi yarat\u0131yor; \u0130ran sava\u015f\u0131n\u0131n s\u00fcrmesi g\u00fcvenli liman talebini s\u0131n\u0131rl\u0131 destekliyor.",
   "08.12 19:20 N  GPT  score +0.12 conf 0.34: \u0130ran\u2019a y\u00f6nelik yeni yapt\u0131r\u0131mlar ve Rusya-Japonya aras\u0131ndaki f\u00fcze gerilimi g\u00fcvenli liman talebini s\u0131n\u0131rl\u0131 \u00f6l\u00e7\u00fcde destekleyebilir. Ancak ABD verilerinin dolar\u0131 g\u00fc\u00e7lendirdi\u011fi haberi alt\u0131n i\u00e7in ters y\u00f6nde; k\u0131sa vadeli etki bu nedenle zay\u0131f ve kar\u0131\u015f\u0131k g\u00f6r\u00fcn\u00fcyor.",
@@ -30378,7 +30376,9 @@
   "17.12 19:43 N  GPT news failed: OpenAI account problem: 429 credit_balance_exhausted: You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settin",
   "17.12 19:43 N  NEWS (10 new) score -0.30 conf 0.50: Haberlerin a\u011f\u0131rl\u0131\u011f\u0131 alt\u0131n i\u00e7in hafif negatif: ECB'nin faiz art\u0131rmas\u0131 ve Fed yetkililerinin 2027'de daha fazla faiz art\u0131r\u0131m\u0131na i\u015faret etmesi reel faiz beklentilerini y\u00fckseltiyor, DXY'deki toparlanma ise alt\u0131n\u0131 bask\u0131l\u0131yor. \u0130ran sava\u015f\u0131 ve jeopolitik gerilim gibi g\u00fcvenli liman destekleyicileri var, ancak bunlar\u0131n \u00e7o\u011fu zaten fiyatlanm\u0131\u015f ve yeni bir t\u0131rmanma haberi g\u00f6r\u00fcnm\u00fcyor.",
   "17.12 19:43 B6  GPT cevap vermedi: OpenAI account problem: 429 credit_balance_exhausted: You have no credits remaining. Add credits to continue using the A",
-  "17.12 19:43 B6  karar turu: Claude \u00abPiyasa teknoloji \u00f6nc\u00fcl\u00fc\u011f\u00fcnde g\u00fc\u00e7l\u00fc bir trend g\u00fcn\u00fcnde, ancak b\u00fcy\u00fck hareket yapm\u0131\u015f hisseleri kovalamak yerine geride kalanlar tercih edilmeli.\u00bb / GPT \u00ab-\u00bb"
+  "17.12 19:43 B6  karar turu: Claude \u00abPiyasa teknoloji \u00f6nc\u00fcl\u00fc\u011f\u00fcnde g\u00fc\u00e7l\u00fc bir trend g\u00fcn\u00fcnde, ancak b\u00fcy\u00fck hareket yapm\u0131\u015f hisseleri kovalamak yerine geride kalanlar tercih edilmeli.\u00bb / GPT \u00ab-\u00bb",
+  "17.12 23:25 N  GPT news failed: OpenAI account problem: 429 credit_balance_exhausted: You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settin",
+  "17.12 23:25 N  NEWS (44 new) score +0.12 conf 0.40: Haberler kar\u0131\u015f\u0131k: zay\u0131flayan dolar ve short kapan\u0131\u015f\u0131 alt\u0131n\u0131 destekliyor, \u0130ran'\u0131n tanker sald\u0131r\u0131lar\u0131 ise g\u00fcvenli liman talebini art\u0131rabilir. Buna kar\u015f\u0131n Fed'in enflasyon odakl\u0131 tutumu (Goolsbee) ve Avustralya'n\u0131n alt\u0131n sat\u0131\u015f\u0131 kazan\u00e7lar\u0131 s\u0131n\u0131rl\u0131yor; bir\u00e7ok haber de zaten fiyatlanm\u0131\u015f durumda oldu\u011fu i\u00e7in g\u00fcven d\u00fc\u015f\u00fck."
  ],
  "gold_big": {
   "account": {
@@ -30565,10 +30565,6 @@
   },
   "equity_curve": [
    [
-    1796210799,
-    4963.78
-   ],
-   [
     1796210979,
     4963.78
    ],
@@ -42562,6 +42558,10 @@
    ],
    [
     1797525801,
+    4963.78
+   ],
+   [
+    1797539129,
     4963.78
    ]
   ],
@@ -42677,10 +42677,6 @@
   },
   "equity_curve": [
    [
-    1796210799,
-    4975.18
-   ],
-   [
     1796210979,
     4975.18
    ],
@@ -54674,6 +54670,10 @@
    ],
    [
     1797525801,
+    4975.18
+   ],
+   [
+    1797539129,
     4975.18
    ]
   ],
@@ -54759,10 +54759,6 @@
   },
   "equity_curve": [
    [
-    1796210799,
-    4993.28
-   ],
-   [
     1796210979,
     4993.28
    ],
@@ -66756,6 +66752,10 @@
    ],
    [
     1797525801,
+    4993.28
+   ],
+   [
+    1797539129,
     4993.28
    ]
   ]
@@ -66966,10 +66966,6 @@
   },
   "equity_curve": [
    [
-    1796210799,
-    4969.22
-   ],
-   [
     1796210979,
     4969.22
    ],
@@ -78963,6 +78959,10 @@
    ],
    [
     1797525801,
+    4969.22
+   ],
+   [
+    1797539129,
     4969.22
    ]
   ],
@@ -83250,10 +83250,6 @@
    "last_check_ms": 0
   },
   "equity_curve": [
-   [
-    1796210799,
-    5297.35
-   ],
    [
     1796210979,
     5297.35
@@ -95249,6 +95245,10 @@
    [
     1797525801,
     4891.76
+   ],
+   [
+    1797539129,
+    4891.76
    ]
   ],
   "news_calls": {
@@ -96983,10 +96983,6 @@
    "equity": 124823.44
   },
   "equity_curve": [
-   [
-    1796210799,
-    128183.18
-   ],
    [
     1796210979,
     128183.18
@@ -108982,6 +108978,10 @@
    [
     1797525801,
     124823.44
+   ],
+   [
+    1797539129,
+    124823.44
    ]
   ],
   "open": {},
@@ -109164,10 +109164,6 @@
    "last_check_ms": 0
   },
   "equity_curve": [
-   [
-    1796210799,
-    4876.96
-   ],
    [
     1796210979,
     4876.96
@@ -121162,6 +121158,10 @@
    ],
    [
     1797525801,
+    4876.96
+   ],
+   [
+    1797539129,
     4876.96
    ]
   ],
@@ -121420,10 +121420,6 @@
   },
   "equity_curve": [
    [
-    1796210799,
-    100
-   ],
-   [
     1796210979,
     100
    ],
@@ -133417,6 +133413,10 @@
    ],
    [
     1797525801,
+    100
+   ],
+   [
+    1797539129,
     100
    ]
   ],
@@ -133921,11 +133921,11 @@
    "councils": 1
   },
   "seen": {
-   "NVDA": 1797524100000,
-   "AAPL": 1797524100000,
-   "TSLA": 1797524100000,
-   "BRENT": 1797524100000,
-   "WTI": 1797524100000
+   "NVDA": 1797537600000,
+   "AAPL": 1797537600000,
+   "TSLA": 1797537600000,
+   "BRENT": 1797537600000,
+   "WTI": 1797537600000
   },
   "cal": {
    "ts": 1797476503268,
@@ -136058,6 +136058,10 @@
    [
     1797525801,
     5.53
+   ],
+   [
+    1797539129,
+    5.53
    ]
   ],
   "day": {
@@ -136065,18 +136069,18 @@
    "asks": 4
   },
   "seen": {
-   "GOLD": 1797524100000,
-   "SILVER": 1797524100000,
-   "EURUSD": 1797524100000,
-   "GBPUSD": 1797524100000,
-   "BRENT": 1797524100000,
-   "WTI": 1797524100000,
-   "US500": 1797524100000,
-   "BTC": 1797524100000,
-   "ETH": 1797524100000,
-   "NVDA": 1797524100000,
-   "AAPL": 1797524100000,
-   "TSLA": 1797524100000
+   "GOLD": 1797537600000,
+   "SILVER": 1797537600000,
+   "EURUSD": 1797537600000,
+   "GBPUSD": 1797537600000,
+   "BRENT": 1797537600000,
+   "WTI": 1797537600000,
+   "US500": 1797537600000,
+   "BTC": 1797537600000,
+   "ETH": 1797537600000,
+   "NVDA": 1797537600000,
+   "AAPL": 1797537600000,
+   "TSLA": 1797537600000
   },
   "last_sym": {
    "BRENT": 1797394710595,
@@ -138184,6 +138188,10 @@
    [
     1797525801,
     10
+   ],
+   [
+    1797539129,
+    10
    ]
   ],
   "day": {
@@ -138191,18 +138199,18 @@
    "asks": 4
   },
   "seen": {
-   "GOLD": 1797524100000,
-   "SILVER": 1797524100000,
-   "EURUSD": 1797524100000,
-   "GBPUSD": 1797524100000,
-   "BRENT": 1797524100000,
-   "WTI": 1797524100000,
-   "US500": 1797524100000,
-   "BTC": 1797524100000,
-   "ETH": 1797524100000,
-   "NVDA": 1797524100000,
-   "AAPL": 1797524100000,
-   "TSLA": 1797524100000
+   "GOLD": 1797537600000,
+   "SILVER": 1797537600000,
+   "EURUSD": 1797537600000,
+   "GBPUSD": 1797537600000,
+   "BRENT": 1797537600000,
+   "WTI": 1797537600000,
+   "US500": 1797537600000,
+   "BTC": 1797537600000,
+   "ETH": 1797537600000,
+   "NVDA": 1797537600000,
+   "AAPL": 1797537600000,
+   "TSLA": 1797537600000
   },
   "last_sym": {
    "BRENT": 1797394721751,
@@ -140420,6 +140428,10 @@
    [
     1797525801,
     7.58
+   ],
+   [
+    1797539129,
+    7.58
    ]
   ],
   "day": {
@@ -140427,18 +140439,18 @@
    "asks": 4
   },
   "seen": {
-   "GOLD": 1797524100000,
-   "SILVER": 1797524100000,
-   "EURUSD": 1797524100000,
-   "GBPUSD": 1797524100000,
-   "BRENT": 1797524100000,
-   "WTI": 1797524100000,
-   "US500": 1797524100000,
-   "BTC": 1797524100000,
-   "ETH": 1797524100000,
-   "NVDA": 1797524100000,
-   "AAPL": 1797524100000,
-   "TSLA": 1797524100000
+   "GOLD": 1797537600000,
+   "SILVER": 1797537600000,
+   "EURUSD": 1797537600000,
+   "GBPUSD": 1797537600000,
+   "BRENT": 1797537600000,
+   "WTI": 1797537600000,
+   "US500": 1797537600000,
+   "BTC": 1797537600000,
+   "ETH": 1797537600000,
+   "NVDA": 1797537600000,
+   "AAPL": 1797537600000,
+   "TSLA": 1797537600000
   },
   "last_sym": {
    "BRENT": 1797248046559,

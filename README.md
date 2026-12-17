@@ -1,7 +1,7 @@
 # trade-lab — SANAL işlem denemesi
 
 > ⚠️ Bu tamamen **sanal (paper) trading**. Hiçbir borsaya emir gitmez, gerçek para yoktur.
-> Son güncelleme: 17.12.2026 19:43 (İstanbul)
+> Son güncelleme: 17.12.2026 23:25 (İstanbul)
 
 ## Bot A — Kripto 1 saatlik trend (x1)
 
@@ -35,7 +35,7 @@ Son işlemler:
 
 **Hesap değeri: 4,891.76 $** (başlangıç 5,000 $, -108.24 $ / %-2.16)
 
-Son haber analizi (17.12 19:43): Claude puan **-0.30**, güven 0.50 — Haberlerin ağırlığı altın için hafif negatif: ECB'nin faiz artırması ve Fed yetkililerinin 2027'de daha fazla faiz artırımına işaret etmesi reel faiz beklentilerini yükseltiyor, DXY'deki toparlanma ise altını baskılıyor. İran savaşı ve jeopolitik gerilim gibi güvenli liman destekleyicileri var, ancak bunların çoğu zaten fiyatlanmış ve yeni bir tırmanma haberi görünmüyor.
+Son haber analizi (17.12 23:25): Claude puan **+0.12**, güven 0.40 — Haberler karışık: zayıflayan dolar ve short kapanışı altını destekliyor, İran'ın tanker saldırıları ise güvenli liman talebini artırabilir. Buna karşın Fed'in enflasyon odaklı tutumu (Goolsbee) ve Avustralya'nın altın satışı kazançları sınırlıyor; birçok haber de zaten fiyatlanmış durumda olduğu için güven düşük.
 
 Son işlemler:
 
@@ -157,8 +157,6 @@ Son işlemler:
 ## Son olaylar
 
 ```
-17.12 19:07 N  NEWS (9 new) score -0.40 conf 0.50: Haberlerin ağırlığı sıkılaşma yönünde: ECB faizi üçüncü kez artırdı, Cleveland Fed'den Hammack 2027'de daha fazla faiz artırımı bekliyor ve Chicago Fed de kalıcı enflasyon uyarısı yapıyor. Bu, reel faiz ve dolar tarafında altın için olumsuz bir baskı yaratıyor. Buna karşın İran savaşının sürmesi ve Rusya yaptırımları güvenli liman talebini destekliyor, bu yüzden etki orta düzeyde negatif ve sinyal karışık.
-17.12 19:07 B6  GPT cevap vermedi: OpenAI account problem: 429 credit_balance_exhausted: You have no credits remaining. Add credits to continue using the A
 17.12 19:07 B6  karar turu: Claude «Piyasa güçlü bir yükselişin ardından öğle saatlerinde yatay konsolide oluyor; en net fırsat, olumsuz haberlerle zayıflayan TSLA'da kısa pozisyon.» / GPT «-»
 17.12 19:19 N  GPT news failed: OpenAI account problem: 429 credit_balance_exhausted: You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settin
 17.12 19:19 N  NEWS (12 new) score -0.30 conf 0.45: 
@@ -172,6 +170,8 @@ Son işlemler:
 17.12 19:43 N  NEWS (10 new) score -0.30 conf 0.50: Haberlerin ağırlığı altın için hafif negatif: ECB'nin faiz artırması ve Fed yetkililerinin 2027'de daha fazla faiz artırımına işaret etmesi reel faiz beklentilerini yükseltiyor, DXY'deki toparlanma ise altını baskılıyor. İran savaşı ve jeopolitik gerilim gibi güvenli liman destekleyicileri var, ancak bunların çoğu zaten fiyatlanmış ve yeni bir tırmanma haberi görünmüyor.
 17.12 19:43 B6  GPT cevap vermedi: OpenAI account problem: 429 credit_balance_exhausted: You have no credits remaining. Add credits to continue using the A
 17.12 19:43 B6  karar turu: Claude «Piyasa teknoloji öncülüğünde güçlü bir trend gününde, ancak büyük hareket yapmış hisseleri kovalamak yerine geride kalanlar tercih edilmeli.» / GPT «-»
+17.12 23:25 N  GPT news failed: OpenAI account problem: 429 credit_balance_exhausted: You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settin
+17.12 23:25 N  NEWS (44 new) score +0.12 conf 0.40: Haberler karışık: zayıflayan dolar ve short kapanışı altını destekliyor, İran'ın tanker saldırıları ise güvenli liman talebini artırabilir. Buna karşın Fed'in enflasyon odaklı tutumu (Goolsbee) ve Avustralya'nın altın satışı kazançları sınırlıyor; birçok haber de zaten fiyatlanmış durumda olduğu için güven düşük.
 ```
 
 Günlük analiz raporları: `reports/` klasörü. Ayarlar: `config.yaml`.
