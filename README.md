@@ -1,7 +1,7 @@
 # trade-lab — SANAL işlem denemesi
 
 > ⚠️ Bu tamamen **sanal (paper) trading**. Hiçbir borsaya emir gitmez, gerçek para yoktur.
-> Son güncelleme: 17.12.2026 06:25 (İstanbul)
+> Son güncelleme: 17.12.2026 06:28 (İstanbul)
 
 ## Bot A — Kripto 1 saatlik trend (x1)
 
@@ -35,7 +35,7 @@ Son işlemler:
 
 **Hesap değeri: 4,891.76 $** (başlangıç 5,000 $, -108.24 $ / %-2.16)
 
-Son haber analizi (17.12 06:16): Claude puan **-0.40**, güven 0.60 — Dolar endeksi 21 aylık zirvesinde ve Fed'in şahin duruşu ile faiz artırımı beklentileri altın için baskı yaratıyor. İran savaşı ve jeopolitik haberler güvenli liman talebini destekliyor olsa da bu haberlerin büyük kısmı zaten fiyatlanmış durumda.
+Son haber analizi (17.12 06:28): Claude puan **-0.40**, güven 0.60 — Dolar 21 aylık zirvesinde ve Fed'de faiz artırımı beklentileri öne çıkıyor; bu, altın için 1-4 saatlik görünümde baskı yaratıyor. Yeni başlıklar da altında momentum kaybı ve "satış-tepki" (sell-on-bounce) yorumlarını destekliyor. Buna karşın İran savaşı ve petrol fiyatlarındaki yükseliş sınırlı bir güvenli liman desteği sağlayabilir; bu nedenle güven orta düzeyde tutuldu.
 
 Son işlemler:
 
@@ -157,8 +157,6 @@ Son işlemler:
 ## Son olaylar
 
 ```
-17.12 02:29 N  NEWS (8 new) score -0.50 conf 0.60: Yeni haberlerde altın yaklaşık 3.650 dolara kadar düşüyor; şahin Fed beklentileri, güçlenen dolar ve yükselen tahvil getirileri altın üzerinde baskı oluşturuyor. Jeopolitik tarafta (İran savaşı) güvenli liman talebini destekleyen yeni bir şok görünmüyor, bu da düşüş yönlü görünümü güçlendiriyor; ancak birçok başlık aynı dolar yükselişini tekrarladığı için etkinin bir kısmı zaten fiyatlanmış olabilir.
-17.12 05:53 N  GPT news failed: OpenAI account problem: 429 credit_balance_exhausted: You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settin
 17.12 05:53 N  NEWS (44 new) score -0.35 conf 0.50: Dolar endeksi 21 aylık zirvede ve Fed'de sıkılaşma beklentileri öne çıkıyor; bu, altın için 1-4 saatlik görünümde baskı yaratıyor. Altın yükselişleri sınırlı kalıyor, İran savaşıyla ilgili jeopolitik haberler ise zaten fiyatlanmış ve güvenli liman talebini belirgin biçimde artırmıyor.
 17.12 05:53 AF  Fable SILVER: işlem yok, bekle. Makro (güçlü dolar, şahin Fed) düşüşü destekliyor ama 15 dakikalık tepki henüz aşağı dönmedi ve fiyat 1 saatlik EMA50'nin üzerinde. Tepki 43
 17.12 05:53 AG  GPT cevap vermedi: OpenAI account problem: 429 credit_balance_exhausted: You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settin
@@ -172,6 +170,8 @@ Son işlemler:
 17.12 06:17 AF  Fable US500: işlem yok, bekle. 1 saatlik düşüş trendi etiketi eskimiş görünüyor; fiyat son 24 saatte %1.4 yükselmiş ve 12 saatlik zirvenin hemen altında, dönüş henüz teyit
 17.12 06:17 AG  GPT cevap vermedi: OpenAI account problem: 429 credit_balance_exhausted: You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settin
 17.12 06:17 AD  DeepSeek US500: işlem yok, bekle. 4 saatlik görünüm belirsiz, 15 dakikalık yükseliş ve 1 saatlik düşüş çelişiyor. Haber akışı karışık; net kenar yok, beklemek daha uygun.
+17.12 06:28 N  GPT news failed: OpenAI account problem: 429 credit_balance_exhausted: You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settin
+17.12 06:28 N  NEWS (5 new) score -0.40 conf 0.60: Dolar 21 aylık zirvesinde ve Fed'de faiz artırımı beklentileri öne çıkıyor; bu, altın için 1-4 saatlik görünümde baskı yaratıyor. Yeni başlıklar da altında momentum kaybı ve "satış-tepki" (sell-on-bounce) yorumlarını destekliyor. Buna karşın İran savaşı ve petrol fiyatlarındaki yükseliş sınırlı bir güvenli liman desteği sağlayabilir; bu nedenle güven orta düzeyde tutuldu.
 ```
 
 Günlük analiz raporları: `reports/` klasörü. Ayarlar: `config.yaml`.
