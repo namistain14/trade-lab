@@ -1,7 +1,7 @@
 # trade-lab — SANAL işlem denemesi
 
 > ⚠️ Bu tamamen **sanal (paper) trading**. Hiçbir borsaya emir gitmez, gerçek para yoktur.
-> Son güncelleme: 17.12.2026 23:28 (İstanbul)
+> Son güncelleme: 17.12.2026 23:31 (İstanbul)
 
 ## Bot A — Kripto 1 saatlik trend (x1)
 
@@ -157,9 +157,6 @@ Son işlemler:
 ## Son olaylar
 
 ```
-17.12 19:07 B6  karar turu: Claude «Piyasa güçlü bir yükselişin ardından öğle saatlerinde yatay konsolide oluyor; en net fırsat, olumsuz haberlerle zayıflayan TSLA'da kısa pozisyon.» / GPT «-»
-17.12 19:19 N  GPT news failed: OpenAI account problem: 429 credit_balance_exhausted: You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settin
-17.12 19:19 N  NEWS (12 new) score -0.30 conf 0.45: 
 17.12 19:19 B6  GPT cevap vermedi: OpenAI account problem: 429 credit_balance_exhausted: You have no credits remaining. Add credits to continue using the A
 17.12 19:19 B6  karar turu: Claude «Teknoloji öncülüğünde güçlü bir yükseliş günü yaşanıyor ve endeksler gün içi zirvelere yakın; ralliyi kovalamak yerine göreceli güç ve zayıflık farklarını değerlendirmek daha mantıklı.» / GPT «-»
 17.12 19:31 N  GPT news failed: OpenAI account problem: 429 credit_balance_exhausted: You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settin
@@ -172,6 +169,9 @@ Son işlemler:
 17.12 19:43 B6  karar turu: Claude «Piyasa teknoloji öncülüğünde güçlü bir trend gününde, ancak büyük hareket yapmış hisseleri kovalamak yerine geride kalanlar tercih edilmeli.» / GPT «-»
 17.12 23:25 N  GPT news failed: OpenAI account problem: 429 credit_balance_exhausted: You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settin
 17.12 23:25 N  NEWS (44 new) score +0.12 conf 0.40: Haberler karışık: zayıflayan dolar ve short kapanışı altını destekliyor, İran'ın tanker saldırıları ise güvenli liman talebini artırabilir. Buna karşın Fed'in enflasyon odaklı tutumu (Goolsbee) ve Avustralya'nın altın satışı kazançları sınırlıyor; birçok haber de zaten fiyatlanmış durumda olduğu için güven düşük.
+17.12 23:31 AF  Fable GBPUSD: işlem yok, bekle. 1 saatlik düşüş trendi zayıflıyor; fiyat BoE sonrası dipten güçlü toparlanıp 12 saatlik zirveye dayandı ve şahin BoE haberi ile dolar zayıfl
+17.12 23:31 AG  GPT cevap vermedi: OpenAI account problem: 429 credit_balance_exhausted: You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settin
+17.12 23:31 AD  DeepSeek GBPUSD: işlem yok, bekle. 4 saatlik yön belirsiz, 1 saatlik düşüşe rağmen fiyat 12 saatlik direncin hemen altında güçlü toparlandı; haber akışı karışık. Net kenar yok
 ```
 
 Günlük analiz raporları: `reports/` klasörü. Ayarlar: `config.yaml`.
