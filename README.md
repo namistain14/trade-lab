@@ -1,30 +1,28 @@
 # trade-lab — SANAL işlem denemesi
 
 > ⚠️ Bu tamamen **sanal (paper) trading**. Hiçbir borsaya emir gitmez, gerçek para yoktur.
-> Son güncelleme: 17.12.2026 13:06 (İstanbul)
+> Son güncelleme: 17.12.2026 18:55 (İstanbul)
 
 ## Bot A — Kripto 1 saatlik trend (x1)
 
 | | Bugün | Toplam |
 |---|---|---|
-| Net kâr/zarar | +0.00 $ | +346.61 $ |
-| İşlem sayısı | 0 | 9 |
-| Kazanma oranı | %0.0 | %77.8 |
-| Ödenen komisyon/spread | 0.00 $ | 15.07 $ |
+| Net kâr/zarar | -69.74 $ | +276.87 $ |
+| İşlem sayısı | 2 | 11 |
+| Kazanma oranı | %0.0 | %63.6 |
+| Ödenen komisyon/spread | 3.56 $ | 18.63 $ |
 
-**Hesap değeri: 5,341.70 $** (başlangıç 5,000 $, +341.70 $ / %+6.83)
-
-Açık pozisyonlar: XRPUSDT short @ 0.76 (TP 0.73 / SL 0.77); DOGEUSDT short @ 0.05 (TP 0.04 / SL 0.05)
+**Hesap değeri: 5,276.87 $** (başlangıç 5,000 $, +276.87 $ / %+5.54)
 
 Son işlemler:
 
 | Kapanış | Parite | Yön | Sonuç | Neden |
 |---|---|---|---|---|
+| 17.12 17:54 | DOGEUSDT | short | -37.62 $ | stop |
+| 17.12 16:15 | XRPUSDT | short | -32.12 $ | stop |
 | 14.12 14:19 | XRPUSDT | short | +38.80 $ | take profit |
 | 14.12 10:21 | BNBUSDT | short | +35.29 $ | take profit |
 | 11.12 09:31 | BTCUSDT | short | +78.98 $ | take profit |
-| 09.12 12:47 | ETHUSDT | short | +59.32 $ | time limit |
-| 09.12 12:47 | BTCUSDT | short | -11.75 $ | time limit |
 
 ## Bot B5 — Altın: Claude + GPT hemfikir (x10, 25.000 $ pozisyon)
 
@@ -37,7 +35,7 @@ Son işlemler:
 
 **Hesap değeri: 4,891.76 $** (başlangıç 5,000 $, -108.24 $ / %-2.16)
 
-Son haber analizi (17.12 13:05): Claude puan **+0.15**, güven 0.35 — Jeopardi riskleri (Kuveyt'te 6 ABD askerinin ölümü, süren İran savaşı) güvenli liman talebini desteklediği için hafif pozitif; ancak dolar endeksinin 21 aylık zirveye yakın seyretmesi ve Fed faiz kaygılarının sürmesi sınırlayıcı. Haberler karışık ve bir kısmı fiyatlanmış olduğu için güven düşük.
+Son haber analizi (17.12 18:55): Claude puan **-0.35**, güven 0.50 — Haberlerin ağırlığı sıkılaşma yönünde: ECB üçüncü kez faiz artırdı, Fed yetkilisi Hammack 2027'de daha fazla faiz artırımı öngörüyor ve Chicago Fed başkanı enflasyon riskine dikkat çekiyor; bu reel faizleri ve doları destekleyerek altı baskılar. İran savaşı ve Rusya yaptırımları gibi jeopolitik risk unsurları güvenli liman talebini sınırlı destekliyor ancak büyük ölçüde fiyatlanmış durumda, bu nedenle etkisi zayıf kalıyor.
 
 Son işlemler:
 
@@ -159,12 +157,6 @@ Son işlemler:
 ## Son olaylar
 
 ```
-17.12 12:19 N  NEWS (45 new) score -0.25 conf 0.40: Dolar endeksi 21 aylık zirvenin yakınında ve Washington'un güçlü dolara açık desteği, altın için baskı oluşturuyor. Jeopolitik haberler (İran savaşı, Ukrayna, Doğu Afrika) ise çoğunlukla bilinen ve fiyatlanmış gelişmeler; güvenli liman talebini belirgin biçimde artıracak yeni bir şok görünmüyor. Bu nedenle hafif negatif bir görünüm, ancak sinyal karışık olduğu için güven düşük.
-17.12 12:19 AF  Fable EURUSD: işlem yok, bekle. ECB ve BoE faiz kararları bugün açıklanacak; karar öncesi sert bir yukarı kırılım var ve gap riski yüksek. Bu olay riskinde short açmak kuma
-17.12 12:19 AG  GPT cevap vermedi: OpenAI account problem: 429 credit_balance_exhausted: You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settin
-17.12 12:19 AD  DeepSeek EURUSD: işlem yok, bekle. 1 saatlik düşüş trendi ve 15 dakikalık RSI dönüşü kısa için aday ancak ECB/BoE faiz kararları öncesinde haber riski yüksek ve 4 saatlik yön 
-17.12 12:30 N  GPT news failed: OpenAI account problem: 429 credit_balance_exhausted: You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settin
-17.12 12:30 N  NEWS (4 new) score -0.20 conf 0.40: Dolar endeksi 21 aylık zirveden geri çekilse de "güçlü dolar" söylemi ve Fed/BoE faiz artırımı beklentileri altın için baskılayıcı; İran savaşı ve enerji kaynaklı enflasyon riski ise sınırlı bir güvenli liman desteği sağlıyor. Çoğu savaş haberi zaten fiyatlanmış olduğundan etki zayıf kalıyor.
 17.12 12:42 N  GPT news failed: OpenAI account problem: 429 credit_balance_exhausted: You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settin
 17.12 12:42 N  NEWS (5 new) score -0.20 conf 0.35: Dolar endeksi 21 aylık zirvelerden biraz geri çekilmiş olsa da, Washington'ın güçlü dolar politikasını benimsediği haberi ve İngiltere Merkez Bankası'nın faiz artırımı beklentisi altını baskılıyor. İran savaşı gibi jeopolitik gelişmeler güvenli liman talebini destekliyor ancak bunlar eski ve büyük ölçüde fiyatlanmış haberler; yeni gelen haberlerde belirgin bir risk-off sinyali yok. Bu nedenle hafif negatif, düşük güvenli bir görünüm.
 17.12 12:49 AF  Fable ETH: işlem yok, bekle. 1 saatlik 'düşüş trendi' etiketi eskimiş; fiyat 1313'ten 1408'e istikrarlı yükseliyor ve 15 dakikalıkta yeni tepeler yapıyor, short için dön
@@ -174,6 +166,12 @@ Son işlemler:
 17.12 12:54 N  NEWS (7 new) score +0.20 conf 0.40: 
 17.12 13:06 N  GPT news failed: OpenAI account problem: 429 credit_balance_exhausted: You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settin
 17.12 13:06 N  NEWS (12 new) score +0.15 conf 0.35: Jeopardi riskleri (Kuveyt'te 6 ABD askerinin ölümü, süren İran savaşı) güvenli liman talebini desteklediği için hafif pozitif; ancak dolar endeksinin 21 aylık zirveye yakın seyretmesi ve Fed faiz kaygılarının sürmesi sınırlayıcı. Haberler karışık ve bir kısmı fiyatlanmış olduğu için güven düşük.
+17.12 18:55 A  CLOSE XRPUSDT short stop: -32.12 USD
+17.12 18:55 A  CLOSE DOGEUSDT short stop: -37.62 USD
+17.12 18:55 N  GPT news failed: OpenAI account problem: 429 credit_balance_exhausted: You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settin
+17.12 18:55 N  NEWS (45 new) score -0.35 conf 0.50: Haberlerin ağırlığı sıkılaşma yönünde: ECB üçüncü kez faiz artırdı, Fed yetkilisi Hammack 2027'de daha fazla faiz artırımı öngörüyor ve Chicago Fed başkanı enflasyon riskine dikkat çekiyor; bu reel faizleri ve doları destekleyerek altı baskılar. İran savaşı ve Rusya yaptırımları gibi jeopolitik risk unsurları güvenli liman talebini sınırlı destekliyor ancak büyük ölçüde fiyatlanmış durumda, bu nedenle etkisi zayıf kalıyor.
+17.12 18:55 B6  GPT cevap vermedi: OpenAI account problem: 429 credit_balance_exhausted: You have no credits remaining. Add credits to continue using the A
+17.12 18:55 B6  karar turu: Claude «Piyasa teknoloji öncülüğünde güçlü bir yükseliş gününde; genel yön yukarı ancak büyük hareketlerin ardından seçici olmak gerekiyor.» / GPT «-»
 ```
 
 Günlük analiz raporları: `reports/` klasörü. Ayarlar: `config.yaml`.
