@@ -1,7 +1,7 @@
 # trade-lab — SANAL işlem denemesi
 
 > ⚠️ Bu tamamen **sanal (paper) trading**. Hiçbir borsaya emir gitmez, gerçek para yoktur.
-> Son güncelleme: 17.12.2026 12:38 (İstanbul)
+> Son güncelleme: 17.12.2026 12:42 (İstanbul)
 
 ## Bot A — Kripto 1 saatlik trend (x1)
 
@@ -12,7 +12,7 @@
 | Kazanma oranı | %0.0 | %77.8 |
 | Ödenen komisyon/spread | 0.00 $ | 15.07 $ |
 
-**Hesap değeri: 5,336.57 $** (başlangıç 5,000 $, +336.57 $ / %+6.73)
+**Hesap değeri: 5,332.06 $** (başlangıç 5,000 $, +332.06 $ / %+6.64)
 
 Açık pozisyonlar: XRPUSDT short @ 0.76 (TP 0.73 / SL 0.77); DOGEUSDT short @ 0.05 (TP 0.04 / SL 0.05)
 
@@ -37,7 +37,7 @@ Son işlemler:
 
 **Hesap değeri: 4,891.76 $** (başlangıç 5,000 $, -108.24 $ / %-2.16)
 
-Son haber analizi (17.12 12:29): Claude puan **-0.20**, güven 0.40 — Dolar endeksi 21 aylık zirveden geri çekilse de "güçlü dolar" söylemi ve Fed/BoE faiz artırımı beklentileri altın için baskılayıcı; İran savaşı ve enerji kaynaklı enflasyon riski ise sınırlı bir güvenli liman desteği sağlıyor. Çoğu savaş haberi zaten fiyatlanmış olduğundan etki zayıf kalıyor.
+Son haber analizi (17.12 12:41): Claude puan **-0.20**, güven 0.35 — Dolar endeksi 21 aylık zirvelerden biraz geri çekilmiş olsa da, Washington'ın güçlü dolar politikasını benimsediği haberi ve İngiltere Merkez Bankası'nın faiz artırımı beklentisi altını baskılıyor. İran savaşı gibi jeopolitik gelişmeler güvenli liman talebini destekliyor ancak bunlar eski ve büyük ölçüde fiyatlanmış haberler; yeni gelen haberlerde belirgin bir risk-off sinyali yok. Bu nedenle hafif negatif, düşük güvenli bir görünüm.
 
 Son işlemler:
 
@@ -159,8 +159,6 @@ Son işlemler:
 ## Son olaylar
 
 ```
-17.12 06:17 AG  GPT cevap vermedi: OpenAI account problem: 429 credit_balance_exhausted: You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settin
-17.12 06:17 AD  DeepSeek US500: işlem yok, bekle. 4 saatlik görünüm belirsiz, 15 dakikalık yükseliş ve 1 saatlik düşüş çelişiyor. Haber akışı karışık; net kenar yok, beklemek daha uygun.
 17.12 06:28 N  GPT news failed: OpenAI account problem: 429 credit_balance_exhausted: You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settin
 17.12 06:28 N  NEWS (5 new) score -0.40 conf 0.60: Dolar 21 aylık zirvesinde ve Fed'de faiz artırımı beklentileri öne çıkıyor; bu, altın için 1-4 saatlik görünümde baskı yaratıyor. Yeni başlıklar da altında momentum kaybı ve "satış-tepki" (sell-on-bounce) yorumlarını destekliyor. Buna karşın İran savaşı ve petrol fiyatlarındaki yükseliş sınırlı bir güvenli liman desteği sağlayabilir; bu nedenle güven orta düzeyde tutuldu.
 17.12 06:40 N  GPT news failed: OpenAI account problem: 429 credit_balance_exhausted: You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settin
@@ -174,6 +172,8 @@ Son işlemler:
 17.12 12:19 AD  DeepSeek EURUSD: işlem yok, bekle. 1 saatlik düşüş trendi ve 15 dakikalık RSI dönüşü kısa için aday ancak ECB/BoE faiz kararları öncesinde haber riski yüksek ve 4 saatlik yön 
 17.12 12:30 N  GPT news failed: OpenAI account problem: 429 credit_balance_exhausted: You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settin
 17.12 12:30 N  NEWS (4 new) score -0.20 conf 0.40: Dolar endeksi 21 aylık zirveden geri çekilse de "güçlü dolar" söylemi ve Fed/BoE faiz artırımı beklentileri altın için baskılayıcı; İran savaşı ve enerji kaynaklı enflasyon riski ise sınırlı bir güvenli liman desteği sağlıyor. Çoğu savaş haberi zaten fiyatlanmış olduğundan etki zayıf kalıyor.
+17.12 12:42 N  GPT news failed: OpenAI account problem: 429 credit_balance_exhausted: You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settin
+17.12 12:42 N  NEWS (5 new) score -0.20 conf 0.35: Dolar endeksi 21 aylık zirvelerden biraz geri çekilmiş olsa da, Washington'ın güçlü dolar politikasını benimsediği haberi ve İngiltere Merkez Bankası'nın faiz artırımı beklentisi altını baskılıyor. İran savaşı gibi jeopolitik gelişmeler güvenli liman talebini destekliyor ancak bunlar eski ve büyük ölçüde fiyatlanmış haberler; yeni gelen haberlerde belirgin bir risk-off sinyali yok. Bu nedenle hafif negatif, düşük güvenli bir görünüm.
 ```
 
 Günlük analiz raporları: `reports/` klasörü. Ayarlar: `config.yaml`.
