@@ -1,7 +1,7 @@
 # trade-lab — SANAL işlem denemesi
 
 > ⚠️ Bu tamamen **sanal (paper) trading**. Hiçbir borsaya emir gitmez, gerçek para yoktur.
-> Son güncelleme: 17.12.2026 23:46 (İstanbul)
+> Son güncelleme: 17.12.2026 23:49 (İstanbul)
 
 ## Bot A — Kripto 1 saatlik trend (x1)
 
@@ -35,7 +35,7 @@ Son işlemler:
 
 **Hesap değeri: 4,891.76 $** (başlangıç 5,000 $, -108.24 $ / %-2.16)
 
-Son haber analizi (17.12 23:37): Claude puan **+0.30**, güven 0.45 — Yeni başlıklar hafif boğa yönlü: Trump'ın Fed'in Warsh'a hayal kırıklığı ve faiz indirimi talebi gevşeme beklentisini destekliyor, gümüş ve değerli metallerdeki toparlanma ile İran'ın tanker saldırıları jeopolitik talebi canlı tutuyor. Buna karşılık enflasyonun %3,7'ye çıkması Fed'i sıkı tutabilir, Avustralya'nın altın satışı ve birçok başlığın eski/fiyatlanmış olması sinyali zayıflatıyor.
+Son haber analizi (17.12 23:49): Claude puan **+0.10**, güven 0.35 — Haberler karışık: dolar geri çekilmesi, BoE'nin 5-4 oyla faizi sabit tutması ve İran savaşına bağlı tanker saldırıları altın için destekleyici; buna karşılık ECB'nin faiz artırması ve bir Fed yetkilisinin ek faiz artırımlarına işaret etmesi (şahin sinyal) baskı yaratıyor. Trump'ın faiz indirimi talebi ve %3,7 enflasyon ise altını destekleyebilir. Net etki hafif pozitif, ancak sinyaller çelişkili ve bir kısmı zaten fiyatlanmış olduğu için güven düşük.
 
 Son işlemler:
 
@@ -157,8 +157,6 @@ Son işlemler:
 ## Son olaylar
 
 ```
-17.12 19:31 N  GPT news failed: OpenAI account problem: 429 credit_balance_exhausted: You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settin
-17.12 19:31 N  NEWS (11 new) score -0.30 conf 0.50: Fed'in Hammack'ın 2027'de "birkaç faiz artırımı" gerektiği yönündeki sert sözleri ve DXY'deki toparlanma, reel faiz ve dolar kanalından altın için baskılayıcı. Savaş kaynaklı güvenli liman talebi ve İran'ın altın alımı haberleri kısmen destekleyici olsa da, bunlar daha eski/kısmen fiyatlanmış; BoE'nin beklenmedik bekleme kararı sınırlı bir dovish etki yaratıyor.
 17.12 19:31 B6  GPT cevap vermedi: OpenAI account problem: 429 credit_balance_exhausted: You have no credits remaining. Add credits to continue using the A
 17.12 19:31 B6  karar turu: Claude «Piyasa teknoloji öncülüğünde güçlü bir risk iştahıyla yükseliyor; geniş endekslerde trend takibi tercih edilirken aşırı yükselmiş hisseleri kovalamaktan kaçınılmalı.» / GPT «-»
 17.12 19:43 N  GPT news failed: OpenAI account problem: 429 credit_balance_exhausted: You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settin
@@ -172,6 +170,8 @@ Son işlemler:
 17.12 23:31 AD  DeepSeek GBPUSD: işlem yok, bekle. 4 saatlik yön belirsiz, 1 saatlik düşüşe rağmen fiyat 12 saatlik direncin hemen altında güçlü toparlandı; haber akışı karışık. Net kenar yok
 17.12 23:37 N  GPT news failed: OpenAI account problem: 429 credit_balance_exhausted: You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settin
 17.12 23:37 N  NEWS (6 new) score +0.30 conf 0.45: Yeni başlıklar hafif boğa yönlü: Trump'ın Fed'in Warsh'a hayal kırıklığı ve faiz indirimi talebi gevşeme beklentisini destekliyor, gümüş ve değerli metallerdeki toparlanma ile İran'ın tanker saldırıları jeopolitik talebi canlı tutuyor. Buna karşılık enflasyonun %3,7'ye çıkması Fed'i sıkı tutabilir, Avustralya'nın altın satışı ve birçok başlığın eski/fiyatlanmış olması sinyali zayıflatıyor.
+17.12 23:49 N  GPT news failed: OpenAI account problem: 429 credit_balance_exhausted: You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settin
+17.12 23:49 N  NEWS (11 new) score +0.10 conf 0.35: Haberler karışık: dolar geri çekilmesi, BoE'nin 5-4 oyla faizi sabit tutması ve İran savaşına bağlı tanker saldırıları altın için destekleyici; buna karşılık ECB'nin faiz artırması ve bir Fed yetkilisinin ek faiz artırımlarına işaret etmesi (şahin sinyal) baskı yaratıyor. Trump'ın faiz indirimi talebi ve %3,7 enflasyon ise altını destekleyebilir. Net etki hafif pozitif, ancak sinyaller çelişkili ve bir kısmı zaten fiyatlanmış olduğu için güven düşük.
 ```
 
 Günlük analiz raporları: `reports/` klasörü. Ayarlar: `config.yaml`.
