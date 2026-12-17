@@ -236,10 +236,6 @@
   },
   "equity_curve": [
    [
-    1796208608,
-    5145.97
-   ],
-   [
     1796208788,
     5145.97
    ],
@@ -12234,6 +12230,10 @@
    [
     1797523446,
     5276.87
+   ],
+   [
+    1797523642,
+    5276.87
    ]
   ],
   "archive": [
@@ -15308,10 +15308,6 @@
   },
   "equity_curve": [
    [
-    1796208608,
-    4868.5
-   ],
-   [
     1796208788,
     4868.5
    ],
@@ -27306,15 +27302,19 @@
    [
     1797523446,
     4868.5
+   ],
+   [
+    1797523642,
+    4868.5
    ]
   ],
   "news": {
-   "score": -0.35,
+   "score": -0.4,
    "confidence": 0.5,
-   "reason": "Haberlerin a\u011f\u0131rl\u0131\u011f\u0131 s\u0131k\u0131la\u015fma y\u00f6n\u00fcnde: ECB \u00fc\u00e7\u00fcnc\u00fc kez faiz art\u0131rd\u0131, Fed yetkilisi Hammack 2027'de daha fazla faiz art\u0131r\u0131m\u0131 \u00f6ng\u00f6r\u00fcyor ve Chicago Fed ba\u015fkan\u0131 enflasyon riskine dikkat \u00e7ekiyor; bu reel faizleri ve dolar\u0131 destekleyerek alt\u0131 bask\u0131lar. \u0130ran sava\u015f\u0131 ve Rusya yapt\u0131r\u0131mlar\u0131 gibi jeopolitik risk unsurlar\u0131 g\u00fcvenli liman talebini s\u0131n\u0131rl\u0131 destekliyor ancak b\u00fcy\u00fck \u00f6l\u00e7\u00fcde fiyatlanm\u0131\u015f durumda, bu nedenle etkisi zay\u0131f kal\u0131yor.",
+   "reason": "Haberlerin a\u011f\u0131rl\u0131\u011f\u0131 s\u0131k\u0131la\u015fma y\u00f6n\u00fcnde: ECB faizi \u00fc\u00e7\u00fcnc\u00fc kez art\u0131rd\u0131, Cleveland Fed'den Hammack 2027'de daha fazla faiz art\u0131r\u0131m\u0131 bekliyor ve Chicago Fed de kal\u0131c\u0131 enflasyon uyar\u0131s\u0131 yap\u0131yor. Bu, reel faiz ve dolar taraf\u0131nda alt\u0131n i\u00e7in olumsuz bir bask\u0131 yarat\u0131yor. Buna kar\u015f\u0131n \u0130ran sava\u015f\u0131n\u0131n s\u00fcrmesi ve Rusya yapt\u0131r\u0131mlar\u0131 g\u00fcvenli liman talebini destekliyor, bu y\u00fczden etki orta d\u00fczeyde negatif ve sinyal kar\u0131\u015f\u0131k.",
    "n": 45,
-   "ts": 1797522911120,
-   "new_headlines": 45,
+   "ts": 1797523628259,
+   "new_headlines": 9,
    "key_events": [
     "ABD dolar endeksi 21 ayl\u0131k zirveye yak\u0131n; g\u00fc\u00e7l\u00fc dolar alt\u0131n i\u00e7in bask\u0131",
     "Fed \u015fahin kal\u0131yor, faiz art\u0131r\u0131m\u0131 bahisleri alt\u0131n\u0131 s\u0131n\u0131rl\u0131yor",
@@ -27325,15 +27325,6 @@
    "score_note": "none"
   },
   "news_history": [
-   {
-    "ts": 1796091533486,
-    "score": -0.6,
-    "confidence": 0.7,
-    "reason": "Piyasada Fed'in faiz art\u0131r\u0131m\u0131 beklentileri y\u00fckseliyor, dolar 20 ayl\u0131k zirveye yak\u0131n seyrediyor ve alt\u0131n 3.600 dolar\u0131n alt\u0131na d\u00fc\u015ft\u00fc; bu, alt\u0131n i\u00e7in 1-4 saatlik vadede bask\u0131lay\u0131c\u0131 bir tablo. Jeopolitik risk haberleri (sava\u015f, Starlink ganimeti) g\u00fcvenli liman talebini s\u0131n\u0131rl\u0131 destekliyor, ancak bunlar\u0131n etkisi bu bask\u0131y\u0131 dengelemiyor.",
-    "new": 15,
-    "gpt_score": null,
-    "gpt_confidence": null
-   },
    {
     "ts": 1796092253748,
     "score": -0.6,
@@ -30024,22 +30015,35 @@
     "new": 45,
     "gpt_score": null,
     "gpt_confidence": null
+   },
+   {
+    "ts": 1797523628259,
+    "score": -0.4,
+    "confidence": 0.5,
+    "reason": "Haberlerin a\u011f\u0131rl\u0131\u011f\u0131 s\u0131k\u0131la\u015fma y\u00f6n\u00fcnde: ECB faizi \u00fc\u00e7\u00fcnc\u00fc kez art\u0131rd\u0131, Cleveland Fed'den Hammack 2027'de daha fazla faiz art\u0131r\u0131m\u0131 bekliyor ve Chicago Fed de kal\u0131c\u0131 enflasyon uyar\u0131s\u0131 yap\u0131yor. Bu, reel faiz ve dolar taraf\u0131nda alt\u0131n i\u00e7in olumsuz bir bask\u0131 yarat\u0131yor. Buna kar\u015f\u0131n \u0130ran sava\u015f\u0131n\u0131n s\u00fcrmesi ve Rusya yapt\u0131r\u0131mlar\u0131 g\u00fcvenli liman talebini destekliyor, bu y\u00fczden etki orta d\u00fczeyde negatif ve sinyal kar\u0131\u015f\u0131k.",
+    "new": 9,
+    "gpt_score": null,
+    "gpt_confidence": null
    }
   ],
   "news_calls": {
    "date": "2026-12-17",
-   "n": 16
+   "n": 17
   },
   "news_seen": [
+   "RBC expects gold to grind higher in 2027 despite rate headwinds - Proactive financial news",
+   "AI data center construction could trigger a new, more persistent inflation problem, Chicago Fed chief warns - International Business Times",
+   "Israel's new government condemned for advancing plans for 3,000 settler homes",
    "Mass graves, battered bodies: Death behind bars in Bukele's war on gangs - AFP.com",
    "What's in the EU's 22nd package of sanctions against Russia? - Reuters",
-   "How to safeguard your cryptocurrency from cyberattack, hacking, Binance like heist? - The Economic Times",
    "Frogs O\u2019 War Reacts Survey: How would you rate TCU\u2019s hiring of Jason Eck as the next head football coach? - Frogs O' War",
    "Interest rates held at 4% in knife-edge vote but February rise possible",
    "Chicago Fed president warns AI spending is fueling persistent inflation - Quartz",
    "ECB Raises Rates; Boosted Inflation Forecast Strengthens Case for Further Hikes - Morningstar",
    "European Central Bank raises rates again amid crippling inflation from Iran war - New York Post",
+   "Korean Won: Scope for some respite against US Dollar - OCBC - FXStreet",
    "EU adopts new Russia sanctions package targeting athletes and crypto - Reuters",
+   "In surprise decision, Bank of England opts to keep interest rates on hold - myMotherLode.com",
    "\u2018Life\u2019s victory over death\u2019: the IVF children born after their fathers died in Ukraine war - The Guardian",
    "Talking Points for Turbulent Times: Jobs Growth, Inflation, and Market Volatility - ETF Database",
    "Fed 'loosened tremendously' the same week it raised rates, and inflation is 'baked in the cake' \u2013 Steve Hanke - Kitco",
@@ -30047,6 +30051,8 @@
    "Rep. Marie Gluesenkamp Perez Statement on NDAA Vote - House.gov",
    "Gold: The Bears Haven't Won Yet - Seeking Alpha",
    "European Central Bank raises interest rates as Israeli-US war on Iran fuels inflation - Middle East Eye",
+   "Mining Americas boosts Gold Rock resource 17% - The Northern Miner",
+   "Gold Rate Today in Nirmal (17 Dec 2026) - Kotak Neo",
    "Libya Becomes an Arena for Geopolitical Competition - The Soufan Center",
    "Umar Kremlev: EU sanctions Russian businessman who helped fund Trump Jr.\u2019s wedding celebration - CNN",
    "What a chimp war reveals about humans - The Economist",
@@ -30061,28 +30067,18 @@
    "Ramjet Precision Strike Missile Flies From HIMARS for First Time - The Defense Post",
    "MKS PAMP executive chairs Hong Kong\u2019s new precious metals association - Mining.com",
    "Iran war pushes coal use to fresh high - Axios",
-   "US Air Force officer first to be discharged for opposing Iran war - Al Jazeera",
    "ECB Hikes for Third Time to Combat Iran-War Boost to Inflation - Bloomberg",
    "A major Fedwire outage could disrupt the banking system, Federal Reserve officials warn - International Business Times",
    "Seven missing after fire breaks out on tanker off Djibouti's coast",
+   "Cleveland Fed's Hammack Says More Rate Hikes Likely in 2027 as Inflation Psychology Hardens - BigGo Finance",
    "Russian-Insured Oil, LNG Tankers Face Services Ban in New EU Sanctions Package - Insurance Journal",
    "European Central Bank raises rates by a quarter point to contain inflation intensified by Iran war - ABC News - Breaking News, Latest News and Videos",
    "UK names FSB Centre 16 in June energy-sector cyberattack and sanctions the unit - JD Supra",
    "Micron\u2019s Stock Is Caught Between Hot Growth and AI \u2018Tug-of-War\u2019 - Bloomberg",
-   "Who Is Profiting from the War on Iran? - Center for International Policy",
-   "Gold rises from two-week low as dollar eases, Fed outlook caps gains - Reuters",
-   "ICBA Urges Fed To Reject Crypto.com-Affiliated Bank\u2019s Master Account Request - CU Today",
-   "Iran's unfinished war leaves Middle East bracing for pivotal 2027 - upi",
-   "Gold Prices Today: What Investors Need to Know About Gold\u2019s Latest Move - Yahoo Finance",
-   "Gold Prices Today: What Investors Need to Know About Gold\u2019s Latest Move - 24/7 Wall St.",
-   "Chicago Fed's Goolsbee warns AI is posing 'dangerous' inflation threat - CNBC"
+   "Bank Holds Rate At 4% But Says Increase Could Happen \u2018As Soon As February\u2019 - Forbes"
   ]
  },
  "log": [
-  "08.12 08:08 ERROR B5P: No market data for BZ=F: https://query2.finance.yahoo.com: HTTP 200 {\"chart\":{\"result\":[{\"meta\":{\"currency\":\"USD\",\"symbol\":\"BZ=F\",\"exchangeName\":\"NYM\",\"fullExchangeName\":\"NY Mercantile\",\"i",
-  "08.12 08:11 N  NEWS (11 new) score -0.30 conf 0.50: Piyasa, \u00c7ar\u015famba g\u00fcnk\u00fc Fed toplant\u0131s\u0131nda faiz art\u0131r\u0131m\u0131 beklentisini fiyatl\u0131yor; 93 ekonomistin tamam\u0131 art\u0131r\u0131m \u00f6ng\u00f6r\u00fcyor ve enflasyon inat\u00e7\u0131 g\u00f6r\u00fcn\u00fcyor, bu da reel faizler ve dolar a\u00e7\u0131s\u0131ndan alt\u0131n i\u00e7in bask\u0131lay\u0131c\u0131. \u0130ran sava\u015f\u0131 ve \u00c7in'in merkez bankas\u0131 alt\u0131n al\u0131mlar\u0131 gibi destekleyici unsurlar var, ancak sava\u015f haberleri b\u00fcy\u00fck \u00f6l\u00e7\u00fcde fiyatlanm\u0131\u015f durumda ve alt\u0131n zaten yatay seyrediyor.",
-  "08.12 08:11 N  GPT  score -0.18 conf 0.36: Fed faiz art\u0131\u015f\u0131 beklentisi ve inat\u00e7\u0131 enflasyon vurgusu k\u0131sa vadede getirileri ve dolar\u0131 destekleyerek alt\u0131n\u0131 bask\u0131layabilir. Ancak karar\u0131n \u00f6nceden fiyatlanm\u0131\u015f olmas\u0131, alt\u0131ndaki toparlanma haberleri ve \u00e7eli\u015fkili fiyat sinyalleri etkiyi s\u0131n\u0131rl\u0131yor.",
-  "08.12 08:23 N  NEWS (7 new) score -0.15 conf 0.40: Fed'in \u00e7ar\u015famba g\u00fcnk\u00fc karar\u0131 \u00f6ncesinde enflasyonun inat\u00e7\u0131 kalmas\u0131yla faiz art\u0131r\u0131m\u0131 beklentisi \u00f6ne \u00e7\u0131k\u0131yor; bu, reel faizler ve dolar a\u00e7\u0131s\u0131ndan alt\u0131n i\u00e7in hafif negatif. Sava\u015f kaynakl\u0131 g\u00fcvenli liman talebi ve \u00c7in'in 25 ayl\u0131k merkez bankas\u0131 alt\u0131n al\u0131m\u0131 destekleyici olsa da bunlar\u0131n b\u00fcy\u00fck k\u0131sm\u0131 fiyatlanm\u0131\u015f durumda, bu nedenle etki s\u0131n\u0131rl\u0131 kal\u0131yor.",
   "08.12 08:23 N  GPT  score -0.18 conf 0.38: Yap\u0131\u015fkan enflasyon nedeniyle faiz art\u0131\u015f\u0131 beklentisi ve Fed karar\u0131na odaklan\u0131lmas\u0131, k\u0131sa vadede dolar/faiz kanal\u0131 \u00fczerinden alt\u0131n i\u00e7in hafif bask\u0131 yaratabilir. Jeopolitik riskler destekleyici olsa da haber ak\u0131\u015f\u0131 kar\u0131\u015f\u0131k ve alt\u0131n Fed \u00f6ncesinde yatay konsolide oluyor.",
   "08.12 18:58 N  NEWS (45 new) score -0.10 conf 0.35: \u0130ran sava\u015f\u0131n\u0131n s\u00fcrmesi ve Hormuz sald\u0131r\u0131lar\u0131 g\u00fcvenli liman talebini destekliyor, ancak dolar g\u00fc\u00e7lenmesi, Fed'in son faiz karar\u0131 ve dot plot'a ili\u015fkin belirsizlik ile alt\u0131n i\u00e7in teknik k\u0131r\u0131lma uyar\u0131lar\u0131 alt\u0131n\u0131 bask\u0131layabilir. Haberler kar\u0131\u015f\u0131k ve Fed karar\u0131n\u0131n sonucu hen\u00fcz bilinmedi\u011fi i\u00e7in sinyal zay\u0131f.",
   "08.12 18:58 N  GPT  score +0.20 conf 0.40: H\u00fcrm\u00fcz sald\u0131r\u0131lar\u0131n\u0131n s\u00fcrd\u00fc\u011f\u00fc ve ABD\u2019nin \u0130ran\u2019a y\u00f6nelik yeni yapt\u0131r\u0131mlar a\u00e7\u0131klad\u0131\u011f\u0131 haberleri k\u0131sa vadede g\u00fcvenli liman talebini destekleyebilir. Ancak dolar\u0131n g\u00fc\u00e7lenmesi ve Fed karar\u0131 \u00f6ncesi belirsizlik alt\u0131n \u00fczerindeki y\u00fckseli\u015fi s\u0131n\u0131rl\u0131yor; haber ak\u0131\u015f\u0131 da k\u0131smen tekrarl\u0131 ve \u00e7eli\u015fkili.",
@@ -30378,7 +30374,11 @@
   "17.12 18:55 N  GPT news failed: OpenAI account problem: 429 credit_balance_exhausted: You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settin",
   "17.12 18:55 N  NEWS (45 new) score -0.35 conf 0.50: Haberlerin a\u011f\u0131rl\u0131\u011f\u0131 s\u0131k\u0131la\u015fma y\u00f6n\u00fcnde: ECB \u00fc\u00e7\u00fcnc\u00fc kez faiz art\u0131rd\u0131, Fed yetkilisi Hammack 2027'de daha fazla faiz art\u0131r\u0131m\u0131 \u00f6ng\u00f6r\u00fcyor ve Chicago Fed ba\u015fkan\u0131 enflasyon riskine dikkat \u00e7ekiyor; bu reel faizleri ve dolar\u0131 destekleyerek alt\u0131 bask\u0131lar. \u0130ran sava\u015f\u0131 ve Rusya yapt\u0131r\u0131mlar\u0131 gibi jeopolitik risk unsurlar\u0131 g\u00fcvenli liman talebini s\u0131n\u0131rl\u0131 destekliyor ancak b\u00fcy\u00fck \u00f6l\u00e7\u00fcde fiyatlanm\u0131\u015f durumda, bu nedenle etkisi zay\u0131f kal\u0131yor.",
   "17.12 18:55 B6  GPT cevap vermedi: OpenAI account problem: 429 credit_balance_exhausted: You have no credits remaining. Add credits to continue using the A",
-  "17.12 18:55 B6  karar turu: Claude \u00abPiyasa teknoloji \u00f6nc\u00fcl\u00fc\u011f\u00fcnde g\u00fc\u00e7l\u00fc bir y\u00fckseli\u015f g\u00fcn\u00fcnde; genel y\u00f6n yukar\u0131 ancak b\u00fcy\u00fck hareketlerin ard\u0131ndan se\u00e7ici olmak gerekiyor.\u00bb / GPT \u00ab-\u00bb"
+  "17.12 18:55 B6  karar turu: Claude \u00abPiyasa teknoloji \u00f6nc\u00fcl\u00fc\u011f\u00fcnde g\u00fc\u00e7l\u00fc bir y\u00fckseli\u015f g\u00fcn\u00fcnde; genel y\u00f6n yukar\u0131 ancak b\u00fcy\u00fck hareketlerin ard\u0131ndan se\u00e7ici olmak gerekiyor.\u00bb / GPT \u00ab-\u00bb",
+  "17.12 19:07 N  GPT news failed: OpenAI account problem: 429 credit_balance_exhausted: You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settin",
+  "17.12 19:07 N  NEWS (9 new) score -0.40 conf 0.50: Haberlerin a\u011f\u0131rl\u0131\u011f\u0131 s\u0131k\u0131la\u015fma y\u00f6n\u00fcnde: ECB faizi \u00fc\u00e7\u00fcnc\u00fc kez art\u0131rd\u0131, Cleveland Fed'den Hammack 2027'de daha fazla faiz art\u0131r\u0131m\u0131 bekliyor ve Chicago Fed de kal\u0131c\u0131 enflasyon uyar\u0131s\u0131 yap\u0131yor. Bu, reel faiz ve dolar taraf\u0131nda alt\u0131n i\u00e7in olumsuz bir bask\u0131 yarat\u0131yor. Buna kar\u015f\u0131n \u0130ran sava\u015f\u0131n\u0131n s\u00fcrmesi ve Rusya yapt\u0131r\u0131mlar\u0131 g\u00fcvenli liman talebini destekliyor, bu y\u00fczden etki orta d\u00fczeyde negatif ve sinyal kar\u0131\u015f\u0131k.",
+  "17.12 19:07 B6  GPT cevap vermedi: OpenAI account problem: 429 credit_balance_exhausted: You have no credits remaining. Add credits to continue using the A",
+  "17.12 19:07 B6  karar turu: Claude \u00abPiyasa g\u00fc\u00e7l\u00fc bir y\u00fckseli\u015fin ard\u0131ndan \u00f6\u011fle saatlerinde yatay konsolide oluyor; en net f\u0131rsat, olumsuz haberlerle zay\u0131flayan TSLA'da k\u0131sa pozisyon.\u00bb / GPT \u00ab-\u00bb"
  ],
  "gold_big": {
   "account": {
@@ -30565,10 +30565,6 @@
   },
   "equity_curve": [
    [
-    1796208608,
-    4963.78
-   ],
-   [
     1796208788,
     4963.78
    ],
@@ -42562,6 +42558,10 @@
    ],
    [
     1797523446,
+    4963.78
+   ],
+   [
+    1797523642,
     4963.78
    ]
   ],
@@ -42677,10 +42677,6 @@
   },
   "equity_curve": [
    [
-    1796208608,
-    4975.18
-   ],
-   [
     1796208788,
     4975.18
    ],
@@ -54674,6 +54670,10 @@
    ],
    [
     1797523446,
+    4975.18
+   ],
+   [
+    1797523642,
     4975.18
    ]
   ],
@@ -54759,10 +54759,6 @@
   },
   "equity_curve": [
    [
-    1796208608,
-    4993.28
-   ],
-   [
     1796208788,
     4993.28
    ],
@@ -66756,6 +66752,10 @@
    ],
    [
     1797523446,
+    4993.28
+   ],
+   [
+    1797523642,
     4993.28
    ]
   ]
@@ -66966,10 +66966,6 @@
   },
   "equity_curve": [
    [
-    1796208608,
-    4969.22
-   ],
-   [
     1796208788,
     4969.22
    ],
@@ -78963,6 +78959,10 @@
    ],
    [
     1797523446,
+    4969.22
+   ],
+   [
+    1797523642,
     4969.22
    ]
   ],
@@ -83250,10 +83250,6 @@
    "last_check_ms": 0
   },
   "equity_curve": [
-   [
-    1796208608,
-    5297.35
-   ],
    [
     1796208788,
     5297.35
@@ -95249,6 +95245,10 @@
    [
     1797523446,
     4891.76
+   ],
+   [
+    1797523642,
+    4891.76
    ]
   ],
   "news_calls": {
@@ -96983,10 +96983,6 @@
    "equity": 124823.44
   },
   "equity_curve": [
-   [
-    1796208608,
-    128183.18
-   ],
    [
     1796208788,
     128183.18
@@ -108982,15 +108978,19 @@
    [
     1797523446,
     124823.44
+   ],
+   [
+    1797523642,
+    124823.44
    ]
   ],
   "open": {},
   "started": "2026-10-23T14:50:15+00:00",
   "market_open": true,
-  "last_decision_ms": 1797522911434,
+  "last_decision_ms": 1797523628523,
   "view": {
-   "ts": 1797522911434,
-   "claude": "Piyasa teknoloji \u00f6nc\u00fcl\u00fc\u011f\u00fcnde g\u00fc\u00e7l\u00fc bir y\u00fckseli\u015f g\u00fcn\u00fcnde; genel y\u00f6n yukar\u0131 ancak b\u00fcy\u00fck hareketlerin ard\u0131ndan se\u00e7ici olmak gerekiyor.",
+   "ts": 1797523628523,
+   "claude": "Piyasa g\u00fc\u00e7l\u00fc bir y\u00fckseli\u015fin ard\u0131ndan \u00f6\u011fle saatlerinde yatay konsolide oluyor; en net f\u0131rsat, olumsuz haberlerle zay\u0131flayan TSLA'da k\u0131sa pozisyon.",
    "gpt": "",
    "gpt_model": null,
    "claude_model": "claude-opus-5-5",
@@ -108998,7 +108998,7 @@
     "SPY": {
      "claude": [
       "none",
-      0.4
+      0.3
      ],
      "gpt": [
       null,
@@ -109007,8 +109007,8 @@
     },
     "QQQ": {
      "claude": [
-      "long",
-      0.5
+      "none",
+      0.3
      ],
      "gpt": [
       null,
@@ -109018,7 +109018,7 @@
     "NVDA": {
      "claude": [
       "none",
-      0.45
+      0.4
      ],
      "gpt": [
       null,
@@ -109028,7 +109028,7 @@
     "AAPL": {
      "claude": [
       "none",
-      0.4
+      0.3
      ],
      "gpt": [
       null,
@@ -109164,10 +109164,6 @@
    "last_check_ms": 0
   },
   "equity_curve": [
-   [
-    1796208608,
-    4876.96
-   ],
    [
     1796208788,
     4876.96
@@ -121162,6 +121158,10 @@
    ],
    [
     1797523446,
+    4876.96
+   ],
+   [
+    1797523642,
     4876.96
    ]
   ],
@@ -121420,10 +121420,6 @@
   },
   "equity_curve": [
    [
-    1796208608,
-    100
-   ],
-   [
     1796208788,
     100
    ],
@@ -133417,6 +133413,10 @@
    ],
    [
     1797523446,
+    100
+   ],
+   [
+    1797523642,
     100
    ]
   ],
@@ -136006,6 +136006,10 @@
    [
     1797523446,
     5.53
+   ],
+   [
+    1797523642,
+    5.53
    ]
   ],
   "day": {
@@ -138079,6 +138083,10 @@
    ],
    [
     1797523446,
+    10
+   ],
+   [
+    1797523642,
     10
    ]
   ],
@@ -140263,6 +140271,10 @@
    ],
    [
     1797523446,
+    7.58
+   ],
+   [
+    1797523642,
     7.58
    ]
   ],
