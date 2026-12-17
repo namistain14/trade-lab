@@ -1,7 +1,7 @@
 # trade-lab — SANAL işlem denemesi
 
 > ⚠️ Bu tamamen **sanal (paper) trading**. Hiçbir borsaya emir gitmez, gerçek para yoktur.
-> Son güncelleme: 18.12.2026 00:10 (İstanbul)
+> Son güncelleme: 18.12.2026 00:13 (İstanbul)
 
 ## Bot A — Kripto 1 saatlik trend (x1)
 
@@ -35,7 +35,7 @@ Son işlemler:
 
 **Hesap değeri: 4,891.76 $** (başlangıç 5,000 $, -108.24 $ / %-2.16)
 
-Son haber analizi (18.12 00:01): Claude puan **+0.12**, güven 0.40 — Haberler karışık: Trump'ın Fed Başkanı Warsh'tan memnuniyetsizliği ve düşük faiz çağrısı altın için hafif destekleyici, enflasyonun %3,7'ye çıkması da reel faiz baskısını sınırlıyor. Buna karşılık bir Fed yetkilisinin ek faiz artırımlarına işaret etmesi ve dolarda kısmi toparlanma riski altını baskılayabilir; jeopolitik risk (İran savaşı) ise güvenli liman talebini destekliyor ancak bunun büyük kısmı zaten fiyatlanmış durumda.
+Son haber analizi (18.12 00:13): Claude puan **+0.20**, güven 0.40 — Yeni haberlerde altın için hafif yükseliş eğilimi var: zayıflayan dolar ve short pozisyon kapanışı altını destekliyor, Trump'ın Fed'in faiz indirimi istediğine dair sözleri ve gerilemeye başlayan mortgage oranları gevşek para politikası beklentisini güçlendiriyor. Buna karşılık Fed'in faiz artırımına ilişkin yorumlar, Avustralya'nın altın satışı ve Reuters'a göre Fed beklentisinin rallileri sınırlaması altın için baskı oluşturuyor. İran savaşı ve enflasyon (%3,7) güvenli liman talebini destekliyor, ancak bu gelişmeler büyük ölçüde fiyatlanmış durumda, bu nedenle güven düşük.
 
 Son işlemler:
 
@@ -157,8 +157,6 @@ Son işlemler:
 ## Son olaylar
 
 ```
-17.12 19:43 N  GPT news failed: OpenAI account problem: 429 credit_balance_exhausted: You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settin
-17.12 19:43 N  NEWS (10 new) score -0.30 conf 0.50: Haberlerin ağırlığı altın için hafif negatif: ECB'nin faiz artırması ve Fed yetkililerinin 2027'de daha fazla faiz artırımına işaret etmesi reel faiz beklentilerini yükseltiyor, DXY'deki toparlanma ise altını baskılıyor. İran savaşı ve jeopolitik gerilim gibi güvenli liman destekleyicileri var, ancak bunların çoğu zaten fiyatlanmış ve yeni bir tırmanma haberi görünmüyor.
 17.12 19:43 B6  GPT cevap vermedi: OpenAI account problem: 429 credit_balance_exhausted: You have no credits remaining. Add credits to continue using the A
 17.12 19:43 B6  karar turu: Claude «Piyasa teknoloji öncülüğünde güçlü bir trend gününde, ancak büyük hareket yapmış hisseleri kovalamak yerine geride kalanlar tercih edilmeli.» / GPT «-»
 17.12 23:25 N  GPT news failed: OpenAI account problem: 429 credit_balance_exhausted: You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settin
@@ -172,6 +170,8 @@ Son işlemler:
 17.12 23:49 N  NEWS (11 new) score +0.10 conf 0.35: Haberler karışık: dolar geri çekilmesi, BoE'nin 5-4 oyla faizi sabit tutması ve İran savaşına bağlı tanker saldırıları altın için destekleyici; buna karşılık ECB'nin faiz artırması ve bir Fed yetkilisinin ek faiz artırımlarına işaret etmesi (şahin sinyal) baskı yaratıyor. Trump'ın faiz indirimi talebi ve %3,7 enflasyon ise altını destekleyebilir. Net etki hafif pozitif, ancak sinyaller çelişkili ve bir kısmı zaten fiyatlanmış olduğu için güven düşük.
 18.12 00:01 N  GPT news failed: OpenAI account problem: 429 credit_balance_exhausted: You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settin
 18.12 00:01 N  NEWS (12 new) score +0.12 conf 0.40: Haberler karışık: Trump'ın Fed Başkanı Warsh'tan memnuniyetsizliği ve düşük faiz çağrısı altın için hafif destekleyici, enflasyonun %3,7'ye çıkması da reel faiz baskısını sınırlıyor. Buna karşılık bir Fed yetkilisinin ek faiz artırımlarına işaret etmesi ve dolarda kısmi toparlanma riski altını baskılayabilir; jeopolitik risk (İran savaşı) ise güvenli liman talebini destekliyor ancak bunun büyük kısmı zaten fiyatlanmış durumda.
+18.12 00:13 N  GPT news failed: OpenAI account problem: 429 credit_balance_exhausted: You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settin
+18.12 00:13 N  NEWS (14 new) score +0.20 conf 0.40: Yeni haberlerde altın için hafif yükseliş eğilimi var: zayıflayan dolar ve short pozisyon kapanışı altını destekliyor, Trump'ın Fed'in faiz indirimi istediğine dair sözleri ve gerilemeye başlayan mortgage oranları gevşek para politikası beklentisini güçlendiriyor. Buna karşılık Fed'in faiz artırımına ilişkin yorumlar, Avustralya'nın altın satışı ve Reuters'a göre Fed beklentisinin rallileri sınırlaması altın için baskı oluşturuyor. İran savaşı ve enflasyon (%3,7) güvenli liman talebini destekliyor, ancak bu gelişmeler büyük ölçüde fiyatlanmış durumda, bu nedenle güven düşük.
 ```
 
 Günlük analiz raporları: `reports/` klasörü. Ayarlar: `config.yaml`.
