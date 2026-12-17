@@ -196,10 +196,6 @@
   },
   "equity_curve": [
    [
-    1796204793,
-    5145.97
-   ],
-   [
     1796204967,
     5145.97
    ],
@@ -12194,6 +12190,10 @@
    [
     1797478664,
     5346.61
+   ],
+   [
+    1797478850,
+    5346.61
    ]
   ],
   "archive": [
@@ -15268,10 +15268,6 @@
   },
   "equity_curve": [
    [
-    1796204793,
-    4868.5
-   ],
-   [
     1796204967,
     4868.5
    ],
@@ -27266,34 +27262,29 @@
    [
     1797478664,
     4868.5
+   ],
+   [
+    1797478850,
+    4868.5
    ]
   ],
   "news": {
    "score": -0.4,
    "confidence": 0.6,
-   "reason": "Dolar 21 ayl\u0131k zirvesinde ve Fed'de faiz art\u0131r\u0131m\u0131 beklentileri \u00f6ne \u00e7\u0131k\u0131yor; bu, alt\u0131n i\u00e7in 1-4 saatlik g\u00f6r\u00fcn\u00fcmde bask\u0131 yarat\u0131yor. Yeni ba\u015fl\u0131klar da alt\u0131nda momentum kayb\u0131 ve \"sat\u0131\u015f-tepki\" (sell-on-bounce) yorumlar\u0131n\u0131 destekliyor. Buna kar\u015f\u0131n \u0130ran sava\u015f\u0131 ve petrol fiyatlar\u0131ndaki y\u00fckseli\u015f s\u0131n\u0131rl\u0131 bir g\u00fcvenli liman deste\u011fi sa\u011flayabilir; bu nedenle g\u00fcven orta d\u00fczeyde tutuldu.",
+   "reason": "Dolar endeksi 21 ayl\u0131k zirvesine yak\u0131n seyrediyor ve Fed'in \u015fahin duru\u015fu ile faiz art\u0131r\u0131m\u0131 beklentileri alt\u0131n\u0131 bask\u0131l\u0131yor; teknik g\u00f6r\u00fcn\u00fcm \"sat\u0131\u015f-y\u00fckseli\u015f\" olarak tan\u0131mlan\u0131yor. \u0130ran sava\u015f\u0131 ve jeopolitik geli\u015fmeler g\u00fcvenli liman talebini destekleyebilir, ancak bu haberler b\u00fcy\u00fck \u00f6l\u00e7\u00fcde fiyatlanm\u0131\u015f durumda.",
    "n": 45,
-   "ts": 1797478127205,
-   "new_headlines": 5,
+   "ts": 1797478847025,
+   "new_headlines": 9,
    "key_events": [
-    "Dolar endeksi 21 ayl\u0131k zirvede; g\u00fc\u00e7l\u00fc dolar alt\u0131n\u0131 bask\u0131l\u0131yor",
-    "Fed faiz art\u0131r\u0131m\u0131 beklentileri ve \u015fahin tonu (Fed Ba\u015fkan Yard\u0131mc\u0131s\u0131 enerji fiyatlar\u0131n\u0131n enflasyonu d\u00fc\u015f\u00fcrebilece\u011fini s\u00f6yledi)",
-    "\u0130ran sava\u015f\u0131 ve ABD'deki sava\u015f kaynakl\u0131 tart\u0131\u015fmalar; eski haberler, s\u0131n\u0131rl\u0131 yeni g\u00fcvenli liman etkisi"
+    "ABD dolar endeksi 21 ayl\u0131k zirveye yak\u0131n; g\u00fc\u00e7l\u00fc dolar alt\u0131n i\u00e7in bask\u0131",
+    "Fed \u015fahin kal\u0131yor, faiz art\u0131r\u0131m\u0131 bahisleri alt\u0131n\u0131 s\u0131n\u0131rl\u0131yor",
+    "XAU/USD i\u00e7in 'sat\u0131\u015f-y\u00fckseli\u015f' g\u00f6r\u00fcn\u00fcm\u00fc; alt\u0131n y\u00fckseli\u015fleri zay\u0131f momentum ile s\u0131n\u0131rl\u0131"
    ],
    "gpt": null,
    "score_placeholder": "none",
    "score_note": "none"
   },
   "news_history": [
-   {
-    "ts": 1796086426330,
-    "score": -0.5,
-    "confidence": 0.6,
-    "reason": "Fed faiz art\u0131r\u0131m\u0131 beklentisinin %95'e \u00e7\u0131kmas\u0131, g\u00fc\u00e7lenen dolar ve y\u0131ll\u0131k zirvelere yak\u0131n DXY, alt\u0131n\u0131 k\u0131sa vadede bask\u0131l\u0131yor. \u00c7ekirdek PCE'nin 3 y\u0131l\u0131n zirvesine \u00e7\u0131kmas\u0131 da Fed'in s\u0131k\u0131 duru\u015funu destekliyor. Iran sava\u015f\u0131yla ilgili haberler g\u00fcvenli liman talebini art\u0131rabilir, ancak bu etki fiyatlanm\u0131\u015f g\u00f6r\u00fcn\u00fcyor ve tek ba\u015f\u0131na dolar/faiz etkisini dengeleyemiyor.",
-    "new": 7,
-    "gpt_score": null,
-    "gpt_confidence": null
-   },
    {
     "ts": 1796087177292,
     "score": -0.5,
@@ -29984,24 +29975,34 @@
     "new": 5,
     "gpt_score": null,
     "gpt_confidence": null
+   },
+   {
+    "ts": 1797478847025,
+    "score": -0.4,
+    "confidence": 0.6,
+    "reason": "Dolar endeksi 21 ayl\u0131k zirvesine yak\u0131n seyrediyor ve Fed'in \u015fahin duru\u015fu ile faiz art\u0131r\u0131m\u0131 beklentileri alt\u0131n\u0131 bask\u0131l\u0131yor; teknik g\u00f6r\u00fcn\u00fcm \"sat\u0131\u015f-y\u00fckseli\u015f\" olarak tan\u0131mlan\u0131yor. \u0130ran sava\u015f\u0131 ve jeopolitik geli\u015fmeler g\u00fcvenli liman talebini destekleyebilir, ancak bu haberler b\u00fcy\u00fck \u00f6l\u00e7\u00fcde fiyatlanm\u0131\u015f durumda.",
+    "new": 9,
+    "gpt_score": null,
+    "gpt_confidence": null
    }
   ],
   "news_calls": {
    "date": "2026-12-17",
-   "n": 9
+   "n": 10
   },
   "news_seen": [
-   "Microsoft and Amazon join Trump's AI accord as tech boss warns of mounting cyber-attacks",
+   "EU reaffirms support for Ukraine, backs 22nd sanctions package against Russia - Anadolu Ajans\u0131",
+   "Microsoft and Amazon join Trump's AI pact as tech boss warns of mounting cyber-attacks",
+   "Gold Rate Today In Kerala Cities, December 17: Check 24K, 22K And 18K Gold Prices In Thrissur, Thiruvananthapuram, Kochi And More - NDTV Profit",
    "Gold Price Forecast: XAU/USD remains a \u2018sell-on-bounce\u2019 trade - FXStreet",
    "Gold Retreats from Recent Highs as Momentum Starts to Fade - Action Forex",
    "Washington Signals Embrace of a Strong Dollar, Now Fueled by AI - Bloomberg.com",
-   "Britain Sanctions Four South Sudanese Leaders as Violence and Humanitarian Crisis Worsen - Latin Times",
    "U.S. endangered civilians by boarding troops at hotels amid Iran war, report says - The Washington Post",
-   "The War That Cannot Finish - Savage Minds | Substack",
+   "Poland\u2019s veto war: Tusk makes high-risk gambit to bypass president - POLITICO.eu",
+   "EU parliament seeks further Myanmar sanctions after genocide verdict - The Japan Times",
    "Rupee set to retreat on Fed-driven dollar rally, higher oil - Reuters",
-   "Canadian Dollar bounces off March 2025 low on recovering oil prices; bearish bias remains - FXStreet",
-   "Gold Rate Today In Lucknow & Agra On December 17: Check 24K, 22K And 18K Gold Prices In Varanasi, Kanpur, Meerut And Other Uttar Pradesh Cities - NDTV Profit",
    "Southeast Asia Stocks Set for Bear Market on Chip Curbs, Dollar - Bloomberg.com",
+   "Minneapolis Mayor: Trump\u2019s ICE crackdown nearly sparked civil war - NewsNation",
    "Gold Rate Today In Maharashtra Cities, December 17: Check 18K, 22K And 24K Prices In Mumbai, Kolhapur, Thane, Nashik, Chhatrapati Sambhajinagar And More - NDTV Profit",
    "United States Dollar Index pulls back after reaching fresh 21-month highs - FXStreet",
    "Top general\u2019s promotion is derailed by Senate amid Iran war fallout, officials say - The Washington Post",
@@ -30010,7 +30011,7 @@
    "Commerzbank Sees Gold Rebounding to $4,100 in 2027, Silver Outperforming - NAI500",
    "10 Ways to Protect Your Money From Inflation \u2013 Start Where It Hits You Hardest - Money Crashers",
    "Gold prices rise in Iran despite global fall and pressure on household savings - Iran International",
-   "Federal Reserve Rate Hike Fears And Insider Filings Pile Pressure On SoFi Technologies (NASDAQ: SOFI), Down 54% This Year - www.foreignpolicyjournal.com",
+   "Gold Rate Today in Bangalore (17 Dec 2026) - Kotak Neo",
    "Dollar holds near 21-month high as focus turns to ECB, BoE meetings - Reuters",
    "Gold and silver price today, December 17: Check rates of 24K, 22K gold in Delhi, Mumbai, Kolkata other... - Moneycontrol.com",
    "Gold Rate Today In Kolkata, December 17: Check 24K, 22K And 18K Gold Prices In Howrah, Siliguri, Durgapur And Other West Bengal Cities - NDTV Profit",
@@ -30025,6 +30026,8 @@
    "Two catchy songs, one familiar tune and a $10m dispute",
    "Is the gold bull market back? UBS Group's analysis - \u5bcc\u9014\u725b\u725b",
    "Filmmaker Zvyagintsev, On Adapting A French Classic For A Russian War - Barron's",
+   "CHARTS: What is left of the 2026 mining rally in 2027 - Mining.com",
+   "Gold Rate Today in Lucknow (17 Dec 2026) - Kotak Neo",
    "Covid disrupted Radhika's schooling at 10. Five years on, has she caught up?",
    "A 65-Year-Old Retiree Has $250,000 in Gold. Her Fund Charges $1,000 a Year, and Over Gold's Last 20 Years a Cheaper Fund Would Have Left Her $86,000 More - 24/7 Wall St.",
    "Gold Rate Today In Patna, December 17: Check 24K, 22K And 18K Gold Prices In Gaya, Muzaffarpur, Bhagalpur And Other Bihar Cities - NDTV Profit",
@@ -30032,15 +30035,10 @@
    "Gold Price Forecast Mexico 2026, 2027 and Next 5 Years (XAU/MXN) - LiteFinance",
    "Gold Rate Today In Pune, December 17: Check 24K, 22K And 18K Gold Prices In Mumbai, Kolhapur, Nagpur And Other Maharashtra Cities - NDTV Profit",
    "Young Africans hired to play video games for Chinese players",
-   "Gold Rate Prediction in India for 2026, 2027 and Next 5 Years (XAU/INR) - LiteFinance",
-   "Gold Rate Today In Delhi-NCR, December 17: Check 24K, 22K And 18K Gold Prices In Delhi, Noida, Gurugram And Ghaziabad - NDTV Profit",
-   "Pearl Harbor historian shares the story of the war hero behind the USS Doris Miller - Hawaii Public Radio",
-   "US states sue OpenAI, Anthropic and Google to stop 'ultrahazardous' AI"
+   "Gold Rate Prediction in India for 2026, 2027 and Next 5 Years (XAU/INR) - LiteFinance"
   ]
  },
  "log": [
-  "07.12 21:37 N  GPT  score -0.18 conf 0.40: Fed\u2019in faiz art\u0131r\u0131m\u0131 beklentisi ve alt\u0131ndaki geri \u00e7ekilmeye ili\u015fkin haberler k\u0131sa vadede bask\u0131 yarat\u0131yor. Ancak enflasyon beklentilerindeki sert d\u00fc\u015f\u00fc\u015f ve artan i\u015fsizlik kayg\u0131lar\u0131 bu bask\u0131y\u0131 s\u0131n\u0131rlayabilir; yeni jeopolitik ba\u015fl\u0131klar belirgin bir t\u0131rman\u0131\u015f g\u00f6stermiyor.",
-  "07.12 21:47 B6  karar turu: Claude \u00abEndeksler g\u00fcn i\u00e7i kay\u0131plar\u0131n ard\u0131ndan son bir saatte \u0131l\u0131ml\u0131 bir toparlanma g\u00f6steriyor, ancak genel hava h\u00e2l\u00e2 zay\u0131f ve teknoloji a\u011f\u0131rl\u0131kl\u0131 sat\u0131\u015f bask\u0131s\u0131 s\u00fcr\u00fcyor.\u00bb / GPT \u00abEndeksler s\u0131n\u0131rl\u0131 toparlan\u0131rken TSLA\u2019n\u0131n buna kat\u0131lmamas\u0131 zay\u0131fl\u0131\u011fa i\u015faret ediyor, ancak mevcut yatay seyir yeni i\u015flem i\u00e7in yeterli y\u00f6n avantaj\u0131 sunmuyor.\u00bb",
   "07.12 21:47 AF  Fable BTC: i\u015flem yok, bekle. Sinyaller \u00e7eli\u015fiyor: 1 saatlik trend a\u015fa\u011f\u0131 ama fiyat 1s EMA50'nin \u00fcst\u00fcnde, 15 dakikal\u0131k yap\u0131 yukar\u0131 ve kuantum savunma haberi fiyat\u0131 destekl",
   "07.12 21:47 AD  DeepSeek BTC: i\u015flem yok, bekle. 15 dakikal\u0131k y\u00fckseli\u015f ile 1 saatlik d\u00fc\u015f\u00fc\u015f trendi \u00e7eli\u015fiyor; fiyat 48125 direncinin alt\u0131nda ve haber ak\u0131\u015f\u0131 kar\u0131\u015f\u0131k. Net bir risk/kazan\u00e7 kenar",
   "07.12 21:49 N  NEWS (11 new) score -0.25 conf 0.40: Piyasa beklentisi Fed'in faiz art\u0131r\u0131m\u0131na (s\u0131k\u0131la\u015fma) y\u00f6neliyor ve bu reel faizleri y\u00fckselterek alt\u0131n \u00fczerinde bask\u0131 yarat\u0131yor; alt\u0131n 3.800$ deste\u011fini kaybetti ve %1 d\u00fc\u015ft\u00fc. \u0130ran sava\u015f\u0131 ve F-16 d\u00fc\u015f\u00fcr\u00fclmesi gibi jeopolitik geli\u015fmeler g\u00fcvenli liman talebini destekleyebilir, Polonya Merkez Bankas\u0131'n\u0131n alt\u0131n al\u0131m plan\u0131 ise uzun vadeli destek sa\u011fl\u0131yor, ancak bu unsurlar Fed s\u0131k\u0131la\u015fma riskini dengelemeye yetmiyor. Haberlerin bir k\u0131sm\u0131 eski veya fiyatlanm\u0131\u015f oldu\u011fundan g\u00fcven d\u00fc\u015f\u00fck.",
@@ -30338,7 +30336,9 @@
   "17.12 06:17 AG  GPT cevap vermedi: OpenAI account problem: 429 credit_balance_exhausted: You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settin",
   "17.12 06:17 AD  DeepSeek US500: i\u015flem yok, bekle. 4 saatlik g\u00f6r\u00fcn\u00fcm belirsiz, 15 dakikal\u0131k y\u00fckseli\u015f ve 1 saatlik d\u00fc\u015f\u00fc\u015f \u00e7eli\u015fiyor. Haber ak\u0131\u015f\u0131 kar\u0131\u015f\u0131k; net kenar yok, beklemek daha uygun.",
   "17.12 06:28 N  GPT news failed: OpenAI account problem: 429 credit_balance_exhausted: You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settin",
-  "17.12 06:28 N  NEWS (5 new) score -0.40 conf 0.60: Dolar 21 ayl\u0131k zirvesinde ve Fed'de faiz art\u0131r\u0131m\u0131 beklentileri \u00f6ne \u00e7\u0131k\u0131yor; bu, alt\u0131n i\u00e7in 1-4 saatlik g\u00f6r\u00fcn\u00fcmde bask\u0131 yarat\u0131yor. Yeni ba\u015fl\u0131klar da alt\u0131nda momentum kayb\u0131 ve \"sat\u0131\u015f-tepki\" (sell-on-bounce) yorumlar\u0131n\u0131 destekliyor. Buna kar\u015f\u0131n \u0130ran sava\u015f\u0131 ve petrol fiyatlar\u0131ndaki y\u00fckseli\u015f s\u0131n\u0131rl\u0131 bir g\u00fcvenli liman deste\u011fi sa\u011flayabilir; bu nedenle g\u00fcven orta d\u00fczeyde tutuldu."
+  "17.12 06:28 N  NEWS (5 new) score -0.40 conf 0.60: Dolar 21 ayl\u0131k zirvesinde ve Fed'de faiz art\u0131r\u0131m\u0131 beklentileri \u00f6ne \u00e7\u0131k\u0131yor; bu, alt\u0131n i\u00e7in 1-4 saatlik g\u00f6r\u00fcn\u00fcmde bask\u0131 yarat\u0131yor. Yeni ba\u015fl\u0131klar da alt\u0131nda momentum kayb\u0131 ve \"sat\u0131\u015f-tepki\" (sell-on-bounce) yorumlar\u0131n\u0131 destekliyor. Buna kar\u015f\u0131n \u0130ran sava\u015f\u0131 ve petrol fiyatlar\u0131ndaki y\u00fckseli\u015f s\u0131n\u0131rl\u0131 bir g\u00fcvenli liman deste\u011fi sa\u011flayabilir; bu nedenle g\u00fcven orta d\u00fczeyde tutuldu.",
+  "17.12 06:40 N  GPT news failed: OpenAI account problem: 429 credit_balance_exhausted: You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settin",
+  "17.12 06:40 N  NEWS (9 new) score -0.40 conf 0.60: Dolar endeksi 21 ayl\u0131k zirvesine yak\u0131n seyrediyor ve Fed'in \u015fahin duru\u015fu ile faiz art\u0131r\u0131m\u0131 beklentileri alt\u0131n\u0131 bask\u0131l\u0131yor; teknik g\u00f6r\u00fcn\u00fcm \"sat\u0131\u015f-y\u00fckseli\u015f\" olarak tan\u0131mlan\u0131yor. \u0130ran sava\u015f\u0131 ve jeopolitik geli\u015fmeler g\u00fcvenli liman talebini destekleyebilir, ancak bu haberler b\u00fcy\u00fck \u00f6l\u00e7\u00fcde fiyatlanm\u0131\u015f durumda."
  ],
  "gold_big": {
   "account": {
@@ -30525,10 +30525,6 @@
   },
   "equity_curve": [
    [
-    1796204793,
-    4963.78
-   ],
-   [
     1796204967,
     4963.78
    ],
@@ -42522,6 +42518,10 @@
    ],
    [
     1797478664,
+    4963.78
+   ],
+   [
+    1797478850,
     4963.78
    ]
   ],
@@ -42637,10 +42637,6 @@
   },
   "equity_curve": [
    [
-    1796204793,
-    4975.18
-   ],
-   [
     1796204967,
     4975.18
    ],
@@ -54634,6 +54630,10 @@
    ],
    [
     1797478664,
+    4975.18
+   ],
+   [
+    1797478850,
     4975.18
    ]
   ],
@@ -54719,10 +54719,6 @@
   },
   "equity_curve": [
    [
-    1796204793,
-    4993.28
-   ],
-   [
     1796204967,
     4993.28
    ],
@@ -66716,6 +66712,10 @@
    ],
    [
     1797478664,
+    4993.28
+   ],
+   [
+    1797478850,
     4993.28
    ]
   ]
@@ -66926,10 +66926,6 @@
   },
   "equity_curve": [
    [
-    1796204793,
-    4969.22
-   ],
-   [
     1796204967,
     4969.22
    ],
@@ -78923,6 +78919,10 @@
    ],
    [
     1797478664,
+    4969.22
+   ],
+   [
+    1797478850,
     4969.22
    ]
   ],
@@ -83210,10 +83210,6 @@
    "last_check_ms": 0
   },
   "equity_curve": [
-   [
-    1796204793,
-    5297.35
-   ],
    [
     1796204967,
     5297.35
@@ -95209,6 +95205,10 @@
    [
     1797478664,
     4891.76
+   ],
+   [
+    1797478850,
+    4891.76
    ]
   ],
   "news_calls": {
@@ -96943,10 +96943,6 @@
    "equity": 124823.44
   },
   "equity_curve": [
-   [
-    1796204793,
-    128183.18
-   ],
    [
     1796204967,
     128183.18
@@ -108942,6 +108938,10 @@
    [
     1797478664,
     124823.44
+   ],
+   [
+    1797478850,
+    124823.44
    ]
   ],
   "open": {},
@@ -109124,10 +109124,6 @@
    "last_check_ms": 0
   },
   "equity_curve": [
-   [
-    1796204793,
-    4876.96
-   ],
    [
     1796204967,
     4876.96
@@ -121122,6 +121118,10 @@
    ],
    [
     1797478664,
+    4876.96
+   ],
+   [
+    1797478850,
     4876.96
    ]
   ],
@@ -121380,10 +121380,6 @@
   },
   "equity_curve": [
    [
-    1796204793,
-    100
-   ],
-   [
     1796204967,
     100
    ],
@@ -133377,6 +133373,10 @@
    ],
    [
     1797478664,
+    100
+   ],
+   [
+    1797478850,
     100
    ]
   ],
@@ -135876,6 +135876,10 @@
    [
     1797478664,
     5.53
+   ],
+   [
+    1797478850,
+    5.53
    ]
   ],
   "day": {
@@ -137861,6 +137865,10 @@
    ],
    [
     1797478664,
+    10
+   ],
+   [
+    1797478850,
     10
    ]
   ],
@@ -139957,6 +139965,10 @@
    ],
    [
     1797478664,
+    7.58
+   ],
+   [
+    1797478850,
     7.58
    ]
   ],
