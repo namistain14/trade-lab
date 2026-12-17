@@ -1,7 +1,7 @@
 # trade-lab — SANAL işlem denemesi
 
 > ⚠️ Bu tamamen **sanal (paper) trading**. Hiçbir borsaya emir gitmez, gerçek para yoktur.
-> Son güncelleme: 17.12.2026 19:16 (İstanbul)
+> Son güncelleme: 17.12.2026 19:19 (İstanbul)
 
 ## Bot A — Kripto 1 saatlik trend (x1)
 
@@ -35,7 +35,7 @@ Son işlemler:
 
 **Hesap değeri: 4,891.76 $** (başlangıç 5,000 $, -108.24 $ / %-2.16)
 
-Son haber analizi (17.12 19:07): Claude puan **-0.40**, güven 0.50 — Haberlerin ağırlığı sıkılaşma yönünde: ECB faizi üçüncü kez artırdı, Cleveland Fed'den Hammack 2027'de daha fazla faiz artırımı bekliyor ve Chicago Fed de kalıcı enflasyon uyarısı yapıyor. Bu, reel faiz ve dolar tarafında altın için olumsuz bir baskı yaratıyor. Buna karşın İran savaşının sürmesi ve Rusya yaptırımları güvenli liman talebini destekliyor, bu yüzden etki orta düzeyde negatif ve sinyal karışık.
+Son haber analizi (17.12 19:19): Claude puan **-0.30**, güven 0.45 — Haberlerin ağırlığı sıkılaşma yönünde: ECB faizi üçüncü kez artırdı, Cleveland Fed'den Hammack 2027'de daha fazla faiz artırımı bekliyor ve Chicago Fed de kalıcı enflasyon uyarısı yapıyor. Bu, reel faiz ve dolar tarafında altın için olumsuz bir baskı yaratıyor. Buna karşın İran savaşının sürmesi ve Rusya yaptırımları güvenli liman talebini destekliyor, bu yüzden etki orta düzeyde negatif ve sinyal karışık.
 
 Son işlemler:
 
@@ -157,10 +157,6 @@ Son işlemler:
 ## Son olaylar
 
 ```
-17.12 12:49 AD  DeepSeek SILVER: işlem yok, bekle. 4 saatlik trend belirsiz, Fed sonrası dolar yumuşarken sıkılaşma endişeleri haber akışını karıştırıyor; fiyat 43.67 direncinde ve net bir ke
-17.12 12:54 N  GPT news failed: OpenAI account problem: 429 credit_balance_exhausted: You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settin
-17.12 12:54 N  NEWS (7 new) score +0.20 conf 0.40: 
-17.12 13:06 N  GPT news failed: OpenAI account problem: 429 credit_balance_exhausted: You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settin
 17.12 13:06 N  NEWS (12 new) score +0.15 conf 0.35: Jeopardi riskleri (Kuveyt'te 6 ABD askerinin ölümü, süren İran savaşı) güvenli liman talebini desteklediği için hafif pozitif; ancak dolar endeksinin 21 aylık zirveye yakın seyretmesi ve Fed faiz kaygılarının sürmesi sınırlayıcı. Haberler karışık ve bir kısmı fiyatlanmış olduğu için güven düşük.
 17.12 18:55 A  CLOSE XRPUSDT short stop: -32.12 USD
 17.12 18:55 A  CLOSE DOGEUSDT short stop: -37.62 USD
@@ -172,6 +168,10 @@ Son işlemler:
 17.12 19:07 N  NEWS (9 new) score -0.40 conf 0.50: Haberlerin ağırlığı sıkılaşma yönünde: ECB faizi üçüncü kez artırdı, Cleveland Fed'den Hammack 2027'de daha fazla faiz artırımı bekliyor ve Chicago Fed de kalıcı enflasyon uyarısı yapıyor. Bu, reel faiz ve dolar tarafında altın için olumsuz bir baskı yaratıyor. Buna karşın İran savaşının sürmesi ve Rusya yaptırımları güvenli liman talebini destekliyor, bu yüzden etki orta düzeyde negatif ve sinyal karışık.
 17.12 19:07 B6  GPT cevap vermedi: OpenAI account problem: 429 credit_balance_exhausted: You have no credits remaining. Add credits to continue using the A
 17.12 19:07 B6  karar turu: Claude «Piyasa güçlü bir yükselişin ardından öğle saatlerinde yatay konsolide oluyor; en net fırsat, olumsuz haberlerle zayıflayan TSLA'da kısa pozisyon.» / GPT «-»
+17.12 19:19 N  GPT news failed: OpenAI account problem: 429 credit_balance_exhausted: You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settin
+17.12 19:19 N  NEWS (12 new) score -0.30 conf 0.45: 
+17.12 19:19 B6  GPT cevap vermedi: OpenAI account problem: 429 credit_balance_exhausted: You have no credits remaining. Add credits to continue using the A
+17.12 19:19 B6  karar turu: Claude «Teknoloji öncülüğünde güçlü bir yükseliş günü yaşanıyor ve endeksler gün içi zirvelere yakın; ralliyi kovalamak yerine göreceli güç ve zayıflık farklarını değerlendirmek daha mantıklı.» / GPT «-»
 ```
 
 Günlük analiz raporları: `reports/` klasörü. Ayarlar: `config.yaml`.
