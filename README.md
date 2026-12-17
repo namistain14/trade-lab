@@ -1,7 +1,7 @@
 # trade-lab — SANAL işlem denemesi
 
 > ⚠️ Bu tamamen **sanal (paper) trading**. Hiçbir borsaya emir gitmez, gerçek para yoktur.
-> Son güncelleme: 17.12.2026 12:50 (İstanbul)
+> Son güncelleme: 17.12.2026 12:54 (İstanbul)
 
 ## Bot A — Kripto 1 saatlik trend (x1)
 
@@ -12,7 +12,7 @@
 | Kazanma oranı | %0.0 | %77.8 |
 | Ödenen komisyon/spread | 0.00 $ | 15.07 $ |
 
-**Hesap değeri: 5,331.68 $** (başlangıç 5,000 $, +331.68 $ / %+6.63)
+**Hesap değeri: 5,335.95 $** (başlangıç 5,000 $, +335.95 $ / %+6.72)
 
 Açık pozisyonlar: XRPUSDT short @ 0.76 (TP 0.73 / SL 0.77); DOGEUSDT short @ 0.05 (TP 0.04 / SL 0.05)
 
@@ -37,7 +37,7 @@ Son işlemler:
 
 **Hesap değeri: 4,891.76 $** (başlangıç 5,000 $, -108.24 $ / %-2.16)
 
-Son haber analizi (17.12 12:41): Claude puan **-0.20**, güven 0.35 — Dolar endeksi 21 aylık zirvelerden biraz geri çekilmiş olsa da, Washington'ın güçlü dolar politikasını benimsediği haberi ve İngiltere Merkez Bankası'nın faiz artırımı beklentisi altını baskılıyor. İran savaşı gibi jeopolitik gelişmeler güvenli liman talebini destekliyor ancak bunlar eski ve büyük ölçüde fiyatlanmış haberler; yeni gelen haberlerde belirgin bir risk-off sinyali yok. Bu nedenle hafif negatif, düşük güvenli bir görünüm.
+Son haber analizi (17.12 12:53): Claude puan **+0.20**, güven 0.40 — Dolar endeksi 21 aylık zirvelerden biraz geri çekilmiş olsa da, Washington'ın güçlü dolar politikasını benimsediği haberi ve İngiltere Merkez Bankası'nın faiz artırımı beklentisi altını baskılıyor. İran savaşı gibi jeopolitik gelişmeler güvenli liman talebini destekliyor ancak bunlar eski ve büyük ölçüde fiyatlanmış haberler; yeni gelen haberlerde belirgin bir risk-off sinyali yok. Bu nedenle hafif negatif, düşük güvenli bir görünüm.
 
 Son işlemler:
 
@@ -159,8 +159,6 @@ Son işlemler:
 ## Son olaylar
 
 ```
-17.12 06:40 N  NEWS (9 new) score -0.40 conf 0.60: Dolar endeksi 21 aylık zirvesine yakın seyrediyor ve Fed'in şahin duruşu ile faiz artırımı beklentileri altını baskılıyor; teknik görünüm "satış-yükseliş" olarak tanımlanıyor. İran savaşı ve jeopolitik gelişmeler güvenli liman talebini destekleyebilir, ancak bu haberler büyük ölçüde fiyatlanmış durumda.
-17.12 12:19 A  SHORT XRPUSDT 1764 USD @ 0.7565 (1s RSI 66, TP 0.7309, SL 0.7693)
 17.12 12:19 A  SHORT DOGEUSDT 1764 USD @ 0.04548 (1s RSI 68, TP 0.04366, SL 0.04639)
 17.12 12:19 N  GPT news failed: OpenAI account problem: 429 credit_balance_exhausted: You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settin
 17.12 12:19 N  NEWS (45 new) score -0.25 conf 0.40: Dolar endeksi 21 aylık zirvenin yakınında ve Washington'un güçlü dolara açık desteği, altın için baskı oluşturuyor. Jeopolitik haberler (İran savaşı, Ukrayna, Doğu Afrika) ise çoğunlukla bilinen ve fiyatlanmış gelişmeler; güvenli liman talebini belirgin biçimde artıracak yeni bir şok görünmüyor. Bu nedenle hafif negatif bir görünüm, ancak sinyal karışık olduğu için güven düşük.
@@ -174,6 +172,8 @@ Son işlemler:
 17.12 12:49 AF  Fable ETH: işlem yok, bekle. 1 saatlik 'düşüş trendi' etiketi eskimiş; fiyat 1313'ten 1408'e istikrarlı yükseliyor ve 15 dakikalıkta yeni tepeler yapıyor, short için dön
 17.12 12:49 AG  GPT cevap vermedi: OpenAI account problem: 429 credit_balance_exhausted: You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settin
 17.12 12:49 AD  DeepSeek SILVER: işlem yok, bekle. 4 saatlik trend belirsiz, Fed sonrası dolar yumuşarken sıkılaşma endişeleri haber akışını karıştırıyor; fiyat 43.67 direncinde ve net bir ke
+17.12 12:54 N  GPT news failed: OpenAI account problem: 429 credit_balance_exhausted: You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settin
+17.12 12:54 N  NEWS (7 new) score +0.20 conf 0.40: 
 ```
 
 Günlük analiz raporları: `reports/` klasörü. Ayarlar: `config.yaml`.
