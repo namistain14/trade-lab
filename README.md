@@ -1,7 +1,7 @@
 # trade-lab — SANAL işlem denemesi
 
 > ⚠️ Bu tamamen **sanal (paper) trading**. Hiçbir borsaya emir gitmez, gerçek para yoktur.
-> Son güncelleme: 17.12.2026 06:40 (İstanbul)
+> Son güncelleme: 17.12.2026 12:19 (İstanbul)
 
 ## Bot A — Kripto 1 saatlik trend (x1)
 
@@ -12,7 +12,9 @@
 | Kazanma oranı | %0.0 | %77.8 |
 | Ödenen komisyon/spread | 0.00 $ | 15.07 $ |
 
-**Hesap değeri: 5,346.61 $** (başlangıç 5,000 $, +346.61 $ / %+6.93)
+**Hesap değeri: 5,343.79 $** (başlangıç 5,000 $, +343.79 $ / %+6.88)
+
+Açık pozisyonlar: XRPUSDT short @ 0.76 (TP 0.73 / SL 0.77); DOGEUSDT short @ 0.05 (TP 0.04 / SL 0.05)
 
 Son işlemler:
 
@@ -35,7 +37,7 @@ Son işlemler:
 
 **Hesap değeri: 4,891.76 $** (başlangıç 5,000 $, -108.24 $ / %-2.16)
 
-Son haber analizi (17.12 06:40): Claude puan **-0.40**, güven 0.60 — Dolar endeksi 21 aylık zirvesine yakın seyrediyor ve Fed'in şahin duruşu ile faiz artırımı beklentileri altını baskılıyor; teknik görünüm "satış-yükseliş" olarak tanımlanıyor. İran savaşı ve jeopolitik gelişmeler güvenli liman talebini destekleyebilir, ancak bu haberler büyük ölçüde fiyatlanmış durumda.
+Son haber analizi (17.12 12:17): Claude puan **-0.25**, güven 0.40 — Dolar endeksi 21 aylık zirvenin yakınında ve Washington'un güçlü dolara açık desteği, altın için baskı oluşturuyor. Jeopolitik haberler (İran savaşı, Ukrayna, Doğu Afrika) ise çoğunlukla bilinen ve fiyatlanmış gelişmeler; güvenli liman talebini belirgin biçimde artıracak yeni bir şok görünmüyor. Bu nedenle hafif negatif bir görünüm, ancak sinyal karışık olduğu için güven düşük.
 
 Son işlemler:
 
@@ -157,13 +159,6 @@ Son işlemler:
 ## Son olaylar
 
 ```
-17.12 05:53 AG  GPT cevap vermedi: OpenAI account problem: 429 credit_balance_exhausted: You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settin
-17.12 05:53 AD  DeepSeek GOLD: short dedi ama en küçük işlem bile risk sınırını aşıyor, açılmadı
-17.12 06:02 S3  GPT: OpenAI account problem: 429 credit_balance_exhausted: You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settin
-17.12 06:02 S3  KURUL BRENT: işlem yok, üç üyeden biri cevap vermedi
-17.12 06:04 N  GPT news failed: OpenAI account problem: 429 credit_balance_exhausted: You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settin
-17.12 06:04 N  NEWS (8 new) score -0.40 conf 0.60: Dolar endeksi 21 aylık zirvede ve Fed'in sert duruşu ile faiz artırımı beklentileri altına baskı yapıyor; bu, altın için net olumsuz. Iran savaşı kaynaklı güvenli liman talebi olmasına rağmen piyasada zaten fiyatlanmış görünüyor ve altın yatay seyrediyor; Fed Başkan Yardımcısı'nın enerji fiyatlarının enflasyon baskısını azaltabileceği yorumu sınırlı bir destek olabilir.
-17.12 06:17 N  GPT news failed: OpenAI account problem: 429 credit_balance_exhausted: You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settin
 17.12 06:17 N  NEWS (6 new) score -0.40 conf 0.60: Dolar endeksi 21 aylık zirvesinde ve Fed'in şahin duruşu ile faiz artırımı beklentileri altın için baskı yaratıyor. İran savaşı ve jeopolitik haberler güvenli liman talebini destekliyor olsa da bu haberlerin büyük kısmı zaten fiyatlanmış durumda.
 17.12 06:17 AF  Fable US500: işlem yok, bekle. 1 saatlik düşüş trendi etiketi eskimiş görünüyor; fiyat son 24 saatte %1.4 yükselmiş ve 12 saatlik zirvenin hemen altında, dönüş henüz teyit
 17.12 06:17 AG  GPT cevap vermedi: OpenAI account problem: 429 credit_balance_exhausted: You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settin
@@ -172,6 +167,13 @@ Son işlemler:
 17.12 06:28 N  NEWS (5 new) score -0.40 conf 0.60: Dolar 21 aylık zirvesinde ve Fed'de faiz artırımı beklentileri öne çıkıyor; bu, altın için 1-4 saatlik görünümde baskı yaratıyor. Yeni başlıklar da altında momentum kaybı ve "satış-tepki" (sell-on-bounce) yorumlarını destekliyor. Buna karşın İran savaşı ve petrol fiyatlarındaki yükseliş sınırlı bir güvenli liman desteği sağlayabilir; bu nedenle güven orta düzeyde tutuldu.
 17.12 06:40 N  GPT news failed: OpenAI account problem: 429 credit_balance_exhausted: You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settin
 17.12 06:40 N  NEWS (9 new) score -0.40 conf 0.60: Dolar endeksi 21 aylık zirvesine yakın seyrediyor ve Fed'in şahin duruşu ile faiz artırımı beklentileri altını baskılıyor; teknik görünüm "satış-yükseliş" olarak tanımlanıyor. İran savaşı ve jeopolitik gelişmeler güvenli liman talebini destekleyebilir, ancak bu haberler büyük ölçüde fiyatlanmış durumda.
+17.12 12:19 A  SHORT XRPUSDT 1764 USD @ 0.7565 (1s RSI 66, TP 0.7309, SL 0.7693)
+17.12 12:19 A  SHORT DOGEUSDT 1764 USD @ 0.04548 (1s RSI 68, TP 0.04366, SL 0.04639)
+17.12 12:19 N  GPT news failed: OpenAI account problem: 429 credit_balance_exhausted: You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settin
+17.12 12:19 N  NEWS (45 new) score -0.25 conf 0.40: Dolar endeksi 21 aylık zirvenin yakınında ve Washington'un güçlü dolara açık desteği, altın için baskı oluşturuyor. Jeopolitik haberler (İran savaşı, Ukrayna, Doğu Afrika) ise çoğunlukla bilinen ve fiyatlanmış gelişmeler; güvenli liman talebini belirgin biçimde artıracak yeni bir şok görünmüyor. Bu nedenle hafif negatif bir görünüm, ancak sinyal karışık olduğu için güven düşük.
+17.12 12:19 AF  Fable EURUSD: işlem yok, bekle. ECB ve BoE faiz kararları bugün açıklanacak; karar öncesi sert bir yukarı kırılım var ve gap riski yüksek. Bu olay riskinde short açmak kuma
+17.12 12:19 AG  GPT cevap vermedi: OpenAI account problem: 429 credit_balance_exhausted: You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settin
+17.12 12:19 AD  DeepSeek EURUSD: işlem yok, bekle. 1 saatlik düşüş trendi ve 15 dakikalık RSI dönüşü kısa için aday ancak ECB/BoE faiz kararları öncesinde haber riski yüksek ve 4 saatlik yön 
 ```
 
 Günlük analiz raporları: `reports/` klasörü. Ayarlar: `config.yaml`.
