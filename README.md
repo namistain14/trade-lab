@@ -1,7 +1,7 @@
 # trade-lab — SANAL işlem denemesi
 
 > ⚠️ Bu tamamen **sanal (paper) trading**. Hiçbir borsaya emir gitmez, gerçek para yoktur.
-> Son güncelleme: 18.12.2026 02:56 (İstanbul)
+> Son güncelleme: 18.12.2026 02:59 (İstanbul)
 
 ## Bot A — Kripto 1 saatlik trend (x1)
 
@@ -35,7 +35,7 @@ Son işlemler:
 
 **Hesap değeri: 4,891.76 $** (başlangıç 5,000 $, -108.24 $ / %-2.16)
 
-Son haber analizi (18.12 02:47): Claude puan **+0.15**, güven 0.40 — Dolar zayıflığı ve kısa vadeli short kapamaları altın için destekleyici, ancak Fed yetkililerinin daha fazla sıkılaştırma çağrısı ve sıkı faiz beklentileri yukarı yönlü hareketi sınırlıyor. Başlıklardaki fiyat seviyeleri (3.700 ve 4.000 dolar) tutarsız olduğundan ve jeopolitik haberler büyük ölçüde zaten fiyatlanmış olduğundan güven düşük tutuldu.
+Son haber analizi (18.12 02:59): Claude puan **+0.10**, güven 0.30 — Dolar zayıflaması ve kısa pozisyon kapanışları altın için destekleyici, ancak Fed'de sıkılaştırma beklentileri ve yüksek Treasury getirileri kazançları sınırlıyor. Jeopolitik haberler (İran savaşı, Ukrayna) büyük ölçüde zaten fiyatlanmış ve yeni bir tırmanış içermiyor, bu nedenle net etki hafif pozitif ama belirsiz.
 
 Son işlemler:
 
@@ -157,8 +157,6 @@ Son işlemler:
 ## Son olaylar
 
 ```
-17.12 23:25 N  GPT news failed: OpenAI account problem: 429 credit_balance_exhausted: You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settin
-17.12 23:25 N  NEWS (44 new) score +0.12 conf 0.40: Haberler karışık: zayıflayan dolar ve short kapanışı altını destekliyor, İran'ın tanker saldırıları ise güvenli liman talebini artırabilir. Buna karşın Fed'in enflasyon odaklı tutumu (Goolsbee) ve Avustralya'nın altın satışı kazançları sınırlıyor; birçok haber de zaten fiyatlanmış durumda olduğu için güven düşük.
 17.12 23:31 AF  Fable GBPUSD: işlem yok, bekle. 1 saatlik düşüş trendi zayıflıyor; fiyat BoE sonrası dipten güçlü toparlanıp 12 saatlik zirveye dayandı ve şahin BoE haberi ile dolar zayıfl
 17.12 23:31 AG  GPT cevap vermedi: OpenAI account problem: 429 credit_balance_exhausted: You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settin
 17.12 23:31 AD  DeepSeek GBPUSD: işlem yok, bekle. 4 saatlik yön belirsiz, 1 saatlik düşüşe rağmen fiyat 12 saatlik direncin hemen altında güçlü toparlandı; haber akışı karışık. Net kenar yok
@@ -172,6 +170,8 @@ Son işlemler:
 18.12 00:13 N  NEWS (14 new) score +0.20 conf 0.40: Yeni haberlerde altın için hafif yükseliş eğilimi var: zayıflayan dolar ve short pozisyon kapanışı altını destekliyor, Trump'ın Fed'in faiz indirimi istediğine dair sözleri ve gerilemeye başlayan mortgage oranları gevşek para politikası beklentisini güçlendiriyor. Buna karşılık Fed'in faiz artırımına ilişkin yorumlar, Avustralya'nın altın satışı ve Reuters'a göre Fed beklentisinin rallileri sınırlaması altın için baskı oluşturuyor. İran savaşı ve enflasyon (%3,7) güvenli liman talebini destekliyor, ancak bu gelişmeler büyük ölçüde fiyatlanmış durumda, bu nedenle güven düşük.
 18.12 02:47 N  GPT news failed: OpenAI account problem: 429 credit_balance_exhausted: You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settin
 18.12 02:47 N  NEWS (44 new) score +0.15 conf 0.40: Dolar zayıflığı ve kısa vadeli short kapamaları altın için destekleyici, ancak Fed yetkililerinin daha fazla sıkılaştırma çağrısı ve sıkı faiz beklentileri yukarı yönlü hareketi sınırlıyor. Başlıklardaki fiyat seviyeleri (3.700 ve 4.000 dolar) tutarsız olduğundan ve jeopolitik haberler büyük ölçüde zaten fiyatlanmış olduğundan güven düşük tutuldu.
+18.12 02:59 N  GPT news failed: OpenAI account problem: 429 credit_balance_exhausted: You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settin
+18.12 02:59 N  NEWS (8 new) score +0.10 conf 0.30: Dolar zayıflaması ve kısa pozisyon kapanışları altın için destekleyici, ancak Fed'de sıkılaştırma beklentileri ve yüksek Treasury getirileri kazançları sınırlıyor. Jeopolitik haberler (İran savaşı, Ukrayna) büyük ölçüde zaten fiyatlanmış ve yeni bir tırmanış içermiyor, bu nedenle net etki hafif pozitif ama belirsiz.
 ```
 
 Günlük analiz raporları: `reports/` klasörü. Ayarlar: `config.yaml`.
