@@ -1,7 +1,7 @@
 # trade-lab — SANAL işlem denemesi
 
 > ⚠️ Bu tamamen **sanal (paper) trading**. Hiçbir borsaya emir gitmez, gerçek para yoktur.
-> Son güncelleme: 17.12.2026 02:29 (İstanbul)
+> Son güncelleme: 17.12.2026 05:53 (İstanbul)
 
 ## Bot A — Kripto 1 saatlik trend (x1)
 
@@ -35,7 +35,7 @@ Son işlemler:
 
 **Hesap değeri: 4,891.76 $** (başlangıç 5,000 $, -108.24 $ / %-2.16)
 
-Son haber analizi (17.12 02:29): Claude puan **-0.50**, güven 0.60 — Yeni haberlerde altın yaklaşık 3.650 dolara kadar düşüyor; şahin Fed beklentileri, güçlenen dolar ve yükselen tahvil getirileri altın üzerinde baskı oluşturuyor. Jeopolitik tarafta (İran savaşı) güvenli liman talebini destekleyen yeni bir şok görünmüyor, bu da düşüş yönlü görünümü güçlendiriyor; ancak birçok başlık aynı dolar yükselişini tekrarladığı için etkinin bir kısmı zaten fiyatlanmış olabilir.
+Son haber analizi (17.12 05:52): Claude puan **-0.35**, güven 0.50 — Dolar endeksi 21 aylık zirvede ve Fed'de sıkılaşma beklentileri öne çıkıyor; bu, altın için 1-4 saatlik görünümde baskı yaratıyor. Altın yükselişleri sınırlı kalıyor, İran savaşıyla ilgili jeopolitik haberler ise zaten fiyatlanmış ve güvenli liman talebini belirgin biçimde artırmıyor.
 
 Son işlemler:
 
@@ -157,11 +157,6 @@ Son işlemler:
 ## Son olaylar
 
 ```
-16.12 19:04 N  NEWS (9 new) score -0.50 conf 0.60: Dolar 21 aylık zirvesinde seyrediyor ve Fed'de sıkılaştırma (faiz artışı) beklentileri öne çıkıyor; bu ortam altın için net olarak negatif. Jeopolitik başlıklar (Kuzey Kore füzesi, Orta Doğu ve Ukrayna çatışmaları) güvenli liman talebini sınırlı da olsa destekleyebilir, ancak bunların çoğu eski veya zaten fiyatlanmış haberler.
-16.12 19:04 B6  GPT cevap vermedi: OpenAI account problem: 429 credit_balance_exhausted: You have no credits remaining. Add credits to continue using the A
-16.12 19:04 B6  karar turu: Claude «QQQ son bir saatte belirgin şekilde zayıflıyor; teknoloji liderliğinde öğle saatlerinde aşağı yönlü momentum hakim.» / GPT «-»
-17.12 01:41 N  GPT news failed: OpenAI account problem: 429 credit_balance_exhausted: You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settin
-17.12 01:41 N  NEWS (45 new) score -0.60 conf 0.65: Şahin Fed açıklamaları, Cleveland Fed'den Hammack'in ek faiz artırımı sinyali ve güçlü perakende satış verisinin ardından dolar yıllık zirvelere yaklaşırken altın sert düştü; bu ortam kısa vadede altın için baskılayıcı. İran savaşına ilişkin haberlerin güvenli liman talebini artırmadığı görülüyor, bu yüzden etkisi sınırlı kalıyor.
 17.12 01:41 AF  KAPANDI ETH short stop: -0.78 USD (gölge hesap, bakiye 5.53)
 17.12 01:41 AD  KAPANDI ETH short stop: -1.05 USD (gölge hesap, bakiye 7.58)
 17.12 01:53 N  GPT news failed: OpenAI account problem: 429 credit_balance_exhausted: You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settin
@@ -172,6 +167,11 @@ Son işlemler:
 17.12 02:18 N  NEWS (4 new) score -0.50 conf 0.60: Perakende satış verisinin ardından dolar güçlendi, ABD tahvil getirileri yükseldi ve altın iki haftanın en düşük seviyesine geriledi. Fed beklentilerinin sıkılaşma yönünde olması altın için baskı oluşturuyor. İran savaşı ve jeopolitik haberler güvenli liman talebini destekleyebilir, ancak bu etki haberlerde belirgin biçimde fiyatlanmamış görünüyor.
 17.12 02:29 N  GPT news failed: OpenAI account problem: 429 credit_balance_exhausted: You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settin
 17.12 02:29 N  NEWS (8 new) score -0.50 conf 0.60: Yeni haberlerde altın yaklaşık 3.650 dolara kadar düşüyor; şahin Fed beklentileri, güçlenen dolar ve yükselen tahvil getirileri altın üzerinde baskı oluşturuyor. Jeopolitik tarafta (İran savaşı) güvenli liman talebini destekleyen yeni bir şok görünmüyor, bu da düşüş yönlü görünümü güçlendiriyor; ancak birçok başlık aynı dolar yükselişini tekrarladığı için etkinin bir kısmı zaten fiyatlanmış olabilir.
+17.12 05:53 N  GPT news failed: OpenAI account problem: 429 credit_balance_exhausted: You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settin
+17.12 05:53 N  NEWS (44 new) score -0.35 conf 0.50: Dolar endeksi 21 aylık zirvede ve Fed'de sıkılaşma beklentileri öne çıkıyor; bu, altın için 1-4 saatlik görünümde baskı yaratıyor. Altın yükselişleri sınırlı kalıyor, İran savaşıyla ilgili jeopolitik haberler ise zaten fiyatlanmış ve güvenli liman talebini belirgin biçimde artırmıyor.
+17.12 05:53 AF  Fable SILVER: işlem yok, bekle. Makro (güçlü dolar, şahin Fed) düşüşü destekliyor ama 15 dakikalık tepki henüz aşağı dönmedi ve fiyat 1 saatlik EMA50'nin üzerinde. Tepki 43
+17.12 05:53 AG  GPT cevap vermedi: OpenAI account problem: 429 credit_balance_exhausted: You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settin
+17.12 05:53 AD  DeepSeek GOLD: short dedi ama en küçük işlem bile risk sınırını aşıyor, açılmadı
 ```
 
 Günlük analiz raporları: `reports/` klasörü. Ayarlar: `config.yaml`.
