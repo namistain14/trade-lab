@@ -1,7 +1,7 @@
 # trade-lab — SANAL işlem denemesi
 
 > ⚠️ Bu tamamen **sanal (paper) trading**. Hiçbir borsaya emir gitmez, gerçek para yoktur.
-> Son güncelleme: 18.12.2026 12:18 (İstanbul)
+> Son güncelleme: 18.12.2026 12:21 (İstanbul)
 
 ## Bot A — Kripto 1 saatlik trend (x1)
 
@@ -35,7 +35,7 @@ Son işlemler:
 
 **Hesap değeri: 4,891.76 $** (başlangıç 5,000 $, -108.24 $ / %-2.16)
 
-Son haber analizi (18.12 12:09): Claude puan **-0.10**, güven 0.35 — Haberlerin çoğu eski veya zaten fiyatlanmış; Fed faiz artırımı beklentileri ve "Fed rétorique" kaynaklı güçlü dolar/gümüşteki düşüş altın için hafif negatif. Buna karşılık doların son saatlerde zayıflaması ve İran savaşı/jeopolitik risklerin sürmesi kısmen destekleyici olduğundan etki sınırlı ve karışık.
+Son haber analizi (18.12 12:21): Claude puan **-0.30**, güven 0.40 — Altın için hafif negatif görünüm: Fed faiz artırımı beklentileri ve güçlenen dolar (gümüşte gördüğümüz sert düşüş ve DXY'deki yükseliş) altını baskılıyor, Ukrayna'da ateşkes ihtimali ve Ukrayna-Rusya esir takası güvenli liman talebini azaltıyor. Kuzey Kore ve Japonya'ya ilişkin jeopolitik gerilim söylemleri ise sınırlı etki yaratmaya aday; BoE'nin %4'te sabit tutması ise nötr. Birçok haber eski veya fiyatlanmış olduğu için güven orta düzeyde.
 
 Son işlemler:
 
@@ -157,8 +157,6 @@ Son işlemler:
 ## Son olaylar
 
 ```
-18.12 06:12 N  NEWS (7 new) score -0.25 conf 0.45: Fed faiz artırımı beklentileri (UBS'in Q1'de iki artırım öngörüsü) ve altının üst üste ikinci haftalık düşüşe gitmesi altın için baskılayıcı bir tablo çiziyor. Dolar endeksindeki zayıflama, risk iştahı ve İran savaşının süregelen haber akışı ise bu baskıyı kısmen dengeliyor; savaş kaynaklı güvenli liman talebi zaten fiyatlanmış görünüyor.
-18.12 06:24 N  GPT news failed: OpenAI account problem: 429 credit_balance_exhausted: You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settin
 18.12 06:24 N  NEWS (10 new) score -0.15 conf 0.40: Fed sıkılaştırma beklentileri ve haftalık düşüş eğilimi altın için baskılayıcı, ancak doların 20 aylık zirvesinden geri çekilmesi ve Asya işleminde spot altının 3.700 dolar seviyesine toparlanması kısa vadede destek sağlıyor. İran savaşının sürmesi güvenli liman talebini canlı tutsa da etkisi fiyatlanmış ve sinyaller karışık olduğu için yönsel etki sınırlı kalıyor.
 18.12 06:31 AF  Fable GBPUSD: işlem yok, bekle. Saatlik düşüş trendi zayıflamış, fiyat EMA50 üzerinde ve BoE'nin şahin duruşu ile zayıflayan dolar short fikrine ters; Asya seansında dar ba
 18.12 06:31 AG  GPT cevap vermedi: OpenAI account problem: 429 credit_balance_exhausted: You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settin
@@ -172,6 +170,8 @@ Son işlemler:
 18.12 12:17 AF  Fable GOLD: short dedi ama en küçük işlem bile risk sınırını aşıyor, açılmadı
 18.12 12:17 AG  GPT cevap vermedi: OpenAI account problem: 429 credit_balance_exhausted: You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settin
 18.12 12:17 AD  DeepSeek cevap vermedi: Expecting value: line 1 column 1 (char 0)
+18.12 12:21 N  GPT news failed: OpenAI account problem: 429 credit_balance_exhausted: You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settin
+18.12 12:21 N  NEWS (9 new) score -0.30 conf 0.40: Altın için hafif negatif görünüm: Fed faiz artırımı beklentileri ve güçlenen dolar (gümüşte gördüğümüz sert düşüş ve DXY'deki yükseliş) altını baskılıyor, Ukrayna'da ateşkes ihtimali ve Ukrayna-Rusya esir takası güvenli liman talebini azaltıyor. Kuzey Kore ve Japonya'ya ilişkin jeopolitik gerilim söylemleri ise sınırlı etki yaratmaya aday; BoE'nin %4'te sabit tutması ise nötr. Birçok haber eski veya fiyatlanmış olduğu için güven orta düzeyde.
 ```
 
 Günlük analiz raporları: `reports/` klasörü. Ayarlar: `config.yaml`.
