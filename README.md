@@ -1,7 +1,7 @@
 # trade-lab — SANAL işlem denemesi
 
 > ⚠️ Bu tamamen **sanal (paper) trading**. Hiçbir borsaya emir gitmez, gerçek para yoktur.
-> Son güncelleme: 18.12.2026 06:21 (İstanbul)
+> Son güncelleme: 18.12.2026 06:24 (İstanbul)
 
 ## Bot A — Kripto 1 saatlik trend (x1)
 
@@ -35,7 +35,7 @@ Son işlemler:
 
 **Hesap değeri: 4,891.76 $** (başlangıç 5,000 $, -108.24 $ / %-2.16)
 
-Son haber analizi (18.12 06:12): Claude puan **-0.25**, güven 0.45 — Fed faiz artırımı beklentileri (UBS'in Q1'de iki artırım öngörüsü) ve altının üst üste ikinci haftalık düşüşe gitmesi altın için baskılayıcı bir tablo çiziyor. Dolar endeksindeki zayıflama, risk iştahı ve İran savaşının süregelen haber akışı ise bu baskıyı kısmen dengeliyor; savaş kaynaklı güvenli liman talebi zaten fiyatlanmış görünüyor.
+Son haber analizi (18.12 06:24): Claude puan **-0.15**, güven 0.40 — Fed sıkılaştırma beklentileri ve haftalık düşüş eğilimi altın için baskılayıcı, ancak doların 20 aylık zirvesinden geri çekilmesi ve Asya işleminde spot altının 3.700 dolar seviyesine toparlanması kısa vadede destek sağlıyor. İran savaşının sürmesi güvenli liman talebini canlı tutsa da etkisi fiyatlanmış ve sinyaller karışık olduğu için yönsel etki sınırlı kalıyor.
 
 Son işlemler:
 
@@ -157,8 +157,6 @@ Son işlemler:
 ## Son olaylar
 
 ```
-18.12 03:18 AG  GPT cevap vermedi: OpenAI account problem: 429 credit_balance_exhausted: You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settin
-18.12 03:18 AD  DeepSeek EURUSD: işlem yok, bekle. Net bir kenar yok: 4 saatlik belirsiz, 1 saatlik düşüş, 15 dakikalık yükseliş ve ECB sonrası Euro lehine haberler çelişiyor; beklemek daha u
 18.12 03:23 N  GPT news failed: OpenAI account problem: 429 credit_balance_exhausted: You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settin
 18.12 03:23 N  NEWS (7 new) score +0.20 conf 0.40: Dolar zayıflaması ve BoE'nin faizleri sabit tutmasının ardından altın toparlanıyor; bu kısa vadede hafif yükseliş yönlü. Ancak Fed'de sıkılaşma beklentileri ve risk iştahının artması bu kazançları sınırlıyor, jeopolitik kaynaklı güvenli liman talebi ise açıkça görünmüyor. Haberlerin çoğu tekrar eden ya da fiyatlanmış nitelikte olduğu için güven düşük tutuldu.
 18.12 03:35 N  GPT news failed: OpenAI account problem: 429 credit_balance_exhausted: You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settin
@@ -172,6 +170,8 @@ Son işlemler:
 18.12 06:00 N  NEWS (11 new) score +0.15 conf 0.40: Dolar endeksi 20 aylık zirvesinden geri çekilip altın $3.700 seviyesine toparlandı; bu, gold için kısa vadede hafif olumlu. Ancak Fed'in sıkılaştırma beklentileri ve haftalık düşüş serisi negatif etki yaratıyor, risk iştahının artması da güvenli liman talebini zayıflatıyor. İran savaşı ve Belarus'taki Oreshnik tehdidi gibi jeopolitik haberler destekleyici olsa da yeni ve belirgin bir kriz şoku görünmüyor; sinyaller karışık olduğu için güven düşük.
 18.12 06:12 N  GPT news failed: OpenAI account problem: 429 credit_balance_exhausted: You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settin
 18.12 06:12 N  NEWS (7 new) score -0.25 conf 0.45: Fed faiz artırımı beklentileri (UBS'in Q1'de iki artırım öngörüsü) ve altının üst üste ikinci haftalık düşüşe gitmesi altın için baskılayıcı bir tablo çiziyor. Dolar endeksindeki zayıflama, risk iştahı ve İran savaşının süregelen haber akışı ise bu baskıyı kısmen dengeliyor; savaş kaynaklı güvenli liman talebi zaten fiyatlanmış görünüyor.
+18.12 06:24 N  GPT news failed: OpenAI account problem: 429 credit_balance_exhausted: You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settin
+18.12 06:24 N  NEWS (10 new) score -0.15 conf 0.40: Fed sıkılaştırma beklentileri ve haftalık düşüş eğilimi altın için baskılayıcı, ancak doların 20 aylık zirvesinden geri çekilmesi ve Asya işleminde spot altının 3.700 dolar seviyesine toparlanması kısa vadede destek sağlıyor. İran savaşının sürmesi güvenli liman talebini canlı tutsa da etkisi fiyatlanmış ve sinyaller karışık olduğu için yönsel etki sınırlı kalıyor.
 ```
 
 Günlük analiz raporları: `reports/` klasörü. Ayarlar: `config.yaml`.
