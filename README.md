@@ -1,7 +1,7 @@
 # trade-lab — SANAL işlem denemesi
 
 > ⚠️ Bu tamamen **sanal (paper) trading**. Hiçbir borsaya emir gitmez, gerçek para yoktur.
-> Son güncelleme: 18.12.2026 19:30 (İstanbul)
+> Son güncelleme: 18.12.2026 23:09 (İstanbul)
 
 ## Bot A — Kripto 1 saatlik trend (x1)
 
@@ -35,7 +35,7 @@ Son işlemler:
 
 **Hesap değeri: 4,891.76 $** (başlangıç 5,000 $, -108.24 $ / %-2.16)
 
-Son haber analizi (18.12 19:30): Claude puan **-0.50**, güven 0.60 — Fed'in faiz artırım beklentileri ve Williams'ın sert açıklamaları ile güçlenen dolar, altın üzerinde baskı yaratıyor; altın vadeli işlemleri de %2'ye yakın düştü. Ukrayna'nın bayram ateşkesi önerisi jeopolitik güvenli liman talebini biraz azaltıyor, ancak yeni haberlerin çoğu doğrudan altını etkilemiyor ve bazı haberler (ör. "gold surge" başlığı) eski veriye dayanıyor, bu yüzden güven orta düzeyde.
+Son haber analizi (18.12 23:09): Claude puan **-0.50**, güven 0.60 — Haberlerin ağırlığı şahin Fed beklentilerine ve güçlenen dolara işaret ediyor; altın üst üste ikinci haftalık düşüşe hazırlanıyor. İran savaşı ve yeni yaptırımlar jeopolitik destek sağlasa da bu etki büyük ölçüde fiyatlanmış görünüyor.
 
 Son işlemler:
 
@@ -157,10 +157,6 @@ Son işlemler:
 ## Son olaylar
 
 ```
-18.12 19:06 N  GPT news failed: OpenAI account problem: 429 credit_balance_exhausted: You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settin
-18.12 19:06 N  NEWS (13 new) score -0.60 conf 0.70: Fed yetkililerinin (Williams, Kaplan) sıkılaştırmadan yana sert mesajları, faiz artırımı beklentilerinin yükselmesi ve güçlenen doların altın üzerindeki baskısı, kısa vadede altını aşağı çekiyor. Ortadaki İran savaşı ve jeopolitik haberler güvenli liman talebini desteklemek yerine büyük ölçüde fiyatlanmış durumda; enflasyon beklentilerinin düşmesi ise sınırlı bir destek sağlıyor.
-18.12 19:06 B6  GPT cevap vermedi: OpenAI account problem: 429 credit_balance_exhausted: You have no credits remaining. Add credits to continue using the A
-18.12 19:06 B6  karar turu: Claude «Geniş piyasa öğle saatlerinde istikrarlı bir yükseliş trendinde, bu yüzden endeks ve geride kalan teknoloji hisselerinde ılımlı long pozisyonlar tercih ediliyor.» / GPT «-»
 18.12 19:16 AF  Fable BTC: işlem yok, bekle. 1 saatlik trend aşağı olsa da fiyat sert bir tepkiyle 1s EMA50'nin üstüne çıktı ve 12 saatlik zirveyi yeni yaptı; dönüş sinyali tek bir 15 d
 18.12 19:16 AG  GPT cevap vermedi: OpenAI account problem: 429 credit_balance_exhausted: You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settin
 18.12 19:16 AD  DeepSeek BTC: short dedi ama en küçük işlem bile risk sınırını aşıyor, açılmadı
@@ -172,6 +168,10 @@ Son işlemler:
 18.12 19:30 N  NEWS (7 new) score -0.50 conf 0.60: Fed'in faiz artırım beklentileri ve Williams'ın sert açıklamaları ile güçlenen dolar, altın üzerinde baskı yaratıyor; altın vadeli işlemleri de %2'ye yakın düştü. Ukrayna'nın bayram ateşkesi önerisi jeopolitik güvenli liman talebini biraz azaltıyor, ancak yeni haberlerin çoğu doğrudan altını etkilemiyor ve bazı haberler (ör. "gold surge" başlığı) eski veriye dayanıyor, bu yüzden güven orta düzeyde.
 18.12 19:30 B6  GPT cevap vermedi: OpenAI account problem: 429 credit_balance_exhausted: You have no credits remaining. Add credits to continue using the A
 18.12 19:30 B6  karar turu: Claude «Endeksler gün boyu istikrarlı yükselişte ve risk iştahı güçlü; geride kalan ya da trendi sağlam hisselerde long yönü avantajlı görünüyor.» / GPT «-»
+18.12 23:09 N  GPT news failed: OpenAI account problem: 429 credit_balance_exhausted: You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settin
+18.12 23:09 N  NEWS (43 new) score -0.50 conf 0.60: Haberlerin ağırlığı şahin Fed beklentilerine ve güçlenen dolara işaret ediyor; altın üst üste ikinci haftalık düşüşe hazırlanıyor. İran savaşı ve yeni yaptırımlar jeopolitik destek sağlasa da bu etki büyük ölçüde fiyatlanmış görünüyor.
+18.12 23:09 B6  GPT cevap vermedi: OpenAI account problem: 429 credit_balance_exhausted: You have no credits remaining. Add credits to continue using the A
+18.12 23:09 B6  karar turu: Claude «Piyasa günü güçlü kapattı ancak saat 16:09 itibarıyla normal seans bitti; düşük likiditeli mesai sonrası işlemlerde yeni pozisyon açmak için yeterli avantaj görmüyorum.» / GPT «-»
 ```
 
 Günlük analiz raporları: `reports/` klasörü. Ayarlar: `config.yaml`.
