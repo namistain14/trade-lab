@@ -1,7 +1,7 @@
 # trade-lab — SANAL işlem denemesi
 
 > ⚠️ Bu tamamen **sanal (paper) trading**. Hiçbir borsaya emir gitmez, gerçek para yoktur.
-> Son güncelleme: 18.12.2026 12:45 (İstanbul)
+> Son güncelleme: 18.12.2026 18:42 (İstanbul)
 
 ## Bot A — Kripto 1 saatlik trend (x1)
 
@@ -35,7 +35,7 @@ Son işlemler:
 
 **Hesap değeri: 4,891.76 $** (başlangıç 5,000 $, -108.24 $ / %-2.16)
 
-Son haber analizi (18.12 12:45): Claude puan **-0.45**, güven 0.60 — Fed faiz artırımı beklentileri ve güçlenen dolar altını baskılıyor; BOJ'un faiz artırımı ve Warsh'a yönelik Trump'ın hayal kırıklığı, Fed'in gevşemeyeceği yönünde algıyı güçlendiriyor. Ukrayna/İran kaynaklı jeopolitik riskler güvenli liman talebi yaratabilir ancak haberlerin çoğu bilinen ve fiyatlanmış gelişmeler, bu nedenle etkisi sınırlı kalıyor.
+Son haber analizi (18.12 18:42): Claude puan **-0.50**, güven 0.60 — Altın üzerindeki baskı ağırlıklı olarak faiz ve dolar kaynaklı: Fed'in şahin tonu, "faiz artırımı" endişeleri, güçlenen dolar ve BoJ faiz artırımı altını 3.630-3.650 dolar seviyelerine itti. Savaş ve Hormuz haberleri güvenli liman talebini destekleyebilir, ancak bunlar uzun süredir bilinen ve fiyatlanmış gelişmeler olduğu için etkisi sınırlı kalıyor.
 
 Son işlemler:
 
@@ -157,13 +157,6 @@ Son işlemler:
 ## Son olaylar
 
 ```
-18.12 06:36 N  GPT news failed: OpenAI account problem: 429 credit_balance_exhausted: You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settin
-18.12 06:36 N  NEWS (6 new) score -0.10 conf 0.35: Haberler karışık: Fed'in sıkılaşma beklentisi ve UBS'nin iki ek faiz artışı öngörüsü altın için baskı yaratıyor, ancak DXY'nin 20 aylık zirveden geri çekilmesi ve İran savaşı/Orta Doğu'daki nakliye saldırılarından kaynaklanan güvenli liman talebi destekleyici. Çoğu başlık eski veya fiyatlanmış olduğundan net yön zayıf ve güven düşük.
-18.12 11:57 N  GPT news failed: OpenAI account problem: 429 credit_balance_exhausted: You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settin
-18.12 11:57 N  NEWS (43 new) score -0.45 conf 0.60: Fed faiz artırımı beklentileri ve güçlenen dolar altını baskılıyor; gümüş ve altın haftalık kayıp yönünde, "Gold Holds Above $3,650 as Rate-Hike Views Weigh" gibi başlıklar negatif. İran savaşı ve Ukrayna gelişmeleri güvenli liman talebini destekleyebilir, ancak bu haberler büyük ölçüde fiyatlanmış ve yeni bir tırmanış sinyali zayıf, bu nedenle etkisi sınırlı.
-18.12 12:09 N  GPT news failed: OpenAI account problem: 429 credit_balance_exhausted: You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settin
-18.12 12:09 N  NEWS (7 new) score -0.10 conf 0.35: Haberlerin çoğu eski veya zaten fiyatlanmış; Fed faiz artırımı beklentileri ve "Fed rétorique" kaynaklı güçlü dolar/gümüşteki düşüş altın için hafif negatif. Buna karşılık doların son saatlerde zayıflaması ve İran savaşı/jeopolitik risklerin sürmesi kısmen destekleyici olduğundan etki sınırlı ve karışık.
-18.12 12:17 AF  Fable GOLD: short dedi ama en küçük işlem bile risk sınırını aşıyor, açılmadı
 18.12 12:17 AG  GPT cevap vermedi: OpenAI account problem: 429 credit_balance_exhausted: You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settin
 18.12 12:17 AD  DeepSeek cevap vermedi: Expecting value: line 1 column 1 (char 0)
 18.12 12:21 N  GPT news failed: OpenAI account problem: 429 credit_balance_exhausted: You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settin
@@ -172,6 +165,13 @@ Son işlemler:
 18.12 12:33 N  NEWS (8 new) score -0.25 conf 0.45: Dolar toparlanıyor ve Fed söylemi altın için baskı yaratıyor; gümüş de dolar gücü nedeniyle 43 doların altına indi. Ukrayna'nın Kerç köprüsüne saldırısı gibi jeopolitik haberler sınırlı bir güvenli liman talebi yaratabilir, ancak etkisi zayıf ve büyük ölçüde fiyatlanmış durumda. Trump'ın Fed Başkanı Warsh'tan memnuniyetsizliği gevşemeye dair bir beklenti oluşturabilir, ama bu sinyal dolar ve faiz etkisinin gerisinde kalıyor.
 18.12 12:45 N  GPT news failed: OpenAI account problem: 429 credit_balance_exhausted: You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settin
 18.12 12:45 N  NEWS (7 new) score -0.45 conf 0.60: Fed faiz artırımı beklentileri ve güçlenen dolar altını baskılıyor; BOJ'un faiz artırımı ve Warsh'a yönelik Trump'ın hayal kırıklığı, Fed'in gevşemeyeceği yönünde algıyı güçlendiriyor. Ukrayna/İran kaynaklı jeopolitik riskler güvenli liman talebi yaratabilir ancak haberlerin çoğu bilinen ve fiyatlanmış gelişmeler, bu nedenle etkisi sınırlı kalıyor.
+18.12 18:42 N  GPT news failed: OpenAI account problem: 429 credit_balance_exhausted: You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settin
+18.12 18:42 N  NEWS (44 new) score -0.50 conf 0.60: Altın üzerindeki baskı ağırlıklı olarak faiz ve dolar kaynaklı: Fed'in şahin tonu, "faiz artırımı" endişeleri, güçlenen dolar ve BoJ faiz artırımı altını 3.630-3.650 dolar seviyelerine itti. Savaş ve Hormuz haberleri güvenli liman talebini destekleyebilir, ancak bunlar uzun süredir bilinen ve fiyatlanmış gelişmeler olduğu için etkisi sınırlı kalıyor.
+18.12 18:42 B6  GPT cevap vermedi: OpenAI account problem: 429 credit_balance_exhausted: You have no credits remaining. Add credits to continue using the A
+18.12 18:42 B6  karar turu: Claude «Piyasa ılımlı yükselişte ancak teknoloji tarafında hisse bazlı haberler ayrışmaya yol açıyor.» / GPT «-»
+18.12 18:42 AF  Fable US500: işlem yok, bekle. Kırılım gerçek ama fiyat aşırı uzamış durumda (15dk RSI 82, son mum yaklaşık 2 ATR, 24 saatte +%1.83) ve Fed'den Williams'ın şahin açıklamal
+18.12 18:42 AG  GPT cevap vermedi: OpenAI account problem: 429 credit_balance_exhausted: You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settin
+18.12 18:42 AD  DeepSeek US500: işlem yok, bekle. 4 saatlik trend belirsiz, haber akışı şahin Fed söylemleriyle fiyat yapısıyla çelişiyor ve 15 dakikalık RSI 82 aşırı alımda; kırılma sonrası
 ```
 
 Günlük analiz raporları: `reports/` klasörü. Ayarlar: `config.yaml`.
