@@ -1,7 +1,7 @@
 # trade-lab — SANAL işlem denemesi
 
 > ⚠️ Bu tamamen **sanal (paper) trading**. Hiçbir borsaya emir gitmez, gerçek para yoktur.
-> Son güncelleme: 18.12.2026 19:12 (İstanbul)
+> Son güncelleme: 18.12.2026 19:16 (İstanbul)
 
 ## Bot A — Kripto 1 saatlik trend (x1)
 
@@ -157,9 +157,6 @@ Son işlemler:
 ## Son olaylar
 
 ```
-18.12 18:42 N  GPT news failed: OpenAI account problem: 429 credit_balance_exhausted: You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settin
-18.12 18:42 N  NEWS (44 new) score -0.50 conf 0.60: Altın üzerindeki baskı ağırlıklı olarak faiz ve dolar kaynaklı: Fed'in şahin tonu, "faiz artırımı" endişeleri, güçlenen dolar ve BoJ faiz artırımı altını 3.630-3.650 dolar seviyelerine itti. Savaş ve Hormuz haberleri güvenli liman talebini destekleyebilir, ancak bunlar uzun süredir bilinen ve fiyatlanmış gelişmeler olduğu için etkisi sınırlı kalıyor.
-18.12 18:42 B6  GPT cevap vermedi: OpenAI account problem: 429 credit_balance_exhausted: You have no credits remaining. Add credits to continue using the A
 18.12 18:42 B6  karar turu: Claude «Piyasa ılımlı yükselişte ancak teknoloji tarafında hisse bazlı haberler ayrışmaya yol açıyor.» / GPT «-»
 18.12 18:42 AF  Fable US500: işlem yok, bekle. Kırılım gerçek ama fiyat aşırı uzamış durumda (15dk RSI 82, son mum yaklaşık 2 ATR, 24 saatte +%1.83) ve Fed'den Williams'ın şahin açıklamal
 18.12 18:42 AG  GPT cevap vermedi: OpenAI account problem: 429 credit_balance_exhausted: You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settin
@@ -172,6 +169,9 @@ Son işlemler:
 18.12 19:06 N  NEWS (13 new) score -0.60 conf 0.70: Fed yetkililerinin (Williams, Kaplan) sıkılaştırmadan yana sert mesajları, faiz artırımı beklentilerinin yükselmesi ve güçlenen doların altın üzerindeki baskısı, kısa vadede altını aşağı çekiyor. Ortadaki İran savaşı ve jeopolitik haberler güvenli liman talebini desteklemek yerine büyük ölçüde fiyatlanmış durumda; enflasyon beklentilerinin düşmesi ise sınırlı bir destek sağlıyor.
 18.12 19:06 B6  GPT cevap vermedi: OpenAI account problem: 429 credit_balance_exhausted: You have no credits remaining. Add credits to continue using the A
 18.12 19:06 B6  karar turu: Claude «Geniş piyasa öğle saatlerinde istikrarlı bir yükseliş trendinde, bu yüzden endeks ve geride kalan teknoloji hisselerinde ılımlı long pozisyonlar tercih ediliyor.» / GPT «-»
+18.12 19:16 AF  Fable BTC: işlem yok, bekle. 1 saatlik trend aşağı olsa da fiyat sert bir tepkiyle 1s EMA50'nin üstüne çıktı ve 12 saatlik zirveyi yeni yaptı; dönüş sinyali tek bir 15 d
+18.12 19:16 AG  GPT cevap vermedi: OpenAI account problem: 429 credit_balance_exhausted: You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settin
+18.12 19:16 AD  DeepSeek BTC: short dedi ama en küçük işlem bile risk sınırını aşıyor, açılmadı
 ```
 
 Günlük analiz raporları: `reports/` klasörü. Ayarlar: `config.yaml`.
