@@ -236,10 +236,6 @@
   },
   "equity_curve": [
    [
-    1796216477,
-    5145.97
-   ],
-   [
     1796216660,
     5145.97
    ],
@@ -12234,6 +12230,10 @@
    [
     1797553962,
     5276.87
+   ],
+   [
+    1797554148,
+    5276.87
    ]
   ],
   "archive": [
@@ -15308,10 +15308,6 @@
   },
   "equity_curve": [
    [
-    1796216477,
-    4868.5
-   ],
-   [
     1796216660,
     4868.5
    ],
@@ -27306,34 +27302,29 @@
    [
     1797553962,
     4868.5
+   ],
+   [
+    1797554148,
+    4868.5
    ]
   ],
   "news": {
-   "score": 0.2,
-   "confidence": 0.4,
-   "reason": "Dolar zay\u0131flamas\u0131 ve BoE'nin faizleri sabit tutmas\u0131n\u0131n ard\u0131ndan alt\u0131n toparlan\u0131yor; bu k\u0131sa vadede hafif y\u00fckseli\u015f y\u00f6nl\u00fc. Ancak Fed'de s\u0131k\u0131la\u015fma beklentileri ve risk i\u015ftah\u0131n\u0131n artmas\u0131 bu kazan\u00e7lar\u0131 s\u0131n\u0131rl\u0131yor, jeopolitik kaynakl\u0131 g\u00fcvenli liman talebi ise a\u00e7\u0131k\u00e7a g\u00f6r\u00fcnm\u00fcyor. Haberlerin \u00e7o\u011fu tekrar eden ya da fiyatlanm\u0131\u015f nitelikte oldu\u011fu i\u00e7in g\u00fcven d\u00fc\u015f\u00fck tutuldu.",
+   "score": 0.35,
+   "confidence": 0.5,
+   "reason": "Yeni haberlerde spot alt\u0131n yakla\u015f\u0131k %1,3 toparland\u0131 ve dolar zay\u0131flayarak alt\u0131n\u0131 destekledi; ancak Fed'in daha s\u0131k\u0131 politika beklentisi ve enflasyon kayg\u0131lar\u0131 yukar\u0131 y\u00f6nl\u00fc hareketi s\u0131n\u0131rl\u0131yor. Ba\u015fl\u0131klardaki fiyat seviyeleri (3.700 ile 4.000 dolar aras\u0131) tutars\u0131z oldu\u011fu i\u00e7in g\u00fcven d\u00fc\u015f\u00fck tutuldu.",
    "n": 45,
-   "ts": 1797553421755,
-   "new_headlines": 7,
+   "ts": 1797554141091,
+   "new_headlines": 4,
    "key_events": [
-    "Gold rebounds on weaker dollar and short-covering (Mining.com, Reuters)",
-    "Iran attacks most tankers in a single day since war began (Al Jazeera)",
-    "Fed's Goolsbee: rate path hinges on inflation returning to 2%; Australia sells 36 t of gold"
+    "Spot alt\u0131n %1,3 y\u00fckseldi; dolar zay\u0131flad\u0131 (17 Aral\u0131k)",
+    "BoE faizi sabit tuttu, alt\u0131n toparland\u0131",
+    "Fed yetkilileri AI veri merkezlerini enflasyon nedeni g\u00f6sterip daha fazla s\u0131k\u0131la\u015ft\u0131rma \u00e7a\u011fr\u0131s\u0131 yap\u0131yor (bask\u0131)"
    ],
    "gpt": null,
    "score_placeholder": "none",
    "score_note": "none"
   },
   "news_history": [
-   {
-    "ts": 1796101010217,
-    "score": -0.35,
-    "confidence": 0.5,
-    "reason": "Dolar endeksi 104,40 civar\u0131nda 20 ayl\u0131k zirveye yak\u0131n seyrediyor ve faiz art\u0131r\u0131m\u0131 beklentileri alt\u0131na bask\u0131 yap\u0131yor; alt\u0131n \u00fc\u00e7 ayl\u0131k d\u00fc\u015f\u00fc\u015f yolunda. Yeni haberlerde USD'de hafif geri \u00e7ekilme ve Iran sava\u015f\u0131 kaynakl\u0131 g\u00fcvenli liman talebi g\u00f6r\u00fclm\u00fcyor, bu nedenle bask\u0131 s\u00fcr\u00fcyor. Haberlerin \u00e7o\u011fu tekrar ve yerel fiyat raporu niteli\u011finde oldu\u011fundan g\u00fcven orta d\u00fczeyde tutuldu.",
-    "new": 9,
-    "gpt_score": null,
-    "gpt_confidence": null
-   },
    {
     "ts": 1796101773680,
     "score": -0.5,
@@ -30024,14 +30015,25 @@
     "new": 7,
     "gpt_score": null,
     "gpt_confidence": null
+   },
+   {
+    "ts": 1797554141091,
+    "score": 0.35,
+    "confidence": 0.5,
+    "reason": "Yeni haberlerde spot alt\u0131n yakla\u015f\u0131k %1,3 toparland\u0131 ve dolar zay\u0131flayarak alt\u0131n\u0131 destekledi; ancak Fed'in daha s\u0131k\u0131 politika beklentisi ve enflasyon kayg\u0131lar\u0131 yukar\u0131 y\u00f6nl\u00fc hareketi s\u0131n\u0131rl\u0131yor. Ba\u015fl\u0131klardaki fiyat seviyeleri (3.700 ile 4.000 dolar aras\u0131) tutars\u0131z oldu\u011fu i\u00e7in g\u00fcven d\u00fc\u015f\u00fck tutuldu.",
+    "new": 4,
+    "gpt_score": null,
+    "gpt_confidence": null
    }
   ],
   "news_calls": {
    "date": "2026-12-18",
-   "n": 6
+   "n": 7
   },
   "news_seen": [
+   "In Brief: Enhanced MBDA Scalp Cruise Missile Wins French Contract - Aviation Week",
    "Gold (XAUUSD), Silver, Platinum Forecasts \u2013 Gold Rebounds As BoE Leaves Interest Rate Unchanged - FXEmpire",
+   "Spot gold rebounds 1.3% on Dec 17 as US dollar weakens - Nation Thailand",
    "Amazon versus Walmart \u2013 the race for faster delivery",
    "Air Force officer says missile strike on Iran school led him to become first known conscientious objector to Iran war - CNN",
    "Why some cyclists run red lights - and what could stop them",
@@ -30047,10 +30049,12 @@
    "Lutnick faces calls to quit as he rejects blame for Nvidia chip smuggling in fiery hearing",
    "Old jewelry may hold cash value with gold near $4,000 an ounce - Cleveland 19 News",
    "Gold rebounds to near $3,700 on weaker US Dollar, hawkish Fed expectations cap gains - FXStreet",
+   "Copper price surges back above $12,000 as short sellers retreat - Mining.com",
    "U.S. Dollar Retreats As Traders Focus On BoE, ECB Decisions: Analysis for EUR/USD, GBP/USD, USD/CAD, USD/JPY - FXEmpire",
    "Gold Rate Today in Patna, 17 Dec 2026 - Live 18K, 22K & 24K Gold Prices - Kotak Neo",
    "Iran is moving billions in gold to stay afloat under US sanctions, blockade: report - New York Post",
    "Federal Reserve Board issues enforcement actions with former employee of BancFirst, former employee of Bank of Hawaii, and former employee of Frost Bank - InsuranceNewsNet",
+   "Gold Rate Today in Andhra Pradesh, 17 Dec 2026 - Live 18K, 22K & 24K Gold Prices - Kotak Neo",
    "More than 400 incidents this year alone confirm: Russia is at war with Europe - Atlantic Council",
    "Gold Rate Today in Faizabad (18 Dec 2026) - Kotak Neo",
    "'Anyone but Bibi' Must Mean Accountability for Israel's Gaza War - Haaretz",
@@ -30060,7 +30064,6 @@
    "Gold Rate Today in Cooch Behar, 18 Dec 2026 - Live 18K, 22K & 24K Gold Prices - Kotak Neo",
    "Gold Rate Today in Jalgaon (17 Dec 2026) - Kotak Neo",
    "Gold Rate Today in Korba, 18 Dec 2026 - Live 18K, 22K & 24K Gold Prices - Kotak Neo",
-   "Gold Rate Today in Agartala (18 Dec 2026) - Kotak Neo",
    "Euro to US Dollar Exchange Rate December 21 2026 - Robinhood",
    "Canadian Dollar to US Dollar Exchange Rate December 21 2026 - Robinhood",
    "Gold Rate Today in Vadodara (17 Dec 2026) - Kotak Neo",
@@ -30071,16 +30074,11 @@
    "Gold Rate Today in Begusarai, 17 Dec 2026 - Live 18K, 22K & 24K Gold Prices - Kotak Neo",
    "Gold Rate Today in Gwalior, 18 Dec 2026 - Live 18K, 22K & 24K Gold Prices - Kotak Neo",
    "Report Exposes Corporate Profiteers of Trump's Illegal War on Iran - Common Dreams",
-   "Federal Reserve Proposes Automatic Indexing for Banking Regulation Thresholds - FF News",
-   "iFOREX Launches Gold Market Experience as \"Gold Price\" Searches Almost Double Since 2024 - Yahoo Finance UK",
-   "Copper price surges back above $12,000 as short sellers retreat - Mining.com",
-   "Fate of War should have pace to stalk in Springboard Mile - Daily Racing Form",
-   "Trump 'disappointed so far' with Fed's Warsh, says rate cuts could help pay down debt - Reuters"
+   "iFOREX Launches Gold Market Experience as \"Gold Price\" Searches Almost Double Since 2024 - The Manila Times",
+   "Federal Reserve Proposes Automatic Indexing for Banking Regulation Thresholds - FF News"
   ]
  },
  "log": [
-  "09.12 05:07 B5  SHORT gold 25000 USD x10 @ 3728.28 (TP 3717.10, SL 3735.74; news -0.40)",
-  "09.12 05:10 N  NEWS (5 new) score -0.50 conf 0.60: Fed'in faiz art\u0131r\u0131m\u0131 beklentisi, 21 ayl\u0131k zirveye yak\u0131n dolar ve 2027 i\u00e7in s\u0131k\u0131la\u015fma sinyalleri alt\u0131n i\u00e7in bask\u0131lay\u0131c\u0131; alt\u0131n 3.750 dolar civar\u0131nda zay\u0131f seyrediyor. \u0130ran sava\u015f\u0131 ve yeni yapt\u0131r\u0131mlar g\u00fcvenli liman talebini destekliyor ancak bu haberlerin b\u00fcy\u00fck k\u0131sm\u0131 fiyatlanm\u0131\u015f, Kongre'deki finansman anla\u015fmas\u0131 haberi ise gerilimi biraz azaltabilir; Fed karar\u0131n\u0131n s\u00fcrpriz riski nedeniyle g\u00fcven orta d\u00fczeyde tutuldu.",
   "09.12 05:10 N  GPT  score -0.35 conf 0.65: Fed\u2019in yak\u0131n d\u00f6nemde faiz art\u0131raca\u011f\u0131 beklentisi ve 21 ay\u0131n zirvesine yak\u0131n dolar, \u00f6n\u00fcm\u00fczdeki saatlerde alt\u0131n \u00fczerinde bask\u0131 yarat\u0131yor; alt\u0131n\u0131n karar \u00f6ncesi gerilemesi bu beklentilerin b\u00fcy\u00fck \u00f6l\u00e7\u00fcde fiyatlanm\u0131\u015f olabilece\u011fini g\u00f6steriyor. \u0130ran\u2019a y\u00f6nelik yeni yapt\u0131r\u0131mlar ve Riyad\u2019daki f\u00fcze sald\u0131r\u0131s\u0131 g\u00fcve",
   "09.12 05:17 AF  Fable GOLD: i\u015flem yok, bekle. 1 saatlik yap\u0131 d\u00fc\u015fen tepeler yap\u0131yor, fiyat EMA50'nin alt\u0131nda ve dolar 21 ay\u0131n zirvesinde; long i\u00e7in teyit yok, short ise 12 saatlik dibin h",
   "09.12 05:17 AG  GPT GOLD: i\u015flem yok, bekle. Saatlik trend etiketi yukar\u0131 olsa da fiyat saatlik ve 15 dakikal\u0131k EMA50 alt\u0131nda; RSI'\u0131n 36'dan 37'ye \u00e7\u0131kmas\u0131 d\u00fc\u015fen kapan\u0131\u015f yap\u0131s\u0131nda d\u00f6n\u00fc\u015f ",
@@ -30378,7 +30376,9 @@
   "18.12 03:18 AG  GPT cevap vermedi: OpenAI account problem: 429 credit_balance_exhausted: You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settin",
   "18.12 03:18 AD  DeepSeek EURUSD: i\u015flem yok, bekle. Net bir kenar yok: 4 saatlik belirsiz, 1 saatlik d\u00fc\u015f\u00fc\u015f, 15 dakikal\u0131k y\u00fckseli\u015f ve ECB sonras\u0131 Euro lehine haberler \u00e7eli\u015fiyor; beklemek daha u",
   "18.12 03:23 N  GPT news failed: OpenAI account problem: 429 credit_balance_exhausted: You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settin",
-  "18.12 03:23 N  NEWS (7 new) score +0.20 conf 0.40: Dolar zay\u0131flamas\u0131 ve BoE'nin faizleri sabit tutmas\u0131n\u0131n ard\u0131ndan alt\u0131n toparlan\u0131yor; bu k\u0131sa vadede hafif y\u00fckseli\u015f y\u00f6nl\u00fc. Ancak Fed'de s\u0131k\u0131la\u015fma beklentileri ve risk i\u015ftah\u0131n\u0131n artmas\u0131 bu kazan\u00e7lar\u0131 s\u0131n\u0131rl\u0131yor, jeopolitik kaynakl\u0131 g\u00fcvenli liman talebi ise a\u00e7\u0131k\u00e7a g\u00f6r\u00fcnm\u00fcyor. Haberlerin \u00e7o\u011fu tekrar eden ya da fiyatlanm\u0131\u015f nitelikte oldu\u011fu i\u00e7in g\u00fcven d\u00fc\u015f\u00fck tutuldu."
+  "18.12 03:23 N  NEWS (7 new) score +0.20 conf 0.40: Dolar zay\u0131flamas\u0131 ve BoE'nin faizleri sabit tutmas\u0131n\u0131n ard\u0131ndan alt\u0131n toparlan\u0131yor; bu k\u0131sa vadede hafif y\u00fckseli\u015f y\u00f6nl\u00fc. Ancak Fed'de s\u0131k\u0131la\u015fma beklentileri ve risk i\u015ftah\u0131n\u0131n artmas\u0131 bu kazan\u00e7lar\u0131 s\u0131n\u0131rl\u0131yor, jeopolitik kaynakl\u0131 g\u00fcvenli liman talebi ise a\u00e7\u0131k\u00e7a g\u00f6r\u00fcnm\u00fcyor. Haberlerin \u00e7o\u011fu tekrar eden ya da fiyatlanm\u0131\u015f nitelikte oldu\u011fu i\u00e7in g\u00fcven d\u00fc\u015f\u00fck tutuldu.",
+  "18.12 03:35 N  GPT news failed: OpenAI account problem: 429 credit_balance_exhausted: You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settin",
+  "18.12 03:35 N  NEWS (4 new) score +0.35 conf 0.50: Yeni haberlerde spot alt\u0131n yakla\u015f\u0131k %1,3 toparland\u0131 ve dolar zay\u0131flayarak alt\u0131n\u0131 destekledi; ancak Fed'in daha s\u0131k\u0131 politika beklentisi ve enflasyon kayg\u0131lar\u0131 yukar\u0131 y\u00f6nl\u00fc hareketi s\u0131n\u0131rl\u0131yor. Ba\u015fl\u0131klardaki fiyat seviyeleri (3.700 ile 4.000 dolar aras\u0131) tutars\u0131z oldu\u011fu i\u00e7in g\u00fcven d\u00fc\u015f\u00fck tutuldu."
  ],
  "gold_big": {
   "account": {
@@ -30565,10 +30565,6 @@
   },
   "equity_curve": [
    [
-    1796216477,
-    4963.78
-   ],
-   [
     1796216660,
     4963.78
    ],
@@ -42562,6 +42558,10 @@
    ],
    [
     1797553962,
+    4963.78
+   ],
+   [
+    1797554148,
     4963.78
    ]
   ],
@@ -42677,10 +42677,6 @@
   },
   "equity_curve": [
    [
-    1796216477,
-    4975.18
-   ],
-   [
     1796216660,
     4975.18
    ],
@@ -54674,6 +54670,10 @@
    ],
    [
     1797553962,
+    4975.18
+   ],
+   [
+    1797554148,
     4975.18
    ]
   ],
@@ -54759,10 +54759,6 @@
   },
   "equity_curve": [
    [
-    1796216477,
-    4993.28
-   ],
-   [
     1796216660,
     4993.28
    ],
@@ -66756,6 +66752,10 @@
    ],
    [
     1797553962,
+    4993.28
+   ],
+   [
+    1797554148,
     4993.28
    ]
   ]
@@ -66966,10 +66966,6 @@
   },
   "equity_curve": [
    [
-    1796216477,
-    4969.22
-   ],
-   [
     1796216660,
     4969.22
    ],
@@ -78963,6 +78959,10 @@
    ],
    [
     1797553962,
+    4969.22
+   ],
+   [
+    1797554148,
     4969.22
    ]
   ],
@@ -83250,10 +83250,6 @@
    "last_check_ms": 0
   },
   "equity_curve": [
-   [
-    1796216477,
-    5297.35
-   ],
    [
     1796216660,
     5297.35
@@ -95249,6 +95245,10 @@
    [
     1797553962,
     4891.76
+   ],
+   [
+    1797554148,
+    4891.76
    ]
   ],
   "news_calls": {
@@ -96983,10 +96983,6 @@
    "equity": 124823.44
   },
   "equity_curve": [
-   [
-    1796216477,
-    128183.18
-   ],
    [
     1796216660,
     128183.18
@@ -108982,6 +108978,10 @@
    [
     1797553962,
     124823.44
+   ],
+   [
+    1797554148,
+    124823.44
    ]
   ],
   "open": {},
@@ -109164,10 +109164,6 @@
    "last_check_ms": 0
   },
   "equity_curve": [
-   [
-    1796216477,
-    4876.96
-   ],
    [
     1796216660,
     4876.96
@@ -121162,6 +121158,10 @@
    ],
    [
     1797553962,
+    4876.96
+   ],
+   [
+    1797554148,
     4876.96
    ]
   ],
@@ -121420,10 +121420,6 @@
   },
   "equity_curve": [
    [
-    1796216477,
-    100
-   ],
-   [
     1796216660,
     100
    ],
@@ -133417,6 +133413,10 @@
    ],
    [
     1797553962,
+    100
+   ],
+   [
+    1797554148,
     100
    ]
   ],
@@ -136190,6 +136190,10 @@
    [
     1797553962,
     5.53
+   ],
+   [
+    1797554148,
+    5.53
    ]
   ],
   "day": {
@@ -138447,6 +138451,10 @@
    ],
    [
     1797553962,
+    10
+   ],
+   [
+    1797554148,
     10
    ]
   ],
@@ -140815,6 +140823,10 @@
    ],
    [
     1797553962,
+    7.58
+   ],
+   [
+    1797554148,
     7.58
    ]
   ],

@@ -1,7 +1,7 @@
 # trade-lab — SANAL işlem denemesi
 
 > ⚠️ Bu tamamen **sanal (paper) trading**. Hiçbir borsaya emir gitmez, gerçek para yoktur.
-> Son güncelleme: 18.12.2026 03:32 (İstanbul)
+> Son güncelleme: 18.12.2026 03:35 (İstanbul)
 
 ## Bot A — Kripto 1 saatlik trend (x1)
 
@@ -35,7 +35,7 @@ Son işlemler:
 
 **Hesap değeri: 4,891.76 $** (başlangıç 5,000 $, -108.24 $ / %-2.16)
 
-Son haber analizi (18.12 03:23): Claude puan **+0.20**, güven 0.40 — Dolar zayıflaması ve BoE'nin faizleri sabit tutmasının ardından altın toparlanıyor; bu kısa vadede hafif yükseliş yönlü. Ancak Fed'de sıkılaşma beklentileri ve risk iştahının artması bu kazançları sınırlıyor, jeopolitik kaynaklı güvenli liman talebi ise açıkça görünmüyor. Haberlerin çoğu tekrar eden ya da fiyatlanmış nitelikte olduğu için güven düşük tutuldu.
+Son haber analizi (18.12 03:35): Claude puan **+0.35**, güven 0.50 — Yeni haberlerde spot altın yaklaşık %1,3 toparlandı ve dolar zayıflayarak altını destekledi; ancak Fed'in daha sıkı politika beklentisi ve enflasyon kaygıları yukarı yönlü hareketi sınırlıyor. Başlıklardaki fiyat seviyeleri (3.700 ile 4.000 dolar arası) tutarsız olduğu için güven düşük tutuldu.
 
 Son işlemler:
 
@@ -157,8 +157,6 @@ Son işlemler:
 ## Son olaylar
 
 ```
-18.12 00:01 N  GPT news failed: OpenAI account problem: 429 credit_balance_exhausted: You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settin
-18.12 00:01 N  NEWS (12 new) score +0.12 conf 0.40: Haberler karışık: Trump'ın Fed Başkanı Warsh'tan memnuniyetsizliği ve düşük faiz çağrısı altın için hafif destekleyici, enflasyonun %3,7'ye çıkması da reel faiz baskısını sınırlıyor. Buna karşılık bir Fed yetkilisinin ek faiz artırımlarına işaret etmesi ve dolarda kısmi toparlanma riski altını baskılayabilir; jeopolitik risk (İran savaşı) ise güvenli liman talebini destekliyor ancak bunun büyük kısmı zaten fiyatlanmış durumda.
 18.12 00:13 N  GPT news failed: OpenAI account problem: 429 credit_balance_exhausted: You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settin
 18.12 00:13 N  NEWS (14 new) score +0.20 conf 0.40: Yeni haberlerde altın için hafif yükseliş eğilimi var: zayıflayan dolar ve short pozisyon kapanışı altını destekliyor, Trump'ın Fed'in faiz indirimi istediğine dair sözleri ve gerilemeye başlayan mortgage oranları gevşek para politikası beklentisini güçlendiriyor. Buna karşılık Fed'in faiz artırımına ilişkin yorumlar, Avustralya'nın altın satışı ve Reuters'a göre Fed beklentisinin rallileri sınırlaması altın için baskı oluşturuyor. İran savaşı ve enflasyon (%3,7) güvenli liman talebini destekliyor, ancak bu gelişmeler büyük ölçüde fiyatlanmış durumda, bu nedenle güven düşük.
 18.12 02:47 N  GPT news failed: OpenAI account problem: 429 credit_balance_exhausted: You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settin
@@ -172,6 +170,8 @@ Son işlemler:
 18.12 03:18 AD  DeepSeek EURUSD: işlem yok, bekle. Net bir kenar yok: 4 saatlik belirsiz, 1 saatlik düşüş, 15 dakikalık yükseliş ve ECB sonrası Euro lehine haberler çelişiyor; beklemek daha u
 18.12 03:23 N  GPT news failed: OpenAI account problem: 429 credit_balance_exhausted: You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settin
 18.12 03:23 N  NEWS (7 new) score +0.20 conf 0.40: Dolar zayıflaması ve BoE'nin faizleri sabit tutmasının ardından altın toparlanıyor; bu kısa vadede hafif yükseliş yönlü. Ancak Fed'de sıkılaşma beklentileri ve risk iştahının artması bu kazançları sınırlıyor, jeopolitik kaynaklı güvenli liman talebi ise açıkça görünmüyor. Haberlerin çoğu tekrar eden ya da fiyatlanmış nitelikte olduğu için güven düşük tutuldu.
+18.12 03:35 N  GPT news failed: OpenAI account problem: 429 credit_balance_exhausted: You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settin
+18.12 03:35 N  NEWS (4 new) score +0.35 conf 0.50: Yeni haberlerde spot altın yaklaşık %1,3 toparlandı ve dolar zayıflayarak altını destekledi; ancak Fed'in daha sıkı politika beklentisi ve enflasyon kaygıları yukarı yönlü hareketi sınırlıyor. Başlıklardaki fiyat seviyeleri (3.700 ile 4.000 dolar arası) tutarsız olduğu için güven düşük tutuldu.
 ```
 
 Günlük analiz raporları: `reports/` klasörü. Ayarlar: `config.yaml`.
