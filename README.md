@@ -1,7 +1,7 @@
 # trade-lab — SANAL işlem denemesi
 
 > ⚠️ Bu tamamen **sanal (paper) trading**. Hiçbir borsaya emir gitmez, gerçek para yoktur.
-> Son güncelleme: 18.12.2026 12:06 (İstanbul)
+> Son güncelleme: 18.12.2026 12:09 (İstanbul)
 
 ## Bot A — Kripto 1 saatlik trend (x1)
 
@@ -35,7 +35,7 @@ Son işlemler:
 
 **Hesap değeri: 4,891.76 $** (başlangıç 5,000 $, -108.24 $ / %-2.16)
 
-Son haber analizi (18.12 11:57): Claude puan **-0.45**, güven 0.60 — Fed faiz artırımı beklentileri ve güçlenen dolar altını baskılıyor; gümüş ve altın haftalık kayıp yönünde, "Gold Holds Above $3,650 as Rate-Hike Views Weigh" gibi başlıklar negatif. İran savaşı ve Ukrayna gelişmeleri güvenli liman talebini destekleyebilir, ancak bu haberler büyük ölçüde fiyatlanmış ve yeni bir tırmanış sinyali zayıf, bu nedenle etkisi sınırlı.
+Son haber analizi (18.12 12:09): Claude puan **-0.10**, güven 0.35 — Haberlerin çoğu eski veya zaten fiyatlanmış; Fed faiz artırımı beklentileri ve "Fed rétorique" kaynaklı güçlü dolar/gümüşteki düşüş altın için hafif negatif. Buna karşılık doların son saatlerde zayıflaması ve İran savaşı/jeopolitik risklerin sürmesi kısmen destekleyici olduğundan etki sınırlı ve karışık.
 
 Son işlemler:
 
@@ -157,8 +157,6 @@ Son işlemler:
 ## Son olaylar
 
 ```
-18.12 05:50 AG  GPT cevap vermedi: OpenAI account problem: 429 credit_balance_exhausted: You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settin
-18.12 05:50 AD  DeepSeek cevap vermedi: Expecting value: line 1 column 1 (char 0)
 18.12 06:00 N  GPT news failed: OpenAI account problem: 429 credit_balance_exhausted: You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settin
 18.12 06:00 N  NEWS (11 new) score +0.15 conf 0.40: Dolar endeksi 20 aylık zirvesinden geri çekilip altın $3.700 seviyesine toparlandı; bu, gold için kısa vadede hafif olumlu. Ancak Fed'in sıkılaştırma beklentileri ve haftalık düşüş serisi negatif etki yaratıyor, risk iştahının artması da güvenli liman talebini zayıflatıyor. İran savaşı ve Belarus'taki Oreshnik tehdidi gibi jeopolitik haberler destekleyici olsa da yeni ve belirgin bir kriz şoku görünmüyor; sinyaller karışık olduğu için güven düşük.
 18.12 06:12 N  GPT news failed: OpenAI account problem: 429 credit_balance_exhausted: You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settin
@@ -172,6 +170,8 @@ Son işlemler:
 18.12 06:36 N  NEWS (6 new) score -0.10 conf 0.35: Haberler karışık: Fed'in sıkılaşma beklentisi ve UBS'nin iki ek faiz artışı öngörüsü altın için baskı yaratıyor, ancak DXY'nin 20 aylık zirveden geri çekilmesi ve İran savaşı/Orta Doğu'daki nakliye saldırılarından kaynaklanan güvenli liman talebi destekleyici. Çoğu başlık eski veya fiyatlanmış olduğundan net yön zayıf ve güven düşük.
 18.12 11:57 N  GPT news failed: OpenAI account problem: 429 credit_balance_exhausted: You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settin
 18.12 11:57 N  NEWS (43 new) score -0.45 conf 0.60: Fed faiz artırımı beklentileri ve güçlenen dolar altını baskılıyor; gümüş ve altın haftalık kayıp yönünde, "Gold Holds Above $3,650 as Rate-Hike Views Weigh" gibi başlıklar negatif. İran savaşı ve Ukrayna gelişmeleri güvenli liman talebini destekleyebilir, ancak bu haberler büyük ölçüde fiyatlanmış ve yeni bir tırmanış sinyali zayıf, bu nedenle etkisi sınırlı.
+18.12 12:09 N  GPT news failed: OpenAI account problem: 429 credit_balance_exhausted: You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settin
+18.12 12:09 N  NEWS (7 new) score -0.10 conf 0.35: Haberlerin çoğu eski veya zaten fiyatlanmış; Fed faiz artırımı beklentileri ve "Fed rétorique" kaynaklı güçlü dolar/gümüşteki düşüş altın için hafif negatif. Buna karşılık doların son saatlerde zayıflaması ve İran savaşı/jeopolitik risklerin sürmesi kısmen destekleyici olduğundan etki sınırlı ve karışık.
 ```
 
 Günlük analiz raporları: `reports/` klasörü. Ayarlar: `config.yaml`.
