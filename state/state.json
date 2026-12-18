@@ -236,10 +236,6 @@
   },
   "equity_curve": [
    [
-    1796226158,
-    5145.97
-   ],
-   [
     1796226378,
     5145.97
    ],
@@ -12234,6 +12230,10 @@
    [
     1797625104,
     5276.87
+   ],
+   [
+    1797625290,
+    5276.87
    ]
   ],
   "archive": [
@@ -15308,10 +15308,6 @@
   },
   "equity_curve": [
    [
-    1796226158,
-    4868.5
-   ],
-   [
     1796226378,
     4868.5
    ],
@@ -27306,35 +27302,29 @@
    [
     1797625104,
     4868.5
+   ],
+   [
+    1797625290,
+    4868.5
    ]
   ],
   "news": {
-   "score": -0.5,
-   "confidence": 0.6,
-   "reason": "Haberlerin a\u011f\u0131rl\u0131\u011f\u0131 \u015fahin Fed beklentilerine ve g\u00fc\u00e7lenen dolara i\u015faret ediyor; alt\u0131n \u00fcst \u00fcste ikinci haftal\u0131k d\u00fc\u015f\u00fc\u015fe haz\u0131rlan\u0131yor. \u0130ran sava\u015f\u0131 ve yeni yapt\u0131r\u0131mlar jeopolitik destek sa\u011flasa da bu etki b\u00fcy\u00fck \u00f6l\u00e7\u00fcde fiyatlanm\u0131\u015f g\u00f6r\u00fcn\u00fcyor.",
+   "score": -0.25,
+   "confidence": 0.4,
+   "reason": "Ana bask\u0131 fakt\u00f6r\u00fc \u015fahin Fed beklentileri ve dolardaki toparlanma; alt\u0131n haftal\u0131k ikinci d\u00fc\u015f\u00fc\u015f\u00fcne gidiyor. Yeni gelen \u0130ran ve Rusya yapt\u0131r\u0131mlar\u0131 (AB'nin 22. paketi, ABD'nin petrol/petrokimya yapt\u0131r\u0131mlar\u0131) jeopolitik risk primini k\u0131smen destekleyebilir, ancak bunlar b\u00fcy\u00fck \u00f6l\u00e7\u00fcde fiyatlanm\u0131\u015f ve yeni bir \u00e7at\u0131\u015fma eskalasyonu i\u00e7ermiyor; bu nedenle genel etki hafif negatif.",
    "n": 45,
-   "ts": 1797624566798,
-   "new_headlines": 43,
+   "ts": 1797625286423,
+   "new_headlines": 11,
    "key_events": [
-    "Reuters: \u015eahin Fed nedeniyle alt\u0131n ikinci haftal\u0131k d\u00fc\u015f\u00fc\u015fe haz\u0131rlan\u0131yor",
-    "Dolar toparlan\u0131yor (FXEmpire), faiz art\u0131\u015f\u0131 beklentileri g\u00fc\u00e7leniyor",
-    "Fed yetkilileri enflasyon konusunda uyar\u0131yor (Kaplan, 'enflasyonist zihniyet')",
-    "\u0130ran sava\u015f\u0131 ve ABD yapt\u0131r\u0131mlar\u0131: s\u0131n\u0131rl\u0131 g\u00fcvenli liman talebi"
+    "\u015eahin Fed beklentileri ve dolar toparlanmas\u0131 alt\u0131n\u0131 bask\u0131l\u0131yor",
+    "AB'nin 22. Rusya yapt\u0131r\u0131m paketi ve ABD'nin \u0130ran petrol yapt\u0131r\u0131mlar\u0131: s\u0131n\u0131rl\u0131 g\u00fcvenli liman deste\u011fi",
+    "Alt\u0131n haftal\u0131k ikinci d\u00fc\u015f\u00fc\u015fte; yerel alt\u0131n fiyat haberleri etkisiz"
    ],
    "gpt": null,
    "score_placeholder": "none",
    "score_note": "none"
   },
   "news_history": [
-   {
-    "ts": 1796113425402,
-    "score": -0.45,
-    "confidence": 0.6,
-    "reason": "Fed faiz art\u0131r\u0131m\u0131 beklentileri, g\u00fc\u00e7lenen dolar ve y\u00fckselen Hazine getirileri alt\u0131n \u00fczerinde bask\u0131 yarat\u0131yor; alt\u0131n ayr\u0131ca \u00fc\u00e7 ayl\u0131k d\u00fc\u015f\u00fc\u015f yolunda. \u0130ran sava\u015f\u0131 ve Ukrayna haberleri jeopolitik risk primi sa\u011flasa da, piyasada bu g\u00fcvenli liman talebinin alt\u0131n fiyat\u0131n\u0131 desteklemedi\u011fi g\u00f6r\u00fcl\u00fcyor.",
-    "new": 10,
-    "gpt_score": null,
-    "gpt_confidence": null
-   },
    {
     "ts": 1796114144146,
     "score": -0.4,
@@ -30025,39 +30015,55 @@
     "new": 43,
     "gpt_score": null,
     "gpt_confidence": null
+   },
+   {
+    "ts": 1797625286423,
+    "score": -0.25,
+    "confidence": 0.4,
+    "reason": "Ana bask\u0131 fakt\u00f6r\u00fc \u015fahin Fed beklentileri ve dolardaki toparlanma; alt\u0131n haftal\u0131k ikinci d\u00fc\u015f\u00fc\u015f\u00fcne gidiyor. Yeni gelen \u0130ran ve Rusya yapt\u0131r\u0131mlar\u0131 (AB'nin 22. paketi, ABD'nin petrol/petrokimya yapt\u0131r\u0131mlar\u0131) jeopolitik risk primini k\u0131smen destekleyebilir, ancak bunlar b\u00fcy\u00fck \u00f6l\u00e7\u00fcde fiyatlanm\u0131\u015f ve yeni bir \u00e7at\u0131\u015fma eskalasyonu i\u00e7ermiyor; bu nedenle genel etki hafif negatif.",
+    "new": 11,
+    "gpt_score": null,
+    "gpt_confidence": null
    }
   ],
   "news_calls": {
    "date": "2026-12-18",
-   "n": 23
+   "n": 24
   },
   "news_seen": [
+   "EU adopts 22nd package of sanctions against Russia - finchannel",
+   "State Department sanctions Iran\u2019s oil and petrochemical products trade - JNS",
+   "EU's 22nd Russia Sanctions Package: Key Business Impacts - Clark Hill",
+   "Exiting Sen. Joni Ernst blasts Pete Hegseth's 'blunders' in Iran war - The Des Moines Register",
    "I-80 Gold\u2019s Cove capital cost more than doubles - Mining.com",
    "This Year\u2019s Biggest News Stories, From Artificial Intelligence to the Iran War to America\u2019s 250th, as Told by WSJ - WSJ",
-   "UN peacekeepers to stay longer than year-end in Lebanon in compromise",
-   "Why America Hasn\u2019t Won a Protracted War in 80 Years - RealClearDefense",
+   "UN peacekeepers to phase out Lebanon withdrawal over next year",
+   "Iron ore price set for second weekly loss as hot metal output hits nine-month low - Mining.com",
    "Former Fed Official Kaplan Urges Central Bank To Confront Inflation - TradingView",
    "Opinion | The Fed\u2019s Inflation Target Will Hurt Our Kids - WSJ",
+   "How did international sanctions affect Rhodesia after the Unilateral Declaration of Independence? - Britannica",
    "Iran Sets Conditions for Ending War, FM Says - Caspian Post",
    "Gold set for second weekly fall as hawkish Fed keeps investors wary - Reuters",
    "'See Jesus Show Off': Churches Successfully Confront Chicago's Gun War - CBN News",
    "Gold Rate Today in Banswara, 19 Dec 2026 - Live 18K, 22K & 24K Gold Prices - Kotak Neo",
    "Black man stopped by police nearly a dozen times wins landmark Canada court case",
-   "Gold Rate Today in Andhra Pradesh, 18 Dec 2026 - Live 18K, 22K & 24K Gold Prices - Kotak Neo",
+   "Gold Rate Today in Cooch Behar, 18 Dec 2026 - Live 18K, 22K & 24K Gold Prices - Kotak Neo",
    "New US Sanctions Target Cuba\u2019s Reliance on Chinese Solar Panels - Bloomberg",
    "State Department expands Cuba sanctions against entities, individuals with financial ties to Havana - Washington Times",
-   "Foreign Affairs Council: Press remarks by High Representative Kaja Kallas upon arrival - EEAS",
    "Gold Rate Today in Janjgir (19 Dec 2026) - Kotak Neo",
    "Missile Defense Lessons From the Iran War for the Pacific Theater - The Diplomat \u2013 Asia-Pacific Current Affairs Magazine",
-   "Gold Rate Today in Jaipur, 18 Dec 2026 - Live 18K, 22K & 24K Gold Prices - Kotak Neo",
    "Ukraine war latest: Dobropillia cleared of Russian troops despite being outnumbered 4 to 1, Ukraine says - The Kyiv Independent",
+   "Gold Rate Today in Dimapur, 18 Dec 2026 - Live 18K, 22K & 24K Gold Prices - Kotak Neo",
+   "Gold prices surge to \u20b91.63 lakh per 10 grams: Experts predict a rally to \u20b91.70 lakh per 10 grams by December - Bhaskar English",
    "US issues new Iran-related sanctions targeting petroleum and petrochemical products trade - Middle East Eye",
    "Air Force officer explains decision to become a conscientious objector amid Iran war - Military Times",
    "CFOs Expect to Raise Prices 4.4% in 2027 as Inflation Sticks - WSJ",
    "Gold (XAUUSD), Silver, Platinum Forecasts \u2013 Gold Retreats As Dollar Rebounds - FXEmpire",
+   "Foreign Affairs Council: Press remarks by High Representative Kaja Kallas upon arrival - EEAS",
    "Ukraine strikes Russian bridge to Crimea, Russia says",
    "Gold Loses Shine As Hawkish Fed Bets Spark Second Weekly Drop: Should Buyers Step Back? - NDTV Profit",
    "Top Fed official warns of an 'inflationary mindset' as job candidates reject offers over pennies - Fortune",
+   "Gold Rate Today in India, 18 Dec 2026 - Live 18K, 22K & 24K Gold Prices - Kotak Neo",
    "New Report Reveals Who Is Profiting From Trump\u2019s Illegal War on Iran - Truthout",
    "Canadian dollar heads for weekly decline as interest-rate divergence weighs - Reuters",
    "US issues Iran-related sanctions targeting petroleum and petrochemical products trade - Reuters",
@@ -30065,23 +30071,14 @@
    "The Federal Reserve Act of 1913: A milestone in building the world\u2019s best financial system - George W. Bush Presidential Center",
    "Frank Talk: Gold is having its worst year since 2013. so why are Texas, China And Citi\u2019s wealthiest clients buying bars? - Proactive financial news",
    "Congress, Not Warsh, Raised Interest Rates - The Heritage Foundation",
-   "Gold Rate Today in West Bengal (18 Dec 2026) - Kotak Neo",
    "Lawyers for U.S. Attorney Andrew Boutros push for possible sanctions related to Broadview Six case be tossed - CBS News",
    "Gold Rate Today in Bathinda (18 Dec 2026) - Kotak Neo",
    "Lawyers for U.S. Attorney Andrew Boutros push for possible sanctions to be tossed - CBS News",
    "Sprott, Yellow Cake eye $10 billion uranium fund - Mining.com",
-   "Russia EU Sanctions Water Polo - GazetteXtra",
-   "Denmark Gets Freyja Anti-Ballistic Missile System Project Office - Aviation Week",
-   "US Imposes New Sanctions on Iran - WANA News Agency",
-   "A $71 Million Hole? One Gold Miner's Costly Timing - U.S. Gold Bureau",
-   "Miliband warns US against renewing hostilities against Iran - The Guardian",
-   "\u2018The Fed is fighting a boom it mistakes for inflation,\u2019 says Wellington-Altus\u2019s James E. Thorne - TradingView",
-   "Russian BITs chill EU regulation as Fridman and Usmanov removed from EU\u2019s Russia sanctions list - International Institute for Sustainable Development"
+   "Denmark Gets Freyja Anti-Ballistic Missile System Project Office - Aviation Week"
   ]
  },
  "log": [
-  "10.12 23:47 B6  CLOSE long AAPL seans sonu: -1746.03 USD",
-  "10.12 23:47 B6  CLOSE long QQQ seans sonu: -2383.36 USD",
   "10.12 23:47 B6  CLOSE short SPY seans sonu: +3097.50 USD",
   "10.12 23:47 B6  seans kapan\u0131\u015f\u0131: t\u00fcm pozisyonlar kapat\u0131ld\u0131",
   "10.12 23:47 AF  KAPANDI GBPUSD short time limit: -0.10 USD (g\u00f6lge hesap, bakiye 8.44)",
@@ -30379,7 +30376,9 @@
   "18.12 23:09 N  GPT news failed: OpenAI account problem: 429 credit_balance_exhausted: You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settin",
   "18.12 23:09 N  NEWS (43 new) score -0.50 conf 0.60: Haberlerin a\u011f\u0131rl\u0131\u011f\u0131 \u015fahin Fed beklentilerine ve g\u00fc\u00e7lenen dolara i\u015faret ediyor; alt\u0131n \u00fcst \u00fcste ikinci haftal\u0131k d\u00fc\u015f\u00fc\u015fe haz\u0131rlan\u0131yor. \u0130ran sava\u015f\u0131 ve yeni yapt\u0131r\u0131mlar jeopolitik destek sa\u011flasa da bu etki b\u00fcy\u00fck \u00f6l\u00e7\u00fcde fiyatlanm\u0131\u015f g\u00f6r\u00fcn\u00fcyor.",
   "18.12 23:09 B6  GPT cevap vermedi: OpenAI account problem: 429 credit_balance_exhausted: You have no credits remaining. Add credits to continue using the A",
-  "18.12 23:09 B6  karar turu: Claude \u00abPiyasa g\u00fcn\u00fc g\u00fc\u00e7l\u00fc kapatt\u0131 ancak saat 16:09 itibar\u0131yla normal seans bitti; d\u00fc\u015f\u00fck likiditeli mesai sonras\u0131 i\u015flemlerde yeni pozisyon a\u00e7mak i\u00e7in yeterli avantaj g\u00f6rm\u00fcyorum.\u00bb / GPT \u00ab-\u00bb"
+  "18.12 23:09 B6  karar turu: Claude \u00abPiyasa g\u00fcn\u00fc g\u00fc\u00e7l\u00fc kapatt\u0131 ancak saat 16:09 itibar\u0131yla normal seans bitti; d\u00fc\u015f\u00fck likiditeli mesai sonras\u0131 i\u015flemlerde yeni pozisyon a\u00e7mak i\u00e7in yeterli avantaj g\u00f6rm\u00fcyorum.\u00bb / GPT \u00ab-\u00bb",
+  "18.12 23:21 N  GPT news failed: OpenAI account problem: 429 credit_balance_exhausted: You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settin",
+  "18.12 23:21 N  NEWS (11 new) score -0.25 conf 0.40: Ana bask\u0131 fakt\u00f6r\u00fc \u015fahin Fed beklentileri ve dolardaki toparlanma; alt\u0131n haftal\u0131k ikinci d\u00fc\u015f\u00fc\u015f\u00fcne gidiyor. Yeni gelen \u0130ran ve Rusya yapt\u0131r\u0131mlar\u0131 (AB'nin 22. paketi, ABD'nin petrol/petrokimya yapt\u0131r\u0131mlar\u0131) jeopolitik risk primini k\u0131smen destekleyebilir, ancak bunlar b\u00fcy\u00fck \u00f6l\u00e7\u00fcde fiyatlanm\u0131\u015f ve yeni bir \u00e7at\u0131\u015fma eskalasyonu i\u00e7ermiyor; bu nedenle genel etki hafif negatif."
  ],
  "gold_big": {
   "account": {
@@ -30566,10 +30565,6 @@
   },
   "equity_curve": [
    [
-    1796226158,
-    4963.78
-   ],
-   [
     1796226378,
     4963.78
    ],
@@ -42563,6 +42558,10 @@
    ],
    [
     1797625104,
+    4963.78
+   ],
+   [
+    1797625290,
     4963.78
    ]
   ],
@@ -42678,10 +42677,6 @@
   },
   "equity_curve": [
    [
-    1796226158,
-    4975.18
-   ],
-   [
     1796226378,
     4975.18
    ],
@@ -54675,6 +54670,10 @@
    ],
    [
     1797625104,
+    4975.18
+   ],
+   [
+    1797625290,
     4975.18
    ]
   ],
@@ -54760,10 +54759,6 @@
   },
   "equity_curve": [
    [
-    1796226158,
-    4993.28
-   ],
-   [
     1796226378,
     4993.28
    ],
@@ -66757,6 +66752,10 @@
    ],
    [
     1797625104,
+    4993.28
+   ],
+   [
+    1797625290,
     4993.28
    ]
   ]
@@ -66967,10 +66966,6 @@
   },
   "equity_curve": [
    [
-    1796226158,
-    4969.22
-   ],
-   [
     1796226378,
     4969.22
    ],
@@ -78964,6 +78959,10 @@
    ],
    [
     1797625104,
+    4969.22
+   ],
+   [
+    1797625290,
     4969.22
    ]
   ],
@@ -83251,10 +83250,6 @@
    "last_check_ms": 0
   },
   "equity_curve": [
-   [
-    1796226158,
-    5297.35
-   ],
    [
     1796226378,
     5297.35
@@ -95250,6 +95245,10 @@
    [
     1797625104,
     4891.76
+   ],
+   [
+    1797625290,
+    4891.76
    ]
   ],
   "news_calls": {
@@ -96984,10 +96983,6 @@
    "equity": 124823.44
   },
   "equity_curve": [
-   [
-    1796226158,
-    128183.18
-   ],
    [
     1796226378,
     128183.18
@@ -108983,6 +108978,10 @@
    [
     1797625104,
     124823.44
+   ],
+   [
+    1797625290,
+    124823.44
    ]
   ],
   "open": {},
@@ -109165,10 +109164,6 @@
    "last_check_ms": 0
   },
   "equity_curve": [
-   [
-    1796226158,
-    4876.96
-   ],
    [
     1796226378,
     4876.96
@@ -121163,6 +121158,10 @@
    ],
    [
     1797625104,
+    4876.96
+   ],
+   [
+    1797625290,
     4876.96
    ]
   ],
@@ -121421,10 +121420,6 @@
   },
   "equity_curve": [
    [
-    1796226158,
-    100
-   ],
-   [
     1796226378,
     100
    ],
@@ -133418,6 +133413,10 @@
    ],
    [
     1797625104,
+    100
+   ],
+   [
+    1797625290,
     100
    ]
   ],
@@ -136415,6 +136414,10 @@
    [
     1797625104,
     5.53
+   ],
+   [
+    1797625290,
+    5.53
    ]
   ],
   "day": {
@@ -138896,6 +138899,10 @@
    ],
    [
     1797625104,
+    10
+   ],
+   [
+    1797625290,
     10
    ]
   ],
@@ -141488,6 +141495,10 @@
    ],
    [
     1797625104,
+    7.58
+   ],
+   [
+    1797625290,
     7.58
    ]
   ],

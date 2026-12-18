@@ -1,7 +1,7 @@
 # trade-lab — SANAL işlem denemesi
 
 > ⚠️ Bu tamamen **sanal (paper) trading**. Hiçbir borsaya emir gitmez, gerçek para yoktur.
-> Son güncelleme: 18.12.2026 23:18 (İstanbul)
+> Son güncelleme: 18.12.2026 23:21 (İstanbul)
 
 ## Bot A — Kripto 1 saatlik trend (x1)
 
@@ -35,7 +35,7 @@ Son işlemler:
 
 **Hesap değeri: 4,891.76 $** (başlangıç 5,000 $, -108.24 $ / %-2.16)
 
-Son haber analizi (18.12 23:09): Claude puan **-0.50**, güven 0.60 — Haberlerin ağırlığı şahin Fed beklentilerine ve güçlenen dolara işaret ediyor; altın üst üste ikinci haftalık düşüşe hazırlanıyor. İran savaşı ve yeni yaptırımlar jeopolitik destek sağlasa da bu etki büyük ölçüde fiyatlanmış görünüyor.
+Son haber analizi (18.12 23:21): Claude puan **-0.25**, güven 0.40 — Ana baskı faktörü şahin Fed beklentileri ve dolardaki toparlanma; altın haftalık ikinci düşüşüne gidiyor. Yeni gelen İran ve Rusya yaptırımları (AB'nin 22. paketi, ABD'nin petrol/petrokimya yaptırımları) jeopolitik risk primini kısmen destekleyebilir, ancak bunlar büyük ölçüde fiyatlanmış ve yeni bir çatışma eskalasyonu içermiyor; bu nedenle genel etki hafif negatif.
 
 Son işlemler:
 
@@ -157,8 +157,6 @@ Son işlemler:
 ## Son olaylar
 
 ```
-18.12 19:16 AF  Fable BTC: işlem yok, bekle. 1 saatlik trend aşağı olsa da fiyat sert bir tepkiyle 1s EMA50'nin üstüne çıktı ve 12 saatlik zirveyi yeni yaptı; dönüş sinyali tek bir 15 d
-18.12 19:16 AG  GPT cevap vermedi: OpenAI account problem: 429 credit_balance_exhausted: You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settin
 18.12 19:16 AD  DeepSeek BTC: short dedi ama en küçük işlem bile risk sınırını aşıyor, açılmadı
 18.12 19:18 N  GPT news failed: OpenAI account problem: 429 credit_balance_exhausted: You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settin
 18.12 19:18 N  NEWS (8 new) score -0.50 conf 0.60: 
@@ -172,6 +170,8 @@ Son işlemler:
 18.12 23:09 N  NEWS (43 new) score -0.50 conf 0.60: Haberlerin ağırlığı şahin Fed beklentilerine ve güçlenen dolara işaret ediyor; altın üst üste ikinci haftalık düşüşe hazırlanıyor. İran savaşı ve yeni yaptırımlar jeopolitik destek sağlasa da bu etki büyük ölçüde fiyatlanmış görünüyor.
 18.12 23:09 B6  GPT cevap vermedi: OpenAI account problem: 429 credit_balance_exhausted: You have no credits remaining. Add credits to continue using the A
 18.12 23:09 B6  karar turu: Claude «Piyasa günü güçlü kapattı ancak saat 16:09 itibarıyla normal seans bitti; düşük likiditeli mesai sonrası işlemlerde yeni pozisyon açmak için yeterli avantaj görmüyorum.» / GPT «-»
+18.12 23:21 N  GPT news failed: OpenAI account problem: 429 credit_balance_exhausted: You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settin
+18.12 23:21 N  NEWS (11 new) score -0.25 conf 0.40: Ana baskı faktörü şahin Fed beklentileri ve dolardaki toparlanma; altın haftalık ikinci düşüşüne gidiyor. Yeni gelen İran ve Rusya yaptırımları (AB'nin 22. paketi, ABD'nin petrol/petrokimya yaptırımları) jeopolitik risk primini kısmen destekleyebilir, ancak bunlar büyük ölçüde fiyatlanmış ve yeni bir çatışma eskalasyonu içermiyor; bu nedenle genel etki hafif negatif.
 ```
 
 Günlük analiz raporları: `reports/` klasörü. Ayarlar: `config.yaml`.
