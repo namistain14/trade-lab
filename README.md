@@ -1,7 +1,7 @@
 # trade-lab — SANAL işlem denemesi
 
 > ⚠️ Bu tamamen **sanal (paper) trading**. Hiçbir borsaya emir gitmez, gerçek para yoktur.
-> Son güncelleme: 18.12.2026 12:30 (İstanbul)
+> Son güncelleme: 18.12.2026 12:33 (İstanbul)
 
 ## Bot A — Kripto 1 saatlik trend (x1)
 
@@ -35,7 +35,7 @@ Son işlemler:
 
 **Hesap değeri: 4,891.76 $** (başlangıç 5,000 $, -108.24 $ / %-2.16)
 
-Son haber analizi (18.12 12:21): Claude puan **-0.30**, güven 0.40 — Altın için hafif negatif görünüm: Fed faiz artırımı beklentileri ve güçlenen dolar (gümüşte gördüğümüz sert düşüş ve DXY'deki yükseliş) altını baskılıyor, Ukrayna'da ateşkes ihtimali ve Ukrayna-Rusya esir takası güvenli liman talebini azaltıyor. Kuzey Kore ve Japonya'ya ilişkin jeopolitik gerilim söylemleri ise sınırlı etki yaratmaya aday; BoE'nin %4'te sabit tutması ise nötr. Birçok haber eski veya fiyatlanmış olduğu için güven orta düzeyde.
+Son haber analizi (18.12 12:33): Claude puan **-0.25**, güven 0.45 — Dolar toparlanıyor ve Fed söylemi altın için baskı yaratıyor; gümüş de dolar gücü nedeniyle 43 doların altına indi. Ukrayna'nın Kerç köprüsüne saldırısı gibi jeopolitik haberler sınırlı bir güvenli liman talebi yaratabilir, ancak etkisi zayıf ve büyük ölçüde fiyatlanmış durumda. Trump'ın Fed Başkanı Warsh'tan memnuniyetsizliği gevşemeye dair bir beklenti oluşturabilir, ama bu sinyal dolar ve faiz etkisinin gerisinde kalıyor.
 
 Son işlemler:
 
@@ -157,8 +157,6 @@ Son işlemler:
 ## Son olaylar
 
 ```
-18.12 06:24 N  NEWS (10 new) score -0.15 conf 0.40: Fed sıkılaştırma beklentileri ve haftalık düşüş eğilimi altın için baskılayıcı, ancak doların 20 aylık zirvesinden geri çekilmesi ve Asya işleminde spot altının 3.700 dolar seviyesine toparlanması kısa vadede destek sağlıyor. İran savaşının sürmesi güvenli liman talebini canlı tutsa da etkisi fiyatlanmış ve sinyaller karışık olduğu için yönsel etki sınırlı kalıyor.
-18.12 06:31 AF  Fable GBPUSD: işlem yok, bekle. Saatlik düşüş trendi zayıflamış, fiyat EMA50 üzerinde ve BoE'nin şahin duruşu ile zayıflayan dolar short fikrine ters; Asya seansında dar ba
 18.12 06:31 AG  GPT cevap vermedi: OpenAI account problem: 429 credit_balance_exhausted: You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settin
 18.12 06:31 AD  DeepSeek GBPUSD: işlem yok, bekle. Haberler (şahin BoE, dolar endeksinde gerileme) GBP/USD'yi desteklerken 4 saatlik trend belirsiz ve 15 dakikalık dönüş sinyali tek başına ke
 18.12 06:36 N  GPT news failed: OpenAI account problem: 429 credit_balance_exhausted: You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settin
@@ -172,6 +170,8 @@ Son işlemler:
 18.12 12:17 AD  DeepSeek cevap vermedi: Expecting value: line 1 column 1 (char 0)
 18.12 12:21 N  GPT news failed: OpenAI account problem: 429 credit_balance_exhausted: You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settin
 18.12 12:21 N  NEWS (9 new) score -0.30 conf 0.40: Altın için hafif negatif görünüm: Fed faiz artırımı beklentileri ve güçlenen dolar (gümüşte gördüğümüz sert düşüş ve DXY'deki yükseliş) altını baskılıyor, Ukrayna'da ateşkes ihtimali ve Ukrayna-Rusya esir takası güvenli liman talebini azaltıyor. Kuzey Kore ve Japonya'ya ilişkin jeopolitik gerilim söylemleri ise sınırlı etki yaratmaya aday; BoE'nin %4'te sabit tutması ise nötr. Birçok haber eski veya fiyatlanmış olduğu için güven orta düzeyde.
+18.12 12:33 N  GPT news failed: OpenAI account problem: 429 credit_balance_exhausted: You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settin
+18.12 12:33 N  NEWS (8 new) score -0.25 conf 0.45: Dolar toparlanıyor ve Fed söylemi altın için baskı yaratıyor; gümüş de dolar gücü nedeniyle 43 doların altına indi. Ukrayna'nın Kerç köprüsüne saldırısı gibi jeopolitik haberler sınırlı bir güvenli liman talebi yaratabilir, ancak etkisi zayıf ve büyük ölçüde fiyatlanmış durumda. Trump'ın Fed Başkanı Warsh'tan memnuniyetsizliği gevşemeye dair bir beklenti oluşturabilir, ama bu sinyal dolar ve faiz etkisinin gerisinde kalıyor.
 ```
 
 Günlük analiz raporları: `reports/` klasörü. Ayarlar: `config.yaml`.
