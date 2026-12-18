@@ -1,7 +1,7 @@
 # trade-lab — SANAL işlem denemesi
 
 > ⚠️ Bu tamamen **sanal (paper) trading**. Hiçbir borsaya emir gitmez, gerçek para yoktur.
-> Son güncelleme: 18.12.2026 12:42 (İstanbul)
+> Son güncelleme: 18.12.2026 12:45 (İstanbul)
 
 ## Bot A — Kripto 1 saatlik trend (x1)
 
@@ -35,7 +35,7 @@ Son işlemler:
 
 **Hesap değeri: 4,891.76 $** (başlangıç 5,000 $, -108.24 $ / %-2.16)
 
-Son haber analizi (18.12 12:33): Claude puan **-0.25**, güven 0.45 — Dolar toparlanıyor ve Fed söylemi altın için baskı yaratıyor; gümüş de dolar gücü nedeniyle 43 doların altına indi. Ukrayna'nın Kerç köprüsüne saldırısı gibi jeopolitik haberler sınırlı bir güvenli liman talebi yaratabilir, ancak etkisi zayıf ve büyük ölçüde fiyatlanmış durumda. Trump'ın Fed Başkanı Warsh'tan memnuniyetsizliği gevşemeye dair bir beklenti oluşturabilir, ama bu sinyal dolar ve faiz etkisinin gerisinde kalıyor.
+Son haber analizi (18.12 12:45): Claude puan **-0.45**, güven 0.60 — Fed faiz artırımı beklentileri ve güçlenen dolar altını baskılıyor; BOJ'un faiz artırımı ve Warsh'a yönelik Trump'ın hayal kırıklığı, Fed'in gevşemeyeceği yönünde algıyı güçlendiriyor. Ukrayna/İran kaynaklı jeopolitik riskler güvenli liman talebi yaratabilir ancak haberlerin çoğu bilinen ve fiyatlanmış gelişmeler, bu nedenle etkisi sınırlı kalıyor.
 
 Son işlemler:
 
@@ -157,8 +157,6 @@ Son işlemler:
 ## Son olaylar
 
 ```
-18.12 06:31 AG  GPT cevap vermedi: OpenAI account problem: 429 credit_balance_exhausted: You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settin
-18.12 06:31 AD  DeepSeek GBPUSD: işlem yok, bekle. Haberler (şahin BoE, dolar endeksinde gerileme) GBP/USD'yi desteklerken 4 saatlik trend belirsiz ve 15 dakikalık dönüş sinyali tek başına ke
 18.12 06:36 N  GPT news failed: OpenAI account problem: 429 credit_balance_exhausted: You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settin
 18.12 06:36 N  NEWS (6 new) score -0.10 conf 0.35: Haberler karışık: Fed'in sıkılaşma beklentisi ve UBS'nin iki ek faiz artışı öngörüsü altın için baskı yaratıyor, ancak DXY'nin 20 aylık zirveden geri çekilmesi ve İran savaşı/Orta Doğu'daki nakliye saldırılarından kaynaklanan güvenli liman talebi destekleyici. Çoğu başlık eski veya fiyatlanmış olduğundan net yön zayıf ve güven düşük.
 18.12 11:57 N  GPT news failed: OpenAI account problem: 429 credit_balance_exhausted: You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settin
@@ -172,6 +170,8 @@ Son işlemler:
 18.12 12:21 N  NEWS (9 new) score -0.30 conf 0.40: Altın için hafif negatif görünüm: Fed faiz artırımı beklentileri ve güçlenen dolar (gümüşte gördüğümüz sert düşüş ve DXY'deki yükseliş) altını baskılıyor, Ukrayna'da ateşkes ihtimali ve Ukrayna-Rusya esir takası güvenli liman talebini azaltıyor. Kuzey Kore ve Japonya'ya ilişkin jeopolitik gerilim söylemleri ise sınırlı etki yaratmaya aday; BoE'nin %4'te sabit tutması ise nötr. Birçok haber eski veya fiyatlanmış olduğu için güven orta düzeyde.
 18.12 12:33 N  GPT news failed: OpenAI account problem: 429 credit_balance_exhausted: You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settin
 18.12 12:33 N  NEWS (8 new) score -0.25 conf 0.45: Dolar toparlanıyor ve Fed söylemi altın için baskı yaratıyor; gümüş de dolar gücü nedeniyle 43 doların altına indi. Ukrayna'nın Kerç köprüsüne saldırısı gibi jeopolitik haberler sınırlı bir güvenli liman talebi yaratabilir, ancak etkisi zayıf ve büyük ölçüde fiyatlanmış durumda. Trump'ın Fed Başkanı Warsh'tan memnuniyetsizliği gevşemeye dair bir beklenti oluşturabilir, ama bu sinyal dolar ve faiz etkisinin gerisinde kalıyor.
+18.12 12:45 N  GPT news failed: OpenAI account problem: 429 credit_balance_exhausted: You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settin
+18.12 12:45 N  NEWS (7 new) score -0.45 conf 0.60: Fed faiz artırımı beklentileri ve güçlenen dolar altını baskılıyor; BOJ'un faiz artırımı ve Warsh'a yönelik Trump'ın hayal kırıklığı, Fed'in gevşemeyeceği yönünde algıyı güçlendiriyor. Ukrayna/İran kaynaklı jeopolitik riskler güvenli liman talebi yaratabilir ancak haberlerin çoğu bilinen ve fiyatlanmış gelişmeler, bu nedenle etkisi sınırlı kalıyor.
 ```
 
 Günlük analiz raporları: `reports/` klasörü. Ayarlar: `config.yaml`.
