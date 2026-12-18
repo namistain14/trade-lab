@@ -1,7 +1,7 @@
 # trade-lab — SANAL işlem denemesi
 
 > ⚠️ Bu tamamen **sanal (paper) trading**. Hiçbir borsaya emir gitmez, gerçek para yoktur.
-> Son güncelleme: 18.12.2026 23:54 (İstanbul)
+> Son güncelleme: 18.12.2026 23:57 (İstanbul)
 
 ## Bot A — Kripto 1 saatlik trend (x1)
 
@@ -35,7 +35,7 @@ Son işlemler:
 
 **Hesap değeri: 4,891.76 $** (başlangıç 5,000 $, -108.24 $ / %-2.16)
 
-Son haber analizi (18.12 23:45): Claude puan **-0.60**, güven 0.60 — Şahin Fed beklentisi, güçlenen dolar (BOJ faiz artırımı sonrası yen zayıflarken dolar 2023'ten bu yana en iyi seriyi yaşıyor) ve küresel faiz artırımlarının etkisi altlık fiyatını baskılıyor; altın haftalık ikinci kaybını yaşıyor. İran savaşı gibi jeopolitik gerilim güvenli liman talebini destekleyebilse de mevcut haberlerde bu etki faiz/dolar baskısının gerisinde kalıyor. Bazı haberler (haftalık düşüş raporları) zaten fiyatlanmış olduğundan güven orta düzeyde.
+Son haber analizi (18.12 23:57): Claude puan **-0.50**, güven 0.60 — Haberlerin ağırlığı altın için baskılayıcı: Fed'in şahin tutumu, küresel faiz artışları ve güçlenen dolar (BOJ artışı sonrası dolar 2023'ten bu yana en iyi performansını gösteriyor) altını iki haftalık düşüşe sürüklüyor. Küba'ya yönelik ABD askeri hazırlığı gibi jeopolitik gelişmeler sınırlı bir güvenli liman talebi yaratabilir, ancak bu etki şahin Fed beklentilerini dengeleyecek güçte görünmüyor; birçok haber zaten fiyatlanmış durumda.
 
 Son işlemler:
 
@@ -157,8 +157,6 @@ Son işlemler:
 ## Son olaylar
 
 ```
-18.12 19:18 B6  karar turu: Claude «Piyasa öğlen saatlerinde istikrarlı şekilde yükseliyor; geride kalan güçlü isimlerde seçici alım, aşırı yükselmişlerde temkin mantıklı.» / GPT «-»
-18.12 19:30 N  GPT news failed: OpenAI account problem: 429 credit_balance_exhausted: You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settin
 18.12 19:30 N  NEWS (7 new) score -0.50 conf 0.60: Fed'in faiz artırım beklentileri ve Williams'ın sert açıklamaları ile güçlenen dolar, altın üzerinde baskı yaratıyor; altın vadeli işlemleri de %2'ye yakın düştü. Ukrayna'nın bayram ateşkesi önerisi jeopolitik güvenli liman talebini biraz azaltıyor, ancak yeni haberlerin çoğu doğrudan altını etkilemiyor ve bazı haberler (ör. "gold surge" başlığı) eski veriye dayanıyor, bu yüzden güven orta düzeyde.
 18.12 19:30 B6  GPT cevap vermedi: OpenAI account problem: 429 credit_balance_exhausted: You have no credits remaining. Add credits to continue using the A
 18.12 19:30 B6  karar turu: Claude «Endeksler gün boyu istikrarlı yükselişte ve risk iştahı güçlü; geride kalan ya da trendi sağlam hisselerde long yönü avantajlı görünüyor.» / GPT «-»
@@ -172,6 +170,8 @@ Son işlemler:
 18.12 23:33 N  NEWS (10 new) score -0.35 conf 0.50: Haberlerin çoğu şahin Fed beklentilerini, küresel faiz artışlarını ve güçlü doların toparlanmasını öne çıkarıyor; altın üst üste ikinci haftasını düşüşle kapatıyor. İran savaşı ve yaptırım haberleri güvenli liman talebini bir miktar destekliyor olsa da bunlar büyük ölçüde fiyatlanmış ve yeni bir tırmanma işareti yok. Dolar aşırı alım sinyali içeren "toparlanma" yorumu kısa vadede sınırlı bir yukarı yönlü ihtimal sunuyor, ancak genel eğilim aşağı yönlü.
 18.12 23:45 N  GPT news failed: OpenAI account problem: 429 credit_balance_exhausted: You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settin
 18.12 23:45 N  NEWS (15 new) score -0.60 conf 0.60: Şahin Fed beklentisi, güçlenen dolar (BOJ faiz artırımı sonrası yen zayıflarken dolar 2023'ten bu yana en iyi seriyi yaşıyor) ve küresel faiz artırımlarının etkisi altlık fiyatını baskılıyor; altın haftalık ikinci kaybını yaşıyor. İran savaşı gibi jeopolitik gerilim güvenli liman talebini destekleyebilse de mevcut haberlerde bu etki faiz/dolar baskısının gerisinde kalıyor. Bazı haberler (haftalık düşüş raporları) zaten fiyatlanmış olduğundan güven orta düzeyde.
+18.12 23:57 N  GPT news failed: OpenAI account problem: 429 credit_balance_exhausted: You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settin
+18.12 23:57 N  NEWS (12 new) score -0.50 conf 0.60: Haberlerin ağırlığı altın için baskılayıcı: Fed'in şahin tutumu, küresel faiz artışları ve güçlenen dolar (BOJ artışı sonrası dolar 2023'ten bu yana en iyi performansını gösteriyor) altını iki haftalık düşüşe sürüklüyor. Küba'ya yönelik ABD askeri hazırlığı gibi jeopolitik gelişmeler sınırlı bir güvenli liman talebi yaratabilir, ancak bu etki şahin Fed beklentilerini dengeleyecek güçte görünmüyor; birçok haber zaten fiyatlanmış durumda.
 ```
 
 Günlük analiz raporları: `reports/` klasörü. Ayarlar: `config.yaml`.
