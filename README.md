@@ -1,7 +1,7 @@
 # trade-lab — SANAL işlem denemesi
 
 > ⚠️ Bu tamamen **sanal (paper) trading**. Hiçbir borsaya emir gitmez, gerçek para yoktur.
-> Son güncelleme: 18.12.2026 03:08 (İstanbul)
+> Son güncelleme: 18.12.2026 03:11 (İstanbul)
 
 ## Bot A — Kripto 1 saatlik trend (x1)
 
@@ -35,7 +35,7 @@ Son işlemler:
 
 **Hesap değeri: 4,891.76 $** (başlangıç 5,000 $, -108.24 $ / %-2.16)
 
-Son haber analizi (18.12 02:59): Claude puan **+0.10**, güven 0.30 — Dolar zayıflaması ve kısa pozisyon kapanışları altın için destekleyici, ancak Fed'de sıkılaştırma beklentileri ve yüksek Treasury getirileri kazançları sınırlıyor. Jeopolitik haberler (İran savaşı, Ukrayna) büyük ölçüde zaten fiyatlanmış ve yeni bir tırmanış içermiyor, bu nedenle net etki hafif pozitif ama belirsiz.
+Son haber analizi (18.12 03:11): Claude puan **+0.15**, güven 0.35 — Dolar zayıflığı ve BoE'nin faizi sabit tutmasının ardından altın toparlanıyor, bu da kısa vadede hafif yükseliş eğilimi yaratıyor. Ancak Fed'in daha sıkı para politikası beklentileri (AI veri merkezlerinin enflasyonu artırdığı yorumu) kazançları sınırlıyor; jeopolitik risk haberleri ise büyük ölçüde fiyatlanmış ve yeni bir tırmanış içermiyor.
 
 Son işlemler:
 
@@ -157,8 +157,6 @@ Son işlemler:
 ## Son olaylar
 
 ```
-17.12 23:31 AF  Fable GBPUSD: işlem yok, bekle. 1 saatlik düşüş trendi zayıflıyor; fiyat BoE sonrası dipten güçlü toparlanıp 12 saatlik zirveye dayandı ve şahin BoE haberi ile dolar zayıfl
-17.12 23:31 AG  GPT cevap vermedi: OpenAI account problem: 429 credit_balance_exhausted: You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settin
 17.12 23:31 AD  DeepSeek GBPUSD: işlem yok, bekle. 4 saatlik yön belirsiz, 1 saatlik düşüşe rağmen fiyat 12 saatlik direncin hemen altında güçlü toparlandı; haber akışı karışık. Net kenar yok
 17.12 23:37 N  GPT news failed: OpenAI account problem: 429 credit_balance_exhausted: You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settin
 17.12 23:37 N  NEWS (6 new) score +0.30 conf 0.45: Yeni başlıklar hafif boğa yönlü: Trump'ın Fed'in Warsh'a hayal kırıklığı ve faiz indirimi talebi gevşeme beklentisini destekliyor, gümüş ve değerli metallerdeki toparlanma ile İran'ın tanker saldırıları jeopolitik talebi canlı tutuyor. Buna karşılık enflasyonun %3,7'ye çıkması Fed'i sıkı tutabilir, Avustralya'nın altın satışı ve birçok başlığın eski/fiyatlanmış olması sinyali zayıflatıyor.
@@ -172,6 +170,8 @@ Son işlemler:
 18.12 02:47 N  NEWS (44 new) score +0.15 conf 0.40: Dolar zayıflığı ve kısa vadeli short kapamaları altın için destekleyici, ancak Fed yetkililerinin daha fazla sıkılaştırma çağrısı ve sıkı faiz beklentileri yukarı yönlü hareketi sınırlıyor. Başlıklardaki fiyat seviyeleri (3.700 ve 4.000 dolar) tutarsız olduğundan ve jeopolitik haberler büyük ölçüde zaten fiyatlanmış olduğundan güven düşük tutuldu.
 18.12 02:59 N  GPT news failed: OpenAI account problem: 429 credit_balance_exhausted: You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settin
 18.12 02:59 N  NEWS (8 new) score +0.10 conf 0.30: Dolar zayıflaması ve kısa pozisyon kapanışları altın için destekleyici, ancak Fed'de sıkılaştırma beklentileri ve yüksek Treasury getirileri kazançları sınırlıyor. Jeopolitik haberler (İran savaşı, Ukrayna) büyük ölçüde zaten fiyatlanmış ve yeni bir tırmanış içermiyor, bu nedenle net etki hafif pozitif ama belirsiz.
+18.12 03:11 N  GPT news failed: OpenAI account problem: 429 credit_balance_exhausted: You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settin
+18.12 03:11 N  NEWS (15 new) score +0.15 conf 0.35: Dolar zayıflığı ve BoE'nin faizi sabit tutmasının ardından altın toparlanıyor, bu da kısa vadede hafif yükseliş eğilimi yaratıyor. Ancak Fed'in daha sıkı para politikası beklentileri (AI veri merkezlerinin enflasyonu artırdığı yorumu) kazançları sınırlıyor; jeopolitik risk haberleri ise büyük ölçüde fiyatlanmış ve yeni bir tırmanış içermiyor.
 ```
 
 Günlük analiz raporları: `reports/` klasörü. Ayarlar: `config.yaml`.
