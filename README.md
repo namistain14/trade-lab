@@ -1,7 +1,7 @@
 # trade-lab — SANAL işlem denemesi
 
 > ⚠️ Bu tamamen **sanal (paper) trading**. Hiçbir borsaya emir gitmez, gerçek para yoktur.
-> Son güncelleme: 20.12.2026 09:17 (İstanbul)
+> Son güncelleme: 20.12.2026 09:20 (İstanbul)
 
 ## Bot A — Kripto 1 saatlik trend (x1)
 
@@ -157,7 +157,6 @@ Son işlemler:
 ## Son olaylar
 
 ```
-18.12 23:45 N  NEWS (15 new) score -0.60 conf 0.60: Şahin Fed beklentisi, güçlenen dolar (BOJ faiz artırımı sonrası yen zayıflarken dolar 2023'ten bu yana en iyi seriyi yaşıyor) ve küresel faiz artırımlarının etkisi altlık fiyatını baskılıyor; altın haftalık ikinci kaybını yaşıyor. İran savaşı gibi jeopolitik gerilim güvenli liman talebini destekleyebilse de mevcut haberlerde bu etki faiz/dolar baskısının gerisinde kalıyor. Bazı haberler (haftalık düşüş raporları) zaten fiyatlanmış olduğundan güven orta düzeyde.
 18.12 23:57 N  GPT news failed: OpenAI account problem: 429 credit_balance_exhausted: You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settin
 18.12 23:57 N  NEWS (12 new) score -0.50 conf 0.60: Haberlerin ağırlığı altın için baskılayıcı: Fed'in şahin tutumu, küresel faiz artışları ve güçlenen dolar (BOJ artışı sonrası dolar 2023'ten bu yana en iyi performansını gösteriyor) altını iki haftalık düşüşe sürüklüyor. Küba'ya yönelik ABD askeri hazırlığı gibi jeopolitik gelişmeler sınırlı bir güvenli liman talebi yaratabilir, ancak bu etki şahin Fed beklentilerini dengeleyecek güçte görünmüyor; birçok haber zaten fiyatlanmış durumda.
 20.12 08:44 ERROR B5P: No market data for BZ=F: https://query2.finance.yahoo.com: HTTP 200 {"chart":{"result":[{"meta":{"currency":"USD","symbol":"BZ=F","exchangeName":"NYM","isCMEFuture":true,"fullExchangeName"
@@ -172,6 +171,7 @@ Son işlemler:
 20.12 09:11 ERROR B5P: No market data for BZ=F: https://query2.finance.yahoo.com: HTTP 200 {"chart":{"result":[{"meta":{"currency":"USD","symbol":"BZ=F","exchangeName":"NYM","isCMEFuture":true,"fullExchangeName"
 20.12 09:14 ERROR B5P: No market data for BZ=F: https://query2.finance.yahoo.com: HTTP 200 {"chart":{"result":[{"meta":{"currency":"USD","symbol":"BZ=F","exchangeName":"NYM","isCMEFuture":true,"fullExchangeName"
 20.12 09:17 ERROR B5P: No market data for BZ=F: https://query2.finance.yahoo.com: HTTP 200 {"chart":{"result":[{"meta":{"currency":"USD","symbol":"BZ=F","exchangeName":"NYM","isCMEFuture":true,"fullExchangeName"
+20.12 09:20 ERROR B5P: No market data for BZ=F: https://query2.finance.yahoo.com: HTTP 200 {"chart":{"result":[{"meta":{"currency":"USD","symbol":"BZ=F","exchangeName":"NYM","isCMEFuture":true,"fullExchangeName"
 ```
 
 Günlük analiz raporları: `reports/` klasörü. Ayarlar: `config.yaml`.
