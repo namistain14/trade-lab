@@ -236,10 +236,6 @@
   },
   "equity_curve": [
    [
-    1796248758,
-    5145.97
-   ],
-   [
     1796248944,
     5145.97
    ],
@@ -12234,6 +12230,10 @@
    [
     1797745462,
     5276.87
+   ],
+   [
+    1797745641,
+    5276.87
    ]
   ],
   "archive": [
@@ -15308,10 +15308,6 @@
   },
   "equity_curve": [
    [
-    1796248758,
-    4868.5
-   ],
-   [
     1796248944,
     4868.5
    ],
@@ -27305,6 +27301,10 @@
    ],
    [
     1797745462,
+    4868.5
+   ],
+   [
+    1797745641,
     4868.5
    ]
   ],
@@ -30079,7 +30079,6 @@
   ]
  },
  "log": [
-  "11.12 00:08 N  GPT  score -0.42 conf 0.58: Alt\u0131n fiyat\u0131ndaki sert d\u00fc\u015f\u00fc\u015f ve ABD verileri sonras\u0131 g\u00fc\u00e7lenen dolar/y\u00fcksek faiz beklentileri k\u0131sa vadede a\u015fa\u011f\u0131 y\u00f6nl\u00fc bask\u0131 yarat\u0131yor. Putin\u2019in sava\u015f\u0131n s\u00fcrece\u011fi a\u00e7\u0131klamas\u0131 destekleyici olsa da yeni bir t\u0131rman\u0131\u015f de\u011fil; enflasyon haberlerinin \u00e7eli\u015fkili olmas\u0131 g\u00fcveni s\u0131n\u0131rl\u0131yor.",
   "11.12 13:30 A  CLOSE BTCUSDT short take profit: +78.98 USD",
   "11.12 13:30 B5  CLOSE short take profit: +69.00 USD",
   "11.12 13:30 N  NEWS (45 new) score -0.50 conf 0.60: S\u0131k\u0131 enflasyon verisi, Fed faiz art\u0131r\u0131m\u0131 beklentileri ve dolarda haftal\u0131k en uzun y\u00fckseli\u015f seri alt\u0131na bask\u0131 yap\u0131yor; alt\u0131n yak\u0131n zamanda yakla\u015f\u0131k %4 d\u00fc\u015ft\u00fc. Jeopolitik tarafta \u0130ran sava\u015f\u0131na kar\u015f\u0131 Kongre oylamas\u0131 ve petrol fiyat\u0131ndaki d\u00fc\u015f\u00fc\u015f g\u00fcvenli liman talebini s\u0131n\u0131rl\u0131yor, bu nedenle etki belirgin bi\u00e7imde negatif, ancak baz\u0131 ba\u015fl\u0131klar eski veya \u00e7eli\u015fkili oldu\u011fu i\u00e7in g\u00fcven orta d\u00fczeyde.",
@@ -30378,7 +30377,8 @@
   "18.12 23:45 N  NEWS (15 new) score -0.60 conf 0.60: \u015eahin Fed beklentisi, g\u00fc\u00e7lenen dolar (BOJ faiz art\u0131r\u0131m\u0131 sonras\u0131 yen zay\u0131flarken dolar 2023'ten bu yana en iyi seriyi ya\u015f\u0131yor) ve k\u00fcresel faiz art\u0131r\u0131mlar\u0131n\u0131n etkisi altl\u0131k fiyat\u0131n\u0131 bask\u0131l\u0131yor; alt\u0131n haftal\u0131k ikinci kayb\u0131n\u0131 ya\u015f\u0131yor. \u0130ran sava\u015f\u0131 gibi jeopolitik gerilim g\u00fcvenli liman talebini destekleyebilse de mevcut haberlerde bu etki faiz/dolar bask\u0131s\u0131n\u0131n gerisinde kal\u0131yor. Baz\u0131 haberler (haftal\u0131k d\u00fc\u015f\u00fc\u015f raporlar\u0131) zaten fiyatlanm\u0131\u015f oldu\u011fundan g\u00fcven orta d\u00fczeyde.",
   "18.12 23:57 N  GPT news failed: OpenAI account problem: 429 credit_balance_exhausted: You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settin",
   "18.12 23:57 N  NEWS (12 new) score -0.50 conf 0.60: Haberlerin a\u011f\u0131rl\u0131\u011f\u0131 alt\u0131n i\u00e7in bask\u0131lay\u0131c\u0131: Fed'in \u015fahin tutumu, k\u00fcresel faiz art\u0131\u015flar\u0131 ve g\u00fc\u00e7lenen dolar (BOJ art\u0131\u015f\u0131 sonras\u0131 dolar 2023'ten bu yana en iyi performans\u0131n\u0131 g\u00f6steriyor) alt\u0131n\u0131 iki haftal\u0131k d\u00fc\u015f\u00fc\u015fe s\u00fcr\u00fckl\u00fcyor. K\u00fcba'ya y\u00f6nelik ABD askeri haz\u0131rl\u0131\u011f\u0131 gibi jeopolitik geli\u015fmeler s\u0131n\u0131rl\u0131 bir g\u00fcvenli liman talebi yaratabilir, ancak bu etki \u015fahin Fed beklentilerini dengeleyecek g\u00fc\u00e7te g\u00f6r\u00fcnm\u00fcyor; bir\u00e7ok haber zaten fiyatlanm\u0131\u015f durumda.",
-  "20.12 08:44 ERROR B5P: No market data for BZ=F: https://query2.finance.yahoo.com: HTTP 200 {\"chart\":{\"result\":[{\"meta\":{\"currency\":\"USD\",\"symbol\":\"BZ=F\",\"exchangeName\":\"NYM\",\"isCMEFuture\":true,\"fullExchangeName\""
+  "20.12 08:44 ERROR B5P: No market data for BZ=F: https://query2.finance.yahoo.com: HTTP 200 {\"chart\":{\"result\":[{\"meta\":{\"currency\":\"USD\",\"symbol\":\"BZ=F\",\"exchangeName\":\"NYM\",\"isCMEFuture\":true,\"fullExchangeName\"",
+  "20.12 08:47 ERROR B5P: No market data for BZ=F: https://query2.finance.yahoo.com: HTTP 200 {\"chart\":{\"result\":[{\"meta\":{\"currency\":\"USD\",\"symbol\":\"BZ=F\",\"exchangeName\":\"NYM\",\"isCMEFuture\":true,\"fullExchangeName\""
  ],
  "gold_big": {
   "account": {
@@ -30565,10 +30565,6 @@
   },
   "equity_curve": [
    [
-    1796248758,
-    4963.78
-   ],
-   [
     1796248944,
     4963.78
    ],
@@ -42562,6 +42558,10 @@
    ],
    [
     1797745462,
+    4963.78
+   ],
+   [
+    1797745641,
     4963.78
    ]
   ],
@@ -42677,10 +42677,6 @@
   },
   "equity_curve": [
    [
-    1796248758,
-    4975.18
-   ],
-   [
     1796248944,
     4975.18
    ],
@@ -54674,6 +54670,10 @@
    ],
    [
     1797745462,
+    4975.18
+   ],
+   [
+    1797745641,
     4975.18
    ]
   ],
@@ -54759,10 +54759,6 @@
   },
   "equity_curve": [
    [
-    1796248758,
-    4993.28
-   ],
-   [
     1796248944,
     4993.28
    ],
@@ -66756,6 +66752,10 @@
    ],
    [
     1797745462,
+    4993.28
+   ],
+   [
+    1797745641,
     4993.28
    ]
   ]
@@ -66966,10 +66966,6 @@
   },
   "equity_curve": [
    [
-    1796248758,
-    4969.22
-   ],
-   [
     1796248944,
     4969.22
    ],
@@ -78963,6 +78959,10 @@
    ],
    [
     1797745462,
+    4969.22
+   ],
+   [
+    1797745641,
     4969.22
    ]
   ],
@@ -83250,10 +83250,6 @@
    "last_check_ms": 0
   },
   "equity_curve": [
-   [
-    1796248758,
-    5297.35
-   ],
    [
     1796248944,
     5297.35
@@ -95249,6 +95245,10 @@
    [
     1797745462,
     4891.76
+   ],
+   [
+    1797745641,
+    4891.76
    ]
   ],
   "news_calls": {
@@ -96983,10 +96983,6 @@
    "equity": 124823.44
   },
   "equity_curve": [
-   [
-    1796248758,
-    128183.18
-   ],
    [
     1796248944,
     128183.18
@@ -108982,6 +108978,10 @@
    [
     1797745462,
     124823.44
+   ],
+   [
+    1797745641,
+    124823.44
    ]
   ],
   "open": {},
@@ -109164,10 +109164,6 @@
    "last_check_ms": 0
   },
   "equity_curve": [
-   [
-    1796248758,
-    4876.96
-   ],
    [
     1796248944,
     4876.96
@@ -121162,6 +121158,10 @@
    ],
    [
     1797745462,
+    4876.96
+   ],
+   [
+    1797745641,
     4876.96
    ]
   ],
@@ -121420,10 +121420,6 @@
   },
   "equity_curve": [
    [
-    1796248758,
-    100
-   ],
-   [
     1796248944,
     100
    ],
@@ -133417,6 +133413,10 @@
    ],
    [
     1797745462,
+    100
+   ],
+   [
+    1797745641,
     100
    ]
   ],
@@ -136942,6 +136942,10 @@
    [
     1797745462,
     5.53
+   ],
+   [
+    1797745641,
+    5.53
    ]
   ],
   "day": {
@@ -136956,8 +136960,8 @@
    "BRENT": 1797625800000,
    "WTI": 1797625800000,
    "US500": 1797625800000,
-   "BTC": 1797743700000,
-   "ETH": 1797743700000,
+   "BTC": 1797744600000,
+   "ETH": 1797744600000,
    "NVDA": 1797639300000,
    "AAPL": 1797639300000,
    "TSLA": 1797639300000
@@ -139952,6 +139956,10 @@
    [
     1797745462,
     10
+   ],
+   [
+    1797745641,
+    10
    ]
   ],
   "day": {
@@ -139966,8 +139974,8 @@
    "BRENT": 1797625800000,
    "WTI": 1797625800000,
    "US500": 1797625800000,
-   "BTC": 1797743700000,
-   "ETH": 1797743700000,
+   "BTC": 1797744600000,
+   "ETH": 1797744600000,
    "NVDA": 1797639300000,
    "AAPL": 1797639300000,
    "TSLA": 1797639300000
@@ -143072,6 +143080,10 @@
    [
     1797745462,
     7.58
+   ],
+   [
+    1797745641,
+    7.58
    ]
   ],
   "day": {
@@ -143086,8 +143098,8 @@
    "BRENT": 1797625800000,
    "WTI": 1797625800000,
    "US500": 1797625800000,
-   "BTC": 1797743700000,
-   "ETH": 1797743700000,
+   "BTC": 1797744600000,
+   "ETH": 1797744600000,
    "NVDA": 1797639300000,
    "AAPL": 1797639300000,
    "TSLA": 1797639300000
