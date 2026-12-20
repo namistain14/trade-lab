@@ -236,10 +236,6 @@
   },
   "equity_curve": [
    [
-    1796253118,
-    5145.97
-   ],
-   [
     1796253157,
     5145.97
    ],
@@ -12234,6 +12230,10 @@
    [
     1797766707,
     5276.87
+   ],
+   [
+    1797766887,
+    5276.87
    ]
   ],
   "archive": [
@@ -15308,10 +15308,6 @@
   },
   "equity_curve": [
    [
-    1796253118,
-    4868.5
-   ],
-   [
     1796253157,
     4868.5
    ],
@@ -27305,6 +27301,10 @@
    ],
    [
     1797766707,
+    4868.5
+   ],
+   [
+    1797766887,
     4868.5
    ]
   ],
@@ -30079,7 +30079,6 @@
   ]
  },
  "log": [
-  "12.12 22:20 ERROR B6: HTTPSConnectionPool(host='paper-api.alpaca.markets', port=443): Max retries exceeded with url: /v2/account (Caused by ConnectTimeoutError(<HTTPSConnection(host='paper-api.alpaca.markets', port=443) at 0x7fb3dab299a0>, 'Connection to paper-api.alpaca.markets timed out. (connect timeout=30)'))",
   "12.12 22:23 ERROR B6: HTTPSConnectionPool(host='paper-api.alpaca.markets', port=443): Max retries exceeded with url: /v2/account (Caused by ConnectTimeoutError(<HTTPSConnection(host='paper-api.alpaca.markets', port=443) at 0x7ff11b62d8e0>, 'Connection to paper-api.alpaca.markets timed out. (connect timeout=30)'))",
   "12.12 22:26 ERROR B6: HTTPSConnectionPool(host='paper-api.alpaca.markets', port=443): Max retries exceeded with url: /v2/account (Caused by ConnectTimeoutError(<HTTPSConnection(host='paper-api.alpaca.markets', port=443) at 0x7f63003954c0>, 'Connection to paper-api.alpaca.markets timed out. (connect timeout=30)'))",
   "12.12 22:29 ERROR B6: HTTPSConnectionPool(host='paper-api.alpaca.markets', port=443): Max retries exceeded with url: /v2/account (Caused by ConnectTimeoutError(<HTTPSConnection(host='paper-api.alpaca.markets', port=443) at 0x7f7efae29700>, 'Connection to paper-api.alpaca.markets timed out. (connect timeout=30)'))",
@@ -30378,7 +30377,8 @@
   "20.12 14:29 ERROR B5P: No market data for BZ=F: https://query2.finance.yahoo.com: HTTP 200 {\"chart\":{\"result\":[{\"meta\":{\"currency\":\"USD\",\"symbol\":\"BZ=F\",\"exchangeName\":\"NYM\",\"isCMEFuture\":true,\"fullExchangeName\"",
   "20.12 14:32 ERROR B5P: No market data for BZ=F: https://query2.finance.yahoo.com: HTTP 200 {\"chart\":{\"result\":[{\"meta\":{\"currency\":\"USD\",\"symbol\":\"BZ=F\",\"exchangeName\":\"NYM\",\"isCMEFuture\":true,\"fullExchangeName\"",
   "20.12 14:35 ERROR B5P: No market data for BZ=F: https://query2.finance.yahoo.com: HTTP 200 {\"chart\":{\"result\":[{\"meta\":{\"currency\":\"USD\",\"symbol\":\"BZ=F\",\"exchangeName\":\"NYM\",\"isCMEFuture\":true,\"fullExchangeName\"",
-  "20.12 14:38 ERROR B5P: No market data for BZ=F: https://query2.finance.yahoo.com: HTTP 200 {\"chart\":{\"result\":[{\"meta\":{\"currency\":\"USD\",\"symbol\":\"BZ=F\",\"exchangeName\":\"NYM\",\"isCMEFuture\":true,\"fullExchangeName\""
+  "20.12 14:38 ERROR B5P: No market data for BZ=F: https://query2.finance.yahoo.com: HTTP 200 {\"chart\":{\"result\":[{\"meta\":{\"currency\":\"USD\",\"symbol\":\"BZ=F\",\"exchangeName\":\"NYM\",\"isCMEFuture\":true,\"fullExchangeName\"",
+  "20.12 14:41 ERROR B5P: No market data for BZ=F: https://query2.finance.yahoo.com: HTTP 200 {\"chart\":{\"result\":[{\"meta\":{\"currency\":\"USD\",\"symbol\":\"BZ=F\",\"exchangeName\":\"NYM\",\"isCMEFuture\":true,\"fullExchangeName\""
  ],
  "gold_big": {
   "account": {
@@ -30565,10 +30565,6 @@
   },
   "equity_curve": [
    [
-    1796253118,
-    4963.78
-   ],
-   [
     1796253157,
     4963.78
    ],
@@ -42562,6 +42558,10 @@
    ],
    [
     1797766707,
+    4963.78
+   ],
+   [
+    1797766887,
     4963.78
    ]
   ],
@@ -42677,10 +42677,6 @@
   },
   "equity_curve": [
    [
-    1796253118,
-    4975.18
-   ],
-   [
     1796253157,
     4975.18
    ],
@@ -54674,6 +54670,10 @@
    ],
    [
     1797766707,
+    4975.18
+   ],
+   [
+    1797766887,
     4975.18
    ]
   ],
@@ -54759,10 +54759,6 @@
   },
   "equity_curve": [
    [
-    1796253118,
-    4993.28
-   ],
-   [
     1796253157,
     4993.28
    ],
@@ -66756,6 +66752,10 @@
    ],
    [
     1797766707,
+    4993.28
+   ],
+   [
+    1797766887,
     4993.28
    ]
   ]
@@ -66966,10 +66966,6 @@
   },
   "equity_curve": [
    [
-    1796253118,
-    4969.22
-   ],
-   [
     1796253157,
     4969.22
    ],
@@ -78963,6 +78959,10 @@
    ],
    [
     1797766707,
+    4969.22
+   ],
+   [
+    1797766887,
     4969.22
    ]
   ],
@@ -83250,10 +83250,6 @@
    "last_check_ms": 0
   },
   "equity_curve": [
-   [
-    1796253118,
-    5297.35
-   ],
    [
     1796253157,
     5297.35
@@ -95249,6 +95245,10 @@
    [
     1797766707,
     4891.76
+   ],
+   [
+    1797766887,
+    4891.76
    ]
   ],
   "news_calls": {
@@ -96983,10 +96983,6 @@
    "equity": 124823.44
   },
   "equity_curve": [
-   [
-    1796253118,
-    128183.18
-   ],
    [
     1796253157,
     128183.18
@@ -108982,6 +108978,10 @@
    [
     1797766707,
     124823.44
+   ],
+   [
+    1797766887,
+    124823.44
    ]
   ],
   "open": {},
@@ -109164,10 +109164,6 @@
    "last_check_ms": 0
   },
   "equity_curve": [
-   [
-    1796253118,
-    4876.96
-   ],
    [
     1796253157,
     4876.96
@@ -121162,6 +121158,10 @@
    ],
    [
     1797766707,
+    4876.96
+   ],
+   [
+    1797766887,
     4876.96
    ]
   ],
@@ -121420,10 +121420,6 @@
   },
   "equity_curve": [
    [
-    1796253118,
-    100
-   ],
-   [
     1796253157,
     100
    ],
@@ -133417,6 +133413,10 @@
    ],
    [
     1797766707,
+    100
+   ],
+   [
+    1797766887,
     100
    ]
   ],
@@ -137042,6 +137042,10 @@
    [
     1797766707,
     5.53
+   ],
+   [
+    1797766887,
+    5.53
    ]
   ],
   "day": {
@@ -140151,6 +140155,10 @@
    ],
    [
     1797766707,
+    10
+   ],
+   [
+    1797766887,
     10
    ]
   ],
@@ -143371,6 +143379,10 @@
    ],
    [
     1797766707,
+    7.58
+   ],
+   [
+    1797766887,
     7.58
    ]
   ],
