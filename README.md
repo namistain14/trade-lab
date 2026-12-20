@@ -1,7 +1,7 @@
 # trade-lab — SANAL işlem denemesi
 
 > ⚠️ Bu tamamen **sanal (paper) trading**. Hiçbir borsaya emir gitmez, gerçek para yoktur.
-> Son güncelleme: 20.12.2026 08:50 (İstanbul)
+> Son güncelleme: 20.12.2026 08:53 (İstanbul)
 
 ## Bot A — Kripto 1 saatlik trend (x1)
 
@@ -157,7 +157,6 @@ Son işlemler:
 ## Son olaylar
 
 ```
-18.12 23:09 N  GPT news failed: OpenAI account problem: 429 credit_balance_exhausted: You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settin
 18.12 23:09 N  NEWS (43 new) score -0.50 conf 0.60: Haberlerin ağırlığı şahin Fed beklentilerine ve güçlenen dolara işaret ediyor; altın üst üste ikinci haftalık düşüşe hazırlanıyor. İran savaşı ve yeni yaptırımlar jeopolitik destek sağlasa da bu etki büyük ölçüde fiyatlanmış görünüyor.
 18.12 23:09 B6  GPT cevap vermedi: OpenAI account problem: 429 credit_balance_exhausted: You have no credits remaining. Add credits to continue using the A
 18.12 23:09 B6  karar turu: Claude «Piyasa günü güçlü kapattı ancak saat 16:09 itibarıyla normal seans bitti; düşük likiditeli mesai sonrası işlemlerde yeni pozisyon açmak için yeterli avantaj görmüyorum.» / GPT «-»
@@ -172,6 +171,7 @@ Son işlemler:
 20.12 08:44 ERROR B5P: No market data for BZ=F: https://query2.finance.yahoo.com: HTTP 200 {"chart":{"result":[{"meta":{"currency":"USD","symbol":"BZ=F","exchangeName":"NYM","isCMEFuture":true,"fullExchangeName"
 20.12 08:47 ERROR B5P: No market data for BZ=F: https://query2.finance.yahoo.com: HTTP 200 {"chart":{"result":[{"meta":{"currency":"USD","symbol":"BZ=F","exchangeName":"NYM","isCMEFuture":true,"fullExchangeName"
 20.12 08:50 ERROR B5P: No market data for BZ=F: https://query2.finance.yahoo.com: HTTP 200 {"chart":{"result":[{"meta":{"currency":"USD","symbol":"BZ=F","exchangeName":"NYM","isCMEFuture":true,"fullExchangeName"
+20.12 08:53 ERROR B5P: No market data for BZ=F: https://query2.finance.yahoo.com: HTTP 200 {"chart":{"result":[{"meta":{"currency":"USD","symbol":"BZ=F","exchangeName":"NYM","isCMEFuture":true,"fullExchangeName"
 ```
 
 Günlük analiz raporları: `reports/` klasörü. Ayarlar: `config.yaml`.
