@@ -236,10 +236,6 @@
   },
   "equity_curve": [
    [
-    1796254597,
-    5145.97
-   ],
-   [
     1796254783,
     5145.97
    ],
@@ -12234,6 +12230,10 @@
    [
     1797783235,
     5276.87
+   ],
+   [
+    1797783416,
+    5276.87
    ]
   ],
   "archive": [
@@ -15308,10 +15308,6 @@
   },
   "equity_curve": [
    [
-    1796254597,
-    4868.5
-   ],
-   [
     1796254783,
     4868.5
    ],
@@ -27305,6 +27301,10 @@
    ],
    [
     1797783235,
+    4868.5
+   ],
+   [
+    1797783416,
     4868.5
    ]
   ],
@@ -30079,7 +30079,6 @@
   ]
  },
  "log": [
-  "12.12 22:47 ERROR B6: HTTPSConnectionPool(host='paper-api.alpaca.markets', port=443): Max retries exceeded with url: /v2/account (Caused by ConnectTimeoutError(<HTTPSConnection(host='paper-api.alpaca.markets', port=443) at 0x7f70eeb28c50>, 'Connection to paper-api.alpaca.markets timed out. (connect timeout=30)'))",
   "13.12 10:56 A  SHORT BNBUSDT 1740 USD @ 456.8 (1s RSI 67, TP 447, SL 461.7)",
   "13.12 10:56 A  SHORT XRPUSDT 1740 USD @ 0.793 (1s RSI 65, TP 0.7743, SL 0.8023)",
   "13.12 10:56 ERROR B5P: No market data for BZ=F: https://query2.finance.yahoo.com: HTTP 200 {\"chart\":{\"result\":[{\"meta\":{\"currency\":\"USD\",\"symbol\":\"BZ=F\",\"exchangeName\":\"NYM\",\"isCMEFuture\":true,\"fullExchangeName\"",
@@ -30378,7 +30377,8 @@
   "20.12 14:56 ERROR B5P: No market data for BZ=F: https://query2.finance.yahoo.com: HTTP 200 {\"chart\":{\"result\":[{\"meta\":{\"currency\":\"USD\",\"symbol\":\"BZ=F\",\"exchangeName\":\"NYM\",\"isCMEFuture\":true,\"fullExchangeName\"",
   "20.12 14:59 ERROR B5P: No market data for BZ=F: https://query2.finance.yahoo.com: HTTP 200 {\"chart\":{\"result\":[{\"meta\":{\"currency\":\"USD\",\"symbol\":\"BZ=F\",\"exchangeName\":\"NYM\",\"isCMEFuture\":true,\"fullExchangeName\"",
   "20.12 15:02 ERROR B5P: No market data for BZ=F: https://query2.finance.yahoo.com: HTTP 200 {\"chart\":{\"result\":[{\"meta\":{\"currency\":\"USD\",\"symbol\":\"BZ=F\",\"exchangeName\":\"NYM\",\"isCMEFuture\":true,\"fullExchangeName\"",
-  "20.12 19:13 ERROR B5P: No market data for BZ=F: https://query2.finance.yahoo.com: HTTP 200 {\"chart\":{\"result\":[{\"meta\":{\"currency\":\"USD\",\"symbol\":\"BZ=F\",\"exchangeName\":\"NYM\",\"isCMEFuture\":true,\"fullExchangeName\""
+  "20.12 19:13 ERROR B5P: No market data for BZ=F: https://query2.finance.yahoo.com: HTTP 200 {\"chart\":{\"result\":[{\"meta\":{\"currency\":\"USD\",\"symbol\":\"BZ=F\",\"exchangeName\":\"NYM\",\"isCMEFuture\":true,\"fullExchangeName\"",
+  "20.12 19:16 ERROR B5P: No market data for BZ=F: https://query2.finance.yahoo.com: HTTP 200 {\"chart\":{\"result\":[{\"meta\":{\"currency\":\"USD\",\"symbol\":\"BZ=F\",\"exchangeName\":\"NYM\",\"isCMEFuture\":true,\"fullExchangeName\""
  ],
  "gold_big": {
   "account": {
@@ -30565,10 +30565,6 @@
   },
   "equity_curve": [
    [
-    1796254597,
-    4963.78
-   ],
-   [
     1796254783,
     4963.78
    ],
@@ -42562,6 +42558,10 @@
    ],
    [
     1797783235,
+    4963.78
+   ],
+   [
+    1797783416,
     4963.78
    ]
   ],
@@ -42677,10 +42677,6 @@
   },
   "equity_curve": [
    [
-    1796254597,
-    4975.18
-   ],
-   [
     1796254783,
     4975.18
    ],
@@ -54674,6 +54670,10 @@
    ],
    [
     1797783235,
+    4975.18
+   ],
+   [
+    1797783416,
     4975.18
    ]
   ],
@@ -54759,10 +54759,6 @@
   },
   "equity_curve": [
    [
-    1796254597,
-    4993.28
-   ],
-   [
     1796254783,
     4993.28
    ],
@@ -66756,6 +66752,10 @@
    ],
    [
     1797783235,
+    4993.28
+   ],
+   [
+    1797783416,
     4993.28
    ]
   ]
@@ -66966,10 +66966,6 @@
   },
   "equity_curve": [
    [
-    1796254597,
-    4969.22
-   ],
-   [
     1796254783,
     4969.22
    ],
@@ -78963,6 +78959,10 @@
    ],
    [
     1797783235,
+    4969.22
+   ],
+   [
+    1797783416,
     4969.22
    ]
   ],
@@ -83250,10 +83250,6 @@
    "last_check_ms": 0
   },
   "equity_curve": [
-   [
-    1796254597,
-    5297.35
-   ],
    [
     1796254783,
     5297.35
@@ -95249,6 +95245,10 @@
    [
     1797783235,
     4891.76
+   ],
+   [
+    1797783416,
+    4891.76
    ]
   ],
   "news_calls": {
@@ -96983,10 +96983,6 @@
    "equity": 124823.44
   },
   "equity_curve": [
-   [
-    1796254597,
-    128183.18
-   ],
    [
     1796254783,
     128183.18
@@ -108982,6 +108978,10 @@
    [
     1797783235,
     124823.44
+   ],
+   [
+    1797783416,
+    124823.44
    ]
   ],
   "open": {},
@@ -109164,10 +109164,6 @@
    "last_check_ms": 0
   },
   "equity_curve": [
-   [
-    1796254597,
-    4876.96
-   ],
    [
     1796254783,
     4876.96
@@ -121162,6 +121158,10 @@
    ],
    [
     1797783235,
+    4876.96
+   ],
+   [
+    1797783416,
     4876.96
    ]
   ],
@@ -121420,10 +121420,6 @@
   },
   "equity_curve": [
    [
-    1796254597,
-    100
-   ],
-   [
     1796254783,
     100
    ],
@@ -133417,6 +133413,10 @@
    ],
    [
     1797783235,
+    100
+   ],
+   [
+    1797783416,
     100
    ]
   ],
@@ -137078,6 +137078,10 @@
    [
     1797783235,
     5.53
+   ],
+   [
+    1797783416,
+    5.53
    ]
   ],
   "day": {
@@ -137092,8 +137096,8 @@
    "BRENT": 1797625800000,
    "WTI": 1797625800000,
    "US500": 1797625800000,
-   "BTC": 1797781500000,
-   "ETH": 1797781500000,
+   "BTC": 1797782400000,
+   "ETH": 1797782400000,
    "NVDA": 1797639300000,
    "AAPL": 1797639300000,
    "TSLA": 1797639300000
@@ -140224,6 +140228,10 @@
    [
     1797783235,
     10
+   ],
+   [
+    1797783416,
+    10
    ]
   ],
   "day": {
@@ -140238,8 +140246,8 @@
    "BRENT": 1797625800000,
    "WTI": 1797625800000,
    "US500": 1797625800000,
-   "BTC": 1797781500000,
-   "ETH": 1797781500000,
+   "BTC": 1797782400000,
+   "ETH": 1797782400000,
    "NVDA": 1797639300000,
    "AAPL": 1797639300000,
    "TSLA": 1797639300000
@@ -143480,6 +143488,10 @@
    [
     1797783235,
     7.58
+   ],
+   [
+    1797783416,
+    7.58
    ]
   ],
   "day": {
@@ -143494,8 +143506,8 @@
    "BRENT": 1797625800000,
    "WTI": 1797625800000,
    "US500": 1797625800000,
-   "BTC": 1797781500000,
-   "ETH": 1797781500000,
+   "BTC": 1797782400000,
+   "ETH": 1797782400000,
    "NVDA": 1797639300000,
    "AAPL": 1797639300000,
    "TSLA": 1797639300000
