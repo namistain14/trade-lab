@@ -236,10 +236,6 @@
   },
   "equity_curve": [
    [
-    1796251499,
-    5145.97
-   ],
-   [
     1796251678,
     5145.97
    ],
@@ -12234,6 +12230,10 @@
    [
     1797748346,
     5276.87
+   ],
+   [
+    1797765269,
+    5276.87
    ]
   ],
   "archive": [
@@ -14086,12 +14086,12 @@
    }
   ],
   "trend_seen": {
-   "BTCUSDT": 1797742800000,
-   "ETHUSDT": 1797742800000,
-   "SOLUSDT": 1797742800000,
-   "BNBUSDT": 1797742800000,
-   "XRPUSDT": 1797742800000,
-   "DOGEUSDT": 1797742800000
+   "BTCUSDT": 1797760800000,
+   "ETHUSDT": 1797760800000,
+   "SOLUSDT": 1797760800000,
+   "BNBUSDT": 1797760800000,
+   "XRPUSDT": 1797760800000,
+   "DOGEUSDT": 1797760800000
   }
  },
  "gold_news": {
@@ -15307,10 +15307,6 @@
    "last_check_ms": 0
   },
   "equity_curve": [
-   [
-    1796251499,
-    4868.5
-   ],
    [
     1796251678,
     4868.5
@@ -27305,6 +27301,10 @@
    ],
    [
     1797748346,
+    4868.5
+   ],
+   [
+    1797765269,
     4868.5
    ]
   ],
@@ -30079,7 +30079,6 @@
   ]
  },
  "log": [
-  "11.12 14:05 N  GPT  score +0.12 conf 0.35: Ukrayna ve Tigray\u2019daki \u00e7at\u0131\u015fma haberleri g\u00fcvenli liman talebini destekleyebilir; ayr\u0131ca petrol ve getirilerdeki d\u00fc\u015f\u00fc\u015f alt\u0131na k\u0131sa vadeli destek sa\u011fl\u0131yor. Ancak g\u00fc\u00e7l\u00fc dolar ve Fed\u2019in faiz art\u0131r\u0131m\u0131 beklentileri bu deste\u011fi s\u0131n\u0131rl\u0131yor; yeni ba\u015fl\u0131klar\u0131n \u00e7o\u011fu da fiyat\u0131 belirleyecek \u00f6l\u00e7\u00fcde net de\u011fil.",
   "11.12 14:18 N  NEWS (11 new) score +0.20 conf 0.40: Yeni haberler kar\u0131\u015f\u0131k: petrol fiyatlar\u0131n\u0131n \u0130ran'daki gerilimin azalaca\u011f\u0131 beklentisiyle d\u00fc\u015fmesi ve tahvil getirilerindeki gerileme alt\u0131n\u0131 k\u0131sa vadede destekliyor, ancak haftal\u0131k kay\u0131p, g\u00fc\u00e7lenen dolar ve Fed faiz art\u0131r\u0131m\u0131 beklentileri (eski ve fiyatlanm\u0131\u015f haberler) bask\u0131 yarat\u0131yor. Bu nedenle hafif pozitif bir e\u011filim, d\u00fc\u015f\u00fck-orta g\u00fcven.",
   "11.12 14:18 N  GPT  score +0.15 conf 0.34: Alt\u0131n, d\u00fc\u015fen dolar ve tahvil getirileri ile hisse senedi sat\u0131\u015flar\u0131n\u0131n deste\u011fiyle k\u0131sa vadede toparlan\u0131yor; ancak g\u00fc\u00e7l\u00fc dolar ve Fed\u2019in faiz art\u0131r\u0131m\u0131 beklentileri y\u00fckseli\u015fi s\u0131n\u0131rl\u0131yor. \u0130ran\u2019da gerilimin azalmas\u0131 ve alt\u0131n\u0131n haftal\u0131k kay\u0131pta olmas\u0131 g\u00f6r\u00fcn\u00fcm\u00fc kar\u0131\u015f\u0131k k\u0131l\u0131yor.",
   "11.12 14:18 AD  KAPANDI SILVER short stop: -1.22 USD (g\u00f6lge hesap, bakiye 7.07)",
@@ -30378,7 +30377,8 @@
   "20.12 09:23 ERROR B5P: No market data for BZ=F: https://query2.finance.yahoo.com: HTTP 200 {\"chart\":{\"result\":[{\"meta\":{\"currency\":\"USD\",\"symbol\":\"BZ=F\",\"exchangeName\":\"NYM\",\"isCMEFuture\":true,\"fullExchangeName\"",
   "20.12 09:26 ERROR B5P: No market data for BZ=F: https://query2.finance.yahoo.com: HTTP 200 {\"chart\":{\"result\":[{\"meta\":{\"currency\":\"USD\",\"symbol\":\"BZ=F\",\"exchangeName\":\"NYM\",\"isCMEFuture\":true,\"fullExchangeName\"",
   "20.12 09:29 ERROR B5P: No market data for BZ=F: https://query2.finance.yahoo.com: HTTP 200 {\"chart\":{\"result\":[{\"meta\":{\"currency\":\"USD\",\"symbol\":\"BZ=F\",\"exchangeName\":\"NYM\",\"isCMEFuture\":true,\"fullExchangeName\"",
-  "20.12 09:32 ERROR B5P: No market data for BZ=F: https://query2.finance.yahoo.com: HTTP 200 {\"chart\":{\"result\":[{\"meta\":{\"currency\":\"USD\",\"symbol\":\"BZ=F\",\"exchangeName\":\"NYM\",\"isCMEFuture\":true,\"fullExchangeName\""
+  "20.12 09:32 ERROR B5P: No market data for BZ=F: https://query2.finance.yahoo.com: HTTP 200 {\"chart\":{\"result\":[{\"meta\":{\"currency\":\"USD\",\"symbol\":\"BZ=F\",\"exchangeName\":\"NYM\",\"isCMEFuture\":true,\"fullExchangeName\"",
+  "20.12 14:14 ERROR B5P: No market data for BZ=F: https://query2.finance.yahoo.com: HTTP 200 {\"chart\":{\"result\":[{\"meta\":{\"currency\":\"USD\",\"symbol\":\"BZ=F\",\"exchangeName\":\"NYM\",\"isCMEFuture\":true,\"fullExchangeName\""
  ],
  "gold_big": {
   "account": {
@@ -30565,10 +30565,6 @@
   },
   "equity_curve": [
    [
-    1796251499,
-    4963.78
-   ],
-   [
     1796251678,
     4963.78
    ],
@@ -42562,6 +42558,10 @@
    ],
    [
     1797748346,
+    4963.78
+   ],
+   [
+    1797765269,
     4963.78
    ]
   ],
@@ -42677,10 +42677,6 @@
   },
   "equity_curve": [
    [
-    1796251499,
-    4975.18
-   ],
-   [
     1796251678,
     4975.18
    ],
@@ -54674,6 +54670,10 @@
    ],
    [
     1797748346,
+    4975.18
+   ],
+   [
+    1797765269,
     4975.18
    ]
   ],
@@ -54759,10 +54759,6 @@
   },
   "equity_curve": [
    [
-    1796251499,
-    4993.28
-   ],
-   [
     1796251678,
     4993.28
    ],
@@ -66756,6 +66752,10 @@
    ],
    [
     1797748346,
+    4993.28
+   ],
+   [
+    1797765269,
     4993.28
    ]
   ]
@@ -66966,10 +66966,6 @@
   },
   "equity_curve": [
    [
-    1796251499,
-    4969.22
-   ],
-   [
     1796251678,
     4969.22
    ],
@@ -78963,6 +78959,10 @@
    ],
    [
     1797748346,
+    4969.22
+   ],
+   [
+    1797765269,
     4969.22
    ]
   ],
@@ -83250,10 +83250,6 @@
    "last_check_ms": 0
   },
   "equity_curve": [
-   [
-    1796251499,
-    5297.35
-   ],
    [
     1796251678,
     5297.35
@@ -95249,6 +95245,10 @@
    [
     1797748346,
     4891.76
+   ],
+   [
+    1797765269,
+    4891.76
    ]
   ],
   "news_calls": {
@@ -96983,10 +96983,6 @@
    "equity": 124823.44
   },
   "equity_curve": [
-   [
-    1796251499,
-    128183.18
-   ],
    [
     1796251678,
     128183.18
@@ -108982,6 +108978,10 @@
    [
     1797748346,
     124823.44
+   ],
+   [
+    1797765269,
+    124823.44
    ]
   ],
   "open": {},
@@ -109164,10 +109164,6 @@
    "last_check_ms": 0
   },
   "equity_curve": [
-   [
-    1796251499,
-    4876.96
-   ],
    [
     1796251678,
     4876.96
@@ -121162,6 +121158,10 @@
    ],
    [
     1797748346,
+    4876.96
+   ],
+   [
+    1797765269,
     4876.96
    ]
   ],
@@ -121420,10 +121420,6 @@
   },
   "equity_curve": [
    [
-    1796251499,
-    100
-   ],
-   [
     1796251678,
     100
    ],
@@ -133417,6 +133413,10 @@
    ],
    [
     1797748346,
+    100
+   ],
+   [
+    1797765269,
     100
    ]
   ],
@@ -137006,6 +137006,10 @@
    [
     1797748346,
     5.53
+   ],
+   [
+    1797765269,
+    5.53
    ]
   ],
   "day": {
@@ -137020,8 +137024,8 @@
    "BRENT": 1797625800000,
    "WTI": 1797625800000,
    "US500": 1797625800000,
-   "BTC": 1797747300000,
-   "ETH": 1797747300000,
+   "BTC": 1797763500000,
+   "ETH": 1797763500000,
    "NVDA": 1797639300000,
    "AAPL": 1797639300000,
    "TSLA": 1797639300000
@@ -140080,6 +140084,10 @@
    [
     1797748346,
     10
+   ],
+   [
+    1797765269,
+    10
    ]
   ],
   "day": {
@@ -140094,8 +140102,8 @@
    "BRENT": 1797625800000,
    "WTI": 1797625800000,
    "US500": 1797625800000,
-   "BTC": 1797747300000,
-   "ETH": 1797747300000,
+   "BTC": 1797763500000,
+   "ETH": 1797763500000,
    "NVDA": 1797639300000,
    "AAPL": 1797639300000,
    "TSLA": 1797639300000
@@ -143264,6 +143272,10 @@
    [
     1797748346,
     7.58
+   ],
+   [
+    1797765269,
+    7.58
    ]
   ],
   "day": {
@@ -143278,8 +143290,8 @@
    "BRENT": 1797625800000,
    "WTI": 1797625800000,
    "US500": 1797625800000,
-   "BTC": 1797747300000,
-   "ETH": 1797747300000,
+   "BTC": 1797763500000,
+   "ETH": 1797763500000,
    "NVDA": 1797639300000,
    "AAPL": 1797639300000,
    "TSLA": 1797639300000
