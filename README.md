@@ -1,7 +1,7 @@
 # trade-lab — SANAL işlem denemesi
 
 > ⚠️ Bu tamamen **sanal (paper) trading**. Hiçbir borsaya emir gitmez, gerçek para yoktur.
-> Son güncelleme: 20.12.2026 23:58 (İstanbul)
+> Son güncelleme: 21.12.2026 02:37 (İstanbul)
 
 ## Bot A — Kripto 1 saatlik trend (x1)
 
