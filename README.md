@@ -1,7 +1,7 @@
 # trade-lab — SANAL işlem denemesi
 
 > ⚠️ Bu tamamen **sanal (paper) trading**. Hiçbir borsaya emir gitmez, gerçek para yoktur.
-> Son güncelleme: 21.12.2026 22:41 (İstanbul)
+> Son güncelleme: 21.12.2026 22:45 (İstanbul)
 
 ## Bot A — Kripto 1 saatlik trend (x1)
 
@@ -35,7 +35,7 @@ Son işlemler:
 
 **Hesap değeri: 4,891.76 $** (başlangıç 5,000 $, -108.24 $ / %-2.16)
 
-Son haber analizi (21.12 22:32): Claude puan **-0.30**, güven 0.45 — Baskın sinyal Fed'in Ocak'ta faiz artırım ihtimalinin yüksek olması ve enflasyon ölçütlerinin sıkılaşmayı destekleyecek yönde olması; bu, reel faiz beklentilerini yükselterek altın için olumsuz. Petrol fiyatlarının yükselmesi ve İran savaşının genişlemesi güvenli liman talebini artırabilir, ancak haberler bu etkiyi büyük ölçüde fiyatlanmış ve çelişkili gösteriyor; zayıf dolar ise bir miktar destek veriyor.
+Son haber analizi (21.12 22:44): Claude puan **-0.30**, güven 0.50 — Faiz artırımı beklentisi ve sıkılaşma söylemi (Ocak'ta olası hike, Fed'in tercih ettiği enflasyon ölçüsünün sıkılaşmayı pekiştireceği) altın için baskı oluşturuyor; petrol fiyatlarının yükselişi de enflasyon ve Fed beklentilerini sertleştirerek altını olumsuz etkiliyor. Buna karşılık İran savaşı ve ABD'nin Irak'taki "gölge savaşı" gibi jeopolitik gelişmeler güvenli liman talebini destekliyor, ancak altındaki son düşüş bu desteğin sınırlı kaldığını gösteriyor; birçok başlık da eski veya zaten fiyatlanmış olduğu için sinyal karışık.
 
 Son işlemler:
 
@@ -157,10 +157,6 @@ Son işlemler:
 ## Son olaylar
 
 ```
-21.12 12:47 AF  Fable ETH: işlem yok, bekle. 1 saatlik 'yükseliş' etiketi zayıf: fiyat EMA50'nin altında, alçalan tepeler var ve son saatlik mum sert düşüşle 12 saatlik dibe indi; Bitco
-21.12 12:47 AG  GPT cevap vermedi: OpenAI account problem: 429 credit_balance_exhausted: You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settin
-21.12 12:47 AD  DeepSeek ETH: işlem yok, bekle. 1 saatlik yükselişe rağmen 15 dakikalık düşüş ve olumsuz kripto haberleri net kenar sunmuyor; fiyat 12 saatlik dip ve 1 saatlik EMA200 deste
-21.12 12:57 N  GPT news failed: OpenAI account problem: 429 credit_balance_exhausted: You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settin
 21.12 12:57 N  NEWS (9 new) score -0.15 conf 0.40: Jeopolitik riskler (İran savaşı, Hormuz saldırıları) güvenli liman talebini destekliyor ancak bu gelişmeler uzun süredir fiyatlanmış durumda. Buna karşılık "AI toparlanması Fed faiz artırım beklentilerini canlandırdı" başlığı, dolar gücü ve altının zayıf trendi gibi sinyaller altın üzerinde hafif bir baskı yaratıyor; bu nedenle net etki hafif negatif görünüyor.
 21.12 13:09 N  GPT news failed: OpenAI account problem: 429 credit_balance_exhausted: You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settin
 21.12 13:09 N  NEWS (11 new) score -0.10 conf 0.35: Savaş ve Hürmüz gerilimi jeopolitik talep açısından altı destekliyor, ancak bu haberlerin çoğu uzun süredir fiyatlanmış ve yeni bir tırmanış içermiyor. Deutsche Bank'ın Fed faiz artırımı beklentilerinin yeniden canlandığına dair yorumu ve altın fiyat tahminlerindeki satıcı baskısı, kısa vadede hafif negatif bir etki yaratıyor.
@@ -172,6 +168,10 @@ Son işlemler:
 21.12 22:33 N  NEWS (45 new) score -0.30 conf 0.45: Baskın sinyal Fed'in Ocak'ta faiz artırım ihtimalinin yüksek olması ve enflasyon ölçütlerinin sıkılaşmayı destekleyecek yönde olması; bu, reel faiz beklentilerini yükselterek altın için olumsuz. Petrol fiyatlarının yükselmesi ve İran savaşının genişlemesi güvenli liman talebini artırabilir, ancak haberler bu etkiyi büyük ölçüde fiyatlanmış ve çelişkili gösteriyor; zayıf dolar ise bir miktar destek veriyor.
 21.12 22:33 B6  GPT cevap vermedi: OpenAI account problem: 429 credit_balance_exhausted: You have no credits remaining. Add credits to continue using the A
 21.12 22:33 B6  karar turu: Claude «Piyasa kapanışa yaklaşırken dar bantta yatay seyrediyor; 1-3 saatlik vade ve %1,5 kâr hedefi kalan süreyle uyumsuz olduğundan yeni pozisyon açmıyorum.» / GPT «-»
+21.12 22:45 N  GPT news failed: OpenAI account problem: 429 credit_balance_exhausted: You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settin
+21.12 22:45 N  NEWS (7 new) score -0.30 conf 0.50: Faiz artırımı beklentisi ve sıkılaşma söylemi (Ocak'ta olası hike, Fed'in tercih ettiği enflasyon ölçüsünün sıkılaşmayı pekiştireceği) altın için baskı oluşturuyor; petrol fiyatlarının yükselişi de enflasyon ve Fed beklentilerini sertleştirerek altını olumsuz etkiliyor. Buna karşılık İran savaşı ve ABD'nin Irak'taki "gölge savaşı" gibi jeopolitik gelişmeler güvenli liman talebini destekliyor, ancak altındaki son düşüş bu desteğin sınırlı kaldığını gösteriyor; birçok başlık da eski veya zaten fiyatlanmış olduğu için sinyal karışık.
+21.12 22:45 B6  GPT cevap vermedi: OpenAI account problem: 429 credit_balance_exhausted: You have no credits remaining. Add credits to continue using the A
+21.12 22:45 B6  karar turu: Claude «Kapanışa dakikalar kala piyasa dar bantta karışık seyrediyor, 1-3 saatlik işlem penceresi seans süresini aştığı için yeni pozisyon açmamak en doğrusu.» / GPT «-»
 ```
 
 Günlük analiz raporları: `reports/` klasörü. Ayarlar: `config.yaml`.
