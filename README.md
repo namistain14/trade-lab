@@ -1,7 +1,7 @@
 # trade-lab — SANAL işlem denemesi
 
 > ⚠️ Bu tamamen **sanal (paper) trading**. Hiçbir borsaya emir gitmez, gerçek para yoktur.
-> Son güncelleme: 21.12.2026 12:54 (İstanbul)
+> Son güncelleme: 21.12.2026 12:57 (İstanbul)
 
 ## Bot A — Kripto 1 saatlik trend (x1)
 
@@ -35,7 +35,7 @@ Son işlemler:
 
 **Hesap değeri: 4,891.76 $** (başlangıç 5,000 $, -108.24 $ / %-2.16)
 
-Son haber analizi (21.12 12:45): Claude puan **-0.30**, güven 0.45 — Fed faiz artırımı beklentilerinin yeniden canlanması (Deutsche Bank), PCE verisi ve enflasyon swap'larındaki sıkılaşma sinyalleri altın için baskılayıcı; ayrıca Hindistan'da dolar gücünün kazançları sınırlaması ve altında satıcıların kontrolü de olumsuz. Buna karşılık İran savaşı, Hürmüz saldırıları ve Ukrayna gelişmeleri güvenli liman talebini destekleyebilir, ancak bu haberler büyük ölçüde fiyatlanmış görünüyor.
+Son haber analizi (21.12 12:57): Claude puan **-0.15**, güven 0.40 — Jeopolitik riskler (İran savaşı, Hormuz saldırıları) güvenli liman talebini destekliyor ancak bu gelişmeler uzun süredir fiyatlanmış durumda. Buna karşılık "AI toparlanması Fed faiz artırım beklentilerini canlandırdı" başlığı, dolar gücü ve altının zayıf trendi gibi sinyaller altın üzerinde hafif bir baskı yaratıyor; bu nedenle net etki hafif negatif görünüyor.
 
 Son işlemler:
 
@@ -157,8 +157,6 @@ Son işlemler:
 ## Son olaylar
 
 ```
-20.12 23:49 ERROR B5P: No market data for BZ=F: https://query2.finance.yahoo.com: HTTP 200 {"chart":{"result":[{"meta":{"currency":"USD","symbol":"BZ=F","exchangeName":"NYM","isCMEFuture":true,"fullExchangeName"
-20.12 23:52 ERROR B5P: No market data for BZ=F: https://query2.finance.yahoo.com: HTTP 200 {"chart":{"result":[{"meta":{"currency":"USD","symbol":"BZ=F","exchangeName":"NYM","isCMEFuture":true,"fullExchangeName"
 20.12 23:55 ERROR B5P: No market data for BZ=F: https://query2.finance.yahoo.com: HTTP 200 {"chart":{"result":[{"meta":{"currency":"USD","symbol":"BZ=F","exchangeName":"NYM","isCMEFuture":true,"fullExchangeName"
 20.12 23:58 ERROR B5P: No market data for BZ=F: https://query2.finance.yahoo.com: HTTP 200 {"chart":{"result":[{"meta":{"currency":"USD","symbol":"BZ=F","exchangeName":"NYM","isCMEFuture":true,"fullExchangeName"
 21.12 03:17 AF  Fable GOLD: işlem yok, bekle. 1 saatlik trend aşağı ve dolar güçlü olsa da fiyat hafta açılışında sert bir sıçramayla 1s EMA50'nin üstüne çıkıp 16 saatin en yüksek kapanı
@@ -172,6 +170,8 @@ Son işlemler:
 21.12 12:47 AF  Fable ETH: işlem yok, bekle. 1 saatlik 'yükseliş' etiketi zayıf: fiyat EMA50'nin altında, alçalan tepeler var ve son saatlik mum sert düşüşle 12 saatlik dibe indi; Bitco
 21.12 12:47 AG  GPT cevap vermedi: OpenAI account problem: 429 credit_balance_exhausted: You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settin
 21.12 12:47 AD  DeepSeek ETH: işlem yok, bekle. 1 saatlik yükselişe rağmen 15 dakikalık düşüş ve olumsuz kripto haberleri net kenar sunmuyor; fiyat 12 saatlik dip ve 1 saatlik EMA200 deste
+21.12 12:57 N  GPT news failed: OpenAI account problem: 429 credit_balance_exhausted: You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settin
+21.12 12:57 N  NEWS (9 new) score -0.15 conf 0.40: Jeopolitik riskler (İran savaşı, Hormuz saldırıları) güvenli liman talebini destekliyor ancak bu gelişmeler uzun süredir fiyatlanmış durumda. Buna karşılık "AI toparlanması Fed faiz artırım beklentilerini canlandırdı" başlığı, dolar gücü ve altının zayıf trendi gibi sinyaller altın üzerinde hafif bir baskı yaratıyor; bu nedenle net etki hafif negatif görünüyor.
 ```
 
 Günlük analiz raporları: `reports/` klasörü. Ayarlar: `config.yaml`.
