@@ -1,7 +1,7 @@
 # trade-lab — SANAL işlem denemesi
 
 > ⚠️ Bu tamamen **sanal (paper) trading**. Hiçbir borsaya emir gitmez, gerçek para yoktur.
-> Son güncelleme: 21.12.2026 23:17 (İstanbul)
+> Son güncelleme: 21.12.2026 23:21 (İstanbul)
 
 ## Bot A — Kripto 1 saatlik trend (x1)
 
@@ -35,7 +35,7 @@ Son işlemler:
 
 **Hesap değeri: 4,891.76 $** (başlangıç 5,000 $, -108.24 $ / %-2.16)
 
-Son haber analizi (21.12 23:08): Claude puan **-0.25**, güven 0.45 — Haberlerin ağırlığı altın için hafif negatif: Fed'in sıkılaştırma beklentisi, Ocak'ta olası faiz artırımı ve 5'e çıkan Treasury getirileri reel faizleri yükselterek altına baskı yapıyor; altın bu yıl 2013'ten bu yana en kötü yılına doğru gidiyor. Zayıflayan dolar ve İran/Ukrayna savaş haberleri ise destekleyici ama büyük ölçüde fiyatlanmış ya da tekrarlayan haberler olduğu için etkisi sınırlı.
+Son haber analizi (21.12 23:20): Claude puan **-0.35**, güven 0.45 — 10 yıllık ABD tahvil faizinin yeniden %5'in üzerine çıkması ve Fed'in Ocak'ta faiz artırımı ihtimali gibi sıkılaşma beklentileri altının reel faiz kanalından baskı görmesine yol açıyor; ayrıca "altın düştü, hawkish Fed" başlığı bu yönü destekliyor. İran savaşı ve Ukrayna'daki gelişmeler güvenli liman talebi açısından bir destek olsa da bunlar büyük ölçüde fiyatlanmış ve yeni bir tırmanış görünmüyor; ABD dolarındaki zayıflama ise sınırlı bir destek sağlıyor. Yaklaşan PCE enflasyon verisi sonucu belirsizliği artırdığı için güven düzeyi orta.
 
 Son işlemler:
 
@@ -157,8 +157,6 @@ Son işlemler:
 ## Son olaylar
 
 ```
-21.12 22:45 B6  GPT cevap vermedi: OpenAI account problem: 429 credit_balance_exhausted: You have no credits remaining. Add credits to continue using the A
-21.12 22:45 B6  karar turu: Claude «Kapanışa dakikalar kala piyasa dar bantta karışık seyrediyor, 1-3 saatlik işlem penceresi seans süresini aştığı için yeni pozisyon açmamak en doğrusu.» / GPT «-»
 21.12 22:57 N  GPT news failed: OpenAI account problem: 429 credit_balance_exhausted: You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settin
 21.12 22:57 N  NEWS (11 new) score -0.30 conf 0.50: Başlıkların ağırlığı Fed'in sıkılaşma beklentisine ve yüksek tahvil faizlerine (%5 getiri) işaret ediyor; bu, altın için baskılayıcı. Savaş haberleri (İran, Ukrayna) güvenli liman talebini destekleyebilir ama büyük ölçüde fiyatlanmış görünüyor. Dolar'ın hafif zayıflaması sınırlı bir destek sağlıyor; güven orta düzeyde çünkü enflasyon verisi sonucu belirsiz.
 21.12 22:57 B6  GPT cevap vermedi: OpenAI account problem: 429 credit_balance_exhausted: You have no credits remaining. Add credits to continue using the A
@@ -172,6 +170,8 @@ Son işlemler:
 21.12 23:09 N  NEWS (13 new) score -0.25 conf 0.45: Haberlerin ağırlığı altın için hafif negatif: Fed'in sıkılaştırma beklentisi, Ocak'ta olası faiz artırımı ve 5'e çıkan Treasury getirileri reel faizleri yükselterek altına baskı yapıyor; altın bu yıl 2013'ten bu yana en kötü yılına doğru gidiyor. Zayıflayan dolar ve İran/Ukrayna savaş haberleri ise destekleyici ama büyük ölçüde fiyatlanmış ya da tekrarlayan haberler olduğu için etkisi sınırlı.
 21.12 23:09 B6  GPT cevap vermedi: OpenAI account problem: 429 credit_balance_exhausted: You have no credits remaining. Add credits to continue using the A
 21.12 23:09 B6  karar turu: Claude «Saat 16:08 itibarıyla normal seans kapandı; düşük likidite, geniş spread ve 4x kaldıraç nedeniyle önümüzdeki 1-3 saatte yeni pozisyon açmak için yeterli avantaj görülmüyor.» / GPT «-»
+21.12 23:21 N  GPT news failed: OpenAI account problem: 429 credit_balance_exhausted: You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settin
+21.12 23:21 N  NEWS (9 new) score -0.35 conf 0.45: 10 yıllık ABD tahvil faizinin yeniden %5'in üzerine çıkması ve Fed'in Ocak'ta faiz artırımı ihtimali gibi sıkılaşma beklentileri altının reel faiz kanalından baskı görmesine yol açıyor; ayrıca "altın düştü, hawkish Fed" başlığı bu yönü destekliyor. İran savaşı ve Ukrayna'daki gelişmeler güvenli liman talebi açısından bir destek olsa da bunlar büyük ölçüde fiyatlanmış ve yeni bir tırmanış görünmüyor; ABD dolarındaki zayıflama ise sınırlı bir destek sağlıyor. Yaklaşan PCE enflasyon verisi sonucu belirsizliği artırdığı için güven düzeyi orta.
 ```
 
 Günlük analiz raporları: `reports/` klasörü. Ayarlar: `config.yaml`.
