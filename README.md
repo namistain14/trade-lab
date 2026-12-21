@@ -1,7 +1,7 @@
 # trade-lab — SANAL işlem denemesi
 
 > ⚠️ Bu tamamen **sanal (paper) trading**. Hiçbir borsaya emir gitmez, gerçek para yoktur.
-> Son güncelleme: 21.12.2026 03:13 (İstanbul)
+> Son güncelleme: 21.12.2026 03:17 (İstanbul)
 
 ## Bot A — Kripto 1 saatlik trend (x1)
 
@@ -157,9 +157,6 @@ Son işlemler:
 ## Son olaylar
 
 ```
-20.12 23:16 ERROR B5P: No market data for BZ=F: https://query2.finance.yahoo.com: HTTP 200 {"chart":{"result":[{"meta":{"currency":"USD","symbol":"BZ=F","exchangeName":"NYM","isCMEFuture":true,"fullExchangeName"
-20.12 23:19 ERROR B5P: No market data for BZ=F: https://query2.finance.yahoo.com: HTTP 200 {"chart":{"result":[{"meta":{"currency":"USD","symbol":"BZ=F","exchangeName":"NYM","isCMEFuture":true,"fullExchangeName"
-20.12 23:22 ERROR B5P: No market data for BZ=F: https://query2.finance.yahoo.com: HTTP 200 {"chart":{"result":[{"meta":{"currency":"USD","symbol":"BZ=F","exchangeName":"NYM","isCMEFuture":true,"fullExchangeName"
 20.12 23:25 ERROR B5P: No market data for BZ=F: https://query2.finance.yahoo.com: HTTP 200 {"chart":{"result":[{"meta":{"currency":"USD","symbol":"BZ=F","exchangeName":"NYM","isCMEFuture":true,"fullExchangeName"
 20.12 23:28 ERROR B5P: No market data for BZ=F: https://query2.finance.yahoo.com: HTTP 200 {"chart":{"result":[{"meta":{"currency":"USD","symbol":"BZ=F","exchangeName":"NYM","isCMEFuture":true,"fullExchangeName"
 20.12 23:31 ERROR B5P: No market data for BZ=F: https://query2.finance.yahoo.com: HTTP 200 {"chart":{"result":[{"meta":{"currency":"USD","symbol":"BZ=F","exchangeName":"NYM","isCMEFuture":true,"fullExchangeName"
@@ -172,6 +169,9 @@ Son işlemler:
 20.12 23:52 ERROR B5P: No market data for BZ=F: https://query2.finance.yahoo.com: HTTP 200 {"chart":{"result":[{"meta":{"currency":"USD","symbol":"BZ=F","exchangeName":"NYM","isCMEFuture":true,"fullExchangeName"
 20.12 23:55 ERROR B5P: No market data for BZ=F: https://query2.finance.yahoo.com: HTTP 200 {"chart":{"result":[{"meta":{"currency":"USD","symbol":"BZ=F","exchangeName":"NYM","isCMEFuture":true,"fullExchangeName"
 20.12 23:58 ERROR B5P: No market data for BZ=F: https://query2.finance.yahoo.com: HTTP 200 {"chart":{"result":[{"meta":{"currency":"USD","symbol":"BZ=F","exchangeName":"NYM","isCMEFuture":true,"fullExchangeName"
+21.12 03:17 AF  Fable GOLD: işlem yok, bekle. 1 saatlik trend aşağı ve dolar güçlü olsa da fiyat hafta açılışında sert bir sıçramayla 1s EMA50'nin üstüne çıkıp 16 saatin en yüksek kapanı
+21.12 03:17 AG  GPT cevap vermedi: OpenAI account problem: 429 credit_balance_exhausted: You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settin
+21.12 03:17 AD  DeepSeek GOLD: işlem yok, bekle. 4 saatlik trend belirsiz, 1 saatlik düşüşe rağmen 15 dakikalık tepki zayıflasa da haberler ve yapı aynı yönde net değil; gerçek kenar oluşma
 ```
 
 Günlük analiz raporları: `reports/` klasörü. Ayarlar: `config.yaml`.
