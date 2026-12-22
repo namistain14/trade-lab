@@ -1,7 +1,7 @@
 # trade-lab — SANAL işlem denemesi
 
 > ⚠️ Bu tamamen **sanal (paper) trading**. Hiçbir borsaya emir gitmez, gerçek para yoktur.
-> Son güncelleme: 22.12.2026 12:03 (İstanbul)
+> Son güncelleme: 22.12.2026 12:06 (İstanbul)
 
 ## Bot A — Kripto 1 saatlik trend (x1)
 
@@ -110,7 +110,7 @@ Son işlemler:
 | Kazanma oranı | %0.0 | %0.0 |
 | Ödenen komisyon/spread | 0.00 $ | 0.00 $ |
 
-**Hesap değeri: 4.54 $** (başlangıç 10 $, -5.46 $ / %-54.65)
+**Hesap değeri: 4.39 $** (başlangıç 10 $, -5.61 $ / %-56.15)
 
 Açık pozisyonlar: WTI long @ 82.48 (TP 83.55 / SL 81.86)
 
@@ -139,29 +139,26 @@ Son işlemler:
 
 | | Bugün | Toplam |
 |---|---|---|
-| Net kâr/zarar | +1.30 $ | -1.13 $ |
-| İşlem sayısı | 1 | 11 |
-| Kazanma oranı | %100.0 | %36.4 |
+| Net kâr/zarar | +0.43 $ | -1.99 $ |
+| İşlem sayısı | 2 | 12 |
+| Kazanma oranı | %50.0 | %33.3 |
 | Ödenen komisyon/spread | 0.00 $ | 0.00 $ |
 
-**Hesap değeri: 8.32 $** (başlangıç 10 $, -1.68 $ / %-16.85)
-
-Açık pozisyonlar: WTI long @ 82.48 (TP 83.22 / SL 82.07)
+**Hesap değeri: 8.01 $** (başlangıç 10 $, -1.99 $ / %-19.89)
 
 Son işlemler:
 
 | Kapanış | Parite | Yön | Sonuç | Neden |
 |---|---|---|---|---|
+| 22.12 11:57 | WTI | long | -0.86 $ | stop |
 | 22.12 11:32 | BRENT | long | +1.30 $ | take profit |
 | 16.12 21:54 | ETH | short | -1.05 $ | stop |
 | 16.12 14:09 | WTI | short | -1.04 $ | stop (gap) |
 | 16.12 02:46 | SILVER | short | +0.59 $ | time limit |
-| 15.12 08:07 | BRENT | short | +0.70 $ | time limit |
 
 ## Son olaylar
 
 ```
-22.12 11:24 AF  KAPANDI GBPUSD short stop (gap): -0.72 USD (gölge hesap, bakiye 4.81)
 22.12 11:24 AF  Fable US500: işlem yok, bekle. 1 saatlik trend yukarı olsa da son saatlik kapanışlar düşüyor, fiyat 15 dakikalık EMA50'nin altında ve haberler (şahin Fed, %5'e dayanan fai
 22.12 11:24 AG  GPT cevap vermedi: OpenAI account problem: 429 credit_balance_exhausted: You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settin
 22.12 11:36 N  GPT news failed: OpenAI account problem: 429 credit_balance_exhausted: You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settin
@@ -176,6 +173,7 @@ Son işlemler:
 22.12 11:48 N  NEWS (5 new) score -0.40 conf 0.55: Güçlenen dolar ve Fed'in faiz artırımı beklentileri altın üzerinde baskı oluşturuyor; altın 3.600 doları altına sarkmış durumda. İran'ın Kuveyt üssüne yönelik saldırı haberleri jeopolitik risk ve güvenli liman talebi açısından destekleyici olsa da, piyasa bu gelişmeye tepki vermiyor ve bu nedenle etkisi sınırlı kalıyor.
 22.12 12:00 N  GPT news failed: OpenAI account problem: 429 credit_balance_exhausted: You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settin
 22.12 12:00 N  NEWS (10 new) score -0.40 conf 0.60: Altın 3.600 doların altına inmiş, üç haftanın en düşük seviyesine yakın; güçlü dolar, Fed'in sıkılaştırma beklentileri ve 10 yıllık tahvil faizinin %5 üzerinde kalması altına baskı yapıyor. Kuveyt'teki İran saldırısı güvenli liman talebini artırabilir, ancak piyasa savaş haberlerine rağmen altı yükseltmedi; bu nedenle ana etki hawkish Fed ve dolar yönünde ve ABD PCE/enflasyon verisi öncesinde belirsizlik yüksek.
+22.12 12:06 AD  KAPANDI WTI long stop: -0.86 USD (gölge hesap, bakiye 8.01)
 ```
 
 Günlük analiz raporları: `reports/` klasörü. Ayarlar: `config.yaml`.

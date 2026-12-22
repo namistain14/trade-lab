@@ -236,10 +236,6 @@
   },
   "equity_curve": [
    [
-    1796277359,
-    5145.97
-   ],
-   [
     1796277539,
     5145.97
    ],
@@ -12234,6 +12230,10 @@
    [
     1797930232,
     5276.87
+   ],
+   [
+    1797930410,
+    5276.87
    ]
   ],
   "archive": [
@@ -15308,10 +15308,6 @@
   },
   "equity_curve": [
    [
-    1796277359,
-    4868.5
-   ],
-   [
     1796277539,
     4868.5
    ],
@@ -27305,6 +27301,10 @@
    ],
    [
     1797930232,
+    4868.5
+   ],
+   [
+    1797930410,
     4868.5
    ]
   ],
@@ -30079,7 +30079,6 @@
   ]
  },
  "log": [
-  "17.12 02:05 N  NEWS (11 new) score -0.50 conf 0.70: Yeni haberler alt\u0131n\u0131n iki haftan\u0131n en d\u00fc\u015f\u00fck seviyesine geriled\u011fini, dolar\u0131n ve tahvil getirilerinin y\u00fckseldi\u011fini g\u00f6steriyor; bu da k\u0131sa vadede alt\u0131n i\u00e7in bask\u0131lay\u0131c\u0131. Jeopolitik haberlerin (Ukrayna esir takas\u0131, Kuzey Kore, Tayvan) yeni bir g\u00fcvenli liman talebi yaratacak nitelikte olmamas\u0131 ve Fed'in sert tonu nedeniyle skor negatif, ancak Fed'in sertli\u011fi zaten fiyatlanm\u0131\u015f olabilece\u011fi i\u00e7in g\u00fcven orta d\u00fczeyde.",
   "17.12 02:18 N  GPT news failed: OpenAI account problem: 429 credit_balance_exhausted: You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settin",
   "17.12 02:18 N  NEWS (4 new) score -0.50 conf 0.60: Perakende sat\u0131\u015f verisinin ard\u0131ndan dolar g\u00fc\u00e7lendi, ABD tahvil getirileri y\u00fckseldi ve alt\u0131n iki haftan\u0131n en d\u00fc\u015f\u00fck seviyesine geriledi. Fed beklentilerinin s\u0131k\u0131la\u015fma y\u00f6n\u00fcnde olmas\u0131 alt\u0131n i\u00e7in bask\u0131 olu\u015fturuyor. \u0130ran sava\u015f\u0131 ve jeopolitik haberler g\u00fcvenli liman talebini destekleyebilir, ancak bu etki haberlerde belirgin bi\u00e7imde fiyatlanmam\u0131\u015f g\u00f6r\u00fcn\u00fcyor.",
   "17.12 02:29 N  GPT news failed: OpenAI account problem: 429 credit_balance_exhausted: You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settin",
@@ -30378,7 +30377,8 @@
   "22.12 11:48 N  GPT news failed: OpenAI account problem: 429 credit_balance_exhausted: You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settin",
   "22.12 11:48 N  NEWS (5 new) score -0.40 conf 0.55: G\u00fc\u00e7lenen dolar ve Fed'in faiz art\u0131r\u0131m\u0131 beklentileri alt\u0131n \u00fczerinde bask\u0131 olu\u015fturuyor; alt\u0131n 3.600 dolar\u0131 alt\u0131na sarkm\u0131\u015f durumda. \u0130ran'\u0131n Kuveyt \u00fcss\u00fcne y\u00f6nelik sald\u0131r\u0131 haberleri jeopolitik risk ve g\u00fcvenli liman talebi a\u00e7\u0131s\u0131ndan destekleyici olsa da, piyasa bu geli\u015fmeye tepki vermiyor ve bu nedenle etkisi s\u0131n\u0131rl\u0131 kal\u0131yor.",
   "22.12 12:00 N  GPT news failed: OpenAI account problem: 429 credit_balance_exhausted: You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settin",
-  "22.12 12:00 N  NEWS (10 new) score -0.40 conf 0.60: Alt\u0131n 3.600 dolar\u0131n alt\u0131na inmi\u015f, \u00fc\u00e7 haftan\u0131n en d\u00fc\u015f\u00fck seviyesine yak\u0131n; g\u00fc\u00e7l\u00fc dolar, Fed'in s\u0131k\u0131la\u015ft\u0131rma beklentileri ve 10 y\u0131ll\u0131k tahvil faizinin %5 \u00fczerinde kalmas\u0131 alt\u0131na bask\u0131 yap\u0131yor. Kuveyt'teki \u0130ran sald\u0131r\u0131s\u0131 g\u00fcvenli liman talebini art\u0131rabilir, ancak piyasa sava\u015f haberlerine ra\u011fmen alt\u0131 y\u00fckseltmedi; bu nedenle ana etki hawkish Fed ve dolar y\u00f6n\u00fcnde ve ABD PCE/enflasyon verisi \u00f6ncesinde belirsizlik y\u00fcksek."
+  "22.12 12:00 N  NEWS (10 new) score -0.40 conf 0.60: Alt\u0131n 3.600 dolar\u0131n alt\u0131na inmi\u015f, \u00fc\u00e7 haftan\u0131n en d\u00fc\u015f\u00fck seviyesine yak\u0131n; g\u00fc\u00e7l\u00fc dolar, Fed'in s\u0131k\u0131la\u015ft\u0131rma beklentileri ve 10 y\u0131ll\u0131k tahvil faizinin %5 \u00fczerinde kalmas\u0131 alt\u0131na bask\u0131 yap\u0131yor. Kuveyt'teki \u0130ran sald\u0131r\u0131s\u0131 g\u00fcvenli liman talebini art\u0131rabilir, ancak piyasa sava\u015f haberlerine ra\u011fmen alt\u0131 y\u00fckseltmedi; bu nedenle ana etki hawkish Fed ve dolar y\u00f6n\u00fcnde ve ABD PCE/enflasyon verisi \u00f6ncesinde belirsizlik y\u00fcksek.",
+  "22.12 12:06 AD  KAPANDI WTI long stop: -0.86 USD (g\u00f6lge hesap, bakiye 8.01)"
  ],
  "gold_big": {
   "account": {
@@ -30565,10 +30565,6 @@
   },
   "equity_curve": [
    [
-    1796277359,
-    4963.78
-   ],
-   [
     1796277539,
     4963.78
    ],
@@ -42562,6 +42558,10 @@
    ],
    [
     1797930232,
+    4963.78
+   ],
+   [
+    1797930410,
     4963.78
    ]
   ],
@@ -42677,10 +42677,6 @@
   },
   "equity_curve": [
    [
-    1796277359,
-    4975.18
-   ],
-   [
     1796277539,
     4975.18
    ],
@@ -54674,6 +54670,10 @@
    ],
    [
     1797930232,
+    4975.18
+   ],
+   [
+    1797930410,
     4975.18
    ]
   ],
@@ -54759,10 +54759,6 @@
   },
   "equity_curve": [
    [
-    1796277359,
-    4993.28
-   ],
-   [
     1796277539,
     4993.28
    ],
@@ -66756,6 +66752,10 @@
    ],
    [
     1797930232,
+    4993.28
+   ],
+   [
+    1797930410,
     4993.28
    ]
   ]
@@ -66966,10 +66966,6 @@
   },
   "equity_curve": [
    [
-    1796277359,
-    4969.22
-   ],
-   [
     1796277539,
     4969.22
    ],
@@ -78963,6 +78959,10 @@
    ],
    [
     1797930232,
+    4969.22
+   ],
+   [
+    1797930410,
     4969.22
    ]
   ],
@@ -83250,10 +83250,6 @@
    "last_check_ms": 0
   },
   "equity_curve": [
-   [
-    1796277359,
-    5297.35
-   ],
    [
     1796277539,
     5297.35
@@ -95249,6 +95245,10 @@
    [
     1797930232,
     4891.76
+   ],
+   [
+    1797930410,
+    4891.76
    ]
   ],
   "news_calls": {
@@ -96983,10 +96983,6 @@
    "equity": 124823.44
   },
   "equity_curve": [
-   [
-    1796277359,
-    128183.18
-   ],
    [
     1796277539,
     128183.18
@@ -108982,6 +108978,10 @@
    [
     1797930232,
     124823.44
+   ],
+   [
+    1797930410,
+    124823.44
    ]
   ],
   "open": {},
@@ -109164,10 +109164,6 @@
    "last_check_ms": 0
   },
   "equity_curve": [
-   [
-    1796277359,
-    4876.96
-   ],
    [
     1796277539,
     4876.96
@@ -121162,6 +121158,10 @@
    ],
    [
     1797930232,
+    4876.96
+   ],
+   [
+    1797930410,
     4876.96
    ]
   ],
@@ -121420,10 +121420,6 @@
   },
   "equity_curve": [
    [
-    1796277359,
-    100
-   ],
-   [
     1796277539,
     100
    ],
@@ -133417,6 +133413,10 @@
    ],
    [
     1797930232,
+    100
+   ],
+   [
+    1797930410,
     100
    ]
   ],
@@ -137662,6 +137662,10 @@
    [
     1797930232,
     4.54
+   ],
+   [
+    1797930410,
+    4.39
    ]
   ],
   "day": {
@@ -141359,6 +141363,10 @@
    [
     1797930232,
     10
+   ],
+   [
+    1797930410,
+    10
    ]
   ],
   "day": {
@@ -141415,24 +141423,9 @@
  },
  "arena_deepseek": {
   "account": {
-   "balance": 8.874952013949777,
+   "balance": 8.010761771649552,
    "start": 10,
-   "positions": [
-    {
-     "id": "233d6327",
-     "symbol": "WTI",
-     "side": "long",
-     "qty": 2,
-     "entry": 82.47978948425293,
-     "tp": 83.2221075896112,
-     "sl": 82.06739053683167,
-     "opened_ms": 1797929318769,
-     "entry_cost": 0.0,
-     "max_hold_min": 360,
-     "margin": 1.6495957896850586,
-     "note": "WTI 12 saatlik direnci yukar\u0131 k\u0131rd\u0131, 1 saatlik trend yukar\u0131; H\u00fcrm\u00fcz sald\u0131r\u0131 haberleri petrol\u00fc destekliyor. Stobu k\u0131r\u0131l\u0131m seviyesinin alt\u0131na, hedefi 83.20 civar\u0131na koyuyorum."
-    }
-   ],
+   "positions": [],
    "trades": [
     {
      "id": "93c6d084",
@@ -141653,12 +141646,32 @@
      "gross": 1.2973,
      "costs": 0.0,
      "pnl": 1.2973
+    },
+    {
+     "id": "233d6327",
+     "symbol": "WTI",
+     "side": "long",
+     "qty": 2,
+     "entry": 82.47978948425293,
+     "tp": 83.2221075896112,
+     "sl": 82.06739053683167,
+     "opened_ms": 1797929318769,
+     "entry_cost": 0.0,
+     "max_hold_min": 360,
+     "margin": 1.6495957896850586,
+     "note": "WTI 12 saatlik direnci yukar\u0131 k\u0131rd\u0131, 1 saatlik trend yukar\u0131; H\u00fcrm\u00fcz sald\u0131r\u0131 haberleri petrol\u00fc destekliyor. Stobu k\u0131r\u0131l\u0131m seviyesinin alt\u0131na, hedefi 83.20 civar\u0131na koyuyorum.",
+     "exit": 82.04769436310282,
+     "closed_ms": 1797929820000,
+     "reason": "stop",
+     "gross": -0.8642,
+     "costs": 0.0,
+     "pnl": -0.8642
     }
    ],
    "day": {
     "date": "2026-12-22",
     "trades": 2,
-    "pnl": 1.2972670818416248,
+    "pnl": 0.43307683954139975,
     "stopped": false
    },
    "last_check_ms": 0
@@ -145171,6 +145184,10 @@
    [
     1797930232,
     8.32
+   ],
+   [
+    1797930410,
+    8.01
    ]
   ],
   "day": {
