@@ -1,7 +1,7 @@
 # trade-lab — SANAL işlem denemesi
 
 > ⚠️ Bu tamamen **sanal (paper) trading**. Hiçbir borsaya emir gitmez, gerçek para yoktur.
-> Son güncelleme: 22.12.2026 19:52 (İstanbul)
+> Son güncelleme: 23.12.2026 00:25 (İstanbul)
 
 ## Bot A — Kripto 1 saatlik trend (x1)
 
@@ -35,7 +35,7 @@ Son işlemler:
 
 **Hesap değeri: 4,891.76 $** (başlangıç 5,000 $, -108.24 $ / %-2.16)
 
-Son haber analizi (22.12 19:51): Claude puan **+0.10**, güven 0.30 — İran savaşının sürmesi ve Hegseth'in Senato'ya çağrılması jeopolitik risk algısını hafifçe destekliyor; ancak petrol fiyatlarındaki yükseliş enflasyon ve sıkı para politikası beklentilerini canlandırarak altı baskılayabilir. Haberlerin çoğu tekrar eden veya zaten fiyatlanmış nitelikte olduğundan etki sınırlı ve karışık görünüyor.
+Son haber analizi (23.12 00:25): Claude puan **-0.50**, güven 0.60 — Faiz artırımı beklentileri (Fed'in 2027'de iki kez daha artırım öngörmesi, "another Fed hike looks likely") ve enerji kaynaklı enflasyon endişeleri tahvil getirilerini yükseltiyor; güçlü dolar ve euronun Mart 2025 dibine yakın seyretmesi de altı baskılıyor. Gold'un üç haftanın en düşük seviyesine gerilemesi bu baskıyı teyit ediyor. Iran savaşı gibi jeopolitik riskler güvenli liman talebini destekleyebilir, ancak bu etki şimdiye kadar faiz ve dolar etkisinin gerisinde kaldı.
 
 Son işlemler:
 
@@ -105,9 +105,9 @@ Son işlemler:
 
 | | Bugün | Toplam |
 |---|---|---|
-| Net kâr/zarar | +0.33 $ | -4.13 $ |
-| İşlem sayısı | 2 | 8 |
-| Kazanma oranı | %50.0 | %12.5 |
+| Net kâr/zarar | +0.00 $ | -4.13 $ |
+| İşlem sayısı | 0 | 8 |
+| Kazanma oranı | %0.0 | %12.5 |
 | Ödenen komisyon/spread | 0.00 $ | 0.00 $ |
 
 **Hesap değeri: 5.87 $** (başlangıç 10 $, -4.13 $ / %-41.33)
@@ -137,9 +137,9 @@ Son işlemler:
 
 | | Bugün | Toplam |
 |---|---|---|
-| Net kâr/zarar | +0.43 $ | -1.99 $ |
-| İşlem sayısı | 2 | 12 |
-| Kazanma oranı | %50.0 | %33.3 |
+| Net kâr/zarar | +0.00 $ | -1.99 $ |
+| İşlem sayısı | 0 | 12 |
+| Kazanma oranı | %0.0 | %33.3 |
 | Ödenen komisyon/spread | 0.00 $ | 0.00 $ |
 
 **Hesap değeri: 8.01 $** (başlangıç 10 $, -1.99 $ / %-19.89)
@@ -157,8 +157,6 @@ Son işlemler:
 ## Son olaylar
 
 ```
-22.12 19:28 N  GPT news failed: OpenAI account problem: 429 credit_balance_exhausted: You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settin
-22.12 19:28 N  NEWS (9 new) score +0.05 conf 0.30: 
 22.12 19:28 B6  GPT cevap vermedi: OpenAI account problem: 429 credit_balance_exhausted: You have no credits remaining. Add credits to continue using the A
 22.12 19:28 B6  karar turu: Claude «Çip ihracat kısıtlamaları nedeniyle teknoloji ağırlıklı satış baskısı sürüyor ve piyasa öğleden sonra zayıf seyrini koruyabilir.» / GPT «-»
 22.12 19:40 N  GPT news failed: OpenAI account problem: 429 credit_balance_exhausted: You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settin
@@ -172,6 +170,8 @@ Son işlemler:
 22.12 19:52 N  NEWS (14 new) score +0.10 conf 0.30: İran savaşının sürmesi ve Hegseth'in Senato'ya çağrılması jeopolitik risk algısını hafifçe destekliyor; ancak petrol fiyatlarındaki yükseliş enflasyon ve sıkı para politikası beklentilerini canlandırarak altı baskılayabilir. Haberlerin çoğu tekrar eden veya zaten fiyatlanmış nitelikte olduğundan etki sınırlı ve karışık görünüyor.
 22.12 19:52 B6  GPT cevap vermedi: OpenAI account problem: 429 credit_balance_exhausted: You have no credits remaining. Add credits to continue using the A
 22.12 19:52 B6  karar turu: Claude «Çip ihracat kısıtlamaları teknoloji hisselerini baskılıyor, ancak öğleden sonra piyasa dengelenme eğiliminde.» / GPT «-»
+23.12 00:25 N  GPT news failed: OpenAI account problem: 429 credit_balance_exhausted: You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settin
+23.12 00:25 N  NEWS (43 new) score -0.50 conf 0.60: Faiz artırımı beklentileri (Fed'in 2027'de iki kez daha artırım öngörmesi, "another Fed hike looks likely") ve enerji kaynaklı enflasyon endişeleri tahvil getirilerini yükseltiyor; güçlü dolar ve euronun Mart 2025 dibine yakın seyretmesi de altı baskılıyor. Gold'un üç haftanın en düşük seviyesine gerilemesi bu baskıyı teyit ediyor. Iran savaşı gibi jeopolitik riskler güvenli liman talebini destekleyebilir, ancak bu etki şimdiye kadar faiz ve dolar etkisinin gerisinde kaldı.
 ```
 
 Günlük analiz raporları: `reports/` klasörü. Ayarlar: `config.yaml`.
