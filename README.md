@@ -1,7 +1,7 @@
 # trade-lab — SANAL işlem denemesi
 
 > ⚠️ Bu tamamen **sanal (paper) trading**. Hiçbir borsaya emir gitmez, gerçek para yoktur.
-> Son güncelleme: 22.12.2026 05:12 (İstanbul)
+> Son güncelleme: 22.12.2026 05:16 (İstanbul)
 
 ## Bot A — Kripto 1 saatlik trend (x1)
 
@@ -35,7 +35,7 @@ Son işlemler:
 
 **Hesap değeri: 4,891.76 $** (başlangıç 5,000 $, -108.24 $ / %-2.16)
 
-Son haber analizi (22.12 05:03): Claude puan **-0.20**, güven 0.45 — Kuveyt'teki ABD üssüne yönelik İran saldırı iddiaları jeopolitik risk nedeniyle altın için destekleyici olsa da, petrol kaynaklı enflasyon ve Fed faiz artırımı endişeleri, doların 21 aylık zirveye yakın seyretmesi ve PCE verisi öncesi sert Fed söylemi altını baskılıyor. Güvenli liman talebi ile reel faiz/dolar baskısı karşı karşıya; net etki hafif negatif, ancak birçok haber eski ve kısmen fiyatlanmış olduğu için güven düşük.
+Son haber analizi (22.12 05:15): Claude puan **-0.15**, güven 0.40 — İran'ın ABD üssünü hedef alması ve Orta Doğu'daki savaşın çözülmemesi güvenli liman talebini destekleyerek altı yukarı çekebilir. Ancak Fed'in sıkılaştırma sinyalleri, doların 21 aylık zirveye yakın seyretmesi ve bekle-gör havasındaki PCE enflasyon verisi altı baskılıyor; net etki hafif negatif ve veriye bağlı, bu yüzden güven düşük.
 
 Son işlemler:
 
@@ -110,7 +110,7 @@ Son işlemler:
 | Kazanma oranı | %0.0 | %0.0 |
 | Ödenen komisyon/spread | 0.00 $ | 0.00 $ |
 
-**Hesap değeri: 5.69 $** (başlangıç 10 $, -4.31 $ / %-43.07)
+**Hesap değeri: 5.62 $** (başlangıç 10 $, -4.38 $ / %-43.79)
 
 Açık pozisyonlar: GBPUSD short @ 1.28 (TP 1.27 / SL 1.28)
 
@@ -144,7 +144,9 @@ Son işlemler:
 | Kazanma oranı | %0.0 | %30.0 |
 | Ödenen komisyon/spread | 0.00 $ | 0.00 $ |
 
-**Hesap değeri: 7.58 $** (başlangıç 10 $, -2.42 $ / %-24.22)
+**Hesap değeri: 7.55 $** (başlangıç 10 $, -2.45 $ / %-24.51)
+
+Açık pozisyonlar: BRENT long @ 88.38 (TP 89.05 / SL 88.03)
 
 Son işlemler:
 
@@ -159,12 +161,6 @@ Son işlemler:
 ## Son olaylar
 
 ```
-21.12 23:04 AG  GPT cevap vermedi: OpenAI account problem: 429 credit_balance_exhausted: You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settin
-21.12 23:04 AD  DeepSeek NVDA: işlem yok, bekle. NVDA'ya özgü haberler negatif ve 4 saatlik trend belirsiz; 15 dakikalık dönüş sinyali henüz teyit edilmedi, daha net yapı bekliyorum.
-21.12 23:09 N  GPT news failed: OpenAI account problem: 429 credit_balance_exhausted: You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settin
-21.12 23:09 N  NEWS (13 new) score -0.25 conf 0.45: Haberlerin ağırlığı altın için hafif negatif: Fed'in sıkılaştırma beklentisi, Ocak'ta olası faiz artırımı ve 5'e çıkan Treasury getirileri reel faizleri yükselterek altına baskı yapıyor; altın bu yıl 2013'ten bu yana en kötü yılına doğru gidiyor. Zayıflayan dolar ve İran/Ukrayna savaş haberleri ise destekleyici ama büyük ölçüde fiyatlanmış ya da tekrarlayan haberler olduğu için etkisi sınırlı.
-21.12 23:09 B6  GPT cevap vermedi: OpenAI account problem: 429 credit_balance_exhausted: You have no credits remaining. Add credits to continue using the A
-21.12 23:09 B6  karar turu: Claude «Saat 16:08 itibarıyla normal seans kapandı; düşük likidite, geniş spread ve 4x kaldıraç nedeniyle önümüzdeki 1-3 saatte yeni pozisyon açmak için yeterli avantaj görülmüyor.» / GPT «-»
 21.12 23:21 N  GPT news failed: OpenAI account problem: 429 credit_balance_exhausted: You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settin
 21.12 23:21 N  NEWS (9 new) score -0.35 conf 0.45: 10 yıllık ABD tahvil faizinin yeniden %5'in üzerine çıkması ve Fed'in Ocak'ta faiz artırımı ihtimali gibi sıkılaşma beklentileri altının reel faiz kanalından baskı görmesine yol açıyor; ayrıca "altın düştü, hawkish Fed" başlığı bu yönü destekliyor. İran savaşı ve Ukrayna'daki gelişmeler güvenli liman talebi açısından bir destek olsa da bunlar büyük ölçüde fiyatlanmış ve yeni bir tırmanış görünmüyor; ABD dolarındaki zayıflama ise sınırlı bir destek sağlıyor. Yaklaşan PCE enflasyon verisi sonucu belirsizliği artırdığı için güven düzeyi orta.
 22.12 04:52 N  GPT news failed: OpenAI account problem: 429 credit_balance_exhausted: You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settin
@@ -174,6 +170,12 @@ Son işlemler:
 22.12 04:52 AD  DeepSeek GBPUSD: işlem yok, bekle. 12 saatlik düşüğün kırılması marjinal ve Asya seansında hacim düşük; 4 saatlik trend belirsiz, ABD enflasyon verisi öncesi net kenar yok. 1 
 22.12 05:03 N  GPT news failed: OpenAI account problem: 429 credit_balance_exhausted: You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settin
 22.12 05:03 N  NEWS (11 new) score -0.20 conf 0.45: Kuveyt'teki ABD üssüne yönelik İran saldırı iddiaları jeopolitik risk nedeniyle altın için destekleyici olsa da, petrol kaynaklı enflasyon ve Fed faiz artırımı endişeleri, doların 21 aylık zirveye yakın seyretmesi ve PCE verisi öncesi sert Fed söylemi altını baskılıyor. Güvenli liman talebi ile reel faiz/dolar baskısı karşı karşıya; net etki hafif negatif, ancak birçok haber eski ve kısmen fiyatlanmış olduğu için güven düşük.
+22.12 05:16 N  GPT news failed: OpenAI account problem: 429 credit_balance_exhausted: You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settin
+22.12 05:16 N  NEWS (11 new) score -0.15 conf 0.40: İran'ın ABD üssünü hedef alması ve Orta Doğu'daki savaşın çözülmemesi güvenli liman talebini destekleyerek altı yukarı çekebilir. Ancak Fed'in sıkılaştırma sinyalleri, doların 21 aylık zirveye yakın seyretmesi ve bekle-gör havasındaki PCE enflasyon verisi altı baskılıyor; net etki hafif negatif ve veriye bağlı, bu yüzden güven düşük.
+22.12 05:16 S3  GPT: OpenAI account problem: 429 credit_balance_exhausted: You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settin
+22.12 05:16 S3  KURUL BRENT: işlem yok, üç üyeden biri cevap vermedi
+22.12 05:16 AG  GPT cevap vermedi: OpenAI account problem: 429 credit_balance_exhausted: You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settin
+22.12 05:16 AD  DeepSeek SİNYAL BRENT ALIŞ @ 88.3841 (stop %0.4, hedef %0.75, güven 0.55, risk 0.71 USD): 1 saatlik yükseliş trendinde 15 dakikalık geri çekilme RSI 38'den 45'e dönerek toparlanıyor; Orta Doğu riskleri ve tanker saldırıları fiyatı
 ```
 
 Günlük analiz raporları: `reports/` klasörü. Ayarlar: `config.yaml`.

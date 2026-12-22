@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated_ms": 1797905543943,
+ "updated_ms": 1797905817668,
  "start_usd": 10,
  "death_usd": 3,
  "risk_pct": 12,
@@ -123,21 +123,6 @@
   "deepseek": {
    "dead": false,
    "signals": [
-    {
-     "id": "5a118a62",
-     "member": "deepseek",
-     "t_ms": 1796642188433,
-     "expires_ms": 1796643088433,
-     "sym": "BRENT",
-     "mt5": "BRENTCash#",
-     "side": "long",
-     "ref_price": 92.290001,
-     "stop_pct": 0.4,
-     "target_pct": 0.7,
-     "close_by_ms": 1796663742624,
-     "confidence": 0.62,
-     "reason": "1 saatlik yükseliş trendi ve tanker saldırıları arz endişesi destekliyor; 15 dakikalık geri çekilme RSI 39'dan 41'e dönüyor. Stop son dip 92.19 altında, hedef son zirveye doğru."
-    },
     {
      "id": "3c4509b5",
      "member": "deepseek",
@@ -272,6 +257,21 @@
      "close_by_ms": 1797453900000,
      "confidence": 0.65,
      "reason": "1 saatlik ve 15 dakikalık trendler aşağı yönlü; fiyat 12 saatlik ve 5 günlük dip seviyelerini kırdı, haber akışı da kripto için negatif. Stop son salınımın üzerine, hedef ise 1300 psikolojik destek se"
+    },
+    {
+     "id": "5b92daf9",
+     "member": "deepseek",
+     "t_ms": 1797905817668,
+     "expires_ms": 1797906717668,
+     "sym": "BRENT",
+     "mt5": "BRENTCash#",
+     "side": "long",
+     "ref_price": 88.370003,
+     "stop_pct": 0.4,
+     "target_pct": 0.75,
+     "close_by_ms": 1797934587744,
+     "confidence": 0.55,
+     "reason": "1 saatlik yükseliş trendinde 15 dakikalık geri çekilme RSI 38'den 45'e dönerek toparlanıyor; Orta Doğu riskleri ve tanker saldırıları fiyatı destekliyor. Stop son dip 88.21 altına, hedef 89.00 civarı."
     }
    ]
   }
