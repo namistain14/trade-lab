@@ -1,7 +1,7 @@
 # trade-lab — SANAL işlem denemesi
 
 > ⚠️ Bu tamamen **sanal (paper) trading**. Hiçbir borsaya emir gitmez, gerçek para yoktur.
-> Son güncelleme: 22.12.2026 19:48 (İstanbul)
+> Son güncelleme: 22.12.2026 19:52 (İstanbul)
 
 ## Bot A — Kripto 1 saatlik trend (x1)
 
@@ -35,7 +35,7 @@ Son işlemler:
 
 **Hesap değeri: 4,891.76 $** (başlangıç 5,000 $, -108.24 $ / %-2.16)
 
-Son haber analizi (22.12 19:39): Claude puan **+0.10**, güven 0.30 — İran savaşına ilişkin Kongre'deki gelişmeler ve İran bilim insanının öldürülmesi jeopolitik riski hafifçe artırarak altın için küçük bir güvenli liman desteği sağlıyor. Ancak petrol fiyatlarındaki yükseliş enflasyon ve faiz beklentilerini canlandırarak bu etkiyi kısmen dengeliyor; ayrıca başlıklar büyük ölçüde mevcut haberlerin tekrarı olduğundan güven düşük.
+Son haber analizi (22.12 19:51): Claude puan **+0.10**, güven 0.30 — İran savaşının sürmesi ve Hegseth'in Senato'ya çağrılması jeopolitik risk algısını hafifçe destekliyor; ancak petrol fiyatlarındaki yükseliş enflasyon ve sıkı para politikası beklentilerini canlandırarak altı baskılayabilir. Haberlerin çoğu tekrar eden veya zaten fiyatlanmış nitelikte olduğundan etki sınırlı ve karışık görünüyor.
 
 Son işlemler:
 
@@ -157,10 +157,6 @@ Son işlemler:
 ## Son olaylar
 
 ```
-22.12 19:16 N  GPT news failed: OpenAI account problem: 429 credit_balance_exhausted: You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settin
-22.12 19:16 N  NEWS (10 new) score +0.02 conf 0.30: Yeni haberler karışık: ABD tüketici güveninin düşmesi faiz indirimi beklentilerini destekleyerek altın için hafif olumlu, petrol fiyatlarındaki yükseliş ise enflasyon ve sıkı para politikası endişesi yaratarak olumsuz etki yaratıyor. Ukrayna'nın füze saldırısı ve İran savaşına ilişkin Hegseth'in ifadeye çağrılması güvenli liman talebini artırabilir, ancak bu gelişmeler büyük ölçüde fiyatlanmış durumda; bu nedenle net etki sınırlı ve yön belirsiz.
-22.12 19:16 B6  GPT cevap vermedi: OpenAI account problem: 429 credit_balance_exhausted: You have no credits remaining. Add credits to continue using the A
-22.12 19:16 B6  karar turu: Claude «Çip ihracat kısıtlamaları teknoloji ağırlıklı satışı tetikledi; öğleden sonra hafif aşağı yönlü bir seyir bekleniyor.» / GPT «-»
 22.12 19:28 N  GPT news failed: OpenAI account problem: 429 credit_balance_exhausted: You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settin
 22.12 19:28 N  NEWS (9 new) score +0.05 conf 0.30: 
 22.12 19:28 B6  GPT cevap vermedi: OpenAI account problem: 429 credit_balance_exhausted: You have no credits remaining. Add credits to continue using the A
@@ -172,6 +168,10 @@ Son işlemler:
 22.12 19:46 AF  Fable US500: işlem yok, bekle. 1 saatlik trend yukarı görünse de fiyat saatlerdir düşen tepeler ve dipler yapıyor; çip ihracat kısıtlamaları, zayıf tüketici güveni ve yüks
 22.12 19:46 AG  GPT cevap vermedi: OpenAI account problem: 429 credit_balance_exhausted: You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settin
 22.12 19:46 AD  DeepSeek US500: işlem yok, bekle. Fiyat 7360 destek bölgesine yakın olsa da haber akışı ve yarınki çekirdek PCE verisi risk iştahını baskılıyor; yön netleşene kadar beklemek 
+22.12 19:52 N  GPT news failed: OpenAI account problem: 429 credit_balance_exhausted: You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settin
+22.12 19:52 N  NEWS (14 new) score +0.10 conf 0.30: İran savaşının sürmesi ve Hegseth'in Senato'ya çağrılması jeopolitik risk algısını hafifçe destekliyor; ancak petrol fiyatlarındaki yükseliş enflasyon ve sıkı para politikası beklentilerini canlandırarak altı baskılayabilir. Haberlerin çoğu tekrar eden veya zaten fiyatlanmış nitelikte olduğundan etki sınırlı ve karışık görünüyor.
+22.12 19:52 B6  GPT cevap vermedi: OpenAI account problem: 429 credit_balance_exhausted: You have no credits remaining. Add credits to continue using the A
+22.12 19:52 B6  karar turu: Claude «Çip ihracat kısıtlamaları teknoloji hisselerini baskılıyor, ancak öğleden sonra piyasa dengelenme eğiliminde.» / GPT «-»
 ```
 
 Günlük analiz raporları: `reports/` klasörü. Ayarlar: `config.yaml`.

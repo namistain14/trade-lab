@@ -236,10 +236,6 @@
   },
   "equity_curve": [
    [
-    1796280633,
-    5145.97
-   ],
-   [
     1796280814,
     5145.97
    ],
@@ -12234,6 +12230,10 @@
    [
     1797958127,
     5276.87
+   ],
+   [
+    1797958321,
+    5276.87
    ]
   ],
   "archive": [
@@ -15308,10 +15308,6 @@
   },
   "equity_curve": [
    [
-    1796280633,
-    4868.5
-   ],
-   [
     1796280814,
     4868.5
    ],
@@ -27306,15 +27302,19 @@
    [
     1797958127,
     4868.5
+   ],
+   [
+    1797958321,
+    4868.5
    ]
   ],
   "news": {
    "score": 0.1,
    "confidence": 0.3,
-   "reason": "\u0130ran sava\u015f\u0131na ili\u015fkin Kongre'deki geli\u015fmeler ve \u0130ran bilim insan\u0131n\u0131n \u00f6ld\u00fcr\u00fclmesi jeopolitik riski hafif\u00e7e art\u0131rarak alt\u0131n i\u00e7in k\u00fc\u00e7\u00fck bir g\u00fcvenli liman deste\u011fi sa\u011fl\u0131yor. Ancak petrol fiyatlar\u0131ndaki y\u00fckseli\u015f enflasyon ve faiz beklentilerini canland\u0131rarak bu etkiyi k\u0131smen dengeliyor; ayr\u0131ca ba\u015fl\u0131klar b\u00fcy\u00fck \u00f6l\u00e7\u00fcde mevcut haberlerin tekrar\u0131 oldu\u011fundan g\u00fcven d\u00fc\u015f\u00fck.",
+   "reason": "\u0130ran sava\u015f\u0131n\u0131n s\u00fcrmesi ve Hegseth'in Senato'ya \u00e7a\u011fr\u0131lmas\u0131 jeopolitik risk alg\u0131s\u0131n\u0131 hafif\u00e7e destekliyor; ancak petrol fiyatlar\u0131ndaki y\u00fckseli\u015f enflasyon ve s\u0131k\u0131 para politikas\u0131 beklentilerini canland\u0131rarak alt\u0131 bask\u0131layabilir. Haberlerin \u00e7o\u011fu tekrar eden veya zaten fiyatlanm\u0131\u015f nitelikte oldu\u011fundan etki s\u0131n\u0131rl\u0131 ve kar\u0131\u015f\u0131k g\u00f6r\u00fcn\u00fcyor.",
    "n": 45,
-   "ts": 1797957588606,
-   "new_headlines": 18,
+   "ts": 1797958308991,
+   "new_headlines": 14,
    "key_events": [
     "Fed s\u0131k\u0131la\u015ft\u0131rma (faiz art\u0131r\u0131m\u0131) beklentileri ve g\u00fc\u00e7l\u00fc dolar alt\u0131n\u0131 3.600 dolar\u0131n alt\u0131na itti",
     "10 y\u0131ll\u0131k tahvil getirisi %5'in \u00fczerine \u00e7\u0131kt\u0131 (reel faiz bask\u0131s\u0131)",
@@ -27325,15 +27325,6 @@
    "score_note": "none"
   },
   "news_history": [
-   {
-    "ts": 1796133840724,
-    "score": -0.15,
-    "confidence": 0.35,
-    "reason": "Ba\u015fl\u0131klar\u0131n \u00e7o\u011fu jeopolitik g\u00fcr\u00fclt\u00fc ve eski, fiyatlanm\u0131\u015f \u0130ran sava\u015f\u0131 haberleri; alt\u0131n i\u00e7in net bir g\u00fcvenli liman tetikleyicisi yok. Fed faiz art\u0131r\u0131m\u0131 beklentileri, dolar ve Treasury getirilerindeki y\u00fckseli\u015f alt\u0131n \u00fczerinde hafif bask\u0131 yarat\u0131rken, ABD i\u015fsizlik verisi \u00f6ncesi dolar\u0131n zay\u0131flamas\u0131 ve g\u00fcm\u00fc\u015f\u00fcn y\u00fckseli\u015fi k\u0131smen destekleyici; bu kar\u0131\u015f\u0131k sinyaller nedeniyle hafif negatif, d\u00fc\u015f\u00fck g\u00fcvenli bir g\u00f6r\u00fcn\u00fcm.",
-    "new": 9,
-    "gpt_score": null,
-    "gpt_confidence": null
-   },
    {
     "ts": 1796134560728,
     "score": 0.1,
@@ -30024,21 +30015,37 @@
     "new": 18,
     "gpt_score": null,
     "gpt_confidence": null
+   },
+   {
+    "ts": 1797958308991,
+    "score": 0.1,
+    "confidence": 0.3,
+    "reason": "\u0130ran sava\u015f\u0131n\u0131n s\u00fcrmesi ve Hegseth'in Senato'ya \u00e7a\u011fr\u0131lmas\u0131 jeopolitik risk alg\u0131s\u0131n\u0131 hafif\u00e7e destekliyor; ancak petrol fiyatlar\u0131ndaki y\u00fckseli\u015f enflasyon ve s\u0131k\u0131 para politikas\u0131 beklentilerini canland\u0131rarak alt\u0131 bask\u0131layabilir. Haberlerin \u00e7o\u011fu tekrar eden veya zaten fiyatlanm\u0131\u015f nitelikte oldu\u011fundan etki s\u0131n\u0131rl\u0131 ve kar\u0131\u015f\u0131k g\u00f6r\u00fcn\u00fcyor.",
+    "new": 14,
+    "gpt_score": null,
+    "gpt_confidence": null
    }
   ],
   "news_calls": {
    "date": "2026-12-22",
-   "n": 14
+   "n": 15
   },
   "news_seen": [
+   "Democrats vow to block sale of American Red Cross HQ to Trump library foundation",
+   "Australian Dollar holds 0.6500 as RBA warns on sticky inflation - FXStreet",
+   "Six members of Maradona's medical team guilty of contributing to his death",
+   "U.S. consumer confidence slumps after post-election bump with anxiety over jobs, inflation persistent - Toledo Blade",
+   "Pentagon Chief Summoned to Testify Before US Senate on Iran War - ASHARQ AL-AWSAT English",
+   "New Zealand Dollar's 0.5305 floor is the last support before a new 17-year record low - FXStreet",
+   "Senate Democrats Summon Hegseth for a Hearing on the Iran War - NOTUS",
+   "Consumer confidence dipped in December after surging a month earlier - The Hill",
+   "Gold Price Forecast 2027 \u2013 Why UBS Sees 39% Upside Despite This Year\u2019s Sell-Off - TipRanks",
    "Iran scientist's killing hints at return to Israeli shadow war - The New Arab",
-   "Democrats vow to block reported sale of American Red Cross HQ to Trump library foundation",
    "Hegseth summoned to testify before Congress on Iran war - CNN",
    "Top Senate Democrat summons Hegseth to testify about Iran war on Jan. 12 - CBS News",
-   "Pentagon chief summoned to testify before US Senate on Iran war - France 24",
+   "Ukraine claims first successful FP-7 ballistic missile strike - Reuters",
    "Senate Democrat calls Hegseth to testify before Congress on Iran war - CNBC",
    "Canadian dollar hits 11-day high as Middle East attacks boost oil prices - Kitco",
-   "Six members of Maradona's medical team guilty of contributing to his death",
    "US defense chief Hegseth summoned to testify on Iran war | Daily Sabah - Daily Sabah",
    "Gold price outlook 2027: Rangebound baseline or 20% surge? Here's what WGC predicts for investors next year - Livemint",
    "Zelensky claims first successful strike on a Russian target using a Ukrainian ballistic missile - Los Angeles Times",
@@ -30049,40 +30056,29 @@
    "Everyone Got 2026 Wrong, and They All Made the Same Mistake - Modern Diplomacy",
    "FP-7 ballistic missile hits Russian target in \u2018first 100% effective strike\u2019 - AeroTime",
    "Mexico\u2019s Financial System Retains Solidity, Resilience: CESF - Mexico Business News",
-   "Canadian dollar steadies after three-day rally as oil, U.S. rate outlook weigh - Investing.com",
+   "Why are Benjamin Netanyahu, Gadi Eisenkot battling it out over possible war with Iran? - The Jerusalem Post",
    "Zelensky claims first successful strike on Russia using Ukrainian-made missile - South China Morning Post",
+   "EXCLUSIVE: States must act 'right now' to protect ICC from US sanctions, top court official says - Reuters",
    "Gold futures try to defend $3,578.73 support as market waits on Trump after Eisenkot meeting - PrimeXBT",
+   "US Senate summons Pete Hegseth to testify on handling of Iran war, costs of conflict - The Jerusalem Post",
    "Zelenskyy claims first successful strike on a Russian target using a Ukrainian ballistic missile - AP News",
    "Reed summons Hegseth, Centcom commander for Iran war hearings - The Hill",
    "US consumer confidence slumps after post-election bump with anxiety over jobs, inflation persistent - WTOP News",
    "Senate committee summons Hegseth to testify on Iran war - The Washington Post",
    "Gold Price Forecast: Gold Falls Below $3,600 as Oil Prices Surge - Coinpaper",
+   "Zelenskyy claims first successful strike on Russian target using Ukrainian-made ballistic missile - Orlando Sentinel",
    "Rangers hit with immediate ticket sanctions after pyro use - Yahoo Sports",
    "Iran War Day 298: Eisenkot to Meet Trump for First Time - The American Conservative",
    "Gold Price Hits 4-Week Low, Rebounds on US Tech Sell-Off - BullionVault",
    "US consumer confidence falls in December amid stock market selloff - Charlotte Observer",
    "Senate committee orders Hegseth to testify about Iran war in January - USA Today",
    "12,000 Gold Loan Auction Notices In 6 Months: How Falling Gold Prices Hurting Borrowers - NDTV Profit",
-   "The seven weapons on Ukraine\u2019s 2027 wishlist \u2013 and what it will actually get (Ukraine Battlefield update, Day 1,762) - EUobserver",
+   "Ukrainian ballistic missile launched on Russian target, Zelenskyy says - CBS News",
    "Kyiv says video shows its homemade ballistic missile hitting a target. Now Ukraine needs to mass-produce it - Euromaidan Press",
-   "Canadian Dollar extends gains as Oil prices rise, US Dollar softens - FXStreet",
-   "Canvass respondents predict Russia sanctions in 120th - Punchbowl News",
-   "After NDAA Vote Fails over Trump\u2019s War Powers, Will New Congress Demand End to Iran War? - Democracy Now!",
-   "Chile leader urges 'exemplary sanctions' over copper mine spill - AFP.com",
-   "\u2018Dune\u2019 is \u2018Animal Farm\u2019 for the war on terror age - Reason Magazine",
-   "Bahamas PM Announces Sanctions and Sweeping Investigations to Confront Corruption - Caribbean Today",
-   "Dollar slips ahead of inflation data - The Lufkin Daily News",
-   "Russia and Ukraine step up attacks on bridges ahead of first Christmas ceasefire",
-   "Gold Rate Today in Delhi, 22 Dec 2026 - Live 18K, 22K & 24K Gold Prices - Kotak Neo",
-   "One Rupture, Two Diagnoses in Tokyo and Beijing - Geopolitical Monitor",
-   "Squeeze threatens LME aluminum benchmark status, sources say - Mining.com"
+   "Canadian Dollar extends gains as Oil prices rise, US Dollar softens - FXStreet"
   ]
  },
  "log": [
-  "17.12 12:19 N  NEWS (45 new) score -0.25 conf 0.40: Dolar endeksi 21 ayl\u0131k zirvenin yak\u0131n\u0131nda ve Washington'un g\u00fc\u00e7l\u00fc dolara a\u00e7\u0131k deste\u011fi, alt\u0131n i\u00e7in bask\u0131 olu\u015fturuyor. Jeopolitik haberler (\u0130ran sava\u015f\u0131, Ukrayna, Do\u011fu Afrika) ise \u00e7o\u011funlukla bilinen ve fiyatlanm\u0131\u015f geli\u015fmeler; g\u00fcvenli liman talebini belirgin bi\u00e7imde art\u0131racak yeni bir \u015fok g\u00f6r\u00fcnm\u00fcyor. Bu nedenle hafif negatif bir g\u00f6r\u00fcn\u00fcm, ancak sinyal kar\u0131\u015f\u0131k oldu\u011fu i\u00e7in g\u00fcven d\u00fc\u015f\u00fck.",
-  "17.12 12:19 AF  Fable EURUSD: i\u015flem yok, bekle. ECB ve BoE faiz kararlar\u0131 bug\u00fcn a\u00e7\u0131klanacak; karar \u00f6ncesi sert bir yukar\u0131 k\u0131r\u0131l\u0131m var ve gap riski y\u00fcksek. Bu olay riskinde short a\u00e7mak kuma",
-  "17.12 12:19 AG  GPT cevap vermedi: OpenAI account problem: 429 credit_balance_exhausted: You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settin",
-  "17.12 12:19 AD  DeepSeek EURUSD: i\u015flem yok, bekle. 1 saatlik d\u00fc\u015f\u00fc\u015f trendi ve 15 dakikal\u0131k RSI d\u00f6n\u00fc\u015f\u00fc k\u0131sa i\u00e7in aday ancak ECB/BoE faiz kararlar\u0131 \u00f6ncesinde haber riski y\u00fcksek ve 4 saatlik y\u00f6n ",
   "17.12 12:30 N  GPT news failed: OpenAI account problem: 429 credit_balance_exhausted: You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settin",
   "17.12 12:30 N  NEWS (4 new) score -0.20 conf 0.40: Dolar endeksi 21 ayl\u0131k zirveden geri \u00e7ekilse de \"g\u00fc\u00e7l\u00fc dolar\" s\u00f6ylemi ve Fed/BoE faiz art\u0131r\u0131m\u0131 beklentileri alt\u0131n i\u00e7in bask\u0131lay\u0131c\u0131; \u0130ran sava\u015f\u0131 ve enerji kaynakl\u0131 enflasyon riski ise s\u0131n\u0131rl\u0131 bir g\u00fcvenli liman deste\u011fi sa\u011fl\u0131yor. \u00c7o\u011fu sava\u015f haberi zaten fiyatlanm\u0131\u015f oldu\u011fundan etki zay\u0131f kal\u0131yor.",
   "17.12 12:42 N  GPT news failed: OpenAI account problem: 429 credit_balance_exhausted: You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settin",
@@ -30378,7 +30374,11 @@
   "22.12 19:40 B6  karar turu: Claude \u00abYar\u0131 iletken ihracat k\u0131s\u0131tlamalar\u0131 teknolojiyi a\u015fa\u011f\u0131 \u00e7ekiyor; piyasa genelinde temkinli ve hafif negatif bir seyir var.\u00bb / GPT \u00ab-\u00bb",
   "22.12 19:46 AF  Fable US500: i\u015flem yok, bekle. 1 saatlik trend yukar\u0131 g\u00f6r\u00fcnse de fiyat saatlerdir d\u00fc\u015fen tepeler ve dipler yap\u0131yor; \u00e7ip ihracat k\u0131s\u0131tlamalar\u0131, zay\u0131f t\u00fcketici g\u00fcveni ve y\u00fcks",
   "22.12 19:46 AG  GPT cevap vermedi: OpenAI account problem: 429 credit_balance_exhausted: You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settin",
-  "22.12 19:46 AD  DeepSeek US500: i\u015flem yok, bekle. Fiyat 7360 destek b\u00f6lgesine yak\u0131n olsa da haber ak\u0131\u015f\u0131 ve yar\u0131nki \u00e7ekirdek PCE verisi risk i\u015ftah\u0131n\u0131 bask\u0131l\u0131yor; y\u00f6n netle\u015fene kadar beklemek "
+  "22.12 19:46 AD  DeepSeek US500: i\u015flem yok, bekle. Fiyat 7360 destek b\u00f6lgesine yak\u0131n olsa da haber ak\u0131\u015f\u0131 ve yar\u0131nki \u00e7ekirdek PCE verisi risk i\u015ftah\u0131n\u0131 bask\u0131l\u0131yor; y\u00f6n netle\u015fene kadar beklemek ",
+  "22.12 19:52 N  GPT news failed: OpenAI account problem: 429 credit_balance_exhausted: You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settin",
+  "22.12 19:52 N  NEWS (14 new) score +0.10 conf 0.30: \u0130ran sava\u015f\u0131n\u0131n s\u00fcrmesi ve Hegseth'in Senato'ya \u00e7a\u011fr\u0131lmas\u0131 jeopolitik risk alg\u0131s\u0131n\u0131 hafif\u00e7e destekliyor; ancak petrol fiyatlar\u0131ndaki y\u00fckseli\u015f enflasyon ve s\u0131k\u0131 para politikas\u0131 beklentilerini canland\u0131rarak alt\u0131 bask\u0131layabilir. Haberlerin \u00e7o\u011fu tekrar eden veya zaten fiyatlanm\u0131\u015f nitelikte oldu\u011fundan etki s\u0131n\u0131rl\u0131 ve kar\u0131\u015f\u0131k g\u00f6r\u00fcn\u00fcyor.",
+  "22.12 19:52 B6  GPT cevap vermedi: OpenAI account problem: 429 credit_balance_exhausted: You have no credits remaining. Add credits to continue using the A",
+  "22.12 19:52 B6  karar turu: Claude \u00ab\u00c7ip ihracat k\u0131s\u0131tlamalar\u0131 teknoloji hisselerini bask\u0131l\u0131yor, ancak \u00f6\u011fleden sonra piyasa dengelenme e\u011filiminde.\u00bb / GPT \u00ab-\u00bb"
  ],
  "gold_big": {
   "account": {
@@ -30565,10 +30565,6 @@
   },
   "equity_curve": [
    [
-    1796280633,
-    4963.78
-   ],
-   [
     1796280814,
     4963.78
    ],
@@ -42562,6 +42558,10 @@
    ],
    [
     1797958127,
+    4963.78
+   ],
+   [
+    1797958321,
     4963.78
    ]
   ],
@@ -42677,10 +42677,6 @@
   },
   "equity_curve": [
    [
-    1796280633,
-    4975.18
-   ],
-   [
     1796280814,
     4975.18
    ],
@@ -54674,6 +54670,10 @@
    ],
    [
     1797958127,
+    4975.18
+   ],
+   [
+    1797958321,
     4975.18
    ]
   ],
@@ -54759,10 +54759,6 @@
   },
   "equity_curve": [
    [
-    1796280633,
-    4993.28
-   ],
-   [
     1796280814,
     4993.28
    ],
@@ -66756,6 +66752,10 @@
    ],
    [
     1797958127,
+    4993.28
+   ],
+   [
+    1797958321,
     4993.28
    ]
   ]
@@ -66966,10 +66966,6 @@
   },
   "equity_curve": [
    [
-    1796280633,
-    4969.22
-   ],
-   [
     1796280814,
     4969.22
    ],
@@ -78963,6 +78959,10 @@
    ],
    [
     1797958127,
+    4969.22
+   ],
+   [
+    1797958321,
     4969.22
    ]
   ],
@@ -83250,10 +83250,6 @@
    "last_check_ms": 0
   },
   "equity_curve": [
-   [
-    1796280633,
-    5297.35
-   ],
    [
     1796280814,
     5297.35
@@ -95249,6 +95245,10 @@
    [
     1797958127,
     4891.76
+   ],
+   [
+    1797958321,
+    4891.76
    ]
   ],
   "news_calls": {
@@ -96983,10 +96983,6 @@
    "equity": 124823.44
   },
   "equity_curve": [
-   [
-    1796280633,
-    128183.18
-   ],
    [
     1796280814,
     128183.18
@@ -108982,30 +108978,24 @@
    [
     1797958127,
     124823.44
+   ],
+   [
+    1797958321,
+    124823.44
    ]
   ],
   "open": {},
   "started": "2026-10-23T14:50:15+00:00",
   "market_open": true,
-  "last_decision_ms": 1797957588956,
+  "last_decision_ms": 1797958309342,
   "view": {
-   "ts": 1797957588956,
-   "claude": "Yar\u0131 iletken ihracat k\u0131s\u0131tlamalar\u0131 teknolojiyi a\u015fa\u011f\u0131 \u00e7ekiyor; piyasa genelinde temkinli ve hafif negatif bir seyir var.",
+   "ts": 1797958309342,
+   "claude": "\u00c7ip ihracat k\u0131s\u0131tlamalar\u0131 teknoloji hisselerini bask\u0131l\u0131yor, ancak \u00f6\u011fleden sonra piyasa dengelenme e\u011filiminde.",
    "gpt": "",
    "gpt_model": null,
    "claude_model": "claude-opus-5-5",
    "picks": {
     "SPY": {
-     "claude": [
-      "none",
-      0.25
-     ],
-     "gpt": [
-      null,
-      null
-     ]
-    },
-    "QQQ": {
      "claude": [
       "none",
       0.3
@@ -109015,10 +109005,20 @@
       null
      ]
     },
+    "QQQ": {
+     "claude": [
+      "none",
+      0.35
+     ],
+     "gpt": [
+      null,
+      null
+     ]
+    },
     "NVDA": {
      "claude": [
-      "short",
-      0.45
+      "none",
+      0.4
      ],
      "gpt": [
       null,
@@ -109038,7 +109038,7 @@
     "TSLA": {
      "claude": [
       "long",
-      0.5
+      0.55
      ],
      "gpt": [
       null,
@@ -109164,10 +109164,6 @@
    "last_check_ms": 0
   },
   "equity_curve": [
-   [
-    1796280633,
-    4876.96
-   ],
    [
     1796280814,
     4876.96
@@ -121162,6 +121158,10 @@
    ],
    [
     1797958127,
+    4876.96
+   ],
+   [
+    1797958321,
     4876.96
    ]
   ],
@@ -121420,10 +121420,6 @@
   },
   "equity_curve": [
    [
-    1796280633,
-    100
-   ],
-   [
     1796280814,
     100
    ],
@@ -133417,6 +133413,10 @@
    ],
    [
     1797958127,
+    100
+   ],
+   [
+    1797958321,
     100
    ]
   ],
@@ -137747,6 +137747,10 @@
    [
     1797958127,
     5.87
+   ],
+   [
+    1797958321,
+    5.87
    ]
   ],
   "day": {
@@ -141519,6 +141523,10 @@
    ],
    [
     1797958127,
+    10
+   ],
+   [
+    1797958321,
     10
    ]
   ],
@@ -145412,6 +145420,10 @@
    ],
    [
     1797958127,
+    8.01
+   ],
+   [
+    1797958321,
     8.01
    ]
   ],
