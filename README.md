@@ -1,7 +1,7 @@
 # trade-lab — SANAL işlem denemesi
 
 > ⚠️ Bu tamamen **sanal (paper) trading**. Hiçbir borsaya emir gitmez, gerçek para yoktur.
-> Son güncelleme: 22.12.2026 05:36 (İstanbul)
+> Son güncelleme: 22.12.2026 05:39 (İstanbul)
 
 ## Bot A — Kripto 1 saatlik trend (x1)
 
@@ -35,7 +35,7 @@ Son işlemler:
 
 **Hesap değeri: 4,891.76 $** (başlangıç 5,000 $, -108.24 $ / %-2.16)
 
-Son haber analizi (22.12 05:27): Claude puan **-0.40**, güven 0.60 — Altın üç haftanın dibine yakın seviyede, dolar 21 aylık zirveye yakın ve Fed'in sıkılaşma yönlü (hawkish) söylemi PCE enflasyon verisi öncesinde baskı yaratıyor; bu nedenlerle kısa vadede negatif eğilim beklenir. İran/Körfez'deki tırmanış güvenli liman talebi yaratabilir ancak bu etki, faiz ve dolar baskısının gerisinde kalıyor; PCE sonucu beklentiden yumuşak çıkarsa tepki hızla tersine dönebilir.
+Son haber analizi (22.12 05:39): Claude puan **-0.50**, güven 0.60 — Altın üç haftanın en düşük seviyesine yakın işlem görüyor; ABD tahvil getirilerinin %5'in üzerine çıkması, doların 21 aylık zirveye yakın seyretmesi ve Fed'in sıkılaşma beklentisini güçlendiren PCE verisi altın için baskılayıcı. İran savaşının tırmanması ve Kuveyt'teki ABD üssüne yönelik saldırılar güvenli liman talebini destekleyebilir, ancak bu etki faiz ve dolar kaynaklı baskının gerisinde kalıyor.
 
 Son işlemler:
 
@@ -144,7 +144,7 @@ Son işlemler:
 | Kazanma oranı | %0.0 | %30.0 |
 | Ödenen komisyon/spread | 0.00 $ | 0.00 $ |
 
-**Hesap değeri: 7.57 $** (başlangıç 10 $, -2.43 $ / %-24.31)
+**Hesap değeri: 7.89 $** (başlangıç 10 $, -2.11 $ / %-21.11)
 
 Açık pozisyonlar: BRENT long @ 88.38 (TP 89.05 / SL 88.03)
 
@@ -161,8 +161,6 @@ Son işlemler:
 ## Son olaylar
 
 ```
-22.12 04:52 N  GPT news failed: OpenAI account problem: 429 credit_balance_exhausted: You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settin
-22.12 04:52 N  NEWS (44 new) score -0.30 conf 0.50: Haberlerin çoğu altın için baskılayıcı: Fed'in sıkılaştırma planlarını pekiştirecek PCE enflasyon verisi bekleniyor, dolar 21 aylık zirve yakınında ve ABD tahvil getirileri yükseldiği için altın yaklaşık 3.600 dolara geriledi. Buna karşılık İran'ın Kuwait'teki ABD üssüne füze/İHA saldırısı iddiası güvenli liman talebini destekleyebilir, ancak savaş haberleri zaten fiyatlanmış ve etkisi sınırlı kalıyor. PCE sonucu belirsiz olduğu için güven orta düzeyde.
 22.12 04:52 AF  Fable SİNYAL GBPUSD SATIŞ @ 1.27627 (stop %0.14, hedef %0.26, güven 0.55, risk 0.66 USD): 1 saatlik ve 15 dakikalık trend aşağı, fiyat saatlerce süren dar konsolidasyonu ve 12 saatlik dibi aşağı kırdı; dolar 21 ayın zirvesine yakı
 22.12 04:52 AG  GPT cevap vermedi: OpenAI account problem: 429 credit_balance_exhausted: You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settin
 22.12 04:52 AD  DeepSeek GBPUSD: işlem yok, bekle. 12 saatlik düşüğün kırılması marjinal ve Asya seansında hacim düşük; 4 saatlik trend belirsiz, ABD enflasyon verisi öncesi net kenar yok. 1 
@@ -176,6 +174,8 @@ Son işlemler:
 22.12 05:16 AD  DeepSeek SİNYAL BRENT ALIŞ @ 88.3841 (stop %0.4, hedef %0.75, güven 0.55, risk 0.71 USD): 1 saatlik yükseliş trendinde 15 dakikalık geri çekilme RSI 38'den 45'e dönerek toparlanıyor; Orta Doğu riskleri ve tanker saldırıları fiyatı
 22.12 05:27 N  GPT news failed: OpenAI account problem: 429 credit_balance_exhausted: You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settin
 22.12 05:27 N  NEWS (7 new) score -0.40 conf 0.60: Altın üç haftanın dibine yakın seviyede, dolar 21 aylık zirveye yakın ve Fed'in sıkılaşma yönlü (hawkish) söylemi PCE enflasyon verisi öncesinde baskı yaratıyor; bu nedenlerle kısa vadede negatif eğilim beklenir. İran/Körfez'deki tırmanış güvenli liman talebi yaratabilir ancak bu etki, faiz ve dolar baskısının gerisinde kalıyor; PCE sonucu beklentiden yumuşak çıkarsa tepki hızla tersine dönebilir.
+22.12 05:39 N  GPT news failed: OpenAI account problem: 429 credit_balance_exhausted: You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settin
+22.12 05:39 N  NEWS (5 new) score -0.50 conf 0.60: Altın üç haftanın en düşük seviyesine yakın işlem görüyor; ABD tahvil getirilerinin %5'in üzerine çıkması, doların 21 aylık zirveye yakın seyretmesi ve Fed'in sıkılaşma beklentisini güçlendiren PCE verisi altın için baskılayıcı. İran savaşının tırmanması ve Kuveyt'teki ABD üssüne yönelik saldırılar güvenli liman talebini destekleyebilir, ancak bu etki faiz ve dolar kaynaklı baskının gerisinde kalıyor.
 ```
 
 Günlük analiz raporları: `reports/` klasörü. Ayarlar: `config.yaml`.
