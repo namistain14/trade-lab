@@ -1,7 +1,7 @@
 # trade-lab — SANAL işlem denemesi
 
 > ⚠️ Bu tamamen **sanal (paper) trading**. Hiçbir borsaya emir gitmez, gerçek para yoktur.
-> Son güncelleme: 22.12.2026 19:36 (İstanbul)
+> Son güncelleme: 22.12.2026 19:40 (İstanbul)
 
 ## Bot A — Kripto 1 saatlik trend (x1)
 
@@ -35,7 +35,7 @@ Son işlemler:
 
 **Hesap değeri: 4,891.76 $** (başlangıç 5,000 $, -108.24 $ / %-2.16)
 
-Son haber analizi (22.12 19:27): Claude puan **+0.05**, güven 0.30 — Yeni haberler karışık: ABD tüketici güveninin düşmesi faiz indirimi beklentilerini destekleyerek altın için hafif olumlu, petrol fiyatlarındaki yükseliş ise enflasyon ve sıkı para politikası endişesi yaratarak olumsuz etki yaratıyor. Ukrayna'nın füze saldırısı ve İran savaşına ilişkin Hegseth'in ifadeye çağrılması güvenli liman talebini artırabilir, ancak bu gelişmeler büyük ölçüde fiyatlanmış durumda; bu nedenle net etki sınırlı ve yön belirsiz.
+Son haber analizi (22.12 19:39): Claude puan **+0.10**, güven 0.30 — İran savaşına ilişkin Kongre'deki gelişmeler ve İran bilim insanının öldürülmesi jeopolitik riski hafifçe artırarak altın için küçük bir güvenli liman desteği sağlıyor. Ancak petrol fiyatlarındaki yükseliş enflasyon ve faiz beklentilerini canlandırarak bu etkiyi kısmen dengeliyor; ayrıca başlıklar büyük ölçüde mevcut haberlerin tekrarı olduğundan güven düşük.
 
 Son işlemler:
 
@@ -157,10 +157,6 @@ Son işlemler:
 ## Son olaylar
 
 ```
-22.12 19:05 N  NEWS (45 new) score -0.10 conf 0.35: Petrol fiyatlarındaki yükseliş enflasyon ve tahvil faizleri üzerinden altı baskılıyor, ancak tüketici güveninin düşmesi, teknoloji hisselerindeki satış ve İran savaşı kaynaklı jeopolitik risk güvenli liman talebini destekleyebilir. Haberler karışık ve bir kısmı zaten fiyatlanmış olduğu için güven düşük tutuldu.
-22.12 19:05 B6  GPT cevap vermedi: OpenAI account problem: 429 credit_balance_exhausted: You have no credits remaining. Add credits to continue using the A
-22.12 19:05 B6  karar turu: Claude «Piyasa yarı iletken kaynaklı satışla negatif açıldı; öğle saatlerinde dar bantta konsolide oluyor ve hafif zayıflık eğilimi sürüyor.» / GPT «-»
-22.12 19:05 AF  KAPANDI WTI long take profit: +1.05 USD (gölge hesap, bakiye 5.87)
 22.12 19:05 AF  Fable SILVER: işlem yok, bekle. 1 saatlik trend aşağı ama tüketici güveni verisi sonrası dolar zayıfladı ve tepki yükselişi güçlü; haberler short yönünü desteklemiyor. Stop
 22.12 19:05 AG  GPT cevap vermedi: OpenAI account problem: 429 credit_balance_exhausted: You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settin
 22.12 19:05 AD  DeepSeek SILVER: short dedi ama en küçük işlem bile risk sınırını aşıyor, açılmadı
@@ -172,6 +168,10 @@ Son işlemler:
 22.12 19:28 N  NEWS (9 new) score +0.05 conf 0.30: 
 22.12 19:28 B6  GPT cevap vermedi: OpenAI account problem: 429 credit_balance_exhausted: You have no credits remaining. Add credits to continue using the A
 22.12 19:28 B6  karar turu: Claude «Çip ihracat kısıtlamaları nedeniyle teknoloji ağırlıklı satış baskısı sürüyor ve piyasa öğleden sonra zayıf seyrini koruyabilir.» / GPT «-»
+22.12 19:40 N  GPT news failed: OpenAI account problem: 429 credit_balance_exhausted: You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settin
+22.12 19:40 N  NEWS (18 new) score +0.10 conf 0.30: İran savaşına ilişkin Kongre'deki gelişmeler ve İran bilim insanının öldürülmesi jeopolitik riski hafifçe artırarak altın için küçük bir güvenli liman desteği sağlıyor. Ancak petrol fiyatlarındaki yükseliş enflasyon ve faiz beklentilerini canlandırarak bu etkiyi kısmen dengeliyor; ayrıca başlıklar büyük ölçüde mevcut haberlerin tekrarı olduğundan güven düşük.
+22.12 19:40 B6  GPT cevap vermedi: OpenAI account problem: 429 credit_balance_exhausted: You have no credits remaining. Add credits to continue using the A
+22.12 19:40 B6  karar turu: Claude «Yarı iletken ihracat kısıtlamaları teknolojiyi aşağı çekiyor; piyasa genelinde temkinli ve hafif negatif bir seyir var.» / GPT «-»
 ```
 
 Günlük analiz raporları: `reports/` klasörü. Ayarlar: `config.yaml`.
