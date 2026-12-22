@@ -1,7 +1,7 @@
 # trade-lab — SANAL işlem denemesi
 
 > ⚠️ Bu tamamen **sanal (paper) trading**. Hiçbir borsaya emir gitmez, gerçek para yoktur.
-> Son güncelleme: 23.12.2026 00:34 (İstanbul)
+> Son güncelleme: 23.12.2026 00:37 (İstanbul)
 
 ## Bot A — Kripto 1 saatlik trend (x1)
 
@@ -35,7 +35,7 @@ Son işlemler:
 
 **Hesap değeri: 4,891.76 $** (başlangıç 5,000 $, -108.24 $ / %-2.16)
 
-Son haber analizi (23.12 00:25): Claude puan **-0.50**, güven 0.60 — Faiz artırımı beklentileri (Fed'in 2027'de iki kez daha artırım öngörmesi, "another Fed hike looks likely") ve enerji kaynaklı enflasyon endişeleri tahvil getirilerini yükseltiyor; güçlü dolar ve euronun Mart 2025 dibine yakın seyretmesi de altı baskılıyor. Gold'un üç haftanın en düşük seviyesine gerilemesi bu baskıyı teyit ediyor. Iran savaşı gibi jeopolitik riskler güvenli liman talebini destekleyebilir, ancak bu etki şimdiye kadar faiz ve dolar etkisinin gerisinde kaldı.
+Son haber analizi (23.12 00:37): Claude puan **-0.35**, güven 0.50 — Altın üç seansın en düşük seviyelerinde işlem görüyor. Enerji kaynaklı enflasyon endişeleri tahvil getirilerini yukarı itiyor, Fed'in yeni faiz artırımı ve daha fazla artırım beklentisi reel faizleri yükseltip altını baskılıyor. Yakın vadede PCE verisi belirleyici olacak; beklentinin üzerinde bir veri altını daha da aşağı çekebilir. İran savaşı ve Ukrayna'daki gelişmeler güvenli liman talebi yaratabilir, ancak bu haberlerin çoğu zaten fiyatlanmış ve eski olduğu için etkisi sınırlı kalıyor.
 
 Son işlemler:
 
@@ -157,8 +157,6 @@ Son işlemler:
 ## Son olaylar
 
 ```
-22.12 19:28 B6  GPT cevap vermedi: OpenAI account problem: 429 credit_balance_exhausted: You have no credits remaining. Add credits to continue using the A
-22.12 19:28 B6  karar turu: Claude «Çip ihracat kısıtlamaları nedeniyle teknoloji ağırlıklı satış baskısı sürüyor ve piyasa öğleden sonra zayıf seyrini koruyabilir.» / GPT «-»
 22.12 19:40 N  GPT news failed: OpenAI account problem: 429 credit_balance_exhausted: You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settin
 22.12 19:40 N  NEWS (18 new) score +0.10 conf 0.30: İran savaşına ilişkin Kongre'deki gelişmeler ve İran bilim insanının öldürülmesi jeopolitik riski hafifçe artırarak altın için küçük bir güvenli liman desteği sağlıyor. Ancak petrol fiyatlarındaki yükseliş enflasyon ve faiz beklentilerini canlandırarak bu etkiyi kısmen dengeliyor; ayrıca başlıklar büyük ölçüde mevcut haberlerin tekrarı olduğundan güven düşük.
 22.12 19:40 B6  GPT cevap vermedi: OpenAI account problem: 429 credit_balance_exhausted: You have no credits remaining. Add credits to continue using the A
@@ -172,6 +170,8 @@ Son işlemler:
 22.12 19:52 B6  karar turu: Claude «Çip ihracat kısıtlamaları teknoloji hisselerini baskılıyor, ancak öğleden sonra piyasa dengelenme eğiliminde.» / GPT «-»
 23.12 00:25 N  GPT news failed: OpenAI account problem: 429 credit_balance_exhausted: You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settin
 23.12 00:25 N  NEWS (43 new) score -0.50 conf 0.60: Faiz artırımı beklentileri (Fed'in 2027'de iki kez daha artırım öngörmesi, "another Fed hike looks likely") ve enerji kaynaklı enflasyon endişeleri tahvil getirilerini yükseltiyor; güçlü dolar ve euronun Mart 2025 dibine yakın seyretmesi de altı baskılıyor. Gold'un üç haftanın en düşük seviyesine gerilemesi bu baskıyı teyit ediyor. Iran savaşı gibi jeopolitik riskler güvenli liman talebini destekleyebilir, ancak bu etki şimdiye kadar faiz ve dolar etkisinin gerisinde kaldı.
+23.12 00:37 N  GPT news failed: OpenAI account problem: 429 credit_balance_exhausted: You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settin
+23.12 00:37 N  NEWS (10 new) score -0.35 conf 0.50: Altın üç seansın en düşük seviyelerinde işlem görüyor. Enerji kaynaklı enflasyon endişeleri tahvil getirilerini yukarı itiyor, Fed'in yeni faiz artırımı ve daha fazla artırım beklentisi reel faizleri yükseltip altını baskılıyor. Yakın vadede PCE verisi belirleyici olacak; beklentinin üzerinde bir veri altını daha da aşağı çekebilir. İran savaşı ve Ukrayna'daki gelişmeler güvenli liman talebi yaratabilir, ancak bu haberlerin çoğu zaten fiyatlanmış ve eski olduğu için etkisi sınırlı kalıyor.
 ```
 
 Günlük analiz raporları: `reports/` klasörü. Ayarlar: `config.yaml`.
