@@ -1,7 +1,7 @@
 # trade-lab — SANAL işlem denemesi
 
 > ⚠️ Bu tamamen **sanal (paper) trading**. Hiçbir borsaya emir gitmez, gerçek para yoktur.
-> Son güncelleme: 22.12.2026 11:33 (İstanbul)
+> Son güncelleme: 22.12.2026 11:36 (İstanbul)
 
 ## Bot A — Kripto 1 saatlik trend (x1)
 
@@ -35,7 +35,7 @@ Son işlemler:
 
 **Hesap değeri: 4,891.76 $** (başlangıç 5,000 $, -108.24 $ / %-2.16)
 
-Son haber analizi (22.12 11:24): Claude puan **-0.60**, güven 0.65 — Haberlerin çoğu altın için olumsuz: Fed'in sıkılaştırma beklentileri, güçlenen dolar ve 10 yıllık tahvil getirisinin %5'in üzerine çıkması altını 3.600 doların altına itiyor. İran'ın Kuwait'teki ABD üssünü hedef alması güvenli liman talebini artırabilecek bir risk, ancak fiyatlar bu jeopolitik gelişmeye rağmen düşüyor; bu nedenle etkisi sınırlı kalıyor.
+Son haber analizi (22.12 11:36): Claude puan **-0.40**, güven 0.60 — Altın, güçlenen dolar ve Fed faiz artırımı beklentileri nedeniyle 3.600$ altına inmiş durumda; bu baskı kısa vadede ana etken. İran'ın Kuwait'teki ABD Patriot sahasını vurduğu ve Hürmüz'deki tanker saldırıları jeopolitik güvenli liman talebini destekliyor, ancak bu etki haberlerin büyük kısmının zaten fiyatlanmış olması ve dolar/faiz kanalının daha baskın olması nedeniyle sınırlı kalıyor.
 
 Son işlemler:
 
@@ -142,7 +142,7 @@ Son işlemler:
 | Kazanma oranı | %0.0 | %30.0 |
 | Ödenen komisyon/spread | 0.00 $ | 0.00 $ |
 
-**Hesap değeri: 8.21 $** (başlangıç 10 $, -1.79 $ / %-17.91)
+**Hesap değeri: 8.15 $** (başlangıç 10 $, -1.85 $ / %-18.51)
 
 Açık pozisyonlar: BRENT long @ 88.38 (TP 89.05 / SL 88.03)
 
@@ -159,8 +159,6 @@ Son işlemler:
 ## Son olaylar
 
 ```
-22.12 05:16 N  GPT news failed: OpenAI account problem: 429 credit_balance_exhausted: You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settin
-22.12 05:16 N  NEWS (11 new) score -0.15 conf 0.40: İran'ın ABD üssünü hedef alması ve Orta Doğu'daki savaşın çözülmemesi güvenli liman talebini destekleyerek altı yukarı çekebilir. Ancak Fed'in sıkılaştırma sinyalleri, doların 21 aylık zirveye yakın seyretmesi ve bekle-gör havasındaki PCE enflasyon verisi altı baskılıyor; net etki hafif negatif ve veriye bağlı, bu yüzden güven düşük.
 22.12 05:16 S3  GPT: OpenAI account problem: 429 credit_balance_exhausted: You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settin
 22.12 05:16 S3  KURUL BRENT: işlem yok, üç üyeden biri cevap vermedi
 22.12 05:16 AG  GPT cevap vermedi: OpenAI account problem: 429 credit_balance_exhausted: You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settin
@@ -174,6 +172,8 @@ Son işlemler:
 22.12 11:24 AF  KAPANDI GBPUSD short stop (gap): -0.72 USD (gölge hesap, bakiye 4.81)
 22.12 11:24 AF  Fable US500: işlem yok, bekle. 1 saatlik trend yukarı olsa da son saatlik kapanışlar düşüyor, fiyat 15 dakikalık EMA50'nin altında ve haberler (şahin Fed, %5'e dayanan fai
 22.12 11:24 AG  GPT cevap vermedi: OpenAI account problem: 429 credit_balance_exhausted: You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settin
+22.12 11:36 N  GPT news failed: OpenAI account problem: 429 credit_balance_exhausted: You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settin
+22.12 11:36 N  NEWS (7 new) score -0.40 conf 0.60: Altın, güçlenen dolar ve Fed faiz artırımı beklentileri nedeniyle 3.600$ altına inmiş durumda; bu baskı kısa vadede ana etken. İran'ın Kuwait'teki ABD Patriot sahasını vurduğu ve Hürmüz'deki tanker saldırıları jeopolitik güvenli liman talebini destekliyor, ancak bu etki haberlerin büyük kısmının zaten fiyatlanmış olması ve dolar/faiz kanalının daha baskın olması nedeniyle sınırlı kalıyor.
 ```
 
 Günlük analiz raporları: `reports/` klasörü. Ayarlar: `config.yaml`.
