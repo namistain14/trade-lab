@@ -236,10 +236,6 @@
   },
   "equity_curve": [
    [
-    1796274091,
-    5145.97
-   ],
-   [
     1796274272,
     5145.97
    ],
@@ -12234,6 +12230,10 @@
    [
     1797906264,
     5276.87
+   ],
+   [
+    1797906450,
+    5276.87
    ]
   ],
   "archive": [
@@ -15308,10 +15308,6 @@
   },
   "equity_curve": [
    [
-    1796274091,
-    4868.5
-   ],
-   [
     1796274272,
     4868.5
    ],
@@ -27306,15 +27302,19 @@
    [
     1797906264,
     4868.5
+   ],
+   [
+    1797906450,
+    4868.5
    ]
   ],
   "news": {
-   "score": -0.15,
-   "confidence": 0.4,
-   "reason": "\u0130ran'\u0131n ABD \u00fcss\u00fcn\u00fc hedef almas\u0131 ve Orta Do\u011fu'daki sava\u015f\u0131n \u00e7\u00f6z\u00fclmemesi g\u00fcvenli liman talebini destekleyerek alt\u0131 yukar\u0131 \u00e7ekebilir. Ancak Fed'in s\u0131k\u0131la\u015ft\u0131rma sinyalleri, dolar\u0131n 21 ayl\u0131k zirveye yak\u0131n seyretmesi ve bekle-g\u00f6r havas\u0131ndaki PCE enflasyon verisi alt\u0131 bask\u0131l\u0131yor; net etki hafif negatif ve veriye ba\u011fl\u0131, bu y\u00fczden g\u00fcven d\u00fc\u015f\u00fck.",
+   "score": -0.4,
+   "confidence": 0.6,
+   "reason": "Alt\u0131n \u00fc\u00e7 haftan\u0131n dibine yak\u0131n seviyede, dolar 21 ayl\u0131k zirveye yak\u0131n ve Fed'in s\u0131k\u0131la\u015fma y\u00f6nl\u00fc (hawkish) s\u00f6ylemi PCE enflasyon verisi \u00f6ncesinde bask\u0131 yarat\u0131yor; bu nedenlerle k\u0131sa vadede negatif e\u011filim beklenir. \u0130ran/K\u00f6rfez'deki t\u0131rman\u0131\u015f g\u00fcvenli liman talebi yaratabilir ancak bu etki, faiz ve dolar bask\u0131s\u0131n\u0131n gerisinde kal\u0131yor; PCE sonucu beklentiden yumu\u015fak \u00e7\u0131karsa tepki h\u0131zla tersine d\u00f6nebilir.",
    "n": 45,
-   "ts": 1797905726194,
-   "new_headlines": 11,
+   "ts": 1797906446738,
+   "new_headlines": 7,
    "key_events": [
     "Alt\u0131n, Fed'in s\u0131k\u0131 faiz g\u00f6r\u00fcn\u00fcm\u00fc ve ABD enflasyon verisi \u00f6ncesi geriledi",
     "Dolar g\u00fc\u00e7lenmesi alt\u0131n \u00fczerinde bask\u0131 yarat\u0131yor",
@@ -27325,15 +27325,6 @@
    "score_note": "none"
   },
   "news_history": [
-   {
-    "ts": 1796125818407,
-    "score": -0.2,
-    "confidence": 0.4,
-    "reason": "Fed faiz art\u0131r\u0131m\u0131 beklentileri ve merkez bankalar\u0131n\u0131n s\u0131k\u0131la\u015fma e\u011filimi alt\u0131n i\u00e7in bask\u0131lay\u0131c\u0131; ancak dolar\u0131n 20 ayl\u0131k zirveden geri \u00e7ekilmesi ve \u0130ran/Rusya/Orta Do\u011fu gerilimleri k\u0131smi destek sa\u011fl\u0131yor. Haberler \u00e7eli\u015fkili ve baz\u0131lar\u0131 eski oldu\u011fundan g\u00fcven d\u00fc\u015f\u00fck tutuldu.",
-    "new": 9,
-    "gpt_score": null,
-    "gpt_confidence": null
-   },
    {
     "ts": 1796126537132,
     "score": -0.3,
@@ -30024,17 +30015,31 @@
     "new": 11,
     "gpt_score": null,
     "gpt_confidence": null
+   },
+   {
+    "ts": 1797906446738,
+    "score": -0.4,
+    "confidence": 0.6,
+    "reason": "Alt\u0131n \u00fc\u00e7 haftan\u0131n dibine yak\u0131n seviyede, dolar 21 ayl\u0131k zirveye yak\u0131n ve Fed'in s\u0131k\u0131la\u015fma y\u00f6nl\u00fc (hawkish) s\u00f6ylemi PCE enflasyon verisi \u00f6ncesinde bask\u0131 yarat\u0131yor; bu nedenlerle k\u0131sa vadede negatif e\u011filim beklenir. \u0130ran/K\u00f6rfez'deki t\u0131rman\u0131\u015f g\u00fcvenli liman talebi yaratabilir ancak bu etki, faiz ve dolar bask\u0131s\u0131n\u0131n gerisinde kal\u0131yor; PCE sonucu beklentiden yumu\u015fak \u00e7\u0131karsa tepki h\u0131zla tersine d\u00f6nebilir.",
+    "new": 7,
+    "gpt_score": null,
+    "gpt_confidence": null
    }
   ],
   "news_calls": {
    "date": "2026-12-22",
-   "n": 3
+   "n": 4
   },
   "news_seen": [
+   "Thai baht/US dollar steady on Tuesday - marketscreener.com",
+   "Gold hits near three-week low; US inflation data in focus - Reuters",
+   "Gold Rate Today In Ahmedabad, December 22: Check 24K, 22K And 18K Gold Prices In Gujarat Cities - NDTV Profit",
+   "Gold hits near three-week low; US inflation data in focus - TradingView",
    "US approves possible sale of ballistic missile warning, satellite communications system to Saudi Arabia - Anadolu Ajans\u0131",
    "Saudi Arabia Escalates War on Yemen with 124 Airstrikes in One Day - Palestine Chronicle",
    "Gold Rate Today In Maharashtra, December 22: Check 18K, 22K And 24K Gold Prices In Mumbai, Pune, Nagpur And Other Cities - NDTV Profit",
    "US passes bill to ban prediction market bets on death and war - BBC",
+   "US passes bill to ban prediction market bets on death and war",
    "US says Iran war is nowhere near resolution, 8 countries call end to ship attacks - Shipping Telegraph",
    "Oil Futures Mixed as Markets Face Escalating Geopolitical Risks - WSJ",
    "Euro softens below 1.0700 on hawkish Fed rhetoric, US PCE inflation data looms - FXStreet",
@@ -30059,28 +30064,21 @@
    "New Zealand Dollar gains traction above 0.5350 after RBNZ Breman's remarks - FXStreet",
    "Sweet Return - U.S. Department of War (.gov)",
    "Fire Away - U.S. Department of War (.gov)",
-   "Gold steadies as markets await US inflation data for rate clues - Reuters",
+   "China vows to shield firms from US Iran sanctions as trade truce deadline nears - Yahoo",
    "Dollar holds ground ahead of key US inflation reading - TradingView",
    "Iran\u2019s Revolutionary Guards says US base in Kuwait hit, Patriot missile system targeted - The Indian Express",
    "Gold steadies as markets await US inflation data for rate clues - TradingView",
+   "Gold Rate Today in India, 22 Dec 2026 - Live 18K, 22K & 24K Gold Prices - Kotak Neo",
    "CICC: The More Credible the Federal Reserve's Hawkish Guidance, the Fewer Actual Rate Hikes - BigGo Finance",
    "Iran claims missile, drone barrage targeted US air base, Patriot defenses in Kuwait - Fox News",
    "Kirtland Air Force Base wraps up multinational war game simulation - KRQE",
    "\u2018War with China is a real possibility\u2019: Rep. Baumgartner backs AI chip export controls as House passes bill - MyNorthwest.com",
    "'They could end up being your boss': The risks and rewards of workplace romances",
    "The Federal Reserve has handed Wall Street a big Christmas gift! JPMorgan and Bank of America are exempted from adding nearly $20 billion in capital buffers, expanding their room for share buybacks and dividends. - \u5bcc\u9014\u725b\u725b",
-   "EverBank: Gold to Oscillate Around $4,000 in First Half, Aiming for Return to $5,000 in Second Half of 2027 - BigGo Finance",
-   "Justice Department Avoids Sanctions on Alaska Senate Lawsuit - Bloomberg Law News",
-   "Peso mexicano: why did the peso rise back below 20 per dollar after its worst close since April 2025? - Nacionale",
-   "Springboard Mile At a Glance: Fate of War Imposing - BloodHorse",
-   "New Israeli prime minister to meet with President Trump amid major protests and Iran war - NBC News",
-   "Gold Rate Today in Karnataka (21 Dec 2026) - Kotak Neo",
-   "Romania Urges Judge To Deny Sanctions In $356M Award Suit - Law360"
+   "EverBank: Gold to Oscillate Around $4,000 in First Half, Aiming for Return to $5,000 in Second Half of 2027 - BigGo Finance"
   ]
  },
  "log": [
-  "16.12 18:40 N  NEWS (9 new) score -0.40 conf 0.50: Yeni haberlerde dolar ve getiriler y\u00fckseldi\u011fi i\u00e7in alt\u0131n \u00fczerinde bask\u0131 var; ABD'de imalat ve i\u015f aktivitesinin yava\u015flamas\u0131 ise s\u0131n\u0131rl\u0131 bir destek sa\u011fl\u0131yor. Jeopolitik haberler \u00e7o\u011funlukla eski ve fiyatlanm\u0131\u015f oldu\u011fundan g\u00fcvenli liman etkisi zay\u0131f.",
-  "16.12 18:40 B6  GPT cevap vermedi: OpenAI account problem: 429 credit_balance_exhausted: You have no credits remaining. Add credits to continue using the A",
   "16.12 18:40 B6  karar turu: Claude \u00abPiyasa \u00f6\u011fle saatlerinde hafif zay\u0131fl\u0131yor; teknoloji taraf\u0131nda NVDA'daki negatif haber ak\u0131\u015f\u0131 sat\u0131\u015f bask\u0131s\u0131n\u0131 \u00f6ne \u00e7\u0131kar\u0131yor.\u00bb / GPT \u00ab-\u00bb",
   "16.12 18:46 AG  GPT cevap vermedi: OpenAI account problem: 429 credit_balance_exhausted: You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settin",
   "16.12 18:52 N  GPT news failed: OpenAI account problem: 429 credit_balance_exhausted: You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settin",
@@ -30378,7 +30376,9 @@
   "22.12 05:16 S3  GPT: OpenAI account problem: 429 credit_balance_exhausted: You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settin",
   "22.12 05:16 S3  KURUL BRENT: i\u015flem yok, \u00fc\u00e7 \u00fcyeden biri cevap vermedi",
   "22.12 05:16 AG  GPT cevap vermedi: OpenAI account problem: 429 credit_balance_exhausted: You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settin",
-  "22.12 05:16 AD  DeepSeek S\u0130NYAL BRENT ALI\u015e @ 88.3841 (stop %0.4, hedef %0.75, g\u00fcven 0.55, risk 0.71 USD): 1 saatlik y\u00fckseli\u015f trendinde 15 dakikal\u0131k geri \u00e7ekilme RSI 38'den 45'e d\u00f6nerek toparlan\u0131yor; Orta Do\u011fu riskleri ve tanker sald\u0131r\u0131lar\u0131 fiyat\u0131"
+  "22.12 05:16 AD  DeepSeek S\u0130NYAL BRENT ALI\u015e @ 88.3841 (stop %0.4, hedef %0.75, g\u00fcven 0.55, risk 0.71 USD): 1 saatlik y\u00fckseli\u015f trendinde 15 dakikal\u0131k geri \u00e7ekilme RSI 38'den 45'e d\u00f6nerek toparlan\u0131yor; Orta Do\u011fu riskleri ve tanker sald\u0131r\u0131lar\u0131 fiyat\u0131",
+  "22.12 05:27 N  GPT news failed: OpenAI account problem: 429 credit_balance_exhausted: You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settin",
+  "22.12 05:27 N  NEWS (7 new) score -0.40 conf 0.60: Alt\u0131n \u00fc\u00e7 haftan\u0131n dibine yak\u0131n seviyede, dolar 21 ayl\u0131k zirveye yak\u0131n ve Fed'in s\u0131k\u0131la\u015fma y\u00f6nl\u00fc (hawkish) s\u00f6ylemi PCE enflasyon verisi \u00f6ncesinde bask\u0131 yarat\u0131yor; bu nedenlerle k\u0131sa vadede negatif e\u011filim beklenir. \u0130ran/K\u00f6rfez'deki t\u0131rman\u0131\u015f g\u00fcvenli liman talebi yaratabilir ancak bu etki, faiz ve dolar bask\u0131s\u0131n\u0131n gerisinde kal\u0131yor; PCE sonucu beklentiden yumu\u015fak \u00e7\u0131karsa tepki h\u0131zla tersine d\u00f6nebilir."
  ],
  "gold_big": {
   "account": {
@@ -30565,10 +30565,6 @@
   },
   "equity_curve": [
    [
-    1796274091,
-    4963.78
-   ],
-   [
     1796274272,
     4963.78
    ],
@@ -42562,6 +42558,10 @@
    ],
    [
     1797906264,
+    4963.78
+   ],
+   [
+    1797906450,
     4963.78
    ]
   ],
@@ -42677,10 +42677,6 @@
   },
   "equity_curve": [
    [
-    1796274091,
-    4975.18
-   ],
-   [
     1796274272,
     4975.18
    ],
@@ -54674,6 +54670,10 @@
    ],
    [
     1797906264,
+    4975.18
+   ],
+   [
+    1797906450,
     4975.18
    ]
   ],
@@ -54759,10 +54759,6 @@
   },
   "equity_curve": [
    [
-    1796274091,
-    4993.28
-   ],
-   [
     1796274272,
     4993.28
    ],
@@ -66756,6 +66752,10 @@
    ],
    [
     1797906264,
+    4993.28
+   ],
+   [
+    1797906450,
     4993.28
    ]
   ]
@@ -66966,10 +66966,6 @@
   },
   "equity_curve": [
    [
-    1796274091,
-    4969.22
-   ],
-   [
     1796274272,
     4969.22
    ],
@@ -78963,6 +78959,10 @@
    ],
    [
     1797906264,
+    4969.22
+   ],
+   [
+    1797906450,
     4969.22
    ]
   ],
@@ -83250,10 +83250,6 @@
    "last_check_ms": 0
   },
   "equity_curve": [
-   [
-    1796274091,
-    5297.35
-   ],
    [
     1796274272,
     5297.35
@@ -95249,6 +95245,10 @@
    [
     1797906264,
     4891.76
+   ],
+   [
+    1797906450,
+    4891.76
    ]
   ],
   "news_calls": {
@@ -96983,10 +96983,6 @@
    "equity": 124823.44
   },
   "equity_curve": [
-   [
-    1796274091,
-    128183.18
-   ],
    [
     1796274272,
     128183.18
@@ -108982,6 +108978,10 @@
    [
     1797906264,
     124823.44
+   ],
+   [
+    1797906450,
+    124823.44
    ]
   ],
   "open": {},
@@ -109164,10 +109164,6 @@
    "last_check_ms": 0
   },
   "equity_curve": [
-   [
-    1796274091,
-    4876.96
-   ],
    [
     1796274272,
     4876.96
@@ -121162,6 +121158,10 @@
    ],
    [
     1797906264,
+    4876.96
+   ],
+   [
+    1797906450,
     4876.96
    ]
   ],
@@ -121420,10 +121420,6 @@
   },
   "equity_curve": [
    [
-    1796274091,
-    100
-   ],
-   [
     1796274272,
     100
    ],
@@ -133417,6 +133413,10 @@
    ],
    [
     1797906264,
+    100
+   ],
+   [
+    1797906450,
     100
    ]
   ],
@@ -137555,6 +137555,10 @@
    [
     1797906264,
     5.62
+   ],
+   [
+    1797906450,
+    5.62
    ]
   ],
   "day": {
@@ -141160,6 +141164,10 @@
    ],
    [
     1797906264,
+    10
+   ],
+   [
+    1797906450,
     10
    ]
   ],
@@ -144877,6 +144885,10 @@
    [
     1797906264,
     7.59
+   ],
+   [
+    1797906450,
+    7.63
    ]
   ],
   "day": {
