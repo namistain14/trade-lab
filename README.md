@@ -1,7 +1,7 @@
 # trade-lab — SANAL işlem denemesi
 
 > ⚠️ Bu tamamen **sanal (paper) trading**. Hiçbir borsaya emir gitmez, gerçek para yoktur.
-> Son güncelleme: 22.12.2026 19:42 (İstanbul)
+> Son güncelleme: 22.12.2026 19:46 (İstanbul)
 
 ## Bot A — Kripto 1 saatlik trend (x1)
 
@@ -157,9 +157,6 @@ Son işlemler:
 ## Son olaylar
 
 ```
-22.12 19:05 AF  Fable SILVER: işlem yok, bekle. 1 saatlik trend aşağı ama tüketici güveni verisi sonrası dolar zayıfladı ve tepki yükselişi güçlü; haberler short yönünü desteklemiyor. Stop
-22.12 19:05 AG  GPT cevap vermedi: OpenAI account problem: 429 credit_balance_exhausted: You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settin
-22.12 19:05 AD  DeepSeek SILVER: short dedi ama en küçük işlem bile risk sınırını aşıyor, açılmadı
 22.12 19:16 N  GPT news failed: OpenAI account problem: 429 credit_balance_exhausted: You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settin
 22.12 19:16 N  NEWS (10 new) score +0.02 conf 0.30: Yeni haberler karışık: ABD tüketici güveninin düşmesi faiz indirimi beklentilerini destekleyerek altın için hafif olumlu, petrol fiyatlarındaki yükseliş ise enflasyon ve sıkı para politikası endişesi yaratarak olumsuz etki yaratıyor. Ukrayna'nın füze saldırısı ve İran savaşına ilişkin Hegseth'in ifadeye çağrılması güvenli liman talebini artırabilir, ancak bu gelişmeler büyük ölçüde fiyatlanmış durumda; bu nedenle net etki sınırlı ve yön belirsiz.
 22.12 19:16 B6  GPT cevap vermedi: OpenAI account problem: 429 credit_balance_exhausted: You have no credits remaining. Add credits to continue using the A
@@ -172,6 +169,9 @@ Son işlemler:
 22.12 19:40 N  NEWS (18 new) score +0.10 conf 0.30: İran savaşına ilişkin Kongre'deki gelişmeler ve İran bilim insanının öldürülmesi jeopolitik riski hafifçe artırarak altın için küçük bir güvenli liman desteği sağlıyor. Ancak petrol fiyatlarındaki yükseliş enflasyon ve faiz beklentilerini canlandırarak bu etkiyi kısmen dengeliyor; ayrıca başlıklar büyük ölçüde mevcut haberlerin tekrarı olduğundan güven düşük.
 22.12 19:40 B6  GPT cevap vermedi: OpenAI account problem: 429 credit_balance_exhausted: You have no credits remaining. Add credits to continue using the A
 22.12 19:40 B6  karar turu: Claude «Yarı iletken ihracat kısıtlamaları teknolojiyi aşağı çekiyor; piyasa genelinde temkinli ve hafif negatif bir seyir var.» / GPT «-»
+22.12 19:46 AF  Fable US500: işlem yok, bekle. 1 saatlik trend yukarı görünse de fiyat saatlerdir düşen tepeler ve dipler yapıyor; çip ihracat kısıtlamaları, zayıf tüketici güveni ve yüks
+22.12 19:46 AG  GPT cevap vermedi: OpenAI account problem: 429 credit_balance_exhausted: You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settin
+22.12 19:46 AD  DeepSeek US500: işlem yok, bekle. Fiyat 7360 destek bölgesine yakın olsa da haber akışı ve yarınki çekirdek PCE verisi risk iştahını baskılıyor; yön netleşene kadar beklemek 
 ```
 
 Günlük analiz raporları: `reports/` klasörü. Ayarlar: `config.yaml`.
