@@ -236,10 +236,6 @@
   },
   "equity_curve": [
    [
-    1796282836,
-    5145.97
-   ],
-   [
     1796283017,
     5145.97
    ],
@@ -12234,6 +12230,10 @@
    [
     1797976725,
     5276.87
+   ],
+   [
+    1797976911,
+    5276.87
    ]
   ],
   "archive": [
@@ -14086,12 +14086,12 @@
    }
   ],
   "trend_seen": {
-   "BTCUSDT": 1797969600000,
-   "ETHUSDT": 1797969600000,
-   "SOLUSDT": 1797969600000,
-   "BNBUSDT": 1797969600000,
-   "XRPUSDT": 1797969600000,
-   "DOGEUSDT": 1797969600000
+   "BTCUSDT": 1797973200000,
+   "ETHUSDT": 1797973200000,
+   "SOLUSDT": 1797973200000,
+   "BNBUSDT": 1797973200000,
+   "XRPUSDT": 1797973200000,
+   "DOGEUSDT": 1797973200000
   }
  },
  "gold_news": {
@@ -15307,10 +15307,6 @@
    "last_check_ms": 0
   },
   "equity_curve": [
-   [
-    1796282836,
-    4868.5
-   ],
    [
     1796283017,
     4868.5
@@ -27306,15 +27302,19 @@
    [
     1797976725,
     4868.5
+   ],
+   [
+    1797976911,
+    4868.5
    ]
   ],
   "news": {
    "score": -0.4,
-   "confidence": 0.5,
-   "reason": "Faiz art\u0131\u015f\u0131 beklentileri, enerji kaynakl\u0131 enflasyon endi\u015feleri ve tahvil getirilerindeki y\u00fckseli\u015f alt\u0131n\u0131 bask\u0131l\u0131yor; ABD PCE verisi \u00f6ncesi alt\u0131n \u00fcst \u00fcste \u00fc\u00e7\u00fcnc\u00fc g\u00fcn d\u00fc\u015f\u00fcyor. Sava\u015f ve borsa kaynakl\u0131 risk-off hareketi s\u0131n\u0131rl\u0131 bir g\u00fcvenli liman deste\u011fi sa\u011flasa da bu etkiyi dengelemiyor. Haberlerin b\u00fcy\u00fck k\u0131sm\u0131 zaten fiyatlanm\u0131\u015f oldu\u011fundan g\u00fcven orta d\u00fczeyde tutuldu.",
+   "confidence": 0.6,
+   "reason": "Enerji kaynakl\u0131 enflasyon endi\u015feleri tahvil getirilerini y\u00fckseltiyor ve Fed'in faiz art\u0131rma beklentisini g\u00fc\u00e7lendiriyor; bu, alt\u0131n i\u00e7in net bask\u0131lay\u0131c\u0131 bir ortam. Sava\u015f haberleri (\u0130ran, Ukrayna, Sudan) g\u00fcvenli liman talebi yaratabilir, ancak bunlar uzun s\u00fcredir fiyatland\u0131\u011f\u0131 i\u00e7in etkisi s\u0131n\u0131rl\u0131 kal\u0131r ve ana e\u011filim PCE verisi \u00f6ncesinde a\u015fa\u011f\u0131 y\u00f6nl\u00fc.",
    "n": 45,
-   "ts": 1797976185347,
-   "new_headlines": 9,
+   "ts": 1797976905464,
+   "new_headlines": 6,
    "key_events": [
     "Fed s\u0131k\u0131la\u015ft\u0131rma (faiz art\u0131r\u0131m\u0131) beklentileri ve g\u00fc\u00e7l\u00fc dolar alt\u0131n\u0131 3.600 dolar\u0131n alt\u0131na itti",
     "10 y\u0131ll\u0131k tahvil getirisi %5'in \u00fczerine \u00e7\u0131kt\u0131 (reel faiz bask\u0131s\u0131)",
@@ -27325,15 +27325,6 @@
    "score_note": "none"
   },
   "news_history": [
-   {
-    "ts": 1796136605864,
-    "score": 0.1,
-    "confidence": 0.3,
-    "reason": "",
-    "new": 12,
-    "gpt_score": null,
-    "gpt_confidence": null
-   },
    {
     "ts": 1796137326380,
     "score": 0.05,
@@ -30024,29 +30015,39 @@
     "new": 9,
     "gpt_score": null,
     "gpt_confidence": null
+   },
+   {
+    "ts": 1797976905464,
+    "score": -0.4,
+    "confidence": 0.6,
+    "reason": "Enerji kaynakl\u0131 enflasyon endi\u015feleri tahvil getirilerini y\u00fckseltiyor ve Fed'in faiz art\u0131rma beklentisini g\u00fc\u00e7lendiriyor; bu, alt\u0131n i\u00e7in net bask\u0131lay\u0131c\u0131 bir ortam. Sava\u015f haberleri (\u0130ran, Ukrayna, Sudan) g\u00fcvenli liman talebi yaratabilir, ancak bunlar uzun s\u00fcredir fiyatland\u0131\u011f\u0131 i\u00e7in etkisi s\u0131n\u0131rl\u0131 kal\u0131r ve ana e\u011filim PCE verisi \u00f6ncesinde a\u015fa\u011f\u0131 y\u00f6nl\u00fc.",
+    "new": 6,
+    "gpt_score": null,
+    "gpt_confidence": null
    }
   ],
   "news_calls": {
    "date": "2026-12-23",
-   "n": 3
+   "n": 4
   },
   "news_seen": [
+   "The War Memorial hosts Jersey\u2019s Pies Saved America: Folklore, Spies, 250 Years of the Human Spirit - NewJerseyStage.com",
+   "UN Refugee Agency warns of critical funding shortage as Ukraine war nears five-year mark - 6abc Philadelphia",
+   "Gold News: Oil-Driven Inflation Fears Keep Spot Gold Under Pressure Ahead of PCE - FXEmpire",
    "Dow Jones Futures: Market Falls From Key Levels As Nvidia, Anthropic, AI Stocks Tumble; Fed Inflation Data Due - Investor's Business Daily",
    "Share Energy set to increase electricity prices by 21%",
-   "Russia and Ukraine step up attacks on bridges ahead of first Christmas ceasefire",
+   "Russia and Ukraine step up attacks on bridges ahead of first Christmas ceasefire - BBC",
    "Key Takeaways from Russia\u2019s War in Ukraine in 2026 - Institute for the Study of War",
-   "Navy's MQ-25A Stingray Aircraft Makes Historic Flight - U.S. Department of War (.gov)",
    "U.S. Pressure Needed To Prevent Expansion of War in Sudan - The Foundation for Defense of Democracies",
    "U.S. Stocks Fall as AI, War Worries Return - WSJ",
    "Hegseth called to testify before Senate Armed Services Committee next month - MS NOW",
    "Inflation Is Expected to Cool, but Another Fed Rate Hike Looks Likely - Barron's",
    "Trump confirms deal to sell historic building near White House to his library foundation",
-   "Air Force officer discharged over objections to Iran war as more service members question military service - Scripps News",
+   "Air Force officer discharged over objections to Iran war as more service members question military service - LEX 18 News",
    "Gold Price Today on December 22, 2026 - USA Today",
    "Prank war puts Oklahoma police department, senior class in spotlight - KOKH",
    "Euro hovers near March 2025 low ahead of key U.S. inflation data - PrimeXBT",
    "Gold falls for a third session as traders await U.S. PCE inflation data - PrimeXBT",
-   "Federal Reserve may hike 75 bps or hold steady in H1 2027 as conditions evolve while doves replace hawks on FOMC - Kitco",
    "A Bill to Ban Prediction Market Bets on Death and War Awaits Trump\u2019s Signature - Gizmodo",
    "Hegseth summoned to answer for Iran war when Democrats take Senate control - Al Jazeera",
    "\u2019Tis the season to remember the costs of war - National Catholic Reporter",
@@ -30061,9 +30062,9 @@
    "SpaceX makes historic double catch of Starship rocket",
    "News - Standard Missile Chief Engineer Ibrahim Abuissa retires after 36 years of civil service - DVIDS",
    "Trump, Eisenkot to meet for first time as Iran war and Gaza plan top agenda - KSNV",
+   "What we know about Ukraine's new ballistic missile - BBC",
    "What we know about Ukraine's new ballistic missile",
    "Trump, Eisenkot to meet for first time as Iran war and Gaza plan top agenda - WPDE",
-   "Trump, Eisenkot to meet for first time as Iran war and Gaza plan top agenda - WCIV",
    "Ukraine claims first successful use of its own ballistic missile - dw.com",
    "Trump, Eisenkot to meet for first time as Iran war and Gaza plan top agenda - KRCG",
    "Colombia\u2019s Far-Right Leader Has Chosen War Over Peace - Jacobin",
@@ -30074,13 +30075,10 @@
    "Sentinel missile project\u2019s new price tag reaches at least $155 billion - Montana Free Press",
    "Saudi Arabia to purchase ballistic missile early warning system amid Houthi attacks - Middle East Eye",
    "Netanyahu takes war against Eisenkot to Fox News - Jewish Telegraphic Agency",
-   "Gold Rate Today in Madurai (23 Dec 2026) - Kotak Neo",
-   "EXCLUSIVE: States must act 'right now' to protect ICC from US sanctions, top court official says - Reuters"
+   "Gold Rate Today in Madurai (23 Dec 2026) - Kotak Neo"
   ]
  },
  "log": [
-  "17.12 12:49 AD  DeepSeek SILVER: i\u015flem yok, bekle. 4 saatlik trend belirsiz, Fed sonras\u0131 dolar yumu\u015farken s\u0131k\u0131la\u015fma endi\u015feleri haber ak\u0131\u015f\u0131n\u0131 kar\u0131\u015ft\u0131r\u0131yor; fiyat 43.67 direncinde ve net bir ke",
-  "17.12 12:54 N  GPT news failed: OpenAI account problem: 429 credit_balance_exhausted: You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settin",
   "17.12 12:54 N  NEWS (7 new) score +0.20 conf 0.40: ",
   "17.12 13:06 N  GPT news failed: OpenAI account problem: 429 credit_balance_exhausted: You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settin",
   "17.12 13:06 N  NEWS (12 new) score +0.15 conf 0.35: Jeopardi riskleri (Kuveyt'te 6 ABD askerinin \u00f6l\u00fcm\u00fc, s\u00fcren \u0130ran sava\u015f\u0131) g\u00fcvenli liman talebini destekledi\u011fi i\u00e7in hafif pozitif; ancak dolar endeksinin 21 ayl\u0131k zirveye yak\u0131n seyretmesi ve Fed faiz kayg\u0131lar\u0131n\u0131n s\u00fcrmesi s\u0131n\u0131rlay\u0131c\u0131. Haberler kar\u0131\u015f\u0131k ve bir k\u0131sm\u0131 fiyatlanm\u0131\u015f oldu\u011fu i\u00e7in g\u00fcven d\u00fc\u015f\u00fck.",
@@ -30378,7 +30376,9 @@
   "23.12 00:37 N  GPT news failed: OpenAI account problem: 429 credit_balance_exhausted: You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settin",
   "23.12 00:37 N  NEWS (10 new) score -0.35 conf 0.50: Alt\u0131n \u00fc\u00e7 seans\u0131n en d\u00fc\u015f\u00fck seviyelerinde i\u015flem g\u00f6r\u00fcyor. Enerji kaynakl\u0131 enflasyon endi\u015feleri tahvil getirilerini yukar\u0131 itiyor, Fed'in yeni faiz art\u0131r\u0131m\u0131 ve daha fazla art\u0131r\u0131m beklentisi reel faizleri y\u00fckseltip alt\u0131n\u0131 bask\u0131l\u0131yor. Yak\u0131n vadede PCE verisi belirleyici olacak; beklentinin \u00fczerinde bir veri alt\u0131n\u0131 daha da a\u015fa\u011f\u0131 \u00e7ekebilir. \u0130ran sava\u015f\u0131 ve Ukrayna'daki geli\u015fmeler g\u00fcvenli liman talebi yaratabilir, ancak bu haberlerin \u00e7o\u011fu zaten fiyatlanm\u0131\u015f ve eski oldu\u011fu i\u00e7in etkisi s\u0131n\u0131rl\u0131 kal\u0131yor.",
   "23.12 00:49 N  GPT news failed: OpenAI account problem: 429 credit_balance_exhausted: You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settin",
-  "23.12 00:49 N  NEWS (9 new) score -0.40 conf 0.50: Faiz art\u0131\u015f\u0131 beklentileri, enerji kaynakl\u0131 enflasyon endi\u015feleri ve tahvil getirilerindeki y\u00fckseli\u015f alt\u0131n\u0131 bask\u0131l\u0131yor; ABD PCE verisi \u00f6ncesi alt\u0131n \u00fcst \u00fcste \u00fc\u00e7\u00fcnc\u00fc g\u00fcn d\u00fc\u015f\u00fcyor. Sava\u015f ve borsa kaynakl\u0131 risk-off hareketi s\u0131n\u0131rl\u0131 bir g\u00fcvenli liman deste\u011fi sa\u011flasa da bu etkiyi dengelemiyor. Haberlerin b\u00fcy\u00fck k\u0131sm\u0131 zaten fiyatlanm\u0131\u015f oldu\u011fundan g\u00fcven orta d\u00fczeyde tutuldu."
+  "23.12 00:49 N  NEWS (9 new) score -0.40 conf 0.50: Faiz art\u0131\u015f\u0131 beklentileri, enerji kaynakl\u0131 enflasyon endi\u015feleri ve tahvil getirilerindeki y\u00fckseli\u015f alt\u0131n\u0131 bask\u0131l\u0131yor; ABD PCE verisi \u00f6ncesi alt\u0131n \u00fcst \u00fcste \u00fc\u00e7\u00fcnc\u00fc g\u00fcn d\u00fc\u015f\u00fcyor. Sava\u015f ve borsa kaynakl\u0131 risk-off hareketi s\u0131n\u0131rl\u0131 bir g\u00fcvenli liman deste\u011fi sa\u011flasa da bu etkiyi dengelemiyor. Haberlerin b\u00fcy\u00fck k\u0131sm\u0131 zaten fiyatlanm\u0131\u015f oldu\u011fundan g\u00fcven orta d\u00fczeyde tutuldu.",
+  "23.12 01:01 N  GPT news failed: OpenAI account problem: 429 credit_balance_exhausted: You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settin",
+  "23.12 01:01 N  NEWS (6 new) score -0.40 conf 0.60: Enerji kaynakl\u0131 enflasyon endi\u015feleri tahvil getirilerini y\u00fckseltiyor ve Fed'in faiz art\u0131rma beklentisini g\u00fc\u00e7lendiriyor; bu, alt\u0131n i\u00e7in net bask\u0131lay\u0131c\u0131 bir ortam. Sava\u015f haberleri (\u0130ran, Ukrayna, Sudan) g\u00fcvenli liman talebi yaratabilir, ancak bunlar uzun s\u00fcredir fiyatland\u0131\u011f\u0131 i\u00e7in etkisi s\u0131n\u0131rl\u0131 kal\u0131r ve ana e\u011filim PCE verisi \u00f6ncesinde a\u015fa\u011f\u0131 y\u00f6nl\u00fc."
  ],
  "gold_big": {
   "account": {
@@ -30565,10 +30565,6 @@
   },
   "equity_curve": [
    [
-    1796282836,
-    4963.78
-   ],
-   [
     1796283017,
     4963.78
    ],
@@ -42562,6 +42558,10 @@
    ],
    [
     1797976725,
+    4963.78
+   ],
+   [
+    1797976911,
     4963.78
    ]
   ],
@@ -42677,10 +42677,6 @@
   },
   "equity_curve": [
    [
-    1796282836,
-    4975.18
-   ],
-   [
     1796283017,
     4975.18
    ],
@@ -54674,6 +54670,10 @@
    ],
    [
     1797976725,
+    4975.18
+   ],
+   [
+    1797976911,
     4975.18
    ]
   ],
@@ -54759,10 +54759,6 @@
   },
   "equity_curve": [
    [
-    1796282836,
-    4993.28
-   ],
-   [
     1796283017,
     4993.28
    ],
@@ -66756,6 +66752,10 @@
    ],
    [
     1797976725,
+    4993.28
+   ],
+   [
+    1797976911,
     4993.28
    ]
   ]
@@ -66966,10 +66966,6 @@
   },
   "equity_curve": [
    [
-    1796282836,
-    4969.22
-   ],
-   [
     1796283017,
     4969.22
    ],
@@ -78963,6 +78959,10 @@
    ],
    [
     1797976725,
+    4969.22
+   ],
+   [
+    1797976911,
     4969.22
    ]
   ],
@@ -83250,10 +83250,6 @@
    "last_check_ms": 0
   },
   "equity_curve": [
-   [
-    1796282836,
-    5297.35
-   ],
    [
     1796283017,
     5297.35
@@ -95249,6 +95245,10 @@
    [
     1797976725,
     4891.76
+   ],
+   [
+    1797976911,
+    4891.76
    ]
   ],
   "news_calls": {
@@ -96983,10 +96983,6 @@
    "equity": 124823.44
   },
   "equity_curve": [
-   [
-    1796282836,
-    128183.18
-   ],
    [
     1796283017,
     128183.18
@@ -108982,6 +108978,10 @@
    [
     1797976725,
     124823.44
+   ],
+   [
+    1797976911,
+    124823.44
    ]
   ],
   "open": {},
@@ -109164,10 +109164,6 @@
    "last_check_ms": 0
   },
   "equity_curve": [
-   [
-    1796282836,
-    4876.96
-   ],
    [
     1796283017,
     4876.96
@@ -121162,6 +121158,10 @@
    ],
    [
     1797976725,
+    4876.96
+   ],
+   [
+    1797976911,
     4876.96
    ]
   ],
@@ -121420,10 +121420,6 @@
   },
   "equity_curve": [
    [
-    1796282836,
-    100
-   ],
-   [
     1796283017,
     100
    ],
@@ -133417,6 +133413,10 @@
    ],
    [
     1797976725,
+    100
+   ],
+   [
+    1797976911,
     100
    ]
   ],
@@ -133954,11 +133954,11 @@
    "councils": 0
   },
   "seen": {
-   "NVDA": 1797975000000,
-   "AAPL": 1797975000000,
-   "TSLA": 1797975000000,
-   "BRENT": 1797975000000,
-   "WTI": 1797975000000
+   "NVDA": 1797975900000,
+   "AAPL": 1797975900000,
+   "TSLA": 1797975900000,
+   "BRENT": 1797975900000,
+   "WTI": 1797975900000
   },
   "cal": {
    "ts": 1797929106360,
@@ -137799,6 +137799,10 @@
    [
     1797976725,
     5.87
+   ],
+   [
+    1797976911,
+    5.87
    ]
   ],
   "day": {
@@ -137806,18 +137810,18 @@
    "asks": 0
   },
   "seen": {
-   "GOLD": 1797975000000,
-   "SILVER": 1797975000000,
-   "EURUSD": 1797975000000,
-   "GBPUSD": 1797975000000,
-   "BRENT": 1797975000000,
-   "WTI": 1797975000000,
-   "US500": 1797975000000,
-   "BTC": 1797975000000,
-   "ETH": 1797975000000,
-   "NVDA": 1797975000000,
-   "AAPL": 1797975000000,
-   "TSLA": 1797975000000
+   "GOLD": 1797975900000,
+   "SILVER": 1797975900000,
+   "EURUSD": 1797975900000,
+   "GBPUSD": 1797975900000,
+   "BRENT": 1797975900000,
+   "WTI": 1797975900000,
+   "US500": 1797975900000,
+   "BTC": 1797975900000,
+   "ETH": 1797975900000,
+   "NVDA": 1797975900000,
+   "AAPL": 1797975900000,
+   "TSLA": 1797975900000
   },
   "last_sym": {
    "BRENT": 1797394710595,
@@ -141624,6 +141628,10 @@
    [
     1797976725,
     10
+   ],
+   [
+    1797976911,
+    10
    ]
   ],
   "day": {
@@ -141631,18 +141639,18 @@
    "asks": 0
   },
   "seen": {
-   "GOLD": 1797975000000,
-   "SILVER": 1797975000000,
-   "EURUSD": 1797975000000,
-   "GBPUSD": 1797975000000,
-   "BRENT": 1797975000000,
-   "WTI": 1797975000000,
-   "US500": 1797975000000,
-   "BTC": 1797975000000,
-   "ETH": 1797975000000,
-   "NVDA": 1797975000000,
-   "AAPL": 1797975000000,
-   "TSLA": 1797975000000
+   "GOLD": 1797975900000,
+   "SILVER": 1797975900000,
+   "EURUSD": 1797975900000,
+   "GBPUSD": 1797975900000,
+   "BRENT": 1797975900000,
+   "WTI": 1797975900000,
+   "US500": 1797975900000,
+   "BTC": 1797975900000,
+   "ETH": 1797975900000,
+   "NVDA": 1797975900000,
+   "AAPL": 1797975900000,
+   "TSLA": 1797975900000
   },
   "last_sym": {
    "BRENT": 1797929242301,
@@ -145569,6 +145577,10 @@
    [
     1797976725,
     8.01
+   ],
+   [
+    1797976911,
+    8.01
    ]
   ],
   "day": {
@@ -145576,18 +145588,18 @@
    "asks": 0
   },
   "seen": {
-   "GOLD": 1797975000000,
-   "SILVER": 1797975000000,
-   "EURUSD": 1797975000000,
-   "GBPUSD": 1797975000000,
-   "BRENT": 1797975000000,
-   "WTI": 1797975000000,
-   "US500": 1797975000000,
-   "BTC": 1797975000000,
-   "ETH": 1797975000000,
-   "NVDA": 1797975000000,
-   "AAPL": 1797975000000,
-   "TSLA": 1797975000000
+   "GOLD": 1797975900000,
+   "SILVER": 1797975900000,
+   "EURUSD": 1797975900000,
+   "GBPUSD": 1797975900000,
+   "BRENT": 1797975900000,
+   "WTI": 1797975900000,
+   "US500": 1797975900000,
+   "BTC": 1797975900000,
+   "ETH": 1797975900000,
+   "NVDA": 1797975900000,
+   "AAPL": 1797975900000,
+   "TSLA": 1797975900000
   },
   "last_sym": {
    "BRENT": 1797905787909,
