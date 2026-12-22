@@ -1,7 +1,7 @@
 # trade-lab — SANAL işlem denemesi
 
 > ⚠️ Bu tamamen **sanal (paper) trading**. Hiçbir borsaya emir gitmez, gerçek para yoktur.
-> Son güncelleme: 21.12.2026 23:21 (İstanbul)
+> Son güncelleme: 22.12.2026 04:52 (İstanbul)
 
 ## Bot A — Kripto 1 saatlik trend (x1)
 
@@ -35,7 +35,7 @@ Son işlemler:
 
 **Hesap değeri: 4,891.76 $** (başlangıç 5,000 $, -108.24 $ / %-2.16)
 
-Son haber analizi (21.12 23:20): Claude puan **-0.35**, güven 0.45 — 10 yıllık ABD tahvil faizinin yeniden %5'in üzerine çıkması ve Fed'in Ocak'ta faiz artırımı ihtimali gibi sıkılaşma beklentileri altının reel faiz kanalından baskı görmesine yol açıyor; ayrıca "altın düştü, hawkish Fed" başlığı bu yönü destekliyor. İran savaşı ve Ukrayna'daki gelişmeler güvenli liman talebi açısından bir destek olsa da bunlar büyük ölçüde fiyatlanmış ve yeni bir tırmanış görünmüyor; ABD dolarındaki zayıflama ise sınırlı bir destek sağlıyor. Yaklaşan PCE enflasyon verisi sonucu belirsizliği artırdığı için güven düzeyi orta.
+Son haber analizi (22.12 04:51): Claude puan **-0.30**, güven 0.50 — Haberlerin çoğu altın için baskılayıcı: Fed'in sıkılaştırma planlarını pekiştirecek PCE enflasyon verisi bekleniyor, dolar 21 aylık zirve yakınında ve ABD tahvil getirileri yükseldiği için altın yaklaşık 3.600 dolara geriledi. Buna karşılık İran'ın Kuwait'teki ABD üssüne füze/İHA saldırısı iddiası güvenli liman talebini destekleyebilir, ancak savaş haberleri zaten fiyatlanmış ve etkisi sınırlı kalıyor. PCE sonucu belirsiz olduğu için güven orta düzeyde.
 
 Son işlemler:
 
@@ -110,7 +110,9 @@ Son işlemler:
 | Kazanma oranı | %0.0 | %0.0 |
 | Ödenen komisyon/spread | 0.00 $ | 0.00 $ |
 
-**Hesap değeri: 5.53 $** (başlangıç 10 $, -4.47 $ / %-44.66)
+**Hesap değeri: 5.51 $** (başlangıç 10 $, -4.49 $ / %-44.87)
+
+Açık pozisyonlar: GBPUSD short @ 1.28 (TP 1.27 / SL 1.28)
 
 Son işlemler:
 
@@ -157,11 +159,6 @@ Son işlemler:
 ## Son olaylar
 
 ```
-21.12 22:57 N  GPT news failed: OpenAI account problem: 429 credit_balance_exhausted: You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settin
-21.12 22:57 N  NEWS (11 new) score -0.30 conf 0.50: Başlıkların ağırlığı Fed'in sıkılaşma beklentisine ve yüksek tahvil faizlerine (%5 getiri) işaret ediyor; bu, altın için baskılayıcı. Savaş haberleri (İran, Ukrayna) güvenli liman talebini destekleyebilir ama büyük ölçüde fiyatlanmış görünüyor. Dolar'ın hafif zayıflaması sınırlı bir destek sağlıyor; güven orta düzeyde çünkü enflasyon verisi sonucu belirsiz.
-21.12 22:57 B6  GPT cevap vermedi: OpenAI account problem: 429 credit_balance_exhausted: You have no credits remaining. Add credits to continue using the A
-21.12 22:57 B6  karar turu: Claude «Piyasa kapanışa dakikalar kala dar bantta sakin seyrediyor ve kapanış sonrası düşük likidite riski nedeniyle yeni pozisyon açmak mantıklı değil.» / GPT «-»
-21.12 23:04 S3  GPT: OpenAI account problem: 429 credit_balance_exhausted: You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settin
 21.12 23:04 S3  KURUL NVDA: işlem yok, üç üyeden biri cevap vermedi
 21.12 23:04 AF  Fable NVDA: işlem yok, bekle. ABD seansının kapanmasına bir saatten az kaldı ve gece boşluk riski var; ayrıca Çin çip kısıtlaması oylaması gibi haberler NVDA için olumsuz
 21.12 23:04 AG  GPT cevap vermedi: OpenAI account problem: 429 credit_balance_exhausted: You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settin
@@ -172,6 +169,11 @@ Son işlemler:
 21.12 23:09 B6  karar turu: Claude «Saat 16:08 itibarıyla normal seans kapandı; düşük likidite, geniş spread ve 4x kaldıraç nedeniyle önümüzdeki 1-3 saatte yeni pozisyon açmak için yeterli avantaj görülmüyor.» / GPT «-»
 21.12 23:21 N  GPT news failed: OpenAI account problem: 429 credit_balance_exhausted: You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settin
 21.12 23:21 N  NEWS (9 new) score -0.35 conf 0.45: 10 yıllık ABD tahvil faizinin yeniden %5'in üzerine çıkması ve Fed'in Ocak'ta faiz artırımı ihtimali gibi sıkılaşma beklentileri altının reel faiz kanalından baskı görmesine yol açıyor; ayrıca "altın düştü, hawkish Fed" başlığı bu yönü destekliyor. İran savaşı ve Ukrayna'daki gelişmeler güvenli liman talebi açısından bir destek olsa da bunlar büyük ölçüde fiyatlanmış ve yeni bir tırmanış görünmüyor; ABD dolarındaki zayıflama ise sınırlı bir destek sağlıyor. Yaklaşan PCE enflasyon verisi sonucu belirsizliği artırdığı için güven düzeyi orta.
+22.12 04:52 N  GPT news failed: OpenAI account problem: 429 credit_balance_exhausted: You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settin
+22.12 04:52 N  NEWS (44 new) score -0.30 conf 0.50: Haberlerin çoğu altın için baskılayıcı: Fed'in sıkılaştırma planlarını pekiştirecek PCE enflasyon verisi bekleniyor, dolar 21 aylık zirve yakınında ve ABD tahvil getirileri yükseldiği için altın yaklaşık 3.600 dolara geriledi. Buna karşılık İran'ın Kuwait'teki ABD üssüne füze/İHA saldırısı iddiası güvenli liman talebini destekleyebilir, ancak savaş haberleri zaten fiyatlanmış ve etkisi sınırlı kalıyor. PCE sonucu belirsiz olduğu için güven orta düzeyde.
+22.12 04:52 AF  Fable SİNYAL GBPUSD SATIŞ @ 1.27627 (stop %0.14, hedef %0.26, güven 0.55, risk 0.66 USD): 1 saatlik ve 15 dakikalık trend aşağı, fiyat saatlerce süren dar konsolidasyonu ve 12 saatlik dibi aşağı kırdı; dolar 21 ayın zirvesine yakı
+22.12 04:52 AG  GPT cevap vermedi: OpenAI account problem: 429 credit_balance_exhausted: You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settin
+22.12 04:52 AD  DeepSeek GBPUSD: işlem yok, bekle. 12 saatlik düşüğün kırılması marjinal ve Asya seansında hacim düşük; 4 saatlik trend belirsiz, ABD enflasyon verisi öncesi net kenar yok. 1 
 ```
 
 Günlük analiz raporları: `reports/` klasörü. Ayarlar: `config.yaml`.

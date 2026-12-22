@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated_ms": 1797884461110,
+ "updated_ms": 1797904346758,
  "start_usd": 10,
  "death_usd": 3,
  "risk_pct": 12,
@@ -98,6 +98,21 @@
      "close_by_ms": 1797453900000,
      "confidence": 0.58,
      "reason": "1 saatlik ve 15 dakikalık trend aşağı, 12 saatlik dip kırıldı ve kırılım sonrası tepki gelmeden satış sürüyor; güçlü dolar, Fed faiz artışı endişesi ve kripto genelindeki satış haberleri aynı yönü des"
+    },
+    {
+     "id": "c4b9950c",
+     "member": "fable",
+     "t_ms": 1797904301024,
+     "expires_ms": 1797905201024,
+     "sym": "GBPUSD",
+     "mt5": "GBPUSDm#",
+     "side": "short",
+     "ref_price": 1.276324,
+     "stop_pct": 0.14,
+     "target_pct": 0.26,
+     "close_by_ms": 1797947488952,
+     "confidence": 0.55,
+     "reason": "1 saatlik ve 15 dakikalık trend aşağı, fiyat saatlerce süren dar konsolidasyonu ve 12 saatlik dibi aşağı kırdı; dolar 21 ayın zirvesine yakın ve güçlü. Stop konsolidasyonun ve 15 dakikalık EMA200'ün ü"
     }
    ]
   },
