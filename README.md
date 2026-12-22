@@ -1,7 +1,7 @@
 # trade-lab — SANAL işlem denemesi
 
 > ⚠️ Bu tamamen **sanal (paper) trading**. Hiçbir borsaya emir gitmez, gerçek para yoktur.
-> Son güncelleme: 22.12.2026 05:00 (İstanbul)
+> Son güncelleme: 22.12.2026 05:03 (İstanbul)
 
 ## Bot A — Kripto 1 saatlik trend (x1)
 
@@ -35,7 +35,7 @@ Son işlemler:
 
 **Hesap değeri: 4,891.76 $** (başlangıç 5,000 $, -108.24 $ / %-2.16)
 
-Son haber analizi (22.12 04:51): Claude puan **-0.30**, güven 0.50 — Haberlerin çoğu altın için baskılayıcı: Fed'in sıkılaştırma planlarını pekiştirecek PCE enflasyon verisi bekleniyor, dolar 21 aylık zirve yakınında ve ABD tahvil getirileri yükseldiği için altın yaklaşık 3.600 dolara geriledi. Buna karşılık İran'ın Kuwait'teki ABD üssüne füze/İHA saldırısı iddiası güvenli liman talebini destekleyebilir, ancak savaş haberleri zaten fiyatlanmış ve etkisi sınırlı kalıyor. PCE sonucu belirsiz olduğu için güven orta düzeyde.
+Son haber analizi (22.12 05:03): Claude puan **-0.20**, güven 0.45 — Kuveyt'teki ABD üssüne yönelik İran saldırı iddiaları jeopolitik risk nedeniyle altın için destekleyici olsa da, petrol kaynaklı enflasyon ve Fed faiz artırımı endişeleri, doların 21 aylık zirveye yakın seyretmesi ve PCE verisi öncesi sert Fed söylemi altını baskılıyor. Güvenli liman talebi ile reel faiz/dolar baskısı karşı karşıya; net etki hafif negatif, ancak birçok haber eski ve kısmen fiyatlanmış olduğu için güven düşük.
 
 Son işlemler:
 
@@ -159,8 +159,6 @@ Son işlemler:
 ## Son olaylar
 
 ```
-21.12 23:04 S3  KURUL NVDA: işlem yok, üç üyeden biri cevap vermedi
-21.12 23:04 AF  Fable NVDA: işlem yok, bekle. ABD seansının kapanmasına bir saatten az kaldı ve gece boşluk riski var; ayrıca Çin çip kısıtlaması oylaması gibi haberler NVDA için olumsuz
 21.12 23:04 AG  GPT cevap vermedi: OpenAI account problem: 429 credit_balance_exhausted: You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settin
 21.12 23:04 AD  DeepSeek NVDA: işlem yok, bekle. NVDA'ya özgü haberler negatif ve 4 saatlik trend belirsiz; 15 dakikalık dönüş sinyali henüz teyit edilmedi, daha net yapı bekliyorum.
 21.12 23:09 N  GPT news failed: OpenAI account problem: 429 credit_balance_exhausted: You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settin
@@ -174,6 +172,8 @@ Son işlemler:
 22.12 04:52 AF  Fable SİNYAL GBPUSD SATIŞ @ 1.27627 (stop %0.14, hedef %0.26, güven 0.55, risk 0.66 USD): 1 saatlik ve 15 dakikalık trend aşağı, fiyat saatlerce süren dar konsolidasyonu ve 12 saatlik dibi aşağı kırdı; dolar 21 ayın zirvesine yakı
 22.12 04:52 AG  GPT cevap vermedi: OpenAI account problem: 429 credit_balance_exhausted: You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settin
 22.12 04:52 AD  DeepSeek GBPUSD: işlem yok, bekle. 12 saatlik düşüğün kırılması marjinal ve Asya seansında hacim düşük; 4 saatlik trend belirsiz, ABD enflasyon verisi öncesi net kenar yok. 1 
+22.12 05:03 N  GPT news failed: OpenAI account problem: 429 credit_balance_exhausted: You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settin
+22.12 05:03 N  NEWS (11 new) score -0.20 conf 0.45: Kuveyt'teki ABD üssüne yönelik İran saldırı iddiaları jeopolitik risk nedeniyle altın için destekleyici olsa da, petrol kaynaklı enflasyon ve Fed faiz artırımı endişeleri, doların 21 aylık zirveye yakın seyretmesi ve PCE verisi öncesi sert Fed söylemi altını baskılıyor. Güvenli liman talebi ile reel faiz/dolar baskısı karşı karşıya; net etki hafif negatif, ancak birçok haber eski ve kısmen fiyatlanmış olduğu için güven düşük.
 ```
 
 Günlük analiz raporları: `reports/` klasörü. Ayarlar: `config.yaml`.
