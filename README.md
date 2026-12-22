@@ -1,7 +1,7 @@
 # trade-lab — SANAL işlem denemesi
 
 > ⚠️ Bu tamamen **sanal (paper) trading**. Hiçbir borsaya emir gitmez, gerçek para yoktur.
-> Son güncelleme: 22.12.2026 11:39 (İstanbul)
+> Son güncelleme: 22.12.2026 11:42 (İstanbul)
 
 ## Bot A — Kripto 1 saatlik trend (x1)
 
@@ -137,29 +137,26 @@ Son işlemler:
 
 | | Bugün | Toplam |
 |---|---|---|
-| Net kâr/zarar | +0.00 $ | -2.42 $ |
-| İşlem sayısı | 0 | 10 |
-| Kazanma oranı | %0.0 | %30.0 |
+| Net kâr/zarar | +1.30 $ | -1.13 $ |
+| İşlem sayısı | 1 | 11 |
+| Kazanma oranı | %100.0 | %36.4 |
 | Ödenen komisyon/spread | 0.00 $ | 0.00 $ |
 
-**Hesap değeri: 8.45 $** (başlangıç 10 $, -1.55 $ / %-15.51)
-
-Açık pozisyonlar: BRENT long @ 88.38 (TP 89.05 / SL 88.03)
+**Hesap değeri: 8.87 $** (başlangıç 10 $, -1.13 $ / %-11.25)
 
 Son işlemler:
 
 | Kapanış | Parite | Yön | Sonuç | Neden |
 |---|---|---|---|---|
+| 22.12 11:32 | BRENT | long | +1.30 $ | take profit |
 | 16.12 21:54 | ETH | short | -1.05 $ | stop |
 | 16.12 14:09 | WTI | short | -1.04 $ | stop (gap) |
 | 16.12 02:46 | SILVER | short | +0.59 $ | time limit |
 | 15.12 08:07 | BRENT | short | +0.70 $ | time limit |
-| 11.12 21:30 | EURUSD | short | +1.30 $ | take profit |
 
 ## Son olaylar
 
 ```
-22.12 05:16 S3  GPT: OpenAI account problem: 429 credit_balance_exhausted: You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settin
 22.12 05:16 S3  KURUL BRENT: işlem yok, üç üyeden biri cevap vermedi
 22.12 05:16 AG  GPT cevap vermedi: OpenAI account problem: 429 credit_balance_exhausted: You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settin
 22.12 05:16 AD  DeepSeek SİNYAL BRENT ALIŞ @ 88.3841 (stop %0.4, hedef %0.75, güven 0.55, risk 0.71 USD): 1 saatlik yükseliş trendinde 15 dakikalık geri çekilme RSI 38'den 45'e dönerek toparlanıyor; Orta Doğu riskleri ve tanker saldırıları fiyatı
@@ -174,6 +171,7 @@ Son işlemler:
 22.12 11:24 AG  GPT cevap vermedi: OpenAI account problem: 429 credit_balance_exhausted: You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settin
 22.12 11:36 N  GPT news failed: OpenAI account problem: 429 credit_balance_exhausted: You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settin
 22.12 11:36 N  NEWS (7 new) score -0.40 conf 0.60: Altın, güçlenen dolar ve Fed faiz artırımı beklentileri nedeniyle 3.600$ altına inmiş durumda; bu baskı kısa vadede ana etken. İran'ın Kuwait'teki ABD Patriot sahasını vurduğu ve Hürmüz'deki tanker saldırıları jeopolitik güvenli liman talebini destekliyor, ancak bu etki haberlerin büyük kısmının zaten fiyatlanmış olması ve dolar/faiz kanalının daha baskın olması nedeniyle sınırlı kalıyor.
+22.12 11:42 AD  KAPANDI BRENT long take profit: +1.30 USD (gölge hesap, bakiye 8.87)
 ```
 
 Günlük analiz raporları: `reports/` klasörü. Ayarlar: `config.yaml`.

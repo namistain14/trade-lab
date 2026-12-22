@@ -236,10 +236,6 @@
   },
   "equity_curve": [
    [
-    1796276068,
-    5145.97
-   ],
-   [
     1796276247,
     5145.97
    ],
@@ -12234,6 +12230,10 @@
    [
     1797928746,
     5276.87
+   ],
+   [
+    1797928927,
+    5276.87
    ]
   ],
   "archive": [
@@ -15308,10 +15308,6 @@
   },
   "equity_curve": [
    [
-    1796276068,
-    4868.5
-   ],
-   [
     1796276247,
     4868.5
    ],
@@ -27305,6 +27301,10 @@
    ],
    [
     1797928746,
+    4868.5
+   ],
+   [
+    1797928927,
     4868.5
    ]
   ],
@@ -30079,7 +30079,6 @@
   ]
  },
  "log": [
-  "16.12 19:04 N  NEWS (9 new) score -0.50 conf 0.60: Dolar 21 ayl\u0131k zirvesinde seyrediyor ve Fed'de s\u0131k\u0131la\u015ft\u0131rma (faiz art\u0131\u015f\u0131) beklentileri \u00f6ne \u00e7\u0131k\u0131yor; bu ortam alt\u0131n i\u00e7in net olarak negatif. Jeopolitik ba\u015fl\u0131klar (Kuzey Kore f\u00fczesi, Orta Do\u011fu ve Ukrayna \u00e7at\u0131\u015fmalar\u0131) g\u00fcvenli liman talebini s\u0131n\u0131rl\u0131 da olsa destekleyebilir, ancak bunlar\u0131n \u00e7o\u011fu eski veya zaten fiyatlanm\u0131\u015f haberler.",
   "16.12 19:04 B6  GPT cevap vermedi: OpenAI account problem: 429 credit_balance_exhausted: You have no credits remaining. Add credits to continue using the A",
   "16.12 19:04 B6  karar turu: Claude \u00abQQQ son bir saatte belirgin \u015fekilde zay\u0131fl\u0131yor; teknoloji liderli\u011finde \u00f6\u011fle saatlerinde a\u015fa\u011f\u0131 y\u00f6nl\u00fc momentum hakim.\u00bb / GPT \u00ab-\u00bb",
   "17.12 01:41 N  GPT news failed: OpenAI account problem: 429 credit_balance_exhausted: You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settin",
@@ -30378,7 +30377,8 @@
   "22.12 11:24 AF  Fable US500: i\u015flem yok, bekle. 1 saatlik trend yukar\u0131 olsa da son saatlik kapan\u0131\u015flar d\u00fc\u015f\u00fcyor, fiyat 15 dakikal\u0131k EMA50'nin alt\u0131nda ve haberler (\u015fahin Fed, %5'e dayanan fai",
   "22.12 11:24 AG  GPT cevap vermedi: OpenAI account problem: 429 credit_balance_exhausted: You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settin",
   "22.12 11:36 N  GPT news failed: OpenAI account problem: 429 credit_balance_exhausted: You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settin",
-  "22.12 11:36 N  NEWS (7 new) score -0.40 conf 0.60: Alt\u0131n, g\u00fc\u00e7lenen dolar ve Fed faiz art\u0131r\u0131m\u0131 beklentileri nedeniyle 3.600$ alt\u0131na inmi\u015f durumda; bu bask\u0131 k\u0131sa vadede ana etken. \u0130ran'\u0131n Kuwait'teki ABD Patriot sahas\u0131n\u0131 vurdu\u011fu ve H\u00fcrm\u00fcz'deki tanker sald\u0131r\u0131lar\u0131 jeopolitik g\u00fcvenli liman talebini destekliyor, ancak bu etki haberlerin b\u00fcy\u00fck k\u0131sm\u0131n\u0131n zaten fiyatlanm\u0131\u015f olmas\u0131 ve dolar/faiz kanal\u0131n\u0131n daha bask\u0131n olmas\u0131 nedeniyle s\u0131n\u0131rl\u0131 kal\u0131yor."
+  "22.12 11:36 N  NEWS (7 new) score -0.40 conf 0.60: Alt\u0131n, g\u00fc\u00e7lenen dolar ve Fed faiz art\u0131r\u0131m\u0131 beklentileri nedeniyle 3.600$ alt\u0131na inmi\u015f durumda; bu bask\u0131 k\u0131sa vadede ana etken. \u0130ran'\u0131n Kuwait'teki ABD Patriot sahas\u0131n\u0131 vurdu\u011fu ve H\u00fcrm\u00fcz'deki tanker sald\u0131r\u0131lar\u0131 jeopolitik g\u00fcvenli liman talebini destekliyor, ancak bu etki haberlerin b\u00fcy\u00fck k\u0131sm\u0131n\u0131n zaten fiyatlanm\u0131\u015f olmas\u0131 ve dolar/faiz kanal\u0131n\u0131n daha bask\u0131n olmas\u0131 nedeniyle s\u0131n\u0131rl\u0131 kal\u0131yor.",
+  "22.12 11:42 AD  KAPANDI BRENT long take profit: +1.30 USD (g\u00f6lge hesap, bakiye 8.87)"
  ],
  "gold_big": {
   "account": {
@@ -30565,10 +30565,6 @@
   },
   "equity_curve": [
    [
-    1796276068,
-    4963.78
-   ],
-   [
     1796276247,
     4963.78
    ],
@@ -42562,6 +42558,10 @@
    ],
    [
     1797928746,
+    4963.78
+   ],
+   [
+    1797928927,
     4963.78
    ]
   ],
@@ -42677,10 +42677,6 @@
   },
   "equity_curve": [
    [
-    1796276068,
-    4975.18
-   ],
-   [
     1796276247,
     4975.18
    ],
@@ -54674,6 +54670,10 @@
    ],
    [
     1797928746,
+    4975.18
+   ],
+   [
+    1797928927,
     4975.18
    ]
   ],
@@ -54759,10 +54759,6 @@
   },
   "equity_curve": [
    [
-    1796276068,
-    4993.28
-   ],
-   [
     1796276247,
     4993.28
    ],
@@ -66756,6 +66752,10 @@
    ],
    [
     1797928746,
+    4993.28
+   ],
+   [
+    1797928927,
     4993.28
    ]
   ]
@@ -66966,10 +66966,6 @@
   },
   "equity_curve": [
    [
-    1796276068,
-    4969.22
-   ],
-   [
     1796276247,
     4969.22
    ],
@@ -78963,6 +78959,10 @@
    ],
    [
     1797928746,
+    4969.22
+   ],
+   [
+    1797928927,
     4969.22
    ]
   ],
@@ -83250,10 +83250,6 @@
    "last_check_ms": 0
   },
   "equity_curve": [
-   [
-    1796276068,
-    5297.35
-   ],
    [
     1796276247,
     5297.35
@@ -95249,6 +95245,10 @@
    [
     1797928746,
     4891.76
+   ],
+   [
+    1797928927,
+    4891.76
    ]
   ],
   "news_calls": {
@@ -96983,10 +96983,6 @@
    "equity": 124823.44
   },
   "equity_curve": [
-   [
-    1796276068,
-    128183.18
-   ],
    [
     1796276247,
     128183.18
@@ -108982,6 +108978,10 @@
    [
     1797928746,
     124823.44
+   ],
+   [
+    1797928927,
+    124823.44
    ]
   ],
   "open": {},
@@ -109164,10 +109164,6 @@
    "last_check_ms": 0
   },
   "equity_curve": [
-   [
-    1796276068,
-    4876.96
-   ],
    [
     1796276247,
     4876.96
@@ -121162,6 +121158,10 @@
    ],
    [
     1797928746,
+    4876.96
+   ],
+   [
+    1797928927,
     4876.96
    ]
   ],
@@ -121420,10 +121420,6 @@
   },
   "equity_curve": [
    [
-    1796276068,
-    100
-   ],
-   [
     1796276247,
     100
    ],
@@ -133417,6 +133413,10 @@
    ],
    [
     1797928746,
+    100
+   ],
+   [
+    1797928927,
     100
    ]
   ],
@@ -137606,6 +137606,10 @@
    [
     1797928746,
     4.81
+   ],
+   [
+    1797928927,
+    4.81
    ]
   ],
   "day": {
@@ -141256,6 +141260,10 @@
    [
     1797928746,
     10
+   ],
+   [
+    1797928927,
+    10
    ]
   ],
   "day": {
@@ -141312,24 +141320,9 @@
  },
  "arena_deepseek": {
   "account": {
-   "balance": 7.577684932108152,
+   "balance": 8.874952013949777,
    "start": 10,
-   "positions": [
-    {
-     "id": "926cd221",
-     "symbol": "BRENT",
-     "side": "long",
-     "qty": 2,
-     "entry": 88.38414194702148,
-     "tp": 89.04702301162415,
-     "sl": 88.03060537923339,
-     "opened_ms": 1797905817668,
-     "entry_cost": 0.0,
-     "max_hold_min": 480,
-     "margin": 1.7676828389404295,
-     "note": "1 saatlik y\u00fckseli\u015f trendinde 15 dakikal\u0131k geri \u00e7ekilme RSI 38'den 45'e d\u00f6nerek toparlan\u0131yor; Orta Do\u011fu riskleri ve tanker sald\u0131r\u0131lar\u0131 fiyat\u0131 destekliyor. Stop son dip 88.21 alt\u0131na, hedef 89.00 civar\u0131."
-    }
-   ],
+   "positions": [],
    "trades": [
     {
      "id": "93c6d084",
@@ -141530,12 +141523,32 @@
      "gross": -1.0481,
      "costs": 0.0,
      "pnl": -1.0481
+    },
+    {
+     "id": "926cd221",
+     "symbol": "BRENT",
+     "side": "long",
+     "qty": 2,
+     "entry": 88.38414194702148,
+     "tp": 89.04702301162415,
+     "sl": 88.03060537923339,
+     "opened_ms": 1797905817668,
+     "entry_cost": 0.0,
+     "max_hold_min": 480,
+     "margin": 1.7676828389404295,
+     "note": "1 saatlik y\u00fckseli\u015f trendinde 15 dakikal\u0131k geri \u00e7ekilme RSI 38'den 45'e d\u00f6nerek toparlan\u0131yor; Orta Do\u011fu riskleri ve tanker sald\u0131r\u0131lar\u0131 fiyat\u0131 destekliyor. Stop son dip 88.21 alt\u0131na, hedef 89.00 civar\u0131.",
+     "exit": 89.03277548794229,
+     "closed_ms": 1797928320000,
+     "reason": "take profit",
+     "gross": 1.2973,
+     "costs": 0.0,
+     "pnl": 1.2973
     }
    ],
    "day": {
     "date": "2026-12-22",
     "trades": 1,
-    "pnl": 0.0,
+    "pnl": 1.2972670818416248,
     "stopped": false
    },
    "last_check_ms": 0
@@ -145016,6 +145029,10 @@
    [
     1797928746,
     8.45
+   ],
+   [
+    1797928927,
+    8.87
    ]
   ],
   "day": {
