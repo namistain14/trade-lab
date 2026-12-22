@@ -1,7 +1,7 @@
 # trade-lab — SANAL işlem denemesi
 
 > ⚠️ Bu tamamen **sanal (paper) trading**. Hiçbir borsaya emir gitmez, gerçek para yoktur.
-> Son güncelleme: 22.12.2026 19:12 (İstanbul)
+> Son güncelleme: 22.12.2026 19:16 (İstanbul)
 
 ## Bot A — Kripto 1 saatlik trend (x1)
 
@@ -35,7 +35,7 @@ Son işlemler:
 
 **Hesap değeri: 4,891.76 $** (başlangıç 5,000 $, -108.24 $ / %-2.16)
 
-Son haber analizi (22.12 19:03): Claude puan **-0.10**, güven 0.35 — Petrol fiyatlarındaki yükseliş enflasyon ve tahvil faizleri üzerinden altı baskılıyor, ancak tüketici güveninin düşmesi, teknoloji hisselerindeki satış ve İran savaşı kaynaklı jeopolitik risk güvenli liman talebini destekleyebilir. Haberler karışık ve bir kısmı zaten fiyatlanmış olduğu için güven düşük tutuldu.
+Son haber analizi (22.12 19:15): Claude puan **+0.02**, güven 0.30 — Yeni haberler karışık: ABD tüketici güveninin düşmesi faiz indirimi beklentilerini destekleyerek altın için hafif olumlu, petrol fiyatlarındaki yükseliş ise enflasyon ve sıkı para politikası endişesi yaratarak olumsuz etki yaratıyor. Ukrayna'nın füze saldırısı ve İran savaşına ilişkin Hegseth'in ifadeye çağrılması güvenli liman talebini artırabilir, ancak bu gelişmeler büyük ölçüde fiyatlanmış durumda; bu nedenle net etki sınırlı ve yön belirsiz.
 
 Son işlemler:
 
@@ -157,10 +157,6 @@ Son işlemler:
 ## Son olaylar
 
 ```
-22.12 11:48 N  GPT news failed: OpenAI account problem: 429 credit_balance_exhausted: You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settin
-22.12 11:48 N  NEWS (5 new) score -0.40 conf 0.55: Güçlenen dolar ve Fed'in faiz artırımı beklentileri altın üzerinde baskı oluşturuyor; altın 3.600 doları altına sarkmış durumda. İran'ın Kuveyt üssüne yönelik saldırı haberleri jeopolitik risk ve güvenli liman talebi açısından destekleyici olsa da, piyasa bu gelişmeye tepki vermiyor ve bu nedenle etkisi sınırlı kalıyor.
-22.12 12:00 N  GPT news failed: OpenAI account problem: 429 credit_balance_exhausted: You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settin
-22.12 12:00 N  NEWS (10 new) score -0.40 conf 0.60: Altın 3.600 doların altına inmiş, üç haftanın en düşük seviyesine yakın; güçlü dolar, Fed'in sıkılaştırma beklentileri ve 10 yıllık tahvil faizinin %5 üzerinde kalması altına baskı yapıyor. Kuveyt'teki İran saldırısı güvenli liman talebini artırabilir, ancak piyasa savaş haberlerine rağmen altı yükseltmedi; bu nedenle ana etki hawkish Fed ve dolar yönünde ve ABD PCE/enflasyon verisi öncesinde belirsizlik yüksek.
 22.12 12:06 AD  KAPANDI WTI long stop: -0.86 USD (gölge hesap, bakiye 8.01)
 22.12 12:12 N  GPT news failed: OpenAI account problem: 429 credit_balance_exhausted: You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settin
 22.12 12:12 N  NEWS (15 new) score -0.30 conf 0.50: 
@@ -172,6 +168,10 @@ Son işlemler:
 22.12 19:05 AF  Fable SILVER: işlem yok, bekle. 1 saatlik trend aşağı ama tüketici güveni verisi sonrası dolar zayıfladı ve tepki yükselişi güçlü; haberler short yönünü desteklemiyor. Stop
 22.12 19:05 AG  GPT cevap vermedi: OpenAI account problem: 429 credit_balance_exhausted: You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settin
 22.12 19:05 AD  DeepSeek SILVER: short dedi ama en küçük işlem bile risk sınırını aşıyor, açılmadı
+22.12 19:16 N  GPT news failed: OpenAI account problem: 429 credit_balance_exhausted: You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settin
+22.12 19:16 N  NEWS (10 new) score +0.02 conf 0.30: Yeni haberler karışık: ABD tüketici güveninin düşmesi faiz indirimi beklentilerini destekleyerek altın için hafif olumlu, petrol fiyatlarındaki yükseliş ise enflasyon ve sıkı para politikası endişesi yaratarak olumsuz etki yaratıyor. Ukrayna'nın füze saldırısı ve İran savaşına ilişkin Hegseth'in ifadeye çağrılması güvenli liman talebini artırabilir, ancak bu gelişmeler büyük ölçüde fiyatlanmış durumda; bu nedenle net etki sınırlı ve yön belirsiz.
+22.12 19:16 B6  GPT cevap vermedi: OpenAI account problem: 429 credit_balance_exhausted: You have no credits remaining. Add credits to continue using the A
+22.12 19:16 B6  karar turu: Claude «Çip ihracat kısıtlamaları teknoloji ağırlıklı satışı tetikledi; öğleden sonra hafif aşağı yönlü bir seyir bekleniyor.» / GPT «-»
 ```
 
 Günlük analiz raporları: `reports/` klasörü. Ayarlar: `config.yaml`.
