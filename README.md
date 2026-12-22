@@ -1,7 +1,7 @@
 # trade-lab — SANAL işlem denemesi
 
 > ⚠️ Bu tamamen **sanal (paper) trading**. Hiçbir borsaya emir gitmez, gerçek para yoktur.
-> Son güncelleme: 22.12.2026 11:42 (İstanbul)
+> Son güncelleme: 22.12.2026 11:48 (İstanbul)
 
 ## Bot A — Kripto 1 saatlik trend (x1)
 
@@ -110,7 +110,9 @@ Son işlemler:
 | Kazanma oranı | %0.0 | %0.0 |
 | Ödenen komisyon/spread | 0.00 $ | 0.00 $ |
 
-**Hesap değeri: 4.81 $** (başlangıç 10 $, -5.19 $ / %-51.85)
+**Hesap değeri: 4.80 $** (başlangıç 10 $, -5.20 $ / %-52.05)
+
+Açık pozisyonlar: WTI long @ 82.48 (TP 83.55 / SL 81.86)
 
 Son işlemler:
 
@@ -142,7 +144,9 @@ Son işlemler:
 | Kazanma oranı | %100.0 | %36.4 |
 | Ödenen komisyon/spread | 0.00 $ | 0.00 $ |
 
-**Hesap değeri: 8.87 $** (başlangıç 10 $, -1.13 $ / %-11.25)
+**Hesap değeri: 8.84 $** (başlangıç 10 $, -1.16 $ / %-11.65)
+
+Açık pozisyonlar: WTI long @ 82.48 (TP 83.22 / SL 82.07)
 
 Son işlemler:
 
@@ -157,11 +161,6 @@ Son işlemler:
 ## Son olaylar
 
 ```
-22.12 05:16 S3  KURUL BRENT: işlem yok, üç üyeden biri cevap vermedi
-22.12 05:16 AG  GPT cevap vermedi: OpenAI account problem: 429 credit_balance_exhausted: You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settin
-22.12 05:16 AD  DeepSeek SİNYAL BRENT ALIŞ @ 88.3841 (stop %0.4, hedef %0.75, güven 0.55, risk 0.71 USD): 1 saatlik yükseliş trendinde 15 dakikalık geri çekilme RSI 38'den 45'e dönerek toparlanıyor; Orta Doğu riskleri ve tanker saldırıları fiyatı
-22.12 05:27 N  GPT news failed: OpenAI account problem: 429 credit_balance_exhausted: You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settin
-22.12 05:27 N  NEWS (7 new) score -0.40 conf 0.60: Altın üç haftanın dibine yakın seviyede, dolar 21 aylık zirveye yakın ve Fed'in sıkılaşma yönlü (hawkish) söylemi PCE enflasyon verisi öncesinde baskı yaratıyor; bu nedenlerle kısa vadede negatif eğilim beklenir. İran/Körfez'deki tırmanış güvenli liman talebi yaratabilir ancak bu etki, faiz ve dolar baskısının gerisinde kalıyor; PCE sonucu beklentiden yumuşak çıkarsa tepki hızla tersine dönebilir.
 22.12 05:39 N  GPT news failed: OpenAI account problem: 429 credit_balance_exhausted: You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settin
 22.12 05:39 N  NEWS (5 new) score -0.50 conf 0.60: Altın üç haftanın en düşük seviyesine yakın işlem görüyor; ABD tahvil getirilerinin %5'in üzerine çıkması, doların 21 aylık zirveye yakın seyretmesi ve Fed'in sıkılaşma beklentisini güçlendiren PCE verisi altın için baskılayıcı. İran savaşının tırmanması ve Kuveyt'teki ABD üssüne yönelik saldırılar güvenli liman talebini destekleyebilir, ancak bu etki faiz ve dolar kaynaklı baskının gerisinde kalıyor.
 22.12 11:24 N  GPT news failed: OpenAI account problem: 429 credit_balance_exhausted: You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settin
@@ -172,6 +171,11 @@ Son işlemler:
 22.12 11:36 N  GPT news failed: OpenAI account problem: 429 credit_balance_exhausted: You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settin
 22.12 11:36 N  NEWS (7 new) score -0.40 conf 0.60: Altın, güçlenen dolar ve Fed faiz artırımı beklentileri nedeniyle 3.600$ altına inmiş durumda; bu baskı kısa vadede ana etken. İran'ın Kuwait'teki ABD Patriot sahasını vurduğu ve Hürmüz'deki tanker saldırıları jeopolitik güvenli liman talebini destekliyor, ancak bu etki haberlerin büyük kısmının zaten fiyatlanmış olması ve dolar/faiz kanalının daha baskın olması nedeniyle sınırlı kalıyor.
 22.12 11:42 AD  KAPANDI BRENT long take profit: +1.30 USD (gölge hesap, bakiye 8.87)
+22.12 11:48 S3  GPT: OpenAI account problem: 429 credit_balance_exhausted: You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settin
+22.12 11:48 S3  KURUL BRENT: işlem yok, üç üyeden biri cevap vermedi
+22.12 11:48 AF  Fable SİNYAL WTI ALIŞ @ 82.4798 (stop %0.75, hedef %1.3, güven 0.6, risk 0.62 USD): 1 saatlik ve 15 dakikalık trend yukarı, fiyat 12 saatlik ve 5 günlük zirveyi kırdı; Hürmüz ve Basra'daki tanker saldırıları haber tarafında 
+22.12 11:48 AG  GPT cevap vermedi: OpenAI account problem: 429 credit_balance_exhausted: You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settin
+22.12 11:48 AD  DeepSeek SİNYAL WTI ALIŞ @ 82.4798 (stop %0.5, hedef %0.9, güven 0.65, risk 0.82 USD): WTI 12 saatlik direnci yukarı kırdı, 1 saatlik trend yukarı; Hürmüz saldırı haberleri petrolü destekliyor. Stobu kırılım seviyesinin altına,
 ```
 
 Günlük analiz raporları: `reports/` klasörü. Ayarlar: `config.yaml`.

@@ -236,10 +236,6 @@
   },
   "equity_curve": [
    [
-    1796276247,
-    5145.97
-   ],
-   [
     1796276428,
     5145.97
    ],
@@ -12234,6 +12230,10 @@
    [
     1797928927,
     5276.87
+   ],
+   [
+    1797929318,
+    5276.87
    ]
   ],
   "archive": [
@@ -15308,10 +15308,6 @@
   },
   "equity_curve": [
    [
-    1796276247,
-    4868.5
-   ],
-   [
     1796276428,
     4868.5
    ],
@@ -27305,6 +27301,10 @@
    ],
    [
     1797928927,
+    4868.5
+   ],
+   [
+    1797929318,
     4868.5
    ]
   ],
@@ -30079,11 +30079,6 @@
   ]
  },
  "log": [
-  "16.12 19:04 B6  GPT cevap vermedi: OpenAI account problem: 429 credit_balance_exhausted: You have no credits remaining. Add credits to continue using the A",
-  "16.12 19:04 B6  karar turu: Claude \u00abQQQ son bir saatte belirgin \u015fekilde zay\u0131fl\u0131yor; teknoloji liderli\u011finde \u00f6\u011fle saatlerinde a\u015fa\u011f\u0131 y\u00f6nl\u00fc momentum hakim.\u00bb / GPT \u00ab-\u00bb",
-  "17.12 01:41 N  GPT news failed: OpenAI account problem: 429 credit_balance_exhausted: You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settin",
-  "17.12 01:41 N  NEWS (45 new) score -0.60 conf 0.65: \u015eahin Fed a\u00e7\u0131klamalar\u0131, Cleveland Fed'den Hammack'in ek faiz art\u0131r\u0131m\u0131 sinyali ve g\u00fc\u00e7l\u00fc perakende sat\u0131\u015f verisinin ard\u0131ndan dolar y\u0131ll\u0131k zirvelere yakla\u015f\u0131rken alt\u0131n sert d\u00fc\u015ft\u00fc; bu ortam k\u0131sa vadede alt\u0131n i\u00e7in bask\u0131lay\u0131c\u0131. \u0130ran sava\u015f\u0131na ili\u015fkin haberlerin g\u00fcvenli liman talebini art\u0131rmad\u0131\u011f\u0131 g\u00f6r\u00fcl\u00fcyor, bu y\u00fczden etkisi s\u0131n\u0131rl\u0131 kal\u0131yor.",
-  "17.12 01:41 AF  KAPANDI ETH short stop: -0.78 USD (g\u00f6lge hesap, bakiye 5.53)",
   "17.12 01:41 AD  KAPANDI ETH short stop: -1.05 USD (g\u00f6lge hesap, bakiye 7.58)",
   "17.12 01:53 N  GPT news failed: OpenAI account problem: 429 credit_balance_exhausted: You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settin",
   "17.12 01:53 N  NEWS (6 new) score -0.40 conf 0.60: Alt\u0131n \u00fczerindeki bask\u0131 a\u011f\u0131rl\u0131kl\u0131 olarak Fed'in s\u0131k\u0131la\u015ft\u0131r\u0131c\u0131 tonundan ve dolar\u0131n y\u0131ll\u0131k zirvelere yakla\u015fmas\u0131ndan geliyor; Cleveland Fed'den Hammack'in ek faiz art\u0131r\u0131m\u0131 sinyali ve g\u00fc\u00e7l\u00fc perakende sat\u0131\u015flar\u0131n ard\u0131ndan dolar y\u00fckseldi ve alt\u0131n %2'den fazla d\u00fc\u015ft\u00fc. \u0130ran sava\u015f\u0131 ve Ukrayna haberleri g\u00fcvenli liman talebini destekleyecek yeni bir t\u0131rmanma i\u00e7ermiyor, bu nedenle jeopolitik etkisi s\u0131n\u0131rl\u0131 kal\u0131yor; yeni gelen ba\u015fl\u0131klar\u0131n \u00e7o\u011fu da alt\u0131 do\u011frudan etkilemeyen askeri tedarik ve yerel haberlerden olu\u015fuyor.",
@@ -30378,7 +30373,12 @@
   "22.12 11:24 AG  GPT cevap vermedi: OpenAI account problem: 429 credit_balance_exhausted: You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settin",
   "22.12 11:36 N  GPT news failed: OpenAI account problem: 429 credit_balance_exhausted: You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settin",
   "22.12 11:36 N  NEWS (7 new) score -0.40 conf 0.60: Alt\u0131n, g\u00fc\u00e7lenen dolar ve Fed faiz art\u0131r\u0131m\u0131 beklentileri nedeniyle 3.600$ alt\u0131na inmi\u015f durumda; bu bask\u0131 k\u0131sa vadede ana etken. \u0130ran'\u0131n Kuwait'teki ABD Patriot sahas\u0131n\u0131 vurdu\u011fu ve H\u00fcrm\u00fcz'deki tanker sald\u0131r\u0131lar\u0131 jeopolitik g\u00fcvenli liman talebini destekliyor, ancak bu etki haberlerin b\u00fcy\u00fck k\u0131sm\u0131n\u0131n zaten fiyatlanm\u0131\u015f olmas\u0131 ve dolar/faiz kanal\u0131n\u0131n daha bask\u0131n olmas\u0131 nedeniyle s\u0131n\u0131rl\u0131 kal\u0131yor.",
-  "22.12 11:42 AD  KAPANDI BRENT long take profit: +1.30 USD (g\u00f6lge hesap, bakiye 8.87)"
+  "22.12 11:42 AD  KAPANDI BRENT long take profit: +1.30 USD (g\u00f6lge hesap, bakiye 8.87)",
+  "22.12 11:48 S3  GPT: OpenAI account problem: 429 credit_balance_exhausted: You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settin",
+  "22.12 11:48 S3  KURUL BRENT: i\u015flem yok, \u00fc\u00e7 \u00fcyeden biri cevap vermedi",
+  "22.12 11:48 AF  Fable S\u0130NYAL WTI ALI\u015e @ 82.4798 (stop %0.75, hedef %1.3, g\u00fcven 0.6, risk 0.62 USD): 1 saatlik ve 15 dakikal\u0131k trend yukar\u0131, fiyat 12 saatlik ve 5 g\u00fcnl\u00fck zirveyi k\u0131rd\u0131; H\u00fcrm\u00fcz ve Basra'daki tanker sald\u0131r\u0131lar\u0131 haber taraf\u0131nda ",
+  "22.12 11:48 AG  GPT cevap vermedi: OpenAI account problem: 429 credit_balance_exhausted: You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settin",
+  "22.12 11:48 AD  DeepSeek S\u0130NYAL WTI ALI\u015e @ 82.4798 (stop %0.5, hedef %0.9, g\u00fcven 0.65, risk 0.82 USD): WTI 12 saatlik direnci yukar\u0131 k\u0131rd\u0131, 1 saatlik trend yukar\u0131; H\u00fcrm\u00fcz sald\u0131r\u0131 haberleri petrol\u00fc destekliyor. Stobu k\u0131r\u0131l\u0131m seviyesinin alt\u0131na,"
  ],
  "gold_big": {
   "account": {
@@ -30565,10 +30565,6 @@
   },
   "equity_curve": [
    [
-    1796276247,
-    4963.78
-   ],
-   [
     1796276428,
     4963.78
    ],
@@ -42562,6 +42558,10 @@
    ],
    [
     1797928927,
+    4963.78
+   ],
+   [
+    1797929318,
     4963.78
    ]
   ],
@@ -42677,10 +42677,6 @@
   },
   "equity_curve": [
    [
-    1796276247,
-    4975.18
-   ],
-   [
     1796276428,
     4975.18
    ],
@@ -54674,6 +54670,10 @@
    ],
    [
     1797928927,
+    4975.18
+   ],
+   [
+    1797929318,
     4975.18
    ]
   ],
@@ -54759,10 +54759,6 @@
   },
   "equity_curve": [
    [
-    1796276247,
-    4993.28
-   ],
-   [
     1796276428,
     4993.28
    ],
@@ -66756,6 +66752,10 @@
    ],
    [
     1797928927,
+    4993.28
+   ],
+   [
+    1797929318,
     4993.28
    ]
   ]
@@ -66966,10 +66966,6 @@
   },
   "equity_curve": [
    [
-    1796276247,
-    4969.22
-   ],
-   [
     1796276428,
     4969.22
    ],
@@ -78963,6 +78959,10 @@
    ],
    [
     1797928927,
+    4969.22
+   ],
+   [
+    1797929318,
     4969.22
    ]
   ],
@@ -83250,10 +83250,6 @@
    "last_check_ms": 0
   },
   "equity_curve": [
-   [
-    1796276247,
-    5297.35
-   ],
    [
     1796276428,
     5297.35
@@ -95249,6 +95245,10 @@
    [
     1797928927,
     4891.76
+   ],
+   [
+    1797929318,
+    4891.76
    ]
   ],
   "news_calls": {
@@ -96983,10 +96983,6 @@
    "equity": 124823.44
   },
   "equity_curve": [
-   [
-    1796276247,
-    128183.18
-   ],
    [
     1796276428,
     128183.18
@@ -108982,6 +108978,10 @@
    [
     1797928927,
     124823.44
+   ],
+   [
+    1797929318,
+    124823.44
    ]
   ],
   "open": {},
@@ -109164,10 +109164,6 @@
    "last_check_ms": 0
   },
   "equity_curve": [
-   [
-    1796276247,
-    4876.96
-   ],
    [
     1796276428,
     4876.96
@@ -121162,6 +121158,10 @@
    ],
    [
     1797928927,
+    4876.96
+   ],
+   [
+    1797929318,
     4876.96
    ]
   ],
@@ -121420,10 +121420,6 @@
   },
   "equity_curve": [
    [
-    1796276247,
-    100
-   ],
-   [
     1796276428,
     100
    ],
@@ -133417,6 +133413,10 @@
    ],
    [
     1797928927,
+    100
+   ],
+   [
+    1797929318,
     100
    ]
   ],
@@ -133933,22 +133933,31 @@
     },
     "scored": true,
     "move_pct": 0.22
+   },
+   {
+    "t": 1797929232136,
+    "sym": "BRENT",
+    "ref": 89.29000091552734,
+    "votes": {
+     "fable": "long",
+     "deepseek": "long"
+    }
    }
   ],
   "block_note": null,
   "day": {
    "date": "2026-12-22",
-   "councils": 1
+   "councils": 2
   },
   "seen": {
    "NVDA": 1797883200000,
    "AAPL": 1797883200000,
    "TSLA": 1797883200000,
-   "BRENT": 1797927300000,
-   "WTI": 1797927300000
+   "BRENT": 1797928200000,
+   "WTI": 1797928200000
   },
   "cal": {
-   "ts": 1797905727679,
+   "ts": 1797929106360,
    "events": [
     {
      "t": 1798032600000,
@@ -133961,25 +133970,40 @@
    ],
    "ok": true
   },
-  "last_council": 1797905728787,
+  "last_council": 1797929107257,
   "last_sym": {
    "AAPL": 1796934758590,
    "TSLA": 1796408260140,
    "WTI": 1797393404645,
-   "BRENT": 1797905728787,
+   "BRENT": 1797929107257,
    "NVDA": 1797883373421
   },
   "view": {
-   "ts": 1797905784850,
-   "claude": "Brent crude oil \u2014 wait (0.30): 1 saatlik trend yukar\u0131 olsa da 15 dakikal\u0131kta 88.77'den 88.21'e sert bir k\u0131r\u0131lma ya\u015fand\u0131 ve fiyat 15dk EMA50'nin alt\u0131nda; d\u00f6n\u00fc\u015f hen\u00fcz tek mumdan ibaret. Tatil haftas\u0131 ince likiditede, 88.85 direncinin hemen alt\u0131nda hedef/stop oran\u0131 yeterli ",
-   "gpt": "DeepSeek: long (0.62) 1 saatlik y\u00fckseli\u015f trendi ve 15 dakikal\u0131k geri \u00e7ekilmenin toparlanmas\u0131, Ortado\u011fu kaynakl\u0131 arz riskleriyle uyumlu. Stop son 15d dip seviyesinin alt\u0131nda, hedef diren\u00e7 \u00fczerinde; risk/kazan\u00e7 oran\u0131 uygun."
+   "ts": 1797929232136,
+   "claude": "Brent crude oil \u2014 long (0.62): 1 saatlik y\u00fckseli\u015f trendi, 5 g\u00fcnl\u00fck zirvenin (88.85) yukar\u0131 k\u0131r\u0131lmas\u0131 ve H\u00fcrm\u00fcz'deki tanker sald\u0131r\u0131lar\u0131 haberleri ayn\u0131 y\u00f6n\u00fc g\u00f6steriyor. Fiyat k\u0131sa vadede biraz gergin oldu\u011fu i\u00e7in stop k\u0131r\u0131l\u0131m b\u00f6lgesinin ve son konsolidasyonun alt\u0131na, 88.2 c",
+   "gpt": "DeepSeek: long (0.45) 1 saatlik y\u00fckseli\u015f trendi, 15 dakikal\u0131k k\u0131r\u0131l\u0131m ve jeopolitik haberler uyumlu; stop son 15 dakikal\u0131k dip 88.46'n\u0131n alt\u0131nda."
   }
  },
  "arena_fable": {
   "account": {
    "balance": 4.814829679435076,
    "start": 10,
-   "positions": [],
+   "positions": [
+    {
+     "id": "c8a1ef88",
+     "symbol": "WTI",
+     "side": "long",
+     "qty": 1,
+     "entry": 82.47978948425293,
+     "tp": 83.55202674754821,
+     "sl": 81.86119106312104,
+     "opened_ms": 1797929242175,
+     "entry_cost": 0.0,
+     "max_hold_min": 717,
+     "margin": 0.8247978948425293,
+     "note": "1 saatlik ve 15 dakikal\u0131k trend yukar\u0131, fiyat 12 saatlik ve 5 g\u00fcnl\u00fck zirveyi k\u0131rd\u0131; H\u00fcrm\u00fcz ve Basra'daki tanker sald\u0131r\u0131lar\u0131 haber taraf\u0131nda ayn\u0131 y\u00f6n\u00fc destekliyor. Stop k\u0131r\u0131l\u0131m seviyesinin (82.0) alt\u0131nda, hedef stopun yakla\u015f\u0131k 1.7 kat\u0131."
+    }
+   ],
    "trades": [
     {
      "id": "16375211",
@@ -134124,7 +134148,7 @@
    ],
    "day": {
     "date": "2026-12-22",
-    "trades": 1,
+    "trades": 2,
     "pnl": -0.7195118607115747,
     "stopped": false
    },
@@ -137610,22 +137634,26 @@
    [
     1797928927,
     4.81
+   ],
+   [
+    1797929318,
+    4.8
    ]
   ],
   "day": {
    "date": "2026-12-22",
-   "asks": 2
+   "asks": 3
   },
   "seen": {
-   "GOLD": 1797927300000,
-   "SILVER": 1797927300000,
-   "EURUSD": 1797927300000,
-   "GBPUSD": 1797927300000,
-   "BRENT": 1797927300000,
-   "WTI": 1797927300000,
-   "US500": 1797927300000,
-   "BTC": 1797927300000,
-   "ETH": 1797927300000,
+   "GOLD": 1797928200000,
+   "SILVER": 1797928200000,
+   "EURUSD": 1797928200000,
+   "GBPUSD": 1797928200000,
+   "BRENT": 1797928200000,
+   "WTI": 1797928200000,
+   "US500": 1797928200000,
+   "BTC": 1797928200000,
+   "ETH": 1797928200000,
    "NVDA": 1797883200000,
    "AAPL": 1797883200000,
    "TSLA": 1797883200000
@@ -137637,7 +137665,7 @@
    "BTC": 1797610508375,
    "GBPUSD": 1797904291872,
    "GOLD": 1797812194698,
-   "WTI": 1797248008715,
+   "WTI": 1797929235002,
    "EURUSD": 1797553066384,
    "ETH": 1797846331913,
    "NVDA": 1797883399283
@@ -137656,10 +137684,10 @@
    ],
    "ok": true
   },
-  "last_ask": 1797927854401,
+  "last_ask": 1797929235002,
   "view": {
-   "ts": 1797927860102,
-   "claude": "S&P 500 index \u2014 wait (0.30): 1 saatlik trend yukar\u0131 olsa da son saatlik kapan\u0131\u015flar d\u00fc\u015f\u00fcyor, fiyat 15 dakikal\u0131k EMA50'nin alt\u0131nda ve haberler (\u015fahin Fed, %5'e dayanan faizler, zay\u0131flayan AI rallisi) al\u0131m\u0131 desteklemiyor. Hesab\u0131m \u00f6l\u00fcm s\u0131n\u0131r\u0131na yak\u0131nken bu kadar zay\u0131f ve \u00e7",
+   "ts": 1797929242174,
+   "claude": "WTI crude oil \u2014 long (0.60): 1 saatlik ve 15 dakikal\u0131k trend yukar\u0131, fiyat 12 saatlik ve 5 g\u00fcnl\u00fck zirveyi k\u0131rd\u0131; H\u00fcrm\u00fcz ve Basra'daki tanker sald\u0131r\u0131lar\u0131 haber taraf\u0131nda ayn\u0131 y\u00f6n\u00fc destekliyor. Stop k\u0131r\u0131l\u0131m seviyesinin (82.0) alt\u0131nda, hedef stopun yakla\u015f\u0131k 1.7 kat\u0131.",
    "gpt": "claude-fable-5-2"
   },
   "signals": [
@@ -137767,6 +137795,21 @@
     "close_by_ms": 1797947488952,
     "confidence": 0.55,
     "reason": "1 saatlik ve 15 dakikal\u0131k trend a\u015fa\u011f\u0131, fiyat saatlerce s\u00fcren dar konsolidasyonu ve 12 saatlik dibi a\u015fa\u011f\u0131 k\u0131rd\u0131; dolar 21 ay\u0131n zirvesine yak\u0131n ve g\u00fc\u00e7l\u00fc. Stop konsolidasyonun ve 15 dakikal\u0131k EMA200'\u00fcn \u00fc"
+   },
+   {
+    "id": "79c09274",
+    "member": "fable",
+    "t_ms": 1797929242175,
+    "expires_ms": 1797930142175,
+    "sym": "WTI",
+    "mt5": "OILCash#",
+    "side": "long",
+    "ref_price": 82.459999,
+    "stop_pct": 0.75,
+    "target_pct": 1.3,
+    "close_by_ms": 1797972300000,
+    "confidence": 0.6,
+    "reason": "1 saatlik ve 15 dakikal\u0131k trend yukar\u0131, fiyat 12 saatlik ve 5 g\u00fcnl\u00fck zirveyi k\u0131rd\u0131; H\u00fcrm\u00fcz ve Basra'daki tanker sald\u0131r\u0131lar\u0131 haber taraf\u0131nda ayn\u0131 y\u00f6n\u00fc destekliyor. Stop k\u0131r\u0131l\u0131m seviyesinin (82.0) alt\u0131n"
    }
   ]
  },
@@ -141264,28 +141307,32 @@
    [
     1797928927,
     10
+   ],
+   [
+    1797929318,
+    10
    ]
   ],
   "day": {
    "date": "2026-12-22",
-   "asks": 3
+   "asks": 4
   },
   "seen": {
-   "GOLD": 1797927300000,
-   "SILVER": 1797927300000,
-   "EURUSD": 1797927300000,
-   "GBPUSD": 1797927300000,
-   "BRENT": 1797927300000,
-   "WTI": 1797927300000,
-   "US500": 1797927300000,
-   "BTC": 1797927300000,
-   "ETH": 1797927300000,
+   "GOLD": 1797928200000,
+   "SILVER": 1797928200000,
+   "EURUSD": 1797928200000,
+   "GBPUSD": 1797928200000,
+   "BRENT": 1797928200000,
+   "WTI": 1797928200000,
+   "US500": 1797928200000,
+   "BTC": 1797928200000,
+   "ETH": 1797928200000,
    "NVDA": 1797883200000,
    "AAPL": 1797883200000,
    "TSLA": 1797883200000
   },
   "last_sym": {
-   "BRENT": 1797394721751,
+   "BRENT": 1797929242301,
    "EURUSD": 1797553069417,
    "GOLD": 1797812205155,
    "SILVER": 1797475983086,
@@ -141311,7 +141358,7 @@
    ],
    "ok": true
   },
-  "last_ask": 1797927860270,
+  "last_ask": 1797929242301,
   "view": {
    "ts": 1796986977007,
    "claude": "Brent crude oil \u2014 wait (0.90): Saatlik ve 15 dakikal\u0131k yap\u0131 d\u00fc\u015f\u00fc\u015f y\u00f6n\u00fcnde, ancak a\u015f\u0131r\u0131 d\u00fc\u015f\u00fck RSI ve fiyat\u0131n 83,03 dibine yak\u0131nl\u0131\u011f\u0131 yeni k\u0131sa pozisyonda sert tepki riskini art\u0131r\u0131yor. H\u00fcrm\u00fcz'deki tanker sald\u0131r\u0131s\u0131 haberleri arz riski yaratarak d\u00fc\u015f\u00fc\u015f tezine ters d\u00fc\u015f\u00fcyor; k\u0131r",
@@ -141322,7 +141369,22 @@
   "account": {
    "balance": 8.874952013949777,
    "start": 10,
-   "positions": [],
+   "positions": [
+    {
+     "id": "233d6327",
+     "symbol": "WTI",
+     "side": "long",
+     "qty": 2,
+     "entry": 82.47978948425293,
+     "tp": 83.2221075896112,
+     "sl": 82.06739053683167,
+     "opened_ms": 1797929318769,
+     "entry_cost": 0.0,
+     "max_hold_min": 360,
+     "margin": 1.6495957896850586,
+     "note": "WTI 12 saatlik direnci yukar\u0131 k\u0131rd\u0131, 1 saatlik trend yukar\u0131; H\u00fcrm\u00fcz sald\u0131r\u0131 haberleri petrol\u00fc destekliyor. Stobu k\u0131r\u0131l\u0131m seviyesinin alt\u0131na, hedefi 83.20 civar\u0131na koyuyorum."
+    }
+   ],
    "trades": [
     {
      "id": "93c6d084",
@@ -141547,7 +141609,7 @@
    ],
    "day": {
     "date": "2026-12-22",
-    "trades": 1,
+    "trades": 2,
     "pnl": 1.2972670818416248,
     "stopped": false
    },
@@ -145033,22 +145095,26 @@
    [
     1797928927,
     8.87
+   ],
+   [
+    1797929318,
+    8.84
    ]
   ],
   "day": {
    "date": "2026-12-22",
-   "asks": 2
+   "asks": 3
   },
   "seen": {
-   "GOLD": 1797927300000,
-   "SILVER": 1797927300000,
-   "EURUSD": 1797927300000,
-   "GBPUSD": 1797927300000,
-   "BRENT": 1797927300000,
-   "WTI": 1797927300000,
-   "US500": 1797927300000,
-   "BTC": 1797927300000,
-   "ETH": 1797927300000,
+   "GOLD": 1797928200000,
+   "SILVER": 1797928200000,
+   "EURUSD": 1797928200000,
+   "GBPUSD": 1797928200000,
+   "BRENT": 1797928200000,
+   "WTI": 1797928200000,
+   "US500": 1797928200000,
+   "BTC": 1797928200000,
+   "ETH": 1797928200000,
    "NVDA": 1797883200000,
    "AAPL": 1797883200000,
    "TSLA": 1797883200000
@@ -145061,70 +145127,31 @@
    "GBPUSD": 1797904302221,
    "US500": 1797608550797,
    "GOLD": 1797812206583,
-   "WTI": 1797393505668,
+   "WTI": 1797929243450,
    "ETH": 1797846335519,
    "NVDA": 1797883404402
   },
   "cal": {
-   "ts": 1797905787795,
+   "ts": 1797929243335,
    "events": [
     {
-     "t": 1796842800000,
-     "title": "Federal Funds Rate"
+     "t": 1798032600000,
+     "title": "Core PCE Price Index m/m"
     },
     {
-     "t": 1796842800000,
-     "title": "FOMC Economic Projections"
-    },
-    {
-     "t": 1796842800000,
-     "title": "FOMC Statement"
-    },
-    {
-     "t": 1796844600000,
-     "title": "FOMC Press Conference"
-    },
-    {
-     "t": 1796909400000,
-     "title": "Core CPI m/m"
-    },
-    {
-     "t": 1796909400000,
-     "title": "Core CPI y/y"
-    },
-    {
-     "t": 1796909400000,
-     "title": "CPI m/m"
-    },
-    {
-     "t": 1796909400000,
-     "title": "CPI y/y"
+     "t": 1798032600000,
+     "title": "Final GDP q/q"
     }
    ],
-   "ok": false
+   "ok": true
   },
-  "last_ask": 1797905787909,
+  "last_ask": 1797929243450,
   "view": {
-   "ts": 1797905817668,
-   "claude": "Brent crude oil \u2014 long (0.55): 1 saatlik y\u00fckseli\u015f trendinde 15 dakikal\u0131k geri \u00e7ekilme RSI 38'den 45'e d\u00f6nerek toparlan\u0131yor; Orta Do\u011fu riskleri ve tanker sald\u0131r\u0131lar\u0131 fiyat\u0131 destekliyor. Stop son dip 88.21 alt\u0131na, hedef 89.00 civar\u0131.",
+   "ts": 1797929318769,
+   "claude": "WTI crude oil \u2014 long (0.65): WTI 12 saatlik direnci yukar\u0131 k\u0131rd\u0131, 1 saatlik trend yukar\u0131; H\u00fcrm\u00fcz sald\u0131r\u0131 haberleri petrol\u00fc destekliyor. Stobu k\u0131r\u0131l\u0131m seviyesinin alt\u0131na, hedefi 83.20 civar\u0131na koyuyorum.",
    "gpt": "deepseek-v4-pro"
   },
   "signals": [
-   {
-    "id": "3c4509b5",
-    "member": "deepseek",
-    "t_ms": 1796644931832,
-    "expires_ms": 1796645831832,
-    "sym": "EURUSD",
-    "mt5": "EURUSDm#",
-    "side": "short",
-    "ref_price": 1.087193,
-    "stop_pct": 0.12,
-    "target_pct": 0.2,
-    "close_by_ms": 1796666463347,
-    "confidence": 0.6,
-    "reason": "1 saatlik d\u00fc\u015f\u00fc\u015f trendinde fiyat 1.0880 direncine yakla\u015ft\u0131, RSI a\u015f\u0131r\u0131 al\u0131m b\u00f6lgesinde ve 15 dakikal\u0131k y\u00fckseli\u015f ivmesi zay\u0131fl\u0131yor; stop son zirvenin \u00fczerinde, hedef 1.0850."
-   },
    {
     "id": "a8664a59",
     "member": "deepseek",
@@ -145259,6 +145286,21 @@
     "close_by_ms": 1797934587744,
     "confidence": 0.55,
     "reason": "1 saatlik y\u00fckseli\u015f trendinde 15 dakikal\u0131k geri \u00e7ekilme RSI 38'den 45'e d\u00f6nerek toparlan\u0131yor; Orta Do\u011fu riskleri ve tanker sald\u0131r\u0131lar\u0131 fiyat\u0131 destekliyor. Stop son dip 88.21 alt\u0131na, hedef 89.00 civar\u0131."
+   },
+   {
+    "id": "e0e9f7ce",
+    "member": "deepseek",
+    "t_ms": 1797929318769,
+    "expires_ms": 1797930218769,
+    "sym": "WTI",
+    "mt5": "OILCash#",
+    "side": "long",
+    "ref_price": 82.459999,
+    "stop_pct": 0.5,
+    "target_pct": 0.9,
+    "close_by_ms": 1797950843281,
+    "confidence": 0.65,
+    "reason": "WTI 12 saatlik direnci yukar\u0131 k\u0131rd\u0131, 1 saatlik trend yukar\u0131; H\u00fcrm\u00fcz sald\u0131r\u0131 haberleri petrol\u00fc destekliyor. Stobu k\u0131r\u0131l\u0131m seviyesinin alt\u0131na, hedefi 83.20 civar\u0131na koyuyorum."
    }
   ]
  }
