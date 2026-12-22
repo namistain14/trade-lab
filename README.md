@@ -35,7 +35,7 @@ Son işlemler:
 
 **Hesap değeri: 4,891.76 $** (başlangıç 5,000 $, -108.24 $ / %-2.16)
 
-Son haber analizi (22.12 11:36): Claude puan **-0.40**, güven 0.60 — Altın, güçlenen dolar ve Fed faiz artırımı beklentileri nedeniyle 3.600$ altına inmiş durumda; bu baskı kısa vadede ana etken. İran'ın Kuwait'teki ABD Patriot sahasını vurduğu ve Hürmüz'deki tanker saldırıları jeopolitik güvenli liman talebini destekliyor, ancak bu etki haberlerin büyük kısmının zaten fiyatlanmış olması ve dolar/faiz kanalının daha baskın olması nedeniyle sınırlı kalıyor.
+Son haber analizi (22.12 11:48): Claude puan **-0.40**, güven 0.55 — Güçlenen dolar ve Fed'in faiz artırımı beklentileri altın üzerinde baskı oluşturuyor; altın 3.600 doları altına sarkmış durumda. İran'ın Kuveyt üssüne yönelik saldırı haberleri jeopolitik risk ve güvenli liman talebi açısından destekleyici olsa da, piyasa bu gelişmeye tepki vermiyor ve bu nedenle etkisi sınırlı kalıyor.
 
 Son işlemler:
 
@@ -110,7 +110,7 @@ Son işlemler:
 | Kazanma oranı | %0.0 | %0.0 |
 | Ödenen komisyon/spread | 0.00 $ | 0.00 $ |
 
-**Hesap değeri: 4.80 $** (başlangıç 10 $, -5.20 $ / %-52.05)
+**Hesap değeri: 4.87 $** (başlangıç 10 $, -5.13 $ / %-51.35)
 
 Açık pozisyonlar: WTI long @ 82.48 (TP 83.55 / SL 81.86)
 
@@ -144,7 +144,7 @@ Son işlemler:
 | Kazanma oranı | %100.0 | %36.4 |
 | Ödenen komisyon/spread | 0.00 $ | 0.00 $ |
 
-**Hesap değeri: 8.84 $** (başlangıç 10 $, -1.16 $ / %-11.65)
+**Hesap değeri: 8.98 $** (başlangıç 10 $, -1.02 $ / %-10.25)
 
 Açık pozisyonlar: WTI long @ 82.48 (TP 83.22 / SL 82.07)
 
@@ -161,8 +161,6 @@ Son işlemler:
 ## Son olaylar
 
 ```
-22.12 05:39 N  GPT news failed: OpenAI account problem: 429 credit_balance_exhausted: You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settin
-22.12 05:39 N  NEWS (5 new) score -0.50 conf 0.60: Altın üç haftanın en düşük seviyesine yakın işlem görüyor; ABD tahvil getirilerinin %5'in üzerine çıkması, doların 21 aylık zirveye yakın seyretmesi ve Fed'in sıkılaşma beklentisini güçlendiren PCE verisi altın için baskılayıcı. İran savaşının tırmanması ve Kuveyt'teki ABD üssüne yönelik saldırılar güvenli liman talebini destekleyebilir, ancak bu etki faiz ve dolar kaynaklı baskının gerisinde kalıyor.
 22.12 11:24 N  GPT news failed: OpenAI account problem: 429 credit_balance_exhausted: You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settin
 22.12 11:24 N  NEWS (43 new) score -0.60 conf 0.65: Haberlerin çoğu altın için olumsuz: Fed'in sıkılaştırma beklentileri, güçlenen dolar ve 10 yıllık tahvil getirisinin %5'in üzerine çıkması altını 3.600 doların altına itiyor. İran'ın Kuwait'teki ABD üssünü hedef alması güvenli liman talebini artırabilecek bir risk, ancak fiyatlar bu jeopolitik gelişmeye rağmen düşüyor; bu nedenle etkisi sınırlı kalıyor.
 22.12 11:24 AF  KAPANDI GBPUSD short stop (gap): -0.72 USD (gölge hesap, bakiye 4.81)
@@ -176,6 +174,8 @@ Son işlemler:
 22.12 11:48 AF  Fable SİNYAL WTI ALIŞ @ 82.4798 (stop %0.75, hedef %1.3, güven 0.6, risk 0.62 USD): 1 saatlik ve 15 dakikalık trend yukarı, fiyat 12 saatlik ve 5 günlük zirveyi kırdı; Hürmüz ve Basra'daki tanker saldırıları haber tarafında 
 22.12 11:48 AG  GPT cevap vermedi: OpenAI account problem: 429 credit_balance_exhausted: You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settin
 22.12 11:48 AD  DeepSeek SİNYAL WTI ALIŞ @ 82.4798 (stop %0.5, hedef %0.9, güven 0.65, risk 0.82 USD): WTI 12 saatlik direnci yukarı kırdı, 1 saatlik trend yukarı; Hürmüz saldırı haberleri petrolü destekliyor. Stobu kırılım seviyesinin altına,
+22.12 11:48 N  GPT news failed: OpenAI account problem: 429 credit_balance_exhausted: You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settin
+22.12 11:48 N  NEWS (5 new) score -0.40 conf 0.55: Güçlenen dolar ve Fed'in faiz artırımı beklentileri altın üzerinde baskı oluşturuyor; altın 3.600 doları altına sarkmış durumda. İran'ın Kuveyt üssüne yönelik saldırı haberleri jeopolitik risk ve güvenli liman talebi açısından destekleyici olsa da, piyasa bu gelişmeye tepki vermiyor ve bu nedenle etkisi sınırlı kalıyor.
 ```
 
 Günlük analiz raporları: `reports/` klasörü. Ayarlar: `config.yaml`.
