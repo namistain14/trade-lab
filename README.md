@@ -1,7 +1,7 @@
 # trade-lab — SANAL işlem denemesi
 
 > ⚠️ Bu tamamen **sanal (paper) trading**. Hiçbir borsaya emir gitmez, gerçek para yoktur.
-> Son güncelleme: 22.12.2026 12:09 (İstanbul)
+> Son güncelleme: 22.12.2026 12:12 (İstanbul)
 
 ## Bot A — Kripto 1 saatlik trend (x1)
 
@@ -35,7 +35,7 @@ Son işlemler:
 
 **Hesap değeri: 4,891.76 $** (başlangıç 5,000 $, -108.24 $ / %-2.16)
 
-Son haber analizi (22.12 12:00): Claude puan **-0.40**, güven 0.60 — Altın 3.600 doların altına inmiş, üç haftanın en düşük seviyesine yakın; güçlü dolar, Fed'in sıkılaştırma beklentileri ve 10 yıllık tahvil faizinin %5 üzerinde kalması altına baskı yapıyor. Kuveyt'teki İran saldırısı güvenli liman talebini artırabilir, ancak piyasa savaş haberlerine rağmen altı yükseltmedi; bu nedenle ana etki hawkish Fed ve dolar yönünde ve ABD PCE/enflasyon verisi öncesinde belirsizlik yüksek.
+Son haber analizi (22.12 12:12): Claude puan **-0.30**, güven 0.50 — Altın 3.600 doların altına inmiş, üç haftanın en düşük seviyesine yakın; güçlü dolar, Fed'in sıkılaştırma beklentileri ve 10 yıllık tahvil faizinin %5 üzerinde kalması altına baskı yapıyor. Kuveyt'teki İran saldırısı güvenli liman talebini artırabilir, ancak piyasa savaş haberlerine rağmen altı yükseltmedi; bu nedenle ana etki hawkish Fed ve dolar yönünde ve ABD PCE/enflasyon verisi öncesinde belirsizlik yüksek.
 
 Son işlemler:
 
@@ -159,8 +159,6 @@ Son işlemler:
 ## Son olaylar
 
 ```
-22.12 11:24 AF  Fable US500: işlem yok, bekle. 1 saatlik trend yukarı olsa da son saatlik kapanışlar düşüyor, fiyat 15 dakikalık EMA50'nin altında ve haberler (şahin Fed, %5'e dayanan fai
-22.12 11:24 AG  GPT cevap vermedi: OpenAI account problem: 429 credit_balance_exhausted: You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settin
 22.12 11:36 N  GPT news failed: OpenAI account problem: 429 credit_balance_exhausted: You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settin
 22.12 11:36 N  NEWS (7 new) score -0.40 conf 0.60: Altın, güçlenen dolar ve Fed faiz artırımı beklentileri nedeniyle 3.600$ altına inmiş durumda; bu baskı kısa vadede ana etken. İran'ın Kuwait'teki ABD Patriot sahasını vurduğu ve Hürmüz'deki tanker saldırıları jeopolitik güvenli liman talebini destekliyor, ancak bu etki haberlerin büyük kısmının zaten fiyatlanmış olması ve dolar/faiz kanalının daha baskın olması nedeniyle sınırlı kalıyor.
 22.12 11:42 AD  KAPANDI BRENT long take profit: +1.30 USD (gölge hesap, bakiye 8.87)
@@ -174,6 +172,8 @@ Son işlemler:
 22.12 12:00 N  GPT news failed: OpenAI account problem: 429 credit_balance_exhausted: You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settin
 22.12 12:00 N  NEWS (10 new) score -0.40 conf 0.60: Altın 3.600 doların altına inmiş, üç haftanın en düşük seviyesine yakın; güçlü dolar, Fed'in sıkılaştırma beklentileri ve 10 yıllık tahvil faizinin %5 üzerinde kalması altına baskı yapıyor. Kuveyt'teki İran saldırısı güvenli liman talebini artırabilir, ancak piyasa savaş haberlerine rağmen altı yükseltmedi; bu nedenle ana etki hawkish Fed ve dolar yönünde ve ABD PCE/enflasyon verisi öncesinde belirsizlik yüksek.
 22.12 12:06 AD  KAPANDI WTI long stop: -0.86 USD (gölge hesap, bakiye 8.01)
+22.12 12:12 N  GPT news failed: OpenAI account problem: 429 credit_balance_exhausted: You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settin
+22.12 12:12 N  NEWS (15 new) score -0.30 conf 0.50: 
 ```
 
 Günlük analiz raporları: `reports/` klasörü. Ayarlar: `config.yaml`.

@@ -236,10 +236,6 @@
   },
   "equity_curve": [
    [
-    1796277718,
-    5145.97
-   ],
-   [
     1796277898,
     5145.97
    ],
@@ -12234,6 +12230,10 @@
    [
     1797930591,
     5276.87
+   ],
+   [
+    1797930776,
+    5276.87
    ]
   ],
   "archive": [
@@ -15308,10 +15308,6 @@
   },
   "equity_curve": [
    [
-    1796277718,
-    4868.5
-   ],
-   [
     1796277898,
     4868.5
    ],
@@ -27306,15 +27302,19 @@
    [
     1797930591,
     4868.5
+   ],
+   [
+    1797930776,
+    4868.5
    ]
   ],
   "news": {
-   "score": -0.4,
-   "confidence": 0.6,
+   "score": -0.3,
+   "confidence": 0.5,
    "reason": "Alt\u0131n 3.600 dolar\u0131n alt\u0131na inmi\u015f, \u00fc\u00e7 haftan\u0131n en d\u00fc\u015f\u00fck seviyesine yak\u0131n; g\u00fc\u00e7l\u00fc dolar, Fed'in s\u0131k\u0131la\u015ft\u0131rma beklentileri ve 10 y\u0131ll\u0131k tahvil faizinin %5 \u00fczerinde kalmas\u0131 alt\u0131na bask\u0131 yap\u0131yor. Kuveyt'teki \u0130ran sald\u0131r\u0131s\u0131 g\u00fcvenli liman talebini art\u0131rabilir, ancak piyasa sava\u015f haberlerine ra\u011fmen alt\u0131 y\u00fckseltmedi; bu nedenle ana etki hawkish Fed ve dolar y\u00f6n\u00fcnde ve ABD PCE/enflasyon verisi \u00f6ncesinde belirsizlik y\u00fcksek.",
    "n": 45,
-   "ts": 1797930053125,
-   "new_headlines": 10,
+   "ts": 1797930773006,
+   "new_headlines": 15,
    "key_events": [
     "Fed s\u0131k\u0131la\u015ft\u0131rma (faiz art\u0131r\u0131m\u0131) beklentileri ve g\u00fc\u00e7l\u00fc dolar alt\u0131n\u0131 3.600 dolar\u0131n alt\u0131na itti",
     "10 y\u0131ll\u0131k tahvil getirisi %5'in \u00fczerine \u00e7\u0131kt\u0131 (reel faiz bask\u0131s\u0131)",
@@ -27325,15 +27325,6 @@
    "score_note": "none"
   },
   "news_history": [
-   {
-    "ts": 1796130179095,
-    "score": -0.2,
-    "confidence": 0.4,
-    "reason": "Haberlerin \u00e7o\u011fu alt\u0131n i\u00e7in hafif negatif: Fed faiz art\u0131r\u0131m\u0131 beklentileri ve dolar\u0131n y\u0131ll\u0131k zirveye yak\u0131n seyri, Wall Street'in 2027'de faiz art\u0131r\u0131m\u0131 \u00f6ng\u00f6rmesi ve merkez bankalar\u0131n\u0131n s\u0131k\u0131la\u015ft\u0131r\u0131c\u0131 y\u0131l sonu kararlar\u0131 reel faiz bask\u0131s\u0131n\u0131 art\u0131r\u0131yor. UBS alt\u0131n hedeflerini d\u00fc\u015f\u00fcrd\u00fc. Buna kar\u015f\u0131l\u0131k dolar bir miktar geri \u00e7ekiliyor ve jeopolitik tarafta (Kore, Haiti, DR Kongo, Bat\u0131 \u015eeria) do\u011frudan bir g\u00fcvenli liman \u015foku yok; bu nedenle etki s\u0131n\u0131rl\u0131 ve g\u00fcven d\u00fc\u015f\u00fck.",
-    "new": 26,
-    "gpt_score": null,
-    "gpt_confidence": null
-   },
    {
     "ts": 1796130929298,
     "score": -0.15,
@@ -30024,21 +30015,40 @@
     "new": 10,
     "gpt_score": null,
     "gpt_confidence": null
+   },
+   {
+    "ts": 1797930773006,
+    "score": -0.3,
+    "confidence": 0.5,
+    "reason": "",
+    "new": 15,
+    "gpt_score": null,
+    "gpt_confidence": null
    }
   ],
   "news_calls": {
    "date": "2026-12-22",
-   "n": 9
+   "n": 10
   },
   "news_seen": [
+   "Ukraine successfully strikes target with FP-7 ballistic missile for first time, Zelenskyy says - UkrMedia News",
+   "New Zealand Dollar gains against US Dollar amid hawkish RBNZ signals - FXStreet",
+   "Ukraine conducts first successful strike with new FP-7 ballistic missile - TVP World",
+   "Finland to join NATO\u2019s permanent air, missile defense surveillance operations - Anadolu Ajans\u0131",
+   "Ukraine successfully uses domestically produced ballistic missile against Russia for 1st time, Zelensky says - The Kyiv Independent",
+   "Fed\u2019s Favorite Inflation Gauge to Cement Tightening Plans - Bloomberg.com",
+   "Peekskill athlete visits Ukraine in war support effort | Exclusive - The Journal News | lohud.com",
    "UK government borrows less than expected in November",
-   "Finland to join NATO\u2019s permanent air, missile defense surveillance operations - A News",
+   "Gold delivered returns of 2% or less in 7 of 8 US Fed rate-hike cycles: What does history reveal? Here's what to do now - Livemint",
+   "IDF Chief Presents War Investigations: 'We Are Still in Battle, All Fronts Are Open' - Ynetnews",
    "Kuwait said it was targeted by a missile and drone attack as Iran's Revolutionary Guards claimed a strike on a US Patriot missile defense system at a base in the Gulf nation. | via ANC 24/7\n\nLink to the full story in the comments section. - Facebook",
    "Asian Shares Mixed Amid AI Doubts, Inflation Concerns - Nasdaq",
+   "Key Takeaways from the EU\u2019s 22nd Sanctions Package against Russia - Freshfields",
    "10-year yield remains above 5% as investors look ahead to a key inflation gauge - CNBC",
    "Middle East war: Tanker attacks keep Strait of Hormuz on war footing - https://www.engine.online/",
    "USD/JPY price forecast: US Dollar/Japanese Yen faces rejection at 1.236 resistance arc - FXStreet",
    "Opinion | Is Europe just collateral damage in the US-China tech war? - South China Morning Post",
+   "Gold, silver prices today stay weak as strong dollar, Fed rate fears weigh on bullion - The Financial Express",
    "US Dollar Index Price Forecast: Rally stalls but Fed rate hike bets support further upside - FXStreet",
    "Iran\u2019s IRGC says it hits US Patriot missile site at Kuwait military base - Al Jazeera",
    "Ukraine War, Day 1,762: Kyiv \u2014 We Liberated 400 Square Kilometers in East - EA WorldView",
@@ -30046,41 +30056,29 @@
    "How three years of war rewrote the rulebook for IDF combat engineers - Ynetnews",
    "Federal Reserve: Rates expected to peak at 4.50% in March 2027 - Rabobank - FXStreet",
    "Four Belgian companies help build European missile defence system - Belga Share",
+   "Gold, silver prices decline - Howl.link",
    "Euro consolidates near 21-month lows with the US Dollar buoyed by a hawkish Fed - FXStreet",
+   "Gold Rate Today in Pune, 22 Dec 2026 - Live 18K, 22K & 24K Gold Prices - Kotak Neo",
+   "Gold Rate Today in Kalahandi (22 Dec 2026) - Kotak Neo",
    "Gold prices fall below $3,600 as stronger dollar weighs on demand - Latest news from Azerbaijan",
    "Iran says it targeted US Patriot missile system at Kuwait air base - Middle East Monitor",
    "Bitcoin slips back under $45,000 as ether drops 4.6% ahead of PCE data - TradingView",
    "Gold hits near three-week low; US inflation data in focus - \u0635\u062d\u064a\u0641\u0629 \u0645\u0627\u0644",
+   "Gold Slides Towards 3,594 USD as Fed Outlook and Thin Holiday Liquidity Weigh - PrimeXBT",
    "Kuwait responds to missile, drone attack - Al Arabiya English",
    "Ethiopia\u2013Eritrea: Why is Asmara preparing for a war Abiy says he does not want? - The Africa Report",
    "US Dollar: Fed rate hikes and debt ceiling shape 2027 outlook - BNY - FXStreet",
    "Dollar Holds Ground Ahead of US Inflation Reading - Fana News -",
+   "Gold Falls Below $3,600 Mark Again After More Than Half a Month - NewsBreak: Local News & Alerts",
    "HMRC denies 'covering up' hack stealing 8.5 million people's data",
    "US approves possible $12 billion missile warning system sale to Saudi Arabia - Al Arabiya English",
    "Global risk appetite softens as US tightens China chip curbs - Anadolu Ajans\u0131",
    "India bans foreigners from joining anti-government protests",
    "Gold slips below $3,600 as dollar strengthens, rate outlook weighs - Anadolu Ajans\u0131",
-   "US okays possible sale to Saudi Arabia of missile warning, satellite control systems - The Times of Israel",
-   "It\u2019s not too late for Bangladesh to avoid civil war - Asia Times",
-   "Inflation, AI and debt will test central bankers' mettle in 2027 - Reuters",
-   "IDF Chief at War Investigation Conference: 'We Are Still in Battle, All Fronts Are Open' - Ynetnews",
-   "Fed\u2019s Favorite Inflation Gauge to Cement Tightening Plans - Bloomberg.com",
-   "Gold Extends Losing Streak on Fed Bets, Firm Dollar - TradingPedia",
-   "'I even got into his van': How I spotted the signs of a scam before handing over any cash",
-   "US approves $12B satellite deal with Saudi Arabia - Israel Hayom",
-   "Asia FX: Firm US Dollar limits regional currency gains - MUFG - FXStreet",
-   "Israel\u2019s War: A Cost for Ukraine, a Lifeline for Russia - Politics Today",
-   "Israel's missile corps is an industrial test, not just a military one - Israel Hayom",
-   "Congress votes to ban prediction market bets on war, terrorism, assassinations - The Washington Post",
-   "Saudi-Led Coalition Intercepts Ballistic Missile and Two Houthi Drones Targeting Saudi Arabia - Jordan News",
-   "Dollar Holds Firm Ahead of US Inflation Data... - www.jordannews.jo",
-   "Euro Slips as Fed Hawkishness Weighs Ahead of U.S. Inflation Data - TradingPedia",
-   "Heavy metals from Ukraine war may increase antibiotic resistance - healthcare-in-europe.com"
+   "US okays possible sale to Saudi Arabia of missile warning, satellite control systems - The Times of Israel"
   ]
  },
  "log": [
-  "17.12 02:18 N  GPT news failed: OpenAI account problem: 429 credit_balance_exhausted: You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settin",
-  "17.12 02:18 N  NEWS (4 new) score -0.50 conf 0.60: Perakende sat\u0131\u015f verisinin ard\u0131ndan dolar g\u00fc\u00e7lendi, ABD tahvil getirileri y\u00fckseldi ve alt\u0131n iki haftan\u0131n en d\u00fc\u015f\u00fck seviyesine geriledi. Fed beklentilerinin s\u0131k\u0131la\u015fma y\u00f6n\u00fcnde olmas\u0131 alt\u0131n i\u00e7in bask\u0131 olu\u015fturuyor. \u0130ran sava\u015f\u0131 ve jeopolitik haberler g\u00fcvenli liman talebini destekleyebilir, ancak bu etki haberlerde belirgin bi\u00e7imde fiyatlanmam\u0131\u015f g\u00f6r\u00fcn\u00fcyor.",
   "17.12 02:29 N  GPT news failed: OpenAI account problem: 429 credit_balance_exhausted: You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settin",
   "17.12 02:29 N  NEWS (8 new) score -0.50 conf 0.60: Yeni haberlerde alt\u0131n yakla\u015f\u0131k 3.650 dolara kadar d\u00fc\u015f\u00fcyor; \u015fahin Fed beklentileri, g\u00fc\u00e7lenen dolar ve y\u00fckselen tahvil getirileri alt\u0131n \u00fczerinde bask\u0131 olu\u015fturuyor. Jeopolitik tarafta (\u0130ran sava\u015f\u0131) g\u00fcvenli liman talebini destekleyen yeni bir \u015fok g\u00f6r\u00fcnm\u00fcyor, bu da d\u00fc\u015f\u00fc\u015f y\u00f6nl\u00fc g\u00f6r\u00fcn\u00fcm\u00fc g\u00fc\u00e7lendiriyor; ancak bir\u00e7ok ba\u015fl\u0131k ayn\u0131 dolar y\u00fckseli\u015fini tekrarlad\u0131\u011f\u0131 i\u00e7in etkinin bir k\u0131sm\u0131 zaten fiyatlanm\u0131\u015f olabilir.",
   "17.12 05:53 N  GPT news failed: OpenAI account problem: 429 credit_balance_exhausted: You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settin",
@@ -30378,7 +30376,9 @@
   "22.12 11:48 N  NEWS (5 new) score -0.40 conf 0.55: G\u00fc\u00e7lenen dolar ve Fed'in faiz art\u0131r\u0131m\u0131 beklentileri alt\u0131n \u00fczerinde bask\u0131 olu\u015fturuyor; alt\u0131n 3.600 dolar\u0131 alt\u0131na sarkm\u0131\u015f durumda. \u0130ran'\u0131n Kuveyt \u00fcss\u00fcne y\u00f6nelik sald\u0131r\u0131 haberleri jeopolitik risk ve g\u00fcvenli liman talebi a\u00e7\u0131s\u0131ndan destekleyici olsa da, piyasa bu geli\u015fmeye tepki vermiyor ve bu nedenle etkisi s\u0131n\u0131rl\u0131 kal\u0131yor.",
   "22.12 12:00 N  GPT news failed: OpenAI account problem: 429 credit_balance_exhausted: You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settin",
   "22.12 12:00 N  NEWS (10 new) score -0.40 conf 0.60: Alt\u0131n 3.600 dolar\u0131n alt\u0131na inmi\u015f, \u00fc\u00e7 haftan\u0131n en d\u00fc\u015f\u00fck seviyesine yak\u0131n; g\u00fc\u00e7l\u00fc dolar, Fed'in s\u0131k\u0131la\u015ft\u0131rma beklentileri ve 10 y\u0131ll\u0131k tahvil faizinin %5 \u00fczerinde kalmas\u0131 alt\u0131na bask\u0131 yap\u0131yor. Kuveyt'teki \u0130ran sald\u0131r\u0131s\u0131 g\u00fcvenli liman talebini art\u0131rabilir, ancak piyasa sava\u015f haberlerine ra\u011fmen alt\u0131 y\u00fckseltmedi; bu nedenle ana etki hawkish Fed ve dolar y\u00f6n\u00fcnde ve ABD PCE/enflasyon verisi \u00f6ncesinde belirsizlik y\u00fcksek.",
-  "22.12 12:06 AD  KAPANDI WTI long stop: -0.86 USD (g\u00f6lge hesap, bakiye 8.01)"
+  "22.12 12:06 AD  KAPANDI WTI long stop: -0.86 USD (g\u00f6lge hesap, bakiye 8.01)",
+  "22.12 12:12 N  GPT news failed: OpenAI account problem: 429 credit_balance_exhausted: You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settin",
+  "22.12 12:12 N  NEWS (15 new) score -0.30 conf 0.50: "
  ],
  "gold_big": {
   "account": {
@@ -30565,10 +30565,6 @@
   },
   "equity_curve": [
    [
-    1796277718,
-    4963.78
-   ],
-   [
     1796277898,
     4963.78
    ],
@@ -42562,6 +42558,10 @@
    ],
    [
     1797930591,
+    4963.78
+   ],
+   [
+    1797930776,
     4963.78
    ]
   ],
@@ -42677,10 +42677,6 @@
   },
   "equity_curve": [
    [
-    1796277718,
-    4975.18
-   ],
-   [
     1796277898,
     4975.18
    ],
@@ -54674,6 +54670,10 @@
    ],
    [
     1797930591,
+    4975.18
+   ],
+   [
+    1797930776,
     4975.18
    ]
   ],
@@ -54759,10 +54759,6 @@
   },
   "equity_curve": [
    [
-    1796277718,
-    4993.28
-   ],
-   [
     1796277898,
     4993.28
    ],
@@ -66756,6 +66752,10 @@
    ],
    [
     1797930591,
+    4993.28
+   ],
+   [
+    1797930776,
     4993.28
    ]
   ]
@@ -66966,10 +66966,6 @@
   },
   "equity_curve": [
    [
-    1796277718,
-    4969.22
-   ],
-   [
     1796277898,
     4969.22
    ],
@@ -78963,6 +78959,10 @@
    ],
    [
     1797930591,
+    4969.22
+   ],
+   [
+    1797930776,
     4969.22
    ]
   ],
@@ -83250,10 +83250,6 @@
    "last_check_ms": 0
   },
   "equity_curve": [
-   [
-    1796277718,
-    5297.35
-   ],
    [
     1796277898,
     5297.35
@@ -95249,6 +95245,10 @@
    [
     1797930591,
     4891.76
+   ],
+   [
+    1797930776,
+    4891.76
    ]
   ],
   "news_calls": {
@@ -96983,10 +96983,6 @@
    "equity": 124823.44
   },
   "equity_curve": [
-   [
-    1796277718,
-    128183.18
-   ],
    [
     1796277898,
     128183.18
@@ -108982,6 +108978,10 @@
    [
     1797930591,
     124823.44
+   ],
+   [
+    1797930776,
+    124823.44
    ]
   ],
   "open": {},
@@ -109164,10 +109164,6 @@
    "last_check_ms": 0
   },
   "equity_curve": [
-   [
-    1796277718,
-    4876.96
-   ],
    [
     1796277898,
     4876.96
@@ -121162,6 +121158,10 @@
    ],
    [
     1797930591,
+    4876.96
+   ],
+   [
+    1797930776,
     4876.96
    ]
   ],
@@ -121420,10 +121420,6 @@
   },
   "equity_curve": [
    [
-    1796277718,
-    100
-   ],
-   [
     1796277898,
     100
    ],
@@ -133417,6 +133413,10 @@
    ],
    [
     1797930591,
+    100
+   ],
+   [
+    1797930776,
     100
    ]
   ],
@@ -137670,6 +137670,10 @@
    [
     1797930591,
     4.34
+   ],
+   [
+    1797930776,
+    4.34
    ]
   ],
   "day": {
@@ -141374,6 +141378,10 @@
    ],
    [
     1797930591,
+    10
+   ],
+   [
+    1797930776,
     10
    ]
   ],
@@ -145199,6 +145207,10 @@
    ],
    [
     1797930591,
+    8.01
+   ],
+   [
+    1797930776,
     8.01
    ]
   ],
