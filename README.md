@@ -1,7 +1,7 @@
 # trade-lab — SANAL işlem denemesi
 
 > ⚠️ Bu tamamen **sanal (paper) trading**. Hiçbir borsaya emir gitmez, gerçek para yoktur.
-> Son güncelleme: 22.12.2026 11:48 (İstanbul)
+> Son güncelleme: 22.12.2026 11:51 (İstanbul)
 
 ## Bot A — Kripto 1 saatlik trend (x1)
 
@@ -110,7 +110,7 @@ Son işlemler:
 | Kazanma oranı | %0.0 | %0.0 |
 | Ödenen komisyon/spread | 0.00 $ | 0.00 $ |
 
-**Hesap değeri: 4.87 $** (başlangıç 10 $, -5.13 $ / %-51.35)
+**Hesap değeri: 4.74 $** (başlangıç 10 $, -5.26 $ / %-52.65)
 
 Açık pozisyonlar: WTI long @ 82.48 (TP 83.55 / SL 81.86)
 
@@ -144,7 +144,7 @@ Son işlemler:
 | Kazanma oranı | %100.0 | %36.4 |
 | Ödenen komisyon/spread | 0.00 $ | 0.00 $ |
 
-**Hesap değeri: 8.98 $** (başlangıç 10 $, -1.02 $ / %-10.25)
+**Hesap değeri: 8.72 $** (başlangıç 10 $, -1.28 $ / %-12.85)
 
 Açık pozisyonlar: WTI long @ 82.48 (TP 83.22 / SL 82.07)
 
