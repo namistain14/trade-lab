@@ -1,7 +1,7 @@
 # trade-lab — SANAL işlem denemesi
 
 > ⚠️ Bu tamamen **sanal (paper) trading**. Hiçbir borsaya emir gitmez, gerçek para yoktur.
-> Son güncelleme: 23.12.2026 01:10 (İstanbul)
+> Son güncelleme: 23.12.2026 01:13 (İstanbul)
 
 ## Bot A — Kripto 1 saatlik trend (x1)
 
@@ -35,7 +35,7 @@ Son işlemler:
 
 **Hesap değeri: 4,891.76 $** (başlangıç 5,000 $, -108.24 $ / %-2.16)
 
-Son haber analizi (23.12 01:01): Claude puan **-0.40**, güven 0.60 — Enerji kaynaklı enflasyon endişeleri tahvil getirilerini yükseltiyor ve Fed'in faiz artırma beklentisini güçlendiriyor; bu, altın için net baskılayıcı bir ortam. Savaş haberleri (İran, Ukrayna, Sudan) güvenli liman talebi yaratabilir, ancak bunlar uzun süredir fiyatlandığı için etkisi sınırlı kalır ve ana eğilim PCE verisi öncesinde aşağı yönlü.
+Son haber analizi (23.12 01:13): Claude puan **-0.40**, güven 0.60 — Altın üç seansdır düşüyor; petrol kaynaklı enflasyon endişeleri ve Fed'in faiz artırımı beklentisi (hawkish görünüm) reel faiz baskısını artırarak altını olumsuz etkiliyor. Euro'nun düşük seviyelerde seyretmesi dolar gücüne işaret ediyor. Savaş haberleri (Rusya saldırıları, İran savaşı) güvenli liman talebini desteklese de etkisi sınırlı kalıyor; yakında açıklanacak PCE verisi ise belirleyici olacak ve sürpriz yönü bilinmediği için güven orta düzeyde tutuldu.
 
 Son işlemler:
 
@@ -157,8 +157,6 @@ Son işlemler:
 ## Son olaylar
 
 ```
-22.12 19:46 AF  Fable US500: işlem yok, bekle. 1 saatlik trend yukarı görünse de fiyat saatlerdir düşen tepeler ve dipler yapıyor; çip ihracat kısıtlamaları, zayıf tüketici güveni ve yüks
-22.12 19:46 AG  GPT cevap vermedi: OpenAI account problem: 429 credit_balance_exhausted: You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settin
 22.12 19:46 AD  DeepSeek US500: işlem yok, bekle. Fiyat 7360 destek bölgesine yakın olsa da haber akışı ve yarınki çekirdek PCE verisi risk iştahını baskılıyor; yön netleşene kadar beklemek 
 22.12 19:52 N  GPT news failed: OpenAI account problem: 429 credit_balance_exhausted: You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settin
 22.12 19:52 N  NEWS (14 new) score +0.10 conf 0.30: İran savaşının sürmesi ve Hegseth'in Senato'ya çağrılması jeopolitik risk algısını hafifçe destekliyor; ancak petrol fiyatlarındaki yükseliş enflasyon ve sıkı para politikası beklentilerini canlandırarak altı baskılayabilir. Haberlerin çoğu tekrar eden veya zaten fiyatlanmış nitelikte olduğundan etki sınırlı ve karışık görünüyor.
@@ -172,6 +170,8 @@ Son işlemler:
 23.12 00:49 N  NEWS (9 new) score -0.40 conf 0.50: Faiz artışı beklentileri, enerji kaynaklı enflasyon endişeleri ve tahvil getirilerindeki yükseliş altını baskılıyor; ABD PCE verisi öncesi altın üst üste üçüncü gün düşüyor. Savaş ve borsa kaynaklı risk-off hareketi sınırlı bir güvenli liman desteği sağlasa da bu etkiyi dengelemiyor. Haberlerin büyük kısmı zaten fiyatlanmış olduğundan güven orta düzeyde tutuldu.
 23.12 01:01 N  GPT news failed: OpenAI account problem: 429 credit_balance_exhausted: You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settin
 23.12 01:01 N  NEWS (6 new) score -0.40 conf 0.60: Enerji kaynaklı enflasyon endişeleri tahvil getirilerini yükseltiyor ve Fed'in faiz artırma beklentisini güçlendiriyor; bu, altın için net baskılayıcı bir ortam. Savaş haberleri (İran, Ukrayna, Sudan) güvenli liman talebi yaratabilir, ancak bunlar uzun süredir fiyatlandığı için etkisi sınırlı kalır ve ana eğilim PCE verisi öncesinde aşağı yönlü.
+23.12 01:13 N  GPT news failed: OpenAI account problem: 429 credit_balance_exhausted: You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settin
+23.12 01:13 N  NEWS (12 new) score -0.40 conf 0.60: Altın üç seansdır düşüyor; petrol kaynaklı enflasyon endişeleri ve Fed'in faiz artırımı beklentisi (hawkish görünüm) reel faiz baskısını artırarak altını olumsuz etkiliyor. Euro'nun düşük seviyelerde seyretmesi dolar gücüne işaret ediyor. Savaş haberleri (Rusya saldırıları, İran savaşı) güvenli liman talebini desteklese de etkisi sınırlı kalıyor; yakında açıklanacak PCE verisi ise belirleyici olacak ve sürpriz yönü bilinmediği için güven orta düzeyde tutuldu.
 ```
 
 Günlük analiz raporları: `reports/` klasörü. Ayarlar: `config.yaml`.
