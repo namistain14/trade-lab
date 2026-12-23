@@ -1,7 +1,7 @@
 # trade-lab — SANAL işlem denemesi
 
 > ⚠️ Bu tamamen **sanal (paper) trading**. Hiçbir borsaya emir gitmez, gerçek para yoktur.
-> Son güncelleme: 23.12.2026 23:59 (İstanbul)
+> Son güncelleme: 24.12.2026 00:02 (İstanbul)
 
 ## Bot A — Kripto 1 saatlik trend (x1)
 
@@ -137,9 +137,9 @@ Son işlemler:
 
 | | Bugün | Toplam |
 |---|---|---|
-| Net kâr/zarar | +0.41 $ | -1.58 $ |
-| İşlem sayısı | 1 | 13 |
-| Kazanma oranı | %100.0 | %38.5 |
+| Net kâr/zarar | +0.00 $ | -1.58 $ |
+| İşlem sayısı | 0 | 13 |
+| Kazanma oranı | %0.0 | %38.5 |
 | Ödenen komisyon/spread | 0.00 $ | 0.00 $ |
 
 **Hesap değeri: 8.42 $** (başlangıç 10 $, -1.58 $ / %-15.78)
