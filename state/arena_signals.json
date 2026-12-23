@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated_ms": 1798013643762,
+ "updated_ms": 1798014020452,
  "start_usd": 10,
  "death_usd": 3,
  "risk_pct": 12,
@@ -139,21 +139,6 @@
    "dead": false,
    "signals": [
     {
-     "id": "a8664a59",
-     "member": "deepseek",
-     "t_ms": 1796705335144,
-     "expires_ms": 1796706235144,
-     "sym": "GBPUSD",
-     "mt5": "GBPUSDm#",
-     "side": "short",
-     "ref_price": 1.29833,
-     "stop_pct": 0.13,
-     "target_pct": 0.25,
-     "close_by_ms": 1796734074688,
-     "confidence": 0.6,
-     "reason": "Saatlik trend aşağı yönlü ve 15 dakikalık kapanış 12 saatlik düşük seviyenin altına sarktı; stop 1.3000 üzerine, hedef 1.2950 ile risk/kazanç uygun."
-    },
-    {
      "id": "c41efffe",
      "member": "deepseek",
      "t_ms": 1796934099860,
@@ -287,6 +272,21 @@
      "close_by_ms": 1797950843281,
      "confidence": 0.65,
      "reason": "WTI 12 saatlik direnci yukarı kırdı, 1 saatlik trend yukarı; Hürmüz saldırı haberleri petrolü destekliyor. Stobu kırılım seviyesinin altına, hedefi 83.20 civarına koyuyorum."
+    },
+    {
+     "id": "21b533d2",
+     "member": "deepseek",
+     "t_ms": 1798014020452,
+     "expires_ms": 1798014920452,
+     "sym": "GOLD",
+     "mt5": "GOLDm#",
+     "side": "short",
+     "ref_price": 3619.800049,
+     "stop_pct": 0.25,
+     "target_pct": 0.55,
+     "close_by_ms": 1798031905596,
+     "confidence": 0.65,
+     "reason": "1 saatlik düşüş trendinde 15 dakikalık tepki 3625-3628 direncinden dönüyor; güçlü dolar ve Fed faiz görünümü altını baskılıyor. Kısa pozisyon, stop 3628.5 üzeri, hedef 3600."
     }
    ]
   }
