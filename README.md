@@ -1,7 +1,7 @@
 # trade-lab — SANAL işlem denemesi
 
 > ⚠️ Bu tamamen **sanal (paper) trading**. Hiçbir borsaya emir gitmez, gerçek para yoktur.
-> Son güncelleme: 23.12.2026 11:26 (İstanbul)
+> Son güncelleme: 23.12.2026 11:29 (İstanbul)
 
 ## Bot A — Kripto 1 saatlik trend (x1)
 
@@ -35,7 +35,7 @@ Son işlemler:
 
 **Hesap değeri: 4,891.76 $** (başlangıç 5,000 $, -108.24 $ / %-2.16)
 
-Son haber analizi (23.12 11:17): Claude puan **-0.40**, güven 0.50 — Dolar 21 aylık zirveye yakın seyrediyor, Fed faiz artırımı olasılığı yüksek (%83 hike ihtimali) ve altın 3.600$ altında baskı altında; bu, altın için 1-4 saatlik vadede negatif bir tablo. PCE enflasyon verisinin sıcak gelmesi ihtimali bu baskıyı sürdürebilir, ancak veri henüz açıklanmadığı için sonucu belirsiz ve beklentilerin büyük kısmı fiyatlanmış durumda; Ukrayna ve İran kaynaklı jeopolitik risk ise altını sınırlı biçimde destekleyebilir.
+Son haber analizi (23.12 11:29): Claude puan **-0.40**, güven 0.50 — Dolar 21 aylık zirveye yakın seyrediyor ve piyasa Fed'in faiz artırımı ihtimalini (yaklaşık %83) fiyatlıyor; bu, reel faiz ve dolar kanalıyla altın için olumsuz. Altın 3.600 doların altında zayıf seyrediyor. Ukrayna ve İran savaşına ilişkin haberler büyük ölçüde fiyatlanmış ve yeni bir tırmanış içermediği için güvenli liman talebini belirgin biçimde artırmıyor. Yine de PCE enflasyon verisi kısa vadede yön değiştirebilecek bir risk olduğu için güven orta düzeyde tutuldu.
 
 Son işlemler:
 
@@ -142,7 +142,7 @@ Son işlemler:
 | Kazanma oranı | %0.0 | %33.3 |
 | Ödenen komisyon/spread | 0.00 $ | 0.00 $ |
 
-**Hesap değeri: 7.73 $** (başlangıç 10 $, -2.27 $ / %-22.74)
+**Hesap değeri: 7.80 $** (başlangıç 10 $, -2.20 $ / %-22.04)
 
 Açık pozisyonlar: GOLD short @ 3619.66 (TP 3599.75 / SL 3628.70)
 
@@ -159,8 +159,6 @@ Son işlemler:
 ## Son olaylar
 
 ```
-23.12 05:15 N  GPT news failed: OpenAI account problem: 429 credit_balance_exhausted: You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settin
-23.12 05:15 N  NEWS (8 new) score -0.30 conf 0.50: Dolar 21 aylık zirvenin yakınında seyrediyor ve petrol kaynaklı enflasyon endişeleri faiz indirimi beklentilerini baskılayarak altın üzerinde baskı yaratıyor. İran savaşıyla ilgili jeopolitik gelişmeler sınırlı bir güvenli liman talebi sağlasa da bu etki baskın değil; PCE enflasyon verisi öncesi kısa vadeli yön belirsiz.
 23.12 05:27 N  GPT news failed: OpenAI account problem: 429 credit_balance_exhausted: You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settin
 23.12 05:27 N  NEWS (6 new) score -0.45 conf 0.60: Petrol kaynaklı enflasyon endişeleri ve Fed faiz beklentileri altını baskılıyor; dolar 21 aylık zirvesine yakın ve tahviller %5 üzerinde. Savaş haberleri güvenli liman talebini destekleyebilir ama bunların çoğu zaten fiyatlanmış ve yatırımcılar ABD PCE enflasyon verisini bekliyor; veri sıcak çıkarsa kısa vadede düşüş riski artar.
 23.12 10:53 N  GPT news failed: OpenAI account problem: 429 credit_balance_exhausted: You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settin
@@ -174,6 +172,8 @@ Son işlemler:
 23.12 11:20 AF  Fable BRENT: işlem yok, bekle. 1 saatlik trend yukarı olsa da fiyat Trump'ın gerilimi düşüren açıklamasıyla sert satılıyor ve Hürmüz'deki tanker haberlerine rağmen toparla
 23.12 11:20 AG  GPT cevap vermedi: OpenAI account problem: 429 credit_balance_exhausted: You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settin
 23.12 11:20 AD  DeepSeek SİNYAL GOLD SATIŞ @ 3619.66 (stop %0.25, hedef %0.55, güven 0.65, risk 0.90 USD): 1 saatlik düşüş trendinde 15 dakikalık tepki 3625-3628 direncinden dönüyor; güçlü dolar ve Fed faiz görünümü altını baskılıyor. Kısa pozisyo
+23.12 11:29 N  GPT news failed: OpenAI account problem: 429 credit_balance_exhausted: You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settin
+23.12 11:29 N  NEWS (5 new) score -0.40 conf 0.50: Dolar 21 aylık zirveye yakın seyrediyor ve piyasa Fed'in faiz artırımı ihtimalini (yaklaşık %83) fiyatlıyor; bu, reel faiz ve dolar kanalıyla altın için olumsuz. Altın 3.600 doların altında zayıf seyrediyor. Ukrayna ve İran savaşına ilişkin haberler büyük ölçüde fiyatlanmış ve yeni bir tırmanış içermediği için güvenli liman talebini belirgin biçimde artırmıyor. Yine de PCE enflasyon verisi kısa vadede yön değiştirebilecek bir risk olduğu için güven orta düzeyde tutuldu.
 ```
 
 Günlük analiz raporları: `reports/` klasörü. Ayarlar: `config.yaml`.
