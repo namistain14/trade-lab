@@ -1,7 +1,7 @@
 # trade-lab — SANAL işlem denemesi
 
 > ⚠️ Bu tamamen **sanal (paper) trading**. Hiçbir borsaya emir gitmez, gerçek para yoktur.
-> Son güncelleme: 24.12.2026 00:26 (İstanbul)
+> Son güncelleme: 24.12.2026 00:29 (İstanbul)
 
 ## Bot A — Kripto 1 saatlik trend (x1)
 
@@ -35,7 +35,7 @@ Son işlemler:
 
 **Hesap değeri: 4,891.76 $** (başlangıç 5,000 $, -108.24 $ / %-2.16)
 
-Son haber analizi (24.12 00:17): Claude puan **-0.60**, güven 0.65 — Çekirdek PCE'nin Kasım'da %3,4'e (üç yıllık zirve) yükselmesi, Ocak ayında faiz artırımı olasılığını (%88) yukarı çekti ve doların güçlenmesine yol açtı; bu da altın üzerinde baskı oluşturuyor. Altın bir aylık dibe yakın işlem görüyor; savaş haberleri (İran, Ukrayna) ise güvenli liman talebi yaratmadığı için sınırlı bir destek sağlıyor.
+Son haber analizi (24.12 00:29): Claude puan **-0.60**, güven 0.70 — Yeni gelen başlıklar güçlü şekilde baskılayıcı: Çekirdek PCE %3,4 ile üç yılın zirvesine çıktı, Ocak faiz artırımı bahisleri yükseldi (Kalshi'ye göre ~%88) ve dolar güçleniyor; altın bu nedenle düşüşünü sürdürüyor. Savaşla ilgili haberler ise ağırlıklı olarak eski ve fiyatlanmış durumda, bu da güvenli liman talebinin kısa vadede destek olma ihtimalini sınırlıyor.
 
 Son işlemler:
 
@@ -157,8 +157,6 @@ Son işlemler:
 ## Son olaylar
 
 ```
-23.12 19:09 B6  GPT cevap vermedi: OpenAI account problem: 429 credit_balance_exhausted: You have no credits remaining. Add credits to continue using the A
-23.12 19:09 B6  karar turu: Claude «Piyasa genelinde yatay ve sakin bir seyir var; fırsat, taze habere sahip TSLA'da öne çıkıyor.» / GPT «-»
 23.12 19:18 AF  Fable BRENT: işlem yok, bekle. 1 saatlik yapı düşen tepeler ve diplerle fiilen aşağı dönmüş, fiyat EMA50'nin altında; haberler de çelişkili (Trump'ın İran'a saldırıyı dışl
 23.12 19:18 AG  GPT cevap vermedi: OpenAI account problem: 429 credit_balance_exhausted: You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settin
 23.12 19:18 AD  DeepSeek BRENT: işlem yok, bekle. 4 saatlik nötr, saatlik yukarı eğilim zayıflamış ve fiyat EMA'ların altında; haberler arz artışı ve jeopolitik belirsizlikle karışık. Destek
@@ -172,6 +170,8 @@ Son işlemler:
 24.12 00:05 N  NEWS (10 new) score -0.45 conf 0.60: Sıcak PCE enflasyonu Ocak'ta faiz artırımı olasılığını (%88) yükseltti ve dolar güçleniyor; bu, reel faiz ve dolar kanallarıyla altın için baskılayıcı. Jeopolitik tarafta İran'a yeni saldırı planı olmadığı yönündeki açıklama güvenli liman talebini sınırlıyor. Altın dip bölgesinde toparlanma sinyali verse de, yıl sonu düşük likidite ve çelişkili haberler güveni sınırlıyor.
 24.12 00:17 N  GPT news failed: OpenAI account problem: 429 credit_balance_exhausted: You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settin
 24.12 00:17 N  NEWS (12 new) score -0.60 conf 0.65: Çekirdek PCE'nin Kasım'da %3,4'e (üç yıllık zirve) yükselmesi, Ocak ayında faiz artırımı olasılığını (%88) yukarı çekti ve doların güçlenmesine yol açtı; bu da altın üzerinde baskı oluşturuyor. Altın bir aylık dibe yakın işlem görüyor; savaş haberleri (İran, Ukrayna) ise güvenli liman talebi yaratmadığı için sınırlı bir destek sağlıyor.
+24.12 00:29 N  GPT news failed: OpenAI account problem: 429 credit_balance_exhausted: You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settin
+24.12 00:29 N  NEWS (6 new) score -0.60 conf 0.70: Yeni gelen başlıklar güçlü şekilde baskılayıcı: Çekirdek PCE %3,4 ile üç yılın zirvesine çıktı, Ocak faiz artırımı bahisleri yükseldi (Kalshi'ye göre ~%88) ve dolar güçleniyor; altın bu nedenle düşüşünü sürdürüyor. Savaşla ilgili haberler ise ağırlıklı olarak eski ve fiyatlanmış durumda, bu da güvenli liman talebinin kısa vadede destek olma ihtimalini sınırlıyor.
 ```
 
 Günlük analiz raporları: `reports/` klasörü. Ayarlar: `config.yaml`.
