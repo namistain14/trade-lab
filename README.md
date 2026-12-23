@@ -142,7 +142,7 @@ Son işlemler:
 | Kazanma oranı | %0.0 | %33.3 |
 | Ödenen komisyon/spread | 0.00 $ | 0.00 $ |
 
-**Hesap değeri: 8.00 $** (başlangıç 10 $, -2.00 $ / %-20.04)
+**Hesap değeri: 8.03 $** (başlangıç 10 $, -1.97 $ / %-19.74)
 
 Açık pozisyonlar: GOLD short @ 3619.66 (TP 3599.75 / SL 3628.70)
 
