@@ -1,7 +1,7 @@
 # trade-lab — SANAL işlem denemesi
 
 > ⚠️ Bu tamamen **sanal (paper) trading**. Hiçbir borsaya emir gitmez, gerçek para yoktur.
-> Son güncelleme: 23.12.2026 19:18 (İstanbul)
+> Son güncelleme: 23.12.2026 19:21 (İstanbul)
 
 ## Bot A — Kripto 1 saatlik trend (x1)
 
@@ -35,7 +35,7 @@ Son işlemler:
 
 **Hesap değeri: 4,891.76 $** (başlangıç 5,000 $, -108.24 $ / %-2.16)
 
-Son haber analizi (23.12 19:08): Claude puan **-0.50**, güven 0.60 — Çekirdek PCE'nin %3.4 ile üç yılın zirvesine çıkması, Fed faiz artırımı beklentilerini güçlendirip doları yükseltiyor; bu da altın için net bir baskı oluşturuyor. İran ve Ukrayna'daki savaş haberleri jeopolitik risk primi sağlasa da büyük ölçüde fiyatlanmış ve eski haberler olduğu için bu etkiyi dengelemekte zayıf kalıyor. Bazı başlıklardaki çelişkili enflasyon ifadeleri güveni biraz düşürüyor.
+Son haber analizi (23.12 19:20): Claude puan **-0.50**, güven 0.60 — Çekirdek PCE yıllık %3,4 ile üç yılın zirvesinde, piyasalar Fed'in Ocak'ta faiz artırma ihtimalini fiyatlıyor ve dolar güçleniyor; bu da altın için baskılayıcı. Ukrayna ve İran'daki savaş haberleri ise sınırlı bir güvenli liman talebi sağlayabilir, ancak ana etki hawkish Fed ve dolar gücünden geliyor.
 
 Son işlemler:
 
@@ -157,10 +157,6 @@ Son işlemler:
 ## Son olaylar
 
 ```
-23.12 18:46 S3  KURUL BRENT: işlem yok, üç üyeden biri cevap vermedi
-23.12 18:46 AF  Fable TSLA: işlem yok, bekle. 1 saatlik trend yukarı olsa da sıcak enflasyon verisi ve faiz artırımı korkusu Nasdaq'ı baskılıyor; fiyat 12 saatlik aralığın ortasında, 15 
-23.12 18:46 AG  GPT cevap vermedi: OpenAI account problem: 429 credit_balance_exhausted: You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settin
-23.12 18:46 AD  DeepSeek TSLA: işlem yok, bekle. 4 saatlik trend belirsiz, haber akışı enflasyon ve faiz artışı nedeniyle olumsuz; 15 dakikalık toparlanma sinyali tek başına yeterli kenar o
 23.12 18:57 N  GPT news failed: OpenAI account problem: 429 credit_balance_exhausted: You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settin
 23.12 18:57 N  NEWS (5 new) score -0.60 conf 0.70: PCE enflasyonunun sıcak gelmesi (çekirdek %3.4, üç yılın zirvesi) Fed'in faiz artırma beklentilerini yükseltti ve doları güçlendirdi; altın üç haftanın en düşük seviyesine geriledi. Ukrayna, Finlandiya ve İran savaşına ilişkin jeopolitik haberler güvenli liman talebini bir miktar destekleyebilir, ancak bu etki hawkish Fed ve güçlü dolar baskısının gerisinde kalıyor.
 23.12 18:57 B6  GPT cevap vermedi: OpenAI account problem: 429 credit_balance_exhausted: You have no credits remaining. Add credits to continue using the A
@@ -172,6 +168,10 @@ Son işlemler:
 23.12 19:18 AF  Fable BRENT: işlem yok, bekle. 1 saatlik yapı düşen tepeler ve diplerle fiilen aşağı dönmüş, fiyat EMA50'nin altında; haberler de çelişkili (Trump'ın İran'a saldırıyı dışl
 23.12 19:18 AG  GPT cevap vermedi: OpenAI account problem: 429 credit_balance_exhausted: You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settin
 23.12 19:18 AD  DeepSeek BRENT: işlem yok, bekle. 4 saatlik nötr, saatlik yukarı eğilim zayıflamış ve fiyat EMA'ların altında; haberler arz artışı ve jeopolitik belirsizlikle karışık. Destek
+23.12 19:21 N  GPT news failed: OpenAI account problem: 429 credit_balance_exhausted: You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settin
+23.12 19:21 N  NEWS (6 new) score -0.50 conf 0.60: Çekirdek PCE yıllık %3,4 ile üç yılın zirvesinde, piyasalar Fed'in Ocak'ta faiz artırma ihtimalini fiyatlıyor ve dolar güçleniyor; bu da altın için baskılayıcı. Ukrayna ve İran'daki savaş haberleri ise sınırlı bir güvenli liman talebi sağlayabilir, ancak ana etki hawkish Fed ve dolar gücünden geliyor.
+23.12 19:21 B6  GPT cevap vermedi: OpenAI account problem: 429 credit_balance_exhausted: You have no credits remaining. Add credits to continue using the A
+23.12 19:21 B6  karar turu: Claude «Piyasa hafif pozitif ve sakin seyrediyor; teknoloji öncülük ediyor, bu yüzden taze şirket haberleri olan TSLA ve NVDA'da long pozisyon tercih ediliyor.» / GPT «-»
 ```
 
 Günlük analiz raporları: `reports/` klasörü. Ayarlar: `config.yaml`.
