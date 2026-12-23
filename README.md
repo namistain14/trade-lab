@@ -1,7 +1,7 @@
 # trade-lab — SANAL işlem denemesi
 
 > ⚠️ Bu tamamen **sanal (paper) trading**. Hiçbir borsaya emir gitmez, gerçek para yoktur.
-> Son güncelleme: 23.12.2026 19:05 (İstanbul)
+> Son güncelleme: 23.12.2026 19:09 (İstanbul)
 
 ## Bot A — Kripto 1 saatlik trend (x1)
 
@@ -35,7 +35,7 @@ Son işlemler:
 
 **Hesap değeri: 4,891.76 $** (başlangıç 5,000 $, -108.24 $ / %-2.16)
 
-Son haber analizi (23.12 18:56): Claude puan **-0.60**, güven 0.70 — PCE enflasyonunun sıcak gelmesi (çekirdek %3.4, üç yılın zirvesi) Fed'in faiz artırma beklentilerini yükseltti ve doları güçlendirdi; altın üç haftanın en düşük seviyesine geriledi. Ukrayna, Finlandiya ve İran savaşına ilişkin jeopolitik haberler güvenli liman talebini bir miktar destekleyebilir, ancak bu etki hawkish Fed ve güçlü dolar baskısının gerisinde kalıyor.
+Son haber analizi (23.12 19:08): Claude puan **-0.50**, güven 0.60 — Çekirdek PCE'nin %3.4 ile üç yılın zirvesine çıkması, Fed faiz artırımı beklentilerini güçlendirip doları yükseltiyor; bu da altın için net bir baskı oluşturuyor. İran ve Ukrayna'daki savaş haberleri jeopolitik risk primi sağlasa da büyük ölçüde fiyatlanmış ve eski haberler olduğu için bu etkiyi dengelemekte zayıf kalıyor. Bazı başlıklardaki çelişkili enflasyon ifadeleri güveni biraz düşürüyor.
 
 Son işlemler:
 
@@ -157,10 +157,6 @@ Son işlemler:
 ## Son olaylar
 
 ```
-23.12 18:33 B6  karar turu: Claude «Piyasa hafif pozitif ve yatay seyrediyor; teknoloji tarafı, özellikle NVDA, haber desteğiyle görece güçlü.» / GPT «-»
-23.12 18:33 AD  KAPANDI GOLD short time limit: +0.41 USD (gölge hesap, bakiye 8.42)
-23.12 18:46 N  GPT news failed: OpenAI account problem: 429 credit_balance_exhausted: You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settin
-23.12 18:46 N  NEWS (10 new) score -0.45 conf 0.60: PCE enflasyonunun beklentilerin üzerinde gelmesi (çekirdek %3.4, 3 yılın zirvesi) Fed faiz artırımı beklentilerini güçlendirdi ve doların yükselmesine yol açtı; bu da altın için net baskı yaratıyor. Rusya-Ukrayna ve Finlandiya'daki olaylar güvenli liman talebini bir miktar destekliyor olsa da etkisi sınırlı kalıyor; veri etkisinin büyük kısmı fiyatlanmış olabileceğinden güven orta düzeyde tutuldu.
 23.12 18:46 B6  GPT cevap vermedi: OpenAI account problem: 429 credit_balance_exhausted: You have no credits remaining. Add credits to continue using the A
 23.12 18:46 B6  karar turu: Claude «Piyasa öğle saatlerinde yatay ve hafif pozitif; teknoloji hisseleri kısa düşüşten sonra toparlanma eğiliminde.» / GPT «-»
 23.12 18:46 S3  GPT: OpenAI account problem: 429 credit_balance_exhausted: You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settin
@@ -172,6 +168,10 @@ Son işlemler:
 23.12 18:57 N  NEWS (5 new) score -0.60 conf 0.70: PCE enflasyonunun sıcak gelmesi (çekirdek %3.4, üç yılın zirvesi) Fed'in faiz artırma beklentilerini yükseltti ve doları güçlendirdi; altın üç haftanın en düşük seviyesine geriledi. Ukrayna, Finlandiya ve İran savaşına ilişkin jeopolitik haberler güvenli liman talebini bir miktar destekleyebilir, ancak bu etki hawkish Fed ve güçlü dolar baskısının gerisinde kalıyor.
 23.12 18:57 B6  GPT cevap vermedi: OpenAI account problem: 429 credit_balance_exhausted: You have no credits remaining. Add credits to continue using the A
 23.12 18:57 B6  karar turu: Claude «Genel piyasa yatay ve hafif zayıf seyrediyor; fırsatlar endekslerden çok hisseye özel momentum ve haberlerde.» / GPT «-»
+23.12 19:09 N  GPT news failed: OpenAI account problem: 429 credit_balance_exhausted: You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settin
+23.12 19:09 N  NEWS (12 new) score -0.50 conf 0.60: Çekirdek PCE'nin %3.4 ile üç yılın zirvesine çıkması, Fed faiz artırımı beklentilerini güçlendirip doları yükseltiyor; bu da altın için net bir baskı oluşturuyor. İran ve Ukrayna'daki savaş haberleri jeopolitik risk primi sağlasa da büyük ölçüde fiyatlanmış ve eski haberler olduğu için bu etkiyi dengelemekte zayıf kalıyor. Bazı başlıklardaki çelişkili enflasyon ifadeleri güveni biraz düşürüyor.
+23.12 19:09 B6  GPT cevap vermedi: OpenAI account problem: 429 credit_balance_exhausted: You have no credits remaining. Add credits to continue using the A
+23.12 19:09 B6  karar turu: Claude «Piyasa genelinde yatay ve sakin bir seyir var; fırsat, taze habere sahip TSLA'da öne çıkıyor.» / GPT «-»
 ```
 
 Günlük analiz raporları: `reports/` klasörü. Ayarlar: `config.yaml`.
