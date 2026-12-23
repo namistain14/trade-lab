@@ -1,7 +1,7 @@
 # trade-lab — SANAL işlem denemesi
 
 > ⚠️ Bu tamamen **sanal (paper) trading**. Hiçbir borsaya emir gitmez, gerçek para yoktur.
-> Son güncelleme: 23.12.2026 19:21 (İstanbul)
+> Son güncelleme: 23.12.2026 23:53 (İstanbul)
 
 ## Bot A — Kripto 1 saatlik trend (x1)
 
@@ -35,7 +35,7 @@ Son işlemler:
 
 **Hesap değeri: 4,891.76 $** (başlangıç 5,000 $, -108.24 $ / %-2.16)
 
-Son haber analizi (23.12 19:20): Claude puan **-0.50**, güven 0.60 — Çekirdek PCE yıllık %3,4 ile üç yılın zirvesinde, piyasalar Fed'in Ocak'ta faiz artırma ihtimalini fiyatlıyor ve dolar güçleniyor; bu da altın için baskılayıcı. Ukrayna ve İran'daki savaş haberleri ise sınırlı bir güvenli liman talebi sağlayabilir, ancak ana etki hawkish Fed ve dolar gücünden geliyor.
+Son haber analizi (23.12 23:53): Claude puan **-0.60**, güven 0.70 — Sıcak PCE enflasyonu ve Fed faiz artırımı bahislerinin yükselmesi (Ocak'ta %88 olasılık) reel faiz ve doları destekleyerek altın için net olarak baskılayıcı. Altın zaten üst üste düşüyor ve "spot altın Salı dip seviyesini test ediyor" haberi momentumun aşağı yönlü olduğunu gösteriyor. İran'da yeni saldırı planı olmadığı yönündeki açıklama jeopolitik risk primini de azaltıyor; buna karşın savaş haberleri sürdüğü için güvenli liman talebi tamamen yok sayılamaz, bu da güveni biraz sınırlıyor.
 
 Son işlemler:
 
@@ -157,8 +157,6 @@ Son işlemler:
 ## Son olaylar
 
 ```
-23.12 18:57 N  GPT news failed: OpenAI account problem: 429 credit_balance_exhausted: You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settin
-23.12 18:57 N  NEWS (5 new) score -0.60 conf 0.70: PCE enflasyonunun sıcak gelmesi (çekirdek %3.4, üç yılın zirvesi) Fed'in faiz artırma beklentilerini yükseltti ve doları güçlendirdi; altın üç haftanın en düşük seviyesine geriledi. Ukrayna, Finlandiya ve İran savaşına ilişkin jeopolitik haberler güvenli liman talebini bir miktar destekleyebilir, ancak bu etki hawkish Fed ve güçlü dolar baskısının gerisinde kalıyor.
 23.12 18:57 B6  GPT cevap vermedi: OpenAI account problem: 429 credit_balance_exhausted: You have no credits remaining. Add credits to continue using the A
 23.12 18:57 B6  karar turu: Claude «Genel piyasa yatay ve hafif zayıf seyrediyor; fırsatlar endekslerden çok hisseye özel momentum ve haberlerde.» / GPT «-»
 23.12 19:09 N  GPT news failed: OpenAI account problem: 429 credit_balance_exhausted: You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settin
@@ -172,6 +170,8 @@ Son işlemler:
 23.12 19:21 N  NEWS (6 new) score -0.50 conf 0.60: Çekirdek PCE yıllık %3,4 ile üç yılın zirvesinde, piyasalar Fed'in Ocak'ta faiz artırma ihtimalini fiyatlıyor ve dolar güçleniyor; bu da altın için baskılayıcı. Ukrayna ve İran'daki savaş haberleri ise sınırlı bir güvenli liman talebi sağlayabilir, ancak ana etki hawkish Fed ve dolar gücünden geliyor.
 23.12 19:21 B6  GPT cevap vermedi: OpenAI account problem: 429 credit_balance_exhausted: You have no credits remaining. Add credits to continue using the A
 23.12 19:21 B6  karar turu: Claude «Piyasa hafif pozitif ve sakin seyrediyor; teknoloji öncülük ediyor, bu yüzden taze şirket haberleri olan TSLA ve NVDA'da long pozisyon tercih ediliyor.» / GPT «-»
+23.12 23:53 N  GPT news failed: OpenAI account problem: 429 credit_balance_exhausted: You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settin
+23.12 23:53 N  NEWS (45 new) score -0.60 conf 0.70: Sıcak PCE enflasyonu ve Fed faiz artırımı bahislerinin yükselmesi (Ocak'ta %88 olasılık) reel faiz ve doları destekleyerek altın için net olarak baskılayıcı. Altın zaten üst üste düşüyor ve "spot altın Salı dip seviyesini test ediyor" haberi momentumun aşağı yönlü olduğunu gösteriyor. İran'da yeni saldırı planı olmadığı yönündeki açıklama jeopolitik risk primini de azaltıyor; buna karşın savaş haberleri sürdüğü için güvenli liman talebi tamamen yok sayılamaz, bu da güveni biraz sınırlıyor.
 ```
 
 Günlük analiz raporları: `reports/` klasörü. Ayarlar: `config.yaml`.
