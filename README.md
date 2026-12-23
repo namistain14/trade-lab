@@ -1,7 +1,7 @@
 # trade-lab — SANAL işlem denemesi
 
 > ⚠️ Bu tamamen **sanal (paper) trading**. Hiçbir borsaya emir gitmez, gerçek para yoktur.
-> Son güncelleme: 23.12.2026 18:41 (İstanbul)
+> Son güncelleme: 23.12.2026 18:46 (İstanbul)
 
 ## Bot A — Kripto 1 saatlik trend (x1)
 
@@ -35,7 +35,7 @@ Son işlemler:
 
 **Hesap değeri: 4,891.76 $** (başlangıç 5,000 $, -108.24 $ / %-2.16)
 
-Son haber analizi (23.12 18:32): Claude puan **-0.60**, güven 0.70 — Sıcak PCE enflasyonu (çekirdek %3.4, üç yıllık zirve) Fed faiz artırımı beklentilerini güçlendirdi ve dolar yükseldi; bu, altın için net negatif bir tablo. İran savaşı haberleri büyük ölçüde fiyatlanmış durumda ve Trump'ın "yakın vadede ek askeri eylem planı yok" açıklaması jeopolitik güvenli liman talebini biraz daha azaltıyor. Güvenlik şokları (Finlandiya hava sahası olayı) kısa süreli destek sağlayabilir ancak etkisi sınırlı kalmalı.
+Son haber analizi (23.12 18:44): Claude puan **-0.45**, güven 0.60 — PCE enflasyonunun beklentilerin üzerinde gelmesi (çekirdek %3.4, 3 yılın zirvesi) Fed faiz artırımı beklentilerini güçlendirdi ve doların yükselmesine yol açtı; bu da altın için net baskı yaratıyor. Rusya-Ukrayna ve Finlandiya'daki olaylar güvenli liman talebini bir miktar destekliyor olsa da etkisi sınırlı kalıyor; veri etkisinin büyük kısmı fiyatlanmış olabileceğinden güven orta düzeyde tutuldu.
 
 Son işlemler:
 
@@ -157,21 +157,21 @@ Son işlemler:
 ## Son olaylar
 
 ```
-23.12 11:20 N  NEWS (10 new) score -0.40 conf 0.50: Dolar 21 aylık zirveye yakın seyrediyor, Fed faiz artırımı olasılığı yüksek (%83 hike ihtimali) ve altın 3.600$ altında baskı altında; bu, altın için 1-4 saatlik vadede negatif bir tablo. PCE enflasyon verisinin sıcak gelmesi ihtimali bu baskıyı sürdürebilir, ancak veri henüz açıklanmadığı için sonucu belirsiz ve beklentilerin büyük kısmı fiyatlanmış durumda; Ukrayna ve İran kaynaklı jeopolitik risk ise altını sınırlı biçimde destekleyebilir.
-23.12 11:20 S3  GPT: OpenAI account problem: 429 credit_balance_exhausted: You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settin
-23.12 11:20 S3  KURUL BRENT: işlem yok, üç üyeden biri cevap vermedi
-23.12 11:20 AF  Fable BRENT: işlem yok, bekle. 1 saatlik trend yukarı olsa da fiyat Trump'ın gerilimi düşüren açıklamasıyla sert satılıyor ve Hürmüz'deki tanker haberlerine rağmen toparla
-23.12 11:20 AG  GPT cevap vermedi: OpenAI account problem: 429 credit_balance_exhausted: You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settin
-23.12 11:20 AD  DeepSeek SİNYAL GOLD SATIŞ @ 3619.66 (stop %0.25, hedef %0.55, güven 0.65, risk 0.90 USD): 1 saatlik düşüş trendinde 15 dakikalık tepki 3625-3628 direncinden dönüyor; güçlü dolar ve Fed faiz görünümü altını baskılıyor. Kısa pozisyo
-23.12 11:29 N  GPT news failed: OpenAI account problem: 429 credit_balance_exhausted: You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settin
-23.12 11:29 N  NEWS (5 new) score -0.40 conf 0.50: Dolar 21 aylık zirveye yakın seyrediyor ve piyasa Fed'in faiz artırımı ihtimalini (yaklaşık %83) fiyatlıyor; bu, reel faiz ve dolar kanalıyla altın için olumsuz. Altın 3.600 doların altında zayıf seyrediyor. Ukrayna ve İran savaşına ilişkin haberler büyük ölçüde fiyatlanmış ve yeni bir tırmanış içermediği için güvenli liman talebini belirgin biçimde artırmıyor. Yine de PCE enflasyon verisi kısa vadede yön değiştirebilecek bir risk olduğu için güven orta düzeyde tutuldu.
-23.12 11:41 N  GPT news failed: OpenAI account problem: 429 credit_balance_exhausted: You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settin
 23.12 11:41 N  NEWS (9 new) score -0.40 conf 0.60: Dolar endeksi 21 aylık zirveye yakın (~106,5) ve Fed faiz artırımı olasılığı yüksek (%83 hike odds), bu da altın için net baskı yaratıyor; altın 3.600$ altında negatif eğilimde. Core PCE'nin hafif yavaşlama beklentisi olması ve Fed'in sert tutumunu sürdüreceği görüşü, olası bir düşük sürprizin etkisini sınırlıyor. İran/Ukrayna savaş haberleri ise zaten fiyatlanmış ve güvenli liman talebini belirgin artırmadığı için sınırlı destek sağlıyor.
 23.12 18:33 N  GPT news failed: OpenAI account problem: 429 credit_balance_exhausted: You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settin
 23.12 18:33 N  NEWS (45 new) score -0.60 conf 0.70: Sıcak PCE enflasyonu (çekirdek %3.4, üç yıllık zirve) Fed faiz artırımı beklentilerini güçlendirdi ve dolar yükseldi; bu, altın için net negatif bir tablo. İran savaşı haberleri büyük ölçüde fiyatlanmış durumda ve Trump'ın "yakın vadede ek askeri eylem planı yok" açıklaması jeopolitik güvenli liman talebini biraz daha azaltıyor. Güvenlik şokları (Finlandiya hava sahası olayı) kısa süreli destek sağlayabilir ancak etkisi sınırlı kalmalı.
 23.12 18:33 B6  GPT cevap vermedi: OpenAI account problem: 429 credit_balance_exhausted: You have no credits remaining. Add credits to continue using the A
 23.12 18:33 B6  karar turu: Claude «Piyasa hafif pozitif ve yatay seyrediyor; teknoloji tarafı, özellikle NVDA, haber desteğiyle görece güçlü.» / GPT «-»
 23.12 18:33 AD  KAPANDI GOLD short time limit: +0.41 USD (gölge hesap, bakiye 8.42)
+23.12 18:46 N  GPT news failed: OpenAI account problem: 429 credit_balance_exhausted: You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settin
+23.12 18:46 N  NEWS (10 new) score -0.45 conf 0.60: PCE enflasyonunun beklentilerin üzerinde gelmesi (çekirdek %3.4, 3 yılın zirvesi) Fed faiz artırımı beklentilerini güçlendirdi ve doların yükselmesine yol açtı; bu da altın için net baskı yaratıyor. Rusya-Ukrayna ve Finlandiya'daki olaylar güvenli liman talebini bir miktar destekliyor olsa da etkisi sınırlı kalıyor; veri etkisinin büyük kısmı fiyatlanmış olabileceğinden güven orta düzeyde tutuldu.
+23.12 18:46 B6  GPT cevap vermedi: OpenAI account problem: 429 credit_balance_exhausted: You have no credits remaining. Add credits to continue using the A
+23.12 18:46 B6  karar turu: Claude «Piyasa öğle saatlerinde yatay ve hafif pozitif; teknoloji hisseleri kısa düşüşten sonra toparlanma eğiliminde.» / GPT «-»
+23.12 18:46 S3  GPT: OpenAI account problem: 429 credit_balance_exhausted: You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settin
+23.12 18:46 S3  KURUL BRENT: işlem yok, üç üyeden biri cevap vermedi
+23.12 18:46 AF  Fable TSLA: işlem yok, bekle. 1 saatlik trend yukarı olsa da sıcak enflasyon verisi ve faiz artırımı korkusu Nasdaq'ı baskılıyor; fiyat 12 saatlik aralığın ortasında, 15 
+23.12 18:46 AG  GPT cevap vermedi: OpenAI account problem: 429 credit_balance_exhausted: You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settin
+23.12 18:46 AD  DeepSeek TSLA: işlem yok, bekle. 4 saatlik trend belirsiz, haber akışı enflasyon ve faiz artışı nedeniyle olumsuz; 15 dakikalık toparlanma sinyali tek başına yeterli kenar o
 ```
 
 Günlük analiz raporları: `reports/` klasörü. Ayarlar: `config.yaml`.
