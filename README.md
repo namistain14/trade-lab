@@ -1,7 +1,7 @@
 # trade-lab — SANAL işlem denemesi
 
 > ⚠️ Bu tamamen **sanal (paper) trading**. Hiçbir borsaya emir gitmez, gerçek para yoktur.
-> Son güncelleme: 24.12.2026 00:02 (İstanbul)
+> Son güncelleme: 24.12.2026 00:05 (İstanbul)
 
 ## Bot A — Kripto 1 saatlik trend (x1)
 
@@ -35,7 +35,7 @@ Son işlemler:
 
 **Hesap değeri: 4,891.76 $** (başlangıç 5,000 $, -108.24 $ / %-2.16)
 
-Son haber analizi (23.12 23:53): Claude puan **-0.60**, güven 0.70 — Sıcak PCE enflasyonu ve Fed faiz artırımı bahislerinin yükselmesi (Ocak'ta %88 olasılık) reel faiz ve doları destekleyerek altın için net olarak baskılayıcı. Altın zaten üst üste düşüyor ve "spot altın Salı dip seviyesini test ediyor" haberi momentumun aşağı yönlü olduğunu gösteriyor. İran'da yeni saldırı planı olmadığı yönündeki açıklama jeopolitik risk primini de azaltıyor; buna karşın savaş haberleri sürdüğü için güvenli liman talebi tamamen yok sayılamaz, bu da güveni biraz sınırlıyor.
+Son haber analizi (24.12 00:05): Claude puan **-0.45**, güven 0.60 — Sıcak PCE enflasyonu Ocak'ta faiz artırımı olasılığını (%88) yükseltti ve dolar güçleniyor; bu, reel faiz ve dolar kanallarıyla altın için baskılayıcı. Jeopolitik tarafta İran'a yeni saldırı planı olmadığı yönündeki açıklama güvenli liman talebini sınırlıyor. Altın dip bölgesinde toparlanma sinyali verse de, yıl sonu düşük likidite ve çelişkili haberler güveni sınırlıyor.
 
 Son işlemler:
 
@@ -157,8 +157,6 @@ Son işlemler:
 ## Son olaylar
 
 ```
-23.12 18:57 B6  GPT cevap vermedi: OpenAI account problem: 429 credit_balance_exhausted: You have no credits remaining. Add credits to continue using the A
-23.12 18:57 B6  karar turu: Claude «Genel piyasa yatay ve hafif zayıf seyrediyor; fırsatlar endekslerden çok hisseye özel momentum ve haberlerde.» / GPT «-»
 23.12 19:09 N  GPT news failed: OpenAI account problem: 429 credit_balance_exhausted: You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settin
 23.12 19:09 N  NEWS (12 new) score -0.50 conf 0.60: Çekirdek PCE'nin %3.4 ile üç yılın zirvesine çıkması, Fed faiz artırımı beklentilerini güçlendirip doları yükseltiyor; bu da altın için net bir baskı oluşturuyor. İran ve Ukrayna'daki savaş haberleri jeopolitik risk primi sağlasa da büyük ölçüde fiyatlanmış ve eski haberler olduğu için bu etkiyi dengelemekte zayıf kalıyor. Bazı başlıklardaki çelişkili enflasyon ifadeleri güveni biraz düşürüyor.
 23.12 19:09 B6  GPT cevap vermedi: OpenAI account problem: 429 credit_balance_exhausted: You have no credits remaining. Add credits to continue using the A
@@ -172,6 +170,8 @@ Son işlemler:
 23.12 19:21 B6  karar turu: Claude «Piyasa hafif pozitif ve sakin seyrediyor; teknoloji öncülük ediyor, bu yüzden taze şirket haberleri olan TSLA ve NVDA'da long pozisyon tercih ediliyor.» / GPT «-»
 23.12 23:53 N  GPT news failed: OpenAI account problem: 429 credit_balance_exhausted: You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settin
 23.12 23:53 N  NEWS (45 new) score -0.60 conf 0.70: Sıcak PCE enflasyonu ve Fed faiz artırımı bahislerinin yükselmesi (Ocak'ta %88 olasılık) reel faiz ve doları destekleyerek altın için net olarak baskılayıcı. Altın zaten üst üste düşüyor ve "spot altın Salı dip seviyesini test ediyor" haberi momentumun aşağı yönlü olduğunu gösteriyor. İran'da yeni saldırı planı olmadığı yönündeki açıklama jeopolitik risk primini de azaltıyor; buna karşın savaş haberleri sürdüğü için güvenli liman talebi tamamen yok sayılamaz, bu da güveni biraz sınırlıyor.
+24.12 00:05 N  GPT news failed: OpenAI account problem: 429 credit_balance_exhausted: You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settin
+24.12 00:05 N  NEWS (10 new) score -0.45 conf 0.60: Sıcak PCE enflasyonu Ocak'ta faiz artırımı olasılığını (%88) yükseltti ve dolar güçleniyor; bu, reel faiz ve dolar kanallarıyla altın için baskılayıcı. Jeopolitik tarafta İran'a yeni saldırı planı olmadığı yönündeki açıklama güvenli liman talebini sınırlıyor. Altın dip bölgesinde toparlanma sinyali verse de, yıl sonu düşük likidite ve çelişkili haberler güveni sınırlıyor.
 ```
 
 Günlük analiz raporları: `reports/` klasörü. Ayarlar: `config.yaml`.
