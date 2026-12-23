@@ -1,7 +1,7 @@
 # trade-lab — SANAL işlem denemesi
 
 > ⚠️ Bu tamamen **sanal (paper) trading**. Hiçbir borsaya emir gitmez, gerçek para yoktur.
-> Son güncelleme: 23.12.2026 19:14 (İstanbul)
+> Son güncelleme: 23.12.2026 19:18 (İstanbul)
 
 ## Bot A — Kripto 1 saatlik trend (x1)
 
@@ -157,9 +157,6 @@ Son işlemler:
 ## Son olaylar
 
 ```
-23.12 18:46 B6  GPT cevap vermedi: OpenAI account problem: 429 credit_balance_exhausted: You have no credits remaining. Add credits to continue using the A
-23.12 18:46 B6  karar turu: Claude «Piyasa öğle saatlerinde yatay ve hafif pozitif; teknoloji hisseleri kısa düşüşten sonra toparlanma eğiliminde.» / GPT «-»
-23.12 18:46 S3  GPT: OpenAI account problem: 429 credit_balance_exhausted: You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settin
 23.12 18:46 S3  KURUL BRENT: işlem yok, üç üyeden biri cevap vermedi
 23.12 18:46 AF  Fable TSLA: işlem yok, bekle. 1 saatlik trend yukarı olsa da sıcak enflasyon verisi ve faiz artırımı korkusu Nasdaq'ı baskılıyor; fiyat 12 saatlik aralığın ortasında, 15 
 23.12 18:46 AG  GPT cevap vermedi: OpenAI account problem: 429 credit_balance_exhausted: You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settin
@@ -172,6 +169,9 @@ Son işlemler:
 23.12 19:09 N  NEWS (12 new) score -0.50 conf 0.60: Çekirdek PCE'nin %3.4 ile üç yılın zirvesine çıkması, Fed faiz artırımı beklentilerini güçlendirip doları yükseltiyor; bu da altın için net bir baskı oluşturuyor. İran ve Ukrayna'daki savaş haberleri jeopolitik risk primi sağlasa da büyük ölçüde fiyatlanmış ve eski haberler olduğu için bu etkiyi dengelemekte zayıf kalıyor. Bazı başlıklardaki çelişkili enflasyon ifadeleri güveni biraz düşürüyor.
 23.12 19:09 B6  GPT cevap vermedi: OpenAI account problem: 429 credit_balance_exhausted: You have no credits remaining. Add credits to continue using the A
 23.12 19:09 B6  karar turu: Claude «Piyasa genelinde yatay ve sakin bir seyir var; fırsat, taze habere sahip TSLA'da öne çıkıyor.» / GPT «-»
+23.12 19:18 AF  Fable BRENT: işlem yok, bekle. 1 saatlik yapı düşen tepeler ve diplerle fiilen aşağı dönmüş, fiyat EMA50'nin altında; haberler de çelişkili (Trump'ın İran'a saldırıyı dışl
+23.12 19:18 AG  GPT cevap vermedi: OpenAI account problem: 429 credit_balance_exhausted: You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settin
+23.12 19:18 AD  DeepSeek BRENT: işlem yok, bekle. 4 saatlik nötr, saatlik yukarı eğilim zayıflamış ve fiyat EMA'ların altında; haberler arz artışı ve jeopolitik belirsizlikle karışık. Destek
 ```
 
 Günlük analiz raporları: `reports/` klasörü. Ayarlar: `config.yaml`.
