@@ -1,7 +1,7 @@
 # trade-lab — SANAL işlem denemesi
 
 > ⚠️ Bu tamamen **sanal (paper) trading**. Hiçbir borsaya emir gitmez, gerçek para yoktur.
-> Son güncelleme: 23.12.2026 04:48 (İstanbul)
+> Son güncelleme: 23.12.2026 04:51 (İstanbul)
 
 ## Bot A — Kripto 1 saatlik trend (x1)
 
@@ -35,7 +35,7 @@ Son işlemler:
 
 **Hesap değeri: 4,891.76 $** (başlangıç 5,000 $, -108.24 $ / %-2.16)
 
-Son haber analizi (23.12 04:39): Claude puan **-0.40**, güven 0.50 — Petrol kaynaklı enflasyon endişeleri, Fed'in faiz artırımı beklentilerini ve yükselen tahvil getirilerini (%5 üzeri) öne çıkarıyor; bu da altın için baskı yaratıyor. Dolar güçlenmesi de altını olumsuz etkiliyor, ancak savaş ve Orta Doğu saldırıları gibi güvenli liman talepli haberler kısmen fiyatlanmış durumda ve PCE verisi öncesi belirsizlik yüksek olduğu için güven orta düzeyde tutuldu.
+Son haber analizi (23.12 04:51): Claude puan **-0.50**, güven 0.60 — Petrol kaynaklı enflasyon endişeleri ve Fed faiz artırımı beklentileri altın için baskı yaratıyor; dolar 21 aylık zirvesine yakın ve ABD PCE verisi yakında açıklanacak. Jeopolitik riskler (Ukrayna, İran) güvenli liman talebini destekleyebilir, ancak mevcut haber akışında bu etki enflasyon ve dolar kanalının gerisinde kalıyor.
 
 Son işlemler:
 
@@ -157,8 +157,6 @@ Son işlemler:
 ## Son olaylar
 
 ```
-22.12 19:52 N  NEWS (14 new) score +0.10 conf 0.30: İran savaşının sürmesi ve Hegseth'in Senato'ya çağrılması jeopolitik risk algısını hafifçe destekliyor; ancak petrol fiyatlarındaki yükseliş enflasyon ve sıkı para politikası beklentilerini canlandırarak altı baskılayabilir. Haberlerin çoğu tekrar eden veya zaten fiyatlanmış nitelikte olduğundan etki sınırlı ve karışık görünüyor.
-22.12 19:52 B6  GPT cevap vermedi: OpenAI account problem: 429 credit_balance_exhausted: You have no credits remaining. Add credits to continue using the A
 22.12 19:52 B6  karar turu: Claude «Çip ihracat kısıtlamaları teknoloji hisselerini baskılıyor, ancak öğleden sonra piyasa dengelenme eğiliminde.» / GPT «-»
 23.12 00:25 N  GPT news failed: OpenAI account problem: 429 credit_balance_exhausted: You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settin
 23.12 00:25 N  NEWS (43 new) score -0.50 conf 0.60: Faiz artırımı beklentileri (Fed'in 2027'de iki kez daha artırım öngörmesi, "another Fed hike looks likely") ve enerji kaynaklı enflasyon endişeleri tahvil getirilerini yükseltiyor; güçlü dolar ve euronun Mart 2025 dibine yakın seyretmesi de altı baskılıyor. Gold'un üç haftanın en düşük seviyesine gerilemesi bu baskıyı teyit ediyor. Iran savaşı gibi jeopolitik riskler güvenli liman talebini destekleyebilir, ancak bu etki şimdiye kadar faiz ve dolar etkisinin gerisinde kaldı.
@@ -172,6 +170,8 @@ Son işlemler:
 23.12 01:13 N  NEWS (12 new) score -0.40 conf 0.60: Altın üç seansdır düşüyor; petrol kaynaklı enflasyon endişeleri ve Fed'in faiz artırımı beklentisi (hawkish görünüm) reel faiz baskısını artırarak altını olumsuz etkiliyor. Euro'nun düşük seviyelerde seyretmesi dolar gücüne işaret ediyor. Savaş haberleri (Rusya saldırıları, İran savaşı) güvenli liman talebini desteklese de etkisi sınırlı kalıyor; yakında açıklanacak PCE verisi ise belirleyici olacak ve sürpriz yönü bilinmediği için güven orta düzeyde tutuldu.
 23.12 04:39 N  GPT news failed: OpenAI account problem: 429 credit_balance_exhausted: You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settin
 23.12 04:39 N  NEWS (42 new) score -0.40 conf 0.50: Petrol kaynaklı enflasyon endişeleri, Fed'in faiz artırımı beklentilerini ve yükselen tahvil getirilerini (%5 üzeri) öne çıkarıyor; bu da altın için baskı yaratıyor. Dolar güçlenmesi de altını olumsuz etkiliyor, ancak savaş ve Orta Doğu saldırıları gibi güvenli liman talepli haberler kısmen fiyatlanmış durumda ve PCE verisi öncesi belirsizlik yüksek olduğu için güven orta düzeyde tutuldu.
+23.12 04:51 N  GPT news failed: OpenAI account problem: 429 credit_balance_exhausted: You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settin
+23.12 04:51 N  NEWS (7 new) score -0.50 conf 0.60: Petrol kaynaklı enflasyon endişeleri ve Fed faiz artırımı beklentileri altın için baskı yaratıyor; dolar 21 aylık zirvesine yakın ve ABD PCE verisi yakında açıklanacak. Jeopolitik riskler (Ukrayna, İran) güvenli liman talebini destekleyebilir, ancak mevcut haber akışında bu etki enflasyon ve dolar kanalının gerisinde kalıyor.
 ```
 
 Günlük analiz raporları: `reports/` klasörü. Ayarlar: `config.yaml`.
