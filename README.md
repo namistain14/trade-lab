@@ -1,7 +1,7 @@
 # trade-lab — SANAL işlem denemesi
 
 > ⚠️ Bu tamamen **sanal (paper) trading**. Hiçbir borsaya emir gitmez, gerçek para yoktur.
-> Son güncelleme: 24.12.2026 00:38 (İstanbul)
+> Son güncelleme: 24.12.2026 00:41 (İstanbul)
 
 ## Bot A — Kripto 1 saatlik trend (x1)
 
@@ -35,7 +35,7 @@ Son işlemler:
 
 **Hesap değeri: 4,891.76 $** (başlangıç 5,000 $, -108.24 $ / %-2.16)
 
-Son haber analizi (24.12 00:29): Claude puan **-0.60**, güven 0.70 — Yeni gelen başlıklar güçlü şekilde baskılayıcı: Çekirdek PCE %3,4 ile üç yılın zirvesine çıktı, Ocak faiz artırımı bahisleri yükseldi (Kalshi'ye göre ~%88) ve dolar güçleniyor; altın bu nedenle düşüşünü sürdürüyor. Savaşla ilgili haberler ise ağırlıklı olarak eski ve fiyatlanmış durumda, bu da güvenli liman talebinin kısa vadede destek olma ihtimalini sınırlıyor.
+Son haber analizi (24.12 00:41): Claude puan **-0.60**, güven 0.70 — Çekirdek PCE enflasyonunun 3 yılın zirvesine çıkması ve Ocak ayında Fed faiz artırımı olasılığının %88'e yükselmesi, reel faiz beklentilerini yukarı iterek altın için baskılayıcı. Dolar güçleniyor ve altın bir aylık dip yakınında; İran'da yeni saldırı planı olmadığı yönündeki açıklama da jeopolitik güvenli liman talebini azaltıyor. Gold Edges Higher gibi eski veya çelişkili başlıklar güveni biraz düşürüyor.
 
 Son işlemler:
 
@@ -157,8 +157,6 @@ Son işlemler:
 ## Son olaylar
 
 ```
-23.12 19:18 AF  Fable BRENT: işlem yok, bekle. 1 saatlik yapı düşen tepeler ve diplerle fiilen aşağı dönmüş, fiyat EMA50'nin altında; haberler de çelişkili (Trump'ın İran'a saldırıyı dışl
-23.12 19:18 AG  GPT cevap vermedi: OpenAI account problem: 429 credit_balance_exhausted: You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settin
 23.12 19:18 AD  DeepSeek BRENT: işlem yok, bekle. 4 saatlik nötr, saatlik yukarı eğilim zayıflamış ve fiyat EMA'ların altında; haberler arz artışı ve jeopolitik belirsizlikle karışık. Destek
 23.12 19:21 N  GPT news failed: OpenAI account problem: 429 credit_balance_exhausted: You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settin
 23.12 19:21 N  NEWS (6 new) score -0.50 conf 0.60: Çekirdek PCE yıllık %3,4 ile üç yılın zirvesinde, piyasalar Fed'in Ocak'ta faiz artırma ihtimalini fiyatlıyor ve dolar güçleniyor; bu da altın için baskılayıcı. Ukrayna ve İran'daki savaş haberleri ise sınırlı bir güvenli liman talebi sağlayabilir, ancak ana etki hawkish Fed ve dolar gücünden geliyor.
@@ -172,6 +170,8 @@ Son işlemler:
 24.12 00:17 N  NEWS (12 new) score -0.60 conf 0.65: Çekirdek PCE'nin Kasım'da %3,4'e (üç yıllık zirve) yükselmesi, Ocak ayında faiz artırımı olasılığını (%88) yukarı çekti ve doların güçlenmesine yol açtı; bu da altın üzerinde baskı oluşturuyor. Altın bir aylık dibe yakın işlem görüyor; savaş haberleri (İran, Ukrayna) ise güvenli liman talebi yaratmadığı için sınırlı bir destek sağlıyor.
 24.12 00:29 N  GPT news failed: OpenAI account problem: 429 credit_balance_exhausted: You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settin
 24.12 00:29 N  NEWS (6 new) score -0.60 conf 0.70: Yeni gelen başlıklar güçlü şekilde baskılayıcı: Çekirdek PCE %3,4 ile üç yılın zirvesine çıktı, Ocak faiz artırımı bahisleri yükseldi (Kalshi'ye göre ~%88) ve dolar güçleniyor; altın bu nedenle düşüşünü sürdürüyor. Savaşla ilgili haberler ise ağırlıklı olarak eski ve fiyatlanmış durumda, bu da güvenli liman talebinin kısa vadede destek olma ihtimalini sınırlıyor.
+24.12 00:41 N  GPT news failed: OpenAI account problem: 429 credit_balance_exhausted: You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settin
+24.12 00:41 N  NEWS (17 new) score -0.60 conf 0.70: Çekirdek PCE enflasyonunun 3 yılın zirvesine çıkması ve Ocak ayında Fed faiz artırımı olasılığının %88'e yükselmesi, reel faiz beklentilerini yukarı iterek altın için baskılayıcı. Dolar güçleniyor ve altın bir aylık dip yakınında; İran'da yeni saldırı planı olmadığı yönündeki açıklama da jeopolitik güvenli liman talebini azaltıyor. Gold Edges Higher gibi eski veya çelişkili başlıklar güveni biraz düşürüyor.
 ```
 
 Günlük analiz raporları: `reports/` klasörü. Ayarlar: `config.yaml`.
