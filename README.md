@@ -1,7 +1,7 @@
 # trade-lab — SANAL işlem denemesi
 
 > ⚠️ Bu tamamen **sanal (paper) trading**. Hiçbir borsaya emir gitmez, gerçek para yoktur.
-> Son güncelleme: 23.12.2026 11:29 (İstanbul)
+> Son güncelleme: 23.12.2026 11:32 (İstanbul)
 
 ## Bot A — Kripto 1 saatlik trend (x1)
 
@@ -142,7 +142,7 @@ Son işlemler:
 | Kazanma oranı | %0.0 | %33.3 |
 | Ödenen komisyon/spread | 0.00 $ | 0.00 $ |
 
-**Hesap değeri: 7.80 $** (başlangıç 10 $, -2.20 $ / %-22.04)
+**Hesap değeri: 8.13 $** (başlangıç 10 $, -1.87 $ / %-18.74)
 
 Açık pozisyonlar: GOLD short @ 3619.66 (TP 3599.75 / SL 3628.70)
 
