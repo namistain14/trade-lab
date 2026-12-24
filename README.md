@@ -1,7 +1,7 @@
 # trade-lab — SANAL işlem denemesi
 
 > ⚠️ Bu tamamen **sanal (paper) trading**. Hiçbir borsaya emir gitmez, gerçek para yoktur.
-> Son güncelleme: 24.12.2026 18:25 (İstanbul)
+> Son güncelleme: 24.12.2026 18:28 (İstanbul)
 
 ## Bot A — Kripto 1 saatlik trend (x1)
 
@@ -35,7 +35,7 @@ Son işlemler:
 
 **Hesap değeri: 4,891.76 $** (başlangıç 5,000 $, -108.24 $ / %-2.16)
 
-Son haber analizi (24.12 18:16): Claude puan **-0.25**, güven 0.40 — Yeni başlıkların ağırlıklı etkisi hafif negatif: Fed faiz artırımı beklentilerinin yükselmesi ve doların yılın en iyi performansına yaklaşması altını baskılıyor. Buna karşılık dolarda yorgunluk işaretleri, ABD-Çin ticaret ateşkesinin uzatılması ve Noel dönemindeki jeopolitik gerilimlerin sınırlı güvenli liman talebi yaratması olumlu yönleri dengeliyor. Haberlerin önemli bir kısmı zaten fiyatlanmış ve birbiriyle çelişkili olduğu için güven düşük tutuldu.
+Son haber analizi (24.12 18:28): Claude puan **-0.25**, güven 0.40 — Faiz artırımı beklentilerinin yükselmesi ve doların yıllık bazda güçlü seyri altın için baskı oluşturuyor; altın haftalık üst üste üçüncü kayıp yönünde. Jeopolitik tarafta İran savaşı sürüyor ancak yeni bir tırmanış haberi yok, ABD-Çin ticaret ateşkesinin uzatılması ise risk iştahını artırıcı. Noel arifesindeki ince likidite ve çelişkili başlıklar güveni düşürüyor.
 
 Son işlemler:
 
@@ -157,10 +157,6 @@ Son işlemler:
 ## Son olaylar
 
 ```
-24.12 11:20 AD  DeepSeek ETH: işlem yok, bekle. 4 saatlik trend belirsiz, haberler karışık ve fiyat aşırı alım bölgesinde; risk/ödül net değil, teyit için beklemek daha iyi.
-24.12 18:06 N  GPT news failed: OpenAI account problem: 429 credit_balance_exhausted: You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settin
-24.12 18:06 N  NEWS (45 new) score -0.10 conf 0.35: 
-24.12 18:06 B6  GPT cevap vermedi: OpenAI account problem: 429 credit_balance_exhausted: You have no credits remaining. Add credits to continue using the A
 24.12 18:06 B6  karar turu: Claude «Piyasa teknoloji öncülüğünde ılımlı risk iştahıyla yükselişte, momentum alıcılardan yana.» / GPT «-»
 24.12 18:06 S3  GPT: OpenAI account problem: 429 credit_balance_exhausted: You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settin
 24.12 18:06 S3  KURUL NVDA: işlem yok, üç üyeden biri cevap vermedi
@@ -172,6 +168,10 @@ Son işlemler:
 24.12 18:16 B6  GPT cevap vermedi: OpenAI account problem: 429 credit_balance_exhausted: You have no credits remaining. Add credits to continue using the A
 24.12 18:16 B6  karar turu: Claude «Piyasa genelinde ılımlı ve istikrarlı bir yükseliş eğilimi var, teknoloji hisseleri öncülük ediyor.» / GPT «-»
 24.12 18:16 AF  Fable AAPL: işlem yok, bekle. Trend yukarı ama Noel arifesinde seans yaklaşık 2,5 saat sonra kapanıyor; 5 günlük zirve (345.89) hemen üstte ve 1.5R hedefe bu sürede ulaşm
+24.12 18:28 N  GPT news failed: OpenAI account problem: 429 credit_balance_exhausted: You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settin
+24.12 18:28 N  NEWS (11 new) score -0.25 conf 0.40: Faiz artırımı beklentilerinin yükselmesi ve doların yıllık bazda güçlü seyri altın için baskı oluşturuyor; altın haftalık üst üste üçüncü kayıp yönünde. Jeopolitik tarafta İran savaşı sürüyor ancak yeni bir tırmanış haberi yok, ABD-Çin ticaret ateşkesinin uzatılması ise risk iştahını artırıcı. Noel arifesindeki ince likidite ve çelişkili başlıklar güveni düşürüyor.
+24.12 18:28 B6  GPT cevap vermedi: OpenAI account problem: 429 credit_balance_exhausted: You have no credits remaining. Add credits to continue using the A
+24.12 18:28 B6  karar turu: Claude «Piyasa geniş tabanlı ve ılımlı bir yükselişte; ralliyi kovalamadan trend yönünde seçici long pozisyonlar tercih ediliyor.» / GPT «-»
 ```
 
 Günlük analiz raporları: `reports/` klasörü. Ayarlar: `config.yaml`.
