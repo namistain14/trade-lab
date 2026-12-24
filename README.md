@@ -1,7 +1,7 @@
 # trade-lab — SANAL işlem denemesi
 
 > ⚠️ Bu tamamen **sanal (paper) trading**. Hiçbir borsaya emir gitmez, gerçek para yoktur.
-> Son güncelleme: 24.12.2026 18:13 (İstanbul)
+> Son güncelleme: 24.12.2026 18:16 (İstanbul)
 
 ## Bot A — Kripto 1 saatlik trend (x1)
 
@@ -35,7 +35,7 @@ Son işlemler:
 
 **Hesap değeri: 4,891.76 $** (başlangıç 5,000 $, -108.24 $ / %-2.16)
 
-Son haber analizi (24.12 18:04): Claude puan **-0.10**, güven 0.35 — Fed faiz artırımı beklentileri ve PCE enflasyonunun %3,8'e yükselmesi altın için baskılayıcı; ancak petrol fiyatlarının gevşemesi ve Orta Doğu'daki çatışmaların (Husiler, İran savaşı) sürmesi kısmi güvenli liman talebi yaratıyor. Dolar yükselişinin duraklaması ve haber akışının karışık olması güveni düşürüyor.
+Son haber analizi (24.12 18:16): Claude puan **-0.25**, güven 0.40 — Yeni başlıkların ağırlıklı etkisi hafif negatif: Fed faiz artırımı beklentilerinin yükselmesi ve doların yılın en iyi performansına yaklaşması altını baskılıyor. Buna karşılık dolarda yorgunluk işaretleri, ABD-Çin ticaret ateşkesinin uzatılması ve Noel dönemindeki jeopolitik gerilimlerin sınırlı güvenli liman talebi yaratması olumlu yönleri dengeliyor. Haberlerin önemli bir kısmı zaten fiyatlanmış ve birbiriyle çelişkili olduğu için güven düşük tutuldu.
 
 Son işlemler:
 
@@ -157,11 +157,6 @@ Son işlemler:
 ## Son olaylar
 
 ```
-24.12 11:05 N  NEWS (7 new) score -0.20 conf 0.40: Yeni başlıklar karışık ama hafif negatif ağırlıklı: ABD-Çin ticaret ateşkesinin 6 ay uzatılması risk iştahını artırıp güvenli liman talebini azaltıyor, doların güçlenme beklentisi ve Fed'in faiz artırımı olasılıklarının yükselmesi (PCE enflasyonu %3,8) altın için baskılayıcı. Gümüşteki toparlanma ve İran savaşının sürmesi kısmen destekleyici olsa da bunlar zaten fiyatlanmış; Noel arifesi düşük likidite ve haftalık kayıp beklentisi güveni sınırlıyor.
-24.12 11:20 N  GPT news failed: OpenAI account problem: 429 credit_balance_exhausted: You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settin
-24.12 11:20 N  NEWS (7 new) score -0.15 conf 0.35: Fed faiz artırımı beklentileri ve PCE enflasyonunun %3,8'e yükselmesi altın için baskılayıcı; ancak petrol fiyatlarının gevşemesi ve Orta Doğu'daki çatışmaların (Husiler, İran savaşı) sürmesi kısmi güvenli liman talebi yaratıyor. Dolar yükselişinin duraklaması ve haber akışının karışık olması güveni düşürüyor.
-24.12 11:20 AF  Fable SİNYAL ETH ALIŞ @ 1560.67 (stop %0.85, hedef %1.65, güven 0.56, risk 0.53 USD): 1 saatlik yükseliş trendi düzenli yükselen diplerle sürüyor, 15 dakikalık kapanış 1553 direncini kırdı ve dolar zayıflıyor. Stop kırılım sev
-24.12 11:20 AG  GPT cevap vermedi: OpenAI account problem: 429 credit_balance_exhausted: You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settin
 24.12 11:20 AD  DeepSeek ETH: işlem yok, bekle. 4 saatlik trend belirsiz, haberler karışık ve fiyat aşırı alım bölgesinde; risk/ödül net değil, teyit için beklemek daha iyi.
 24.12 18:06 N  GPT news failed: OpenAI account problem: 429 credit_balance_exhausted: You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settin
 24.12 18:06 N  NEWS (45 new) score -0.10 conf 0.35: 
@@ -172,6 +167,11 @@ Son işlemler:
 24.12 18:06 AG  GPT cevap vermedi: OpenAI account problem: 429 credit_balance_exhausted: You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settin
 24.12 18:06 AD  DeepSeek BTC: işlem yok, bekle. RSI 1s ve 15d aşırı alımda, fiyat 5 günlük direncin hemen altında ve kırılım sonrası teyit yok; risk/kazanç oranı yeterli değil, beklemek da
 24.12 18:10 AF  KAPANDI ETH long take profit: +0.99 USD (gölge hesap, bakiye 6.10)
+24.12 18:16 N  GPT news failed: OpenAI account problem: 429 credit_balance_exhausted: You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settin
+24.12 18:16 N  NEWS (8 new) score -0.25 conf 0.40: Yeni başlıkların ağırlıklı etkisi hafif negatif: Fed faiz artırımı beklentilerinin yükselmesi ve doların yılın en iyi performansına yaklaşması altını baskılıyor. Buna karşılık dolarda yorgunluk işaretleri, ABD-Çin ticaret ateşkesinin uzatılması ve Noel dönemindeki jeopolitik gerilimlerin sınırlı güvenli liman talebi yaratması olumlu yönleri dengeliyor. Haberlerin önemli bir kısmı zaten fiyatlanmış ve birbiriyle çelişkili olduğu için güven düşük tutuldu.
+24.12 18:16 B6  GPT cevap vermedi: OpenAI account problem: 429 credit_balance_exhausted: You have no credits remaining. Add credits to continue using the A
+24.12 18:16 B6  karar turu: Claude «Piyasa genelinde ılımlı ve istikrarlı bir yükseliş eğilimi var, teknoloji hisseleri öncülük ediyor.» / GPT «-»
+24.12 18:16 AF  Fable AAPL: işlem yok, bekle. Trend yukarı ama Noel arifesinde seans yaklaşık 2,5 saat sonra kapanıyor; 5 günlük zirve (345.89) hemen üstte ve 1.5R hedefe bu sürede ulaşm
 ```
 
 Günlük analiz raporları: `reports/` klasörü. Ayarlar: `config.yaml`.
