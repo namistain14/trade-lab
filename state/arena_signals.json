@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated_ms": 1798127571305,
+ "updated_ms": 1798144771937,
  "start_usd": 10,
  "death_usd": 3,
  "risk_pct": 12,
@@ -169,21 +169,6 @@
    "dead": false,
    "signals": [
     {
-     "id": "65752729",
-     "member": "deepseek",
-     "t_ms": 1796985010315,
-     "expires_ms": 1796985910315,
-     "sym": "SILVER",
-     "mt5": "SILVERm#",
-     "side": "short",
-     "ref_price": 44.029999,
-     "stop_pct": 0.5,
-     "target_pct": 1.3,
-     "close_by_ms": 1797013785854,
-     "confidence": 0.65,
-     "reason": "1 saatlik düşüş trendi içinde 15 dakikalık tepki RSI 77'den dönüyor; güçlü dolar ve şahin Fed gümüşü baskılıyor. Stop son zirve 44.175 üzerinde, hedef 43.45 bölgesi."
-    },
-    {
      "id": "d531044c",
      "member": "deepseek",
      "t_ms": 1796987910979,
@@ -317,6 +302,21 @@
      "close_by_ms": 1798140651056,
      "confidence": 0.62,
      "reason": "1 saatlik düşüş trendi ve 15 dakikalık toparlanmanın başarısız olması, güçlü USD haber akışıyla birleşiyor; 1.2772 üzeri stop ile 1.2720 hedefli kısa pozisyon."
+    },
+    {
+     "id": "d9964193",
+     "member": "deepseek",
+     "t_ms": 1798144771937,
+     "expires_ms": 1798145671937,
+     "sym": "NVDA",
+     "mt5": "Nvidia",
+     "side": "long",
+     "ref_price": 140.66,
+     "stop_pct": 0.75,
+     "target_pct": 1.4,
+     "close_by_ms": 1798144800000,
+     "confidence": 0.55,
+     "reason": "1 saatlik yükseliş trendinde 15 dakikalık geri çekilme RSI 39'dan 44'e dönüyor; stop 139.61, hedef 142.63 ile risk/kazanç uygun."
     }
    ]
   }
