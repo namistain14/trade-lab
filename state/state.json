@@ -236,10 +236,6 @@
   },
   "equity_curve": [
    [
-    1796301643,
-    5145.97
-   ],
-   [
     1796301823,
     5145.97
    ],
@@ -12234,6 +12230,10 @@
    [
     1798124856,
     5276.87
+   ],
+   [
+    1798125037,
+    5276.87
    ]
   ],
   "archive": [
@@ -15308,10 +15308,6 @@
   },
   "equity_curve": [
    [
-    1796301643,
-    4868.5
-   ],
-   [
     1796301823,
     4868.5
    ],
@@ -27305,6 +27301,10 @@
    ],
    [
     1798124856,
+    4868.5
+   ],
+   [
+    1798125037,
     4868.5
    ]
   ],
@@ -30079,7 +30079,6 @@
   ]
  },
  "log": [
-  "18.12 19:30 N  GPT news failed: OpenAI account problem: 429 credit_balance_exhausted: You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settin",
   "18.12 19:30 N  NEWS (7 new) score -0.50 conf 0.60: Fed'in faiz art\u0131r\u0131m beklentileri ve Williams'\u0131n sert a\u00e7\u0131klamalar\u0131 ile g\u00fc\u00e7lenen dolar, alt\u0131n \u00fczerinde bask\u0131 yarat\u0131yor; alt\u0131n vadeli i\u015flemleri de %2'ye yak\u0131n d\u00fc\u015ft\u00fc. Ukrayna'n\u0131n bayram ate\u015fkesi \u00f6nerisi jeopolitik g\u00fcvenli liman talebini biraz azalt\u0131yor, ancak yeni haberlerin \u00e7o\u011fu do\u011frudan alt\u0131n\u0131 etkilemiyor ve baz\u0131 haberler (\u00f6r. \"gold surge\" ba\u015fl\u0131\u011f\u0131) eski veriye dayan\u0131yor, bu y\u00fczden g\u00fcven orta d\u00fczeyde.",
   "18.12 19:30 B6  GPT cevap vermedi: OpenAI account problem: 429 credit_balance_exhausted: You have no credits remaining. Add credits to continue using the A",
   "18.12 19:30 B6  karar turu: Claude \u00abEndeksler g\u00fcn boyu istikrarl\u0131 y\u00fckseli\u015fte ve risk i\u015ftah\u0131 g\u00fc\u00e7l\u00fc; geride kalan ya da trendi sa\u011flam hisselerde long y\u00f6n\u00fc avantajl\u0131 g\u00f6r\u00fcn\u00fcyor.\u00bb / GPT \u00ab-\u00bb",
@@ -30378,7 +30377,8 @@
   "24.12 18:06 S3  GPT: OpenAI account problem: 429 credit_balance_exhausted: You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settin",
   "24.12 18:06 S3  KURUL NVDA: i\u015flem yok, \u00fc\u00e7 \u00fcyeden biri cevap vermedi",
   "24.12 18:06 AG  GPT cevap vermedi: OpenAI account problem: 429 credit_balance_exhausted: You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settin",
-  "24.12 18:06 AD  DeepSeek BTC: i\u015flem yok, bekle. RSI 1s ve 15d a\u015f\u0131r\u0131 al\u0131mda, fiyat 5 g\u00fcnl\u00fck direncin hemen alt\u0131nda ve k\u0131r\u0131l\u0131m sonras\u0131 teyit yok; risk/kazan\u00e7 oran\u0131 yeterli de\u011fil, beklemek da"
+  "24.12 18:06 AD  DeepSeek BTC: i\u015flem yok, bekle. RSI 1s ve 15d a\u015f\u0131r\u0131 al\u0131mda, fiyat 5 g\u00fcnl\u00fck direncin hemen alt\u0131nda ve k\u0131r\u0131l\u0131m sonras\u0131 teyit yok; risk/kazan\u00e7 oran\u0131 yeterli de\u011fil, beklemek da",
+  "24.12 18:10 AF  KAPANDI ETH long take profit: +0.99 USD (g\u00f6lge hesap, bakiye 6.10)"
  ],
  "gold_big": {
   "account": {
@@ -30565,10 +30565,6 @@
   },
   "equity_curve": [
    [
-    1796301643,
-    4963.78
-   ],
-   [
     1796301823,
     4963.78
    ],
@@ -42562,6 +42558,10 @@
    ],
    [
     1798124856,
+    4963.78
+   ],
+   [
+    1798125037,
     4963.78
    ]
   ],
@@ -42677,10 +42677,6 @@
   },
   "equity_curve": [
    [
-    1796301643,
-    4975.18
-   ],
-   [
     1796301823,
     4975.18
    ],
@@ -54674,6 +54670,10 @@
    ],
    [
     1798124856,
+    4975.18
+   ],
+   [
+    1798125037,
     4975.18
    ]
   ],
@@ -54759,10 +54759,6 @@
   },
   "equity_curve": [
    [
-    1796301643,
-    4993.28
-   ],
-   [
     1796301823,
     4993.28
    ],
@@ -66756,6 +66752,10 @@
    ],
    [
     1798124856,
+    4993.28
+   ],
+   [
+    1798125037,
     4993.28
    ]
   ]
@@ -66966,10 +66966,6 @@
   },
   "equity_curve": [
    [
-    1796301643,
-    4969.22
-   ],
-   [
     1796301823,
     4969.22
    ],
@@ -78963,6 +78959,10 @@
    ],
    [
     1798124856,
+    4969.22
+   ],
+   [
+    1798125037,
     4969.22
    ]
   ],
@@ -83250,10 +83250,6 @@
    "last_check_ms": 0
   },
   "equity_curve": [
-   [
-    1796301643,
-    5297.35
-   ],
    [
     1796301823,
     5297.35
@@ -95249,6 +95245,10 @@
    [
     1798124856,
     4891.76
+   ],
+   [
+    1798125037,
+    4891.76
    ]
   ],
   "news_calls": {
@@ -96983,10 +96983,6 @@
    "equity": 124823.44
   },
   "equity_curve": [
-   [
-    1796301643,
-    128183.18
-   ],
    [
     1796301823,
     128183.18
@@ -108982,6 +108978,10 @@
    [
     1798124856,
     124823.44
+   ],
+   [
+    1798125037,
+    124823.44
    ]
   ],
   "open": {},
@@ -109164,10 +109164,6 @@
    "last_check_ms": 0
   },
   "equity_curve": [
-   [
-    1796301643,
-    4876.96
-   ],
    [
     1796301823,
     4876.96
@@ -121162,6 +121158,10 @@
    ],
    [
     1798124856,
+    4876.96
+   ],
+   [
+    1798125037,
     4876.96
    ]
   ],
@@ -121420,10 +121420,6 @@
   },
   "equity_curve": [
    [
-    1796301643,
-    100
-   ],
-   [
     1796301823,
     100
    ],
@@ -133417,6 +133413,10 @@
    ],
    [
     1798124856,
+    100
+   ],
+   [
+    1798125037,
     100
    ]
   ],
@@ -134021,24 +134021,9 @@
  },
  "arena_fable": {
   "account": {
-   "balance": 5.115180002613713,
+   "balance": 6.103977671117852,
    "start": 10,
-   "positions": [
-    {
-     "id": "8b3ba81b",
-     "symbol": "ETH",
-     "side": "long",
-     "qty": 0.04,
-     "entry": 1560.6738132019043,
-     "tp": 1586.4249311197357,
-     "sl": 1547.4080857896881,
-     "opened_ms": 1798100292217,
-     "entry_cost": 0.0,
-     "max_hold_min": 600,
-     "margin": 0.6242695252807617,
-     "note": "1 saatlik y\u00fckseli\u015f trendi d\u00fczenli y\u00fckselen diplerle s\u00fcr\u00fcyor, 15 dakikal\u0131k kapan\u0131\u015f 1553 direncini k\u0131rd\u0131 ve dolar zay\u0131fl\u0131yor. Stop k\u0131r\u0131l\u0131m seviyesinin ve 1549 sal\u0131n\u0131m\u0131n\u0131n alt\u0131nda, hedef 5 g\u00fcnl\u00fck zirve 1588'in hemen alt\u0131nda; RSI \u015fi\u015fkin ve tati"
-    }
-   ],
+   "positions": [],
    "trades": [
     {
      "id": "16375211",
@@ -134219,12 +134204,32 @@
      "gross": -0.7518,
      "costs": 0.0,
      "pnl": -0.7518
+    },
+    {
+     "id": "8b3ba81b",
+     "symbol": "ETH",
+     "side": "long",
+     "qty": 0.04,
+     "entry": 1560.6738132019043,
+     "tp": 1586.4249311197357,
+     "sl": 1547.4080857896881,
+     "opened_ms": 1798100292217,
+     "entry_cost": 0.0,
+     "max_hold_min": 600,
+     "margin": 0.6242695252807617,
+     "note": "1 saatlik y\u00fckseli\u015f trendi d\u00fczenli y\u00fckselen diplerle s\u00fcr\u00fcyor, 15 dakikal\u0131k kapan\u0131\u015f 1553 direncini k\u0131rd\u0131 ve dolar zay\u0131fl\u0131yor. Stop k\u0131r\u0131l\u0131m seviyesinin ve 1549 sal\u0131n\u0131m\u0131n\u0131n alt\u0131nda, hedef 5 g\u00fcnl\u00fck zirve 1588'in hemen alt\u0131nda; RSI \u015fi\u015fkin ve tati",
+     "exit": 1585.3937549145078,
+     "closed_ms": 1798124940000,
+     "reason": "take profit",
+     "gross": 0.9888,
+     "costs": 0.0,
+     "pnl": 0.9888
     }
    ],
    "day": {
     "date": "2026-12-24",
     "trades": 2,
-    "pnl": -0.7518344536972243,
+    "pnl": 0.23696321480691507,
     "stopped": false
    },
    "last_check_ms": 0
@@ -138301,6 +138306,10 @@
    [
     1798124856,
     5.63
+   ],
+   [
+    1798125037,
+    6.1
    ]
   ],
   "day": {
@@ -142592,6 +142601,10 @@
    ],
    [
     1798124856,
+    10
+   ],
+   [
+    1798125037,
     10
    ]
   ],
@@ -147014,6 +147027,10 @@
    ],
    [
     1798124856,
+    7.34
+   ],
+   [
+    1798125037,
     7.34
    ]
   ],

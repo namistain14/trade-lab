@@ -1,7 +1,7 @@
 # trade-lab — SANAL işlem denemesi
 
 > ⚠️ Bu tamamen **sanal (paper) trading**. Hiçbir borsaya emir gitmez, gerçek para yoktur.
-> Son güncelleme: 24.12.2026 18:07 (İstanbul)
+> Son güncelleme: 24.12.2026 18:10 (İstanbul)
 
 ## Bot A — Kripto 1 saatlik trend (x1)
 
@@ -105,24 +105,22 @@ Son işlemler:
 
 | | Bugün | Toplam |
 |---|---|---|
-| Net kâr/zarar | -0.75 $ | -4.88 $ |
-| İşlem sayısı | 1 | 9 |
-| Kazanma oranı | %0.0 | %11.1 |
+| Net kâr/zarar | +0.24 $ | -3.90 $ |
+| İşlem sayısı | 2 | 10 |
+| Kazanma oranı | %50.0 | %20.0 |
 | Ödenen komisyon/spread | 0.00 $ | 0.00 $ |
 
-**Hesap değeri: 5.63 $** (başlangıç 10 $, -4.37 $ / %-43.70)
-
-Açık pozisyonlar: ETH long @ 1560.67 (TP 1586.42 / SL 1547.41)
+**Hesap değeri: 6.10 $** (başlangıç 10 $, -3.90 $ / %-38.96)
 
 Son işlemler:
 
 | Kapanış | Parite | Yön | Sonuç | Neden |
 |---|---|---|---|---|
+| 24.12 18:09 | ETH | long | +0.99 $ | take profit |
 | 24.12 05:01 | GBPUSD | short | -0.75 $ | stop (gap) |
 | 22.12 15:58 | WTI | long | +1.05 $ | take profit |
 | 22.12 11:24 | GBPUSD | short | -0.72 $ | stop (gap) |
 | 16.12 22:50 | ETH | short | -0.78 $ | stop |
-| 16.12 15:07 | BRENT | short | -0.52 $ | stop (gap) |
 
 ## Arena — GPT-6 Astra (kendi 10 $'ı, tek başına karar)
 
@@ -159,7 +157,6 @@ Son işlemler:
 ## Son olaylar
 
 ```
-24.12 11:05 N  GPT news failed: OpenAI account problem: 429 credit_balance_exhausted: You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settin
 24.12 11:05 N  NEWS (7 new) score -0.20 conf 0.40: Yeni başlıklar karışık ama hafif negatif ağırlıklı: ABD-Çin ticaret ateşkesinin 6 ay uzatılması risk iştahını artırıp güvenli liman talebini azaltıyor, doların güçlenme beklentisi ve Fed'in faiz artırımı olasılıklarının yükselmesi (PCE enflasyonu %3,8) altın için baskılayıcı. Gümüşteki toparlanma ve İran savaşının sürmesi kısmen destekleyici olsa da bunlar zaten fiyatlanmış; Noel arifesi düşük likidite ve haftalık kayıp beklentisi güveni sınırlıyor.
 24.12 11:20 N  GPT news failed: OpenAI account problem: 429 credit_balance_exhausted: You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settin
 24.12 11:20 N  NEWS (7 new) score -0.15 conf 0.35: Fed faiz artırımı beklentileri ve PCE enflasyonunun %3,8'e yükselmesi altın için baskılayıcı; ancak petrol fiyatlarının gevşemesi ve Orta Doğu'daki çatışmaların (Husiler, İran savaşı) sürmesi kısmi güvenli liman talebi yaratıyor. Dolar yükselişinin duraklaması ve haber akışının karışık olması güveni düşürüyor.
@@ -174,6 +171,7 @@ Son işlemler:
 24.12 18:06 S3  KURUL NVDA: işlem yok, üç üyeden biri cevap vermedi
 24.12 18:06 AG  GPT cevap vermedi: OpenAI account problem: 429 credit_balance_exhausted: You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settin
 24.12 18:06 AD  DeepSeek BTC: işlem yok, bekle. RSI 1s ve 15d aşırı alımda, fiyat 5 günlük direncin hemen altında ve kırılım sonrası teyit yok; risk/kazanç oranı yeterli değil, beklemek da
+24.12 18:10 AF  KAPANDI ETH long take profit: +0.99 USD (gölge hesap, bakiye 6.10)
 ```
 
 Günlük analiz raporları: `reports/` klasörü. Ayarlar: `config.yaml`.
