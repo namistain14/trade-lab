@@ -1,7 +1,7 @@
 # trade-lab — SANAL işlem denemesi
 
 > ⚠️ Bu tamamen **sanal (paper) trading**. Hiçbir borsaya emir gitmez, gerçek para yoktur.
-> Son güncelleme: 24.12.2026 18:37 (İstanbul)
+> Son güncelleme: 24.12.2026 18:40 (İstanbul)
 
 ## Bot A — Kripto 1 saatlik trend (x1)
 
@@ -35,7 +35,7 @@ Son işlemler:
 
 **Hesap değeri: 4,891.76 $** (başlangıç 5,000 $, -108.24 $ / %-2.16)
 
-Son haber analizi (24.12 18:28): Claude puan **-0.25**, güven 0.40 — Faiz artırımı beklentilerinin yükselmesi ve doların yıllık bazda güçlü seyri altın için baskı oluşturuyor; altın haftalık üst üste üçüncü kayıp yönünde. Jeopolitik tarafta İran savaşı sürüyor ancak yeni bir tırmanış haberi yok, ABD-Çin ticaret ateşkesinin uzatılması ise risk iştahını artırıcı. Noel arifesindeki ince likidite ve çelişkili başlıklar güveni düşürüyor.
+Son haber analizi (24.12 18:40): Claude puan **-0.25**, güven 0.40 — Fed faiz artırımı beklentileri yükselirken dolar yılın en iyi performansına yaklaşıyor ve tahvil getirileri sıkı politika beklentisiyle sabit seyrediyor; bu, altın için kısa vadede baskı yaratıyor. Savaş ve jeopolitik haberleri (Pakistan saldırısı, Ukrayna ateşkes ihlalleri, İran savaşı) güvenli liman talebini destekleyebilir, ancak çoğu fiyatlanmış veya eski; ABD-Çin ticaret ateşkesinin uzatılması ise risk iştahını artırarak güvenli liman etkisini sınırlıyor. Tatil öncesi düşük likidite nedeniyle sinyal zayıf.
 
 Son işlemler:
 
@@ -157,10 +157,6 @@ Son işlemler:
 ## Son olaylar
 
 ```
-24.12 18:06 AD  DeepSeek BTC: işlem yok, bekle. RSI 1s ve 15d aşırı alımda, fiyat 5 günlük direncin hemen altında ve kırılım sonrası teyit yok; risk/kazanç oranı yeterli değil, beklemek da
-24.12 18:10 AF  KAPANDI ETH long take profit: +0.99 USD (gölge hesap, bakiye 6.10)
-24.12 18:16 N  GPT news failed: OpenAI account problem: 429 credit_balance_exhausted: You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settin
-24.12 18:16 N  NEWS (8 new) score -0.25 conf 0.40: Yeni başlıkların ağırlıklı etkisi hafif negatif: Fed faiz artırımı beklentilerinin yükselmesi ve doların yılın en iyi performansına yaklaşması altını baskılıyor. Buna karşılık dolarda yorgunluk işaretleri, ABD-Çin ticaret ateşkesinin uzatılması ve Noel dönemindeki jeopolitik gerilimlerin sınırlı güvenli liman talebi yaratması olumlu yönleri dengeliyor. Haberlerin önemli bir kısmı zaten fiyatlanmış ve birbiriyle çelişkili olduğu için güven düşük tutuldu.
 24.12 18:16 B6  GPT cevap vermedi: OpenAI account problem: 429 credit_balance_exhausted: You have no credits remaining. Add credits to continue using the A
 24.12 18:16 B6  karar turu: Claude «Piyasa genelinde ılımlı ve istikrarlı bir yükseliş eğilimi var, teknoloji hisseleri öncülük ediyor.» / GPT «-»
 24.12 18:16 AF  Fable AAPL: işlem yok, bekle. Trend yukarı ama Noel arifesinde seans yaklaşık 2,5 saat sonra kapanıyor; 5 günlük zirve (345.89) hemen üstte ve 1.5R hedefe bu sürede ulaşm
@@ -172,6 +168,10 @@ Son işlemler:
 24.12 18:32 S3  KURUL BRENT: işlem yok, üç üyeden biri cevap vermedi
 24.12 18:32 AG  GPT cevap vermedi: OpenAI account problem: 429 credit_balance_exhausted: You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settin
 24.12 18:32 AD  DeepSeek EURUSD: işlem yok, bekle. 4 saatlik yon belirsiz, 1 saatlik dusus ile 15 dakikalik yukselis celisiyor; haberler dolari zayif gosteriyor. Net bir kenar yok, beklemek e
+24.12 18:40 N  GPT news failed: OpenAI account problem: 429 credit_balance_exhausted: You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settin
+24.12 18:40 N  NEWS (7 new) score -0.25 conf 0.40: Fed faiz artırımı beklentileri yükselirken dolar yılın en iyi performansına yaklaşıyor ve tahvil getirileri sıkı politika beklentisiyle sabit seyrediyor; bu, altın için kısa vadede baskı yaratıyor. Savaş ve jeopolitik haberleri (Pakistan saldırısı, Ukrayna ateşkes ihlalleri, İran savaşı) güvenli liman talebini destekleyebilir, ancak çoğu fiyatlanmış veya eski; ABD-Çin ticaret ateşkesinin uzatılması ise risk iştahını artırarak güvenli liman etkisini sınırlıyor. Tatil öncesi düşük likidite nedeniyle sinyal zayıf.
+24.12 18:40 B6  GPT cevap vermedi: OpenAI account problem: 429 credit_balance_exhausted: You have no credits remaining. Add credits to continue using the A
+24.12 18:40 B6  karar turu: Claude «Piyasa ılımlı pozitif ve sakin bir seyir izliyor; şirkete özel haber akışı NVDA üzerinde baskı oluşturuyor.» / GPT «-»
 ```
 
 Günlük analiz raporları: `reports/` klasörü. Ayarlar: `config.yaml`.
