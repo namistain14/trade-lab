@@ -1,7 +1,7 @@
 # trade-lab — SANAL işlem denemesi
 
 > ⚠️ Bu tamamen **sanal (paper) trading**. Hiçbir borsaya emir gitmez, gerçek para yoktur.
-> Son güncelleme: 24.12.2026 11:14 (İstanbul)
+> Son güncelleme: 24.12.2026 11:20 (İstanbul)
 
 ## Bot A — Kripto 1 saatlik trend (x1)
 
@@ -35,7 +35,7 @@ Son işlemler:
 
 **Hesap değeri: 4,891.76 $** (başlangıç 5,000 $, -108.24 $ / %-2.16)
 
-Son haber analizi (24.12 11:05): Claude puan **-0.20**, güven 0.40 — Yeni başlıklar karışık ama hafif negatif ağırlıklı: ABD-Çin ticaret ateşkesinin 6 ay uzatılması risk iştahını artırıp güvenli liman talebini azaltıyor, doların güçlenme beklentisi ve Fed'in faiz artırımı olasılıklarının yükselmesi (PCE enflasyonu %3,8) altın için baskılayıcı. Gümüşteki toparlanma ve İran savaşının sürmesi kısmen destekleyici olsa da bunlar zaten fiyatlanmış; Noel arifesi düşük likidite ve haftalık kayıp beklentisi güveni sınırlıyor.
+Son haber analizi (24.12 11:17): Claude puan **-0.15**, güven 0.35 — Fed faiz artırımı beklentileri ve PCE enflasyonunun %3,8'e yükselmesi altın için baskılayıcı; ancak petrol fiyatlarının gevşemesi ve Orta Doğu'daki çatışmaların (Husiler, İran savaşı) sürmesi kısmi güvenli liman talebi yaratıyor. Dolar yükselişinin duraklaması ve haber akışının karışık olması güveni düşürüyor.
 
 Son işlemler:
 
@@ -110,7 +110,9 @@ Son işlemler:
 | Kazanma oranı | %0.0 | %11.1 |
 | Ödenen komisyon/spread | 0.00 $ | 0.00 $ |
 
-**Hesap değeri: 5.12 $** (başlangıç 10 $, -4.88 $ / %-48.85)
+**Hesap değeri: 5.07 $** (başlangıç 10 $, -4.93 $ / %-49.25)
+
+Açık pozisyonlar: ETH long @ 1560.67 (TP 1586.42 / SL 1547.41)
 
 Son işlemler:
 
@@ -157,11 +159,6 @@ Son işlemler:
 ## Son olaylar
 
 ```
-24.12 04:36 N  NEWS (8 new) score -0.30 conf 0.50: Sıcak PCE ve ABD enflasyonu Fed faiz artırımı beklentilerini canlı tutuyor, dolar Fed beklentileriyle destek buluyor; bu, altın için 1-4 saatlik görünümde baskı yaratıyor. Ukrayna'daki çatışmalar ve Çin-ABD ticaret ateşkesinin uzatılması jeopolitik korku talebini sınırlıyor; Trump'ın Fed'e düşük faiz çağrısı ise uzun vadede destekleyici ama kısa vadede etkisi sınırlı.
-24.12 04:48 N  GPT news failed: OpenAI account problem: 429 credit_balance_exhausted: You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settin
-24.12 04:48 N  NEWS (5 new) score -0.30 conf 0.50: Sıcak PCE enflasyonu ve Fed faiz artırımı beklentilerinin güçlenmesi, doları destekleyerek altın üzerinde baskı oluşturuyor; altın üç seans üst üste düştü. Buna karşılık Ukrayna'daki çatışmalar ve ABD-Çin ticaret ateşkesinin uzatılması güvenli liman talebini sınırlıyor, Trump'ın düşük faiz çağrısı ise bir miktar destek sunabilir; bu karışık tablo nedeniyle sinyal orta düzeyde negatif ve güven sınırlı.
-24.12 05:00 N  GPT news failed: OpenAI account problem: 429 credit_balance_exhausted: You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settin
-24.12 05:00 N  NEWS (8 new) score -0.35 conf 0.50: Sıcak PCE enflasyonu ve Ocak'ta faiz artırımı beklentileri, ABD dolarını destekleyerek altın üzerinde baskı yaratıyor; altın üç gün üst üste düşüş gösterdi. Jeopolitik haberler (Houthi füzesi, Rusya-Ukrayna saldırıları) güvenli liman talebi yaratabilir, ancak ABD-Çin ticaret ateşkesinin uzatılması risk algısını azaltıyor ve bu etkiler sınırlı kalıyor.
 24.12 05:00 AF  KAPANDI GBPUSD short stop (gap): -0.75 USD (gölge hesap, bakiye 5.12)
 24.12 05:00 AD  KAPANDI GBPUSD short stop (gap): -1.09 USD (gölge hesap, bakiye 7.34)
 24.12 10:29 N  GPT news failed: OpenAI account problem: 429 credit_balance_exhausted: You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settin
@@ -172,6 +169,11 @@ Son işlemler:
 24.12 10:53 N  NEWS (5 new) score -0.30 conf 0.45: Fed'in tercih ettiği enflasyon ölçüsünün %3,8'e çıkması ve Fed faiz artırımı beklentilerinin güçlenmesi altın için baskılayıcı (şahin). ABD-Çin ticaret ateşkesinin uzatılması ve Rusya-Ukrayna Noel ateşkesi risk iştahını artırıp güvenli liman talebini azaltıyor; Pazar ayrıca Noel arifesi ince likidite nedeniyle oynak olabilir.
 24.12 11:05 N  GPT news failed: OpenAI account problem: 429 credit_balance_exhausted: You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settin
 24.12 11:05 N  NEWS (7 new) score -0.20 conf 0.40: Yeni başlıklar karışık ama hafif negatif ağırlıklı: ABD-Çin ticaret ateşkesinin 6 ay uzatılması risk iştahını artırıp güvenli liman talebini azaltıyor, doların güçlenme beklentisi ve Fed'in faiz artırımı olasılıklarının yükselmesi (PCE enflasyonu %3,8) altın için baskılayıcı. Gümüşteki toparlanma ve İran savaşının sürmesi kısmen destekleyici olsa da bunlar zaten fiyatlanmış; Noel arifesi düşük likidite ve haftalık kayıp beklentisi güveni sınırlıyor.
+24.12 11:20 N  GPT news failed: OpenAI account problem: 429 credit_balance_exhausted: You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settin
+24.12 11:20 N  NEWS (7 new) score -0.15 conf 0.35: Fed faiz artırımı beklentileri ve PCE enflasyonunun %3,8'e yükselmesi altın için baskılayıcı; ancak petrol fiyatlarının gevşemesi ve Orta Doğu'daki çatışmaların (Husiler, İran savaşı) sürmesi kısmi güvenli liman talebi yaratıyor. Dolar yükselişinin duraklaması ve haber akışının karışık olması güveni düşürüyor.
+24.12 11:20 AF  Fable SİNYAL ETH ALIŞ @ 1560.67 (stop %0.85, hedef %1.65, güven 0.56, risk 0.53 USD): 1 saatlik yükseliş trendi düzenli yükselen diplerle sürüyor, 15 dakikalık kapanış 1553 direncini kırdı ve dolar zayıflıyor. Stop kırılım sev
+24.12 11:20 AG  GPT cevap vermedi: OpenAI account problem: 429 credit_balance_exhausted: You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settin
+24.12 11:20 AD  DeepSeek ETH: işlem yok, bekle. 4 saatlik trend belirsiz, haberler karışık ve fiyat aşırı alım bölgesinde; risk/ödül net değil, teyit için beklemek daha iyi.
 ```
 
 Günlük analiz raporları: `reports/` klasörü. Ayarlar: `config.yaml`.

@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated_ms": 1798100093088,
+ "updated_ms": 1798100407185,
  "start_usd": 10,
  "death_usd": 3,
  "risk_pct": 12,
@@ -143,6 +143,21 @@
      "close_by_ms": 1798133437944,
      "confidence": 0.55,
      "reason": "1 saatlik trend aşağı, fiyat 1s EMA50 (1.2768) altında ve sıcak PCE verisi ile Fed faiz artışı beklentisi doları destekliyor; stop 12 saatlik zirvenin (1.2769) üstünde, hedef 5 günlük dip 1.2722 civar"
+    },
+    {
+     "id": "939551fe",
+     "member": "fable",
+     "t_ms": 1798100292217,
+     "expires_ms": 1798101192217,
+     "sym": "ETH",
+     "mt5": "ETHUSD#",
+     "side": "long",
+     "ref_price": 1559.660034,
+     "stop_pct": 0.85,
+     "target_pct": 1.65,
+     "close_by_ms": 1798136277133,
+     "confidence": 0.56,
+     "reason": "1 saatlik yükseliş trendi düzenli yükselen diplerle sürüyor, 15 dakikalık kapanış 1553 direncini kırdı ve dolar zayıflıyor. Stop kırılım seviyesinin ve 1549 salınımının altında, hedef 5 günlük zirve 1"
     }
    ]
   },
