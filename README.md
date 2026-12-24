@@ -1,7 +1,7 @@
 # trade-lab — SANAL işlem denemesi
 
 > ⚠️ Bu tamamen **sanal (paper) trading**. Hiçbir borsaya emir gitmez, gerçek para yoktur.
-> Son güncelleme: 24.12.2026 18:28 (İstanbul)
+> Son güncelleme: 24.12.2026 18:32 (İstanbul)
 
 ## Bot A — Kripto 1 saatlik trend (x1)
 
@@ -157,10 +157,6 @@ Son işlemler:
 ## Son olaylar
 
 ```
-24.12 18:06 B6  karar turu: Claude «Piyasa teknoloji öncülüğünde ılımlı risk iştahıyla yükselişte, momentum alıcılardan yana.» / GPT «-»
-24.12 18:06 S3  GPT: OpenAI account problem: 429 credit_balance_exhausted: You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settin
-24.12 18:06 S3  KURUL NVDA: işlem yok, üç üyeden biri cevap vermedi
-24.12 18:06 AG  GPT cevap vermedi: OpenAI account problem: 429 credit_balance_exhausted: You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settin
 24.12 18:06 AD  DeepSeek BTC: işlem yok, bekle. RSI 1s ve 15d aşırı alımda, fiyat 5 günlük direncin hemen altında ve kırılım sonrası teyit yok; risk/kazanç oranı yeterli değil, beklemek da
 24.12 18:10 AF  KAPANDI ETH long take profit: +0.99 USD (gölge hesap, bakiye 6.10)
 24.12 18:16 N  GPT news failed: OpenAI account problem: 429 credit_balance_exhausted: You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settin
@@ -172,6 +168,10 @@ Son işlemler:
 24.12 18:28 N  NEWS (11 new) score -0.25 conf 0.40: Faiz artırımı beklentilerinin yükselmesi ve doların yıllık bazda güçlü seyri altın için baskı oluşturuyor; altın haftalık üst üste üçüncü kayıp yönünde. Jeopolitik tarafta İran savaşı sürüyor ancak yeni bir tırmanış haberi yok, ABD-Çin ticaret ateşkesinin uzatılması ise risk iştahını artırıcı. Noel arifesindeki ince likidite ve çelişkili başlıklar güveni düşürüyor.
 24.12 18:28 B6  GPT cevap vermedi: OpenAI account problem: 429 credit_balance_exhausted: You have no credits remaining. Add credits to continue using the A
 24.12 18:28 B6  karar turu: Claude «Piyasa geniş tabanlı ve ılımlı bir yükselişte; ralliyi kovalamadan trend yönünde seçici long pozisyonlar tercih ediliyor.» / GPT «-»
+24.12 18:32 S3  GPT: OpenAI account problem: 429 credit_balance_exhausted: You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settin
+24.12 18:32 S3  KURUL BRENT: işlem yok, üç üyeden biri cevap vermedi
+24.12 18:32 AG  GPT cevap vermedi: OpenAI account problem: 429 credit_balance_exhausted: You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settin
+24.12 18:32 AD  DeepSeek EURUSD: işlem yok, bekle. 4 saatlik yon belirsiz, 1 saatlik dusus ile 15 dakikalik yukselis celisiyor; haberler dolari zayif gosteriyor. Net bir kenar yok, beklemek e
 ```
 
 Günlük analiz raporları: `reports/` klasörü. Ayarlar: `config.yaml`.
