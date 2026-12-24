@@ -1,7 +1,7 @@
 # trade-lab — SANAL işlem denemesi
 
 > ⚠️ Bu tamamen **sanal (paper) trading**. Hiçbir borsaya emir gitmez, gerçek para yoktur.
-> Son güncelleme: 24.12.2026 04:31 (İstanbul)
+> Son güncelleme: 24.12.2026 04:33 (İstanbul)
 
 ## Bot A — Kripto 1 saatlik trend (x1)
 
@@ -110,7 +110,7 @@ Son işlemler:
 | Kazanma oranı | %0.0 | %12.5 |
 | Ödenen komisyon/spread | 0.00 $ | 0.00 $ |
 
-**Hesap değeri: 5.85 $** (başlangıç 10 $, -4.15 $ / %-41.54)
+**Hesap değeri: 5.82 $** (başlangıç 10 $, -4.18 $ / %-41.83)
 
 Açık pozisyonlar: GBPUSD short @ 1.28 (TP 1.27 / SL 1.28)
 
@@ -144,7 +144,7 @@ Son işlemler:
 | Kazanma oranı | %0.0 | %38.5 |
 | Ödenen komisyon/spread | 0.00 $ | 0.00 $ |
 
-**Hesap değeri: 8.39 $** (başlangıç 10 $, -1.61 $ / %-16.09)
+**Hesap değeri: 8.35 $** (başlangıç 10 $, -1.65 $ / %-16.51)
 
 Açık pozisyonlar: GBPUSD short @ 1.28 (TP 1.27 / SL 1.28)
 
