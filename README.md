@@ -1,7 +1,7 @@
 # trade-lab — SANAL işlem denemesi
 
 > ⚠️ Bu tamamen **sanal (paper) trading**. Hiçbir borsaya emir gitmez, gerçek para yoktur.
-> Son güncelleme: 24.12.2026 11:20 (İstanbul)
+> Son güncelleme: 24.12.2026 18:06 (İstanbul)
 
 ## Bot A — Kripto 1 saatlik trend (x1)
 
@@ -35,7 +35,7 @@ Son işlemler:
 
 **Hesap değeri: 4,891.76 $** (başlangıç 5,000 $, -108.24 $ / %-2.16)
 
-Son haber analizi (24.12 11:17): Claude puan **-0.15**, güven 0.35 — Fed faiz artırımı beklentileri ve PCE enflasyonunun %3,8'e yükselmesi altın için baskılayıcı; ancak petrol fiyatlarının gevşemesi ve Orta Doğu'daki çatışmaların (Husiler, İran savaşı) sürmesi kısmi güvenli liman talebi yaratıyor. Dolar yükselişinin duraklaması ve haber akışının karışık olması güveni düşürüyor.
+Son haber analizi (24.12 18:04): Claude puan **-0.10**, güven 0.35 — Fed faiz artırımı beklentileri ve PCE enflasyonunun %3,8'e yükselmesi altın için baskılayıcı; ancak petrol fiyatlarının gevşemesi ve Orta Doğu'daki çatışmaların (Husiler, İran savaşı) sürmesi kısmi güvenli liman talebi yaratıyor. Dolar yükselişinin duraklaması ve haber akışının karışık olması güveni düşürüyor.
 
 Son işlemler:
 
@@ -110,7 +110,7 @@ Son işlemler:
 | Kazanma oranı | %0.0 | %11.1 |
 | Ödenen komisyon/spread | 0.00 $ | 0.00 $ |
 
-**Hesap değeri: 5.07 $** (başlangıç 10 $, -4.93 $ / %-49.25)
+**Hesap değeri: 5.63 $** (başlangıç 10 $, -4.37 $ / %-43.70)
 
 Açık pozisyonlar: ETH long @ 1560.67 (TP 1586.42 / SL 1547.41)
 
@@ -159,14 +159,6 @@ Son işlemler:
 ## Son olaylar
 
 ```
-24.12 05:00 AF  KAPANDI GBPUSD short stop (gap): -0.75 USD (gölge hesap, bakiye 5.12)
-24.12 05:00 AD  KAPANDI GBPUSD short stop (gap): -1.09 USD (gölge hesap, bakiye 7.34)
-24.12 10:29 N  GPT news failed: OpenAI account problem: 429 credit_balance_exhausted: You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settin
-24.12 10:29 N  NEWS (43 new) score -0.25 conf 0.40: Faiz artırımı beklentilerinin güçlenmesi ve "yumuşak enflasyona rağmen faiz artırım bahisleri sürüyor" başlığı, reel faiz ve dolar tarafında altı baskılıyor. Savaş haberleri (Ukrayna Noel ateşkesi, İran savaşının petrol kârları) güvenli liman talebini sınırlı artırıyor; dolardaki duraklama ise kısa vadeli destek sağlıyor. Çelişkili ve büyük ölçüde fiyatlanmış haberler nedeniyle güven düşük.
-24.12 10:41 N  GPT news failed: OpenAI account problem: 429 credit_balance_exhausted: You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settin
-24.12 10:41 N  NEWS (11 new) score -0.15 conf 0.40: Fed'in tercih ettiği enflasyon ölçüsünün %3,8'e çıkması ve faiz artırımı olasılıklarının yükselmesi altın için baskılayıcı; dolardaki zayıflama ve Gold'un toparlanma haberleri ise destekleyici. Jeopolitik risk (İran savaşı, Husi saldırıları) güvenli liman talebini artırabilir, ancak haberler birbiriyle çelişiyor ve büyük bölümü zaten fiyatlanmış durumda, bu yüzden sinyal zayıf.
-24.12 10:53 N  GPT news failed: OpenAI account problem: 429 credit_balance_exhausted: You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settin
-24.12 10:53 N  NEWS (5 new) score -0.30 conf 0.45: Fed'in tercih ettiği enflasyon ölçüsünün %3,8'e çıkması ve Fed faiz artırımı beklentilerinin güçlenmesi altın için baskılayıcı (şahin). ABD-Çin ticaret ateşkesinin uzatılması ve Rusya-Ukrayna Noel ateşkesi risk iştahını artırıp güvenli liman talebini azaltıyor; Pazar ayrıca Noel arifesi ince likidite nedeniyle oynak olabilir.
 24.12 11:05 N  GPT news failed: OpenAI account problem: 429 credit_balance_exhausted: You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settin
 24.12 11:05 N  NEWS (7 new) score -0.20 conf 0.40: Yeni başlıklar karışık ama hafif negatif ağırlıklı: ABD-Çin ticaret ateşkesinin 6 ay uzatılması risk iştahını artırıp güvenli liman talebini azaltıyor, doların güçlenme beklentisi ve Fed'in faiz artırımı olasılıklarının yükselmesi (PCE enflasyonu %3,8) altın için baskılayıcı. Gümüşteki toparlanma ve İran savaşının sürmesi kısmen destekleyici olsa da bunlar zaten fiyatlanmış; Noel arifesi düşük likidite ve haftalık kayıp beklentisi güveni sınırlıyor.
 24.12 11:20 N  GPT news failed: OpenAI account problem: 429 credit_balance_exhausted: You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settin
@@ -174,6 +166,14 @@ Son işlemler:
 24.12 11:20 AF  Fable SİNYAL ETH ALIŞ @ 1560.67 (stop %0.85, hedef %1.65, güven 0.56, risk 0.53 USD): 1 saatlik yükseliş trendi düzenli yükselen diplerle sürüyor, 15 dakikalık kapanış 1553 direncini kırdı ve dolar zayıflıyor. Stop kırılım sev
 24.12 11:20 AG  GPT cevap vermedi: OpenAI account problem: 429 credit_balance_exhausted: You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settin
 24.12 11:20 AD  DeepSeek ETH: işlem yok, bekle. 4 saatlik trend belirsiz, haberler karışık ve fiyat aşırı alım bölgesinde; risk/ödül net değil, teyit için beklemek daha iyi.
+24.12 18:06 N  GPT news failed: OpenAI account problem: 429 credit_balance_exhausted: You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settin
+24.12 18:06 N  NEWS (45 new) score -0.10 conf 0.35: 
+24.12 18:06 B6  GPT cevap vermedi: OpenAI account problem: 429 credit_balance_exhausted: You have no credits remaining. Add credits to continue using the A
+24.12 18:06 B6  karar turu: Claude «Piyasa teknoloji öncülüğünde ılımlı risk iştahıyla yükselişte, momentum alıcılardan yana.» / GPT «-»
+24.12 18:06 S3  GPT: OpenAI account problem: 429 credit_balance_exhausted: You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settin
+24.12 18:06 S3  KURUL NVDA: işlem yok, üç üyeden biri cevap vermedi
+24.12 18:06 AG  GPT cevap vermedi: OpenAI account problem: 429 credit_balance_exhausted: You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settin
+24.12 18:06 AD  DeepSeek BTC: işlem yok, bekle. RSI 1s ve 15d aşırı alımda, fiyat 5 günlük direncin hemen altında ve kırılım sonrası teyit yok; risk/kazanç oranı yeterli değil, beklemek da
 ```
 
 Günlük analiz raporları: `reports/` klasörü. Ayarlar: `config.yaml`.
