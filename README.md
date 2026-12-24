@@ -1,7 +1,7 @@
 # trade-lab — SANAL işlem denemesi
 
 > ⚠️ Bu tamamen **sanal (paper) trading**. Hiçbir borsaya emir gitmez, gerçek para yoktur.
-> Son güncelleme: 24.12.2026 11:02 (İstanbul)
+> Son güncelleme: 24.12.2026 11:05 (İstanbul)
 
 ## Bot A — Kripto 1 saatlik trend (x1)
 
@@ -35,7 +35,7 @@ Son işlemler:
 
 **Hesap değeri: 4,891.76 $** (başlangıç 5,000 $, -108.24 $ / %-2.16)
 
-Son haber analizi (24.12 10:53): Claude puan **-0.30**, güven 0.45 — Fed'in tercih ettiği enflasyon ölçüsünün %3,8'e çıkması ve Fed faiz artırımı beklentilerinin güçlenmesi altın için baskılayıcı (şahin). ABD-Çin ticaret ateşkesinin uzatılması ve Rusya-Ukrayna Noel ateşkesi risk iştahını artırıp güvenli liman talebini azaltıyor; Pazar ayrıca Noel arifesi ince likidite nedeniyle oynak olabilir.
+Son haber analizi (24.12 11:05): Claude puan **-0.20**, güven 0.40 — Yeni başlıklar karışık ama hafif negatif ağırlıklı: ABD-Çin ticaret ateşkesinin 6 ay uzatılması risk iştahını artırıp güvenli liman talebini azaltıyor, doların güçlenme beklentisi ve Fed'in faiz artırımı olasılıklarının yükselmesi (PCE enflasyonu %3,8) altın için baskılayıcı. Gümüşteki toparlanma ve İran savaşının sürmesi kısmen destekleyici olsa da bunlar zaten fiyatlanmış; Noel arifesi düşük likidite ve haftalık kayıp beklentisi güveni sınırlıyor.
 
 Son işlemler:
 
@@ -157,8 +157,6 @@ Son işlemler:
 ## Son olaylar
 
 ```
-24.12 04:31 AD  DeepSeek SİNYAL GBPUSD SATIŞ @ 1.27529 (stop %0.15, hedef %0.26, güven 0.62, risk 0.99 USD): 1 saatlik düşüş trendi ve 15 dakikalık toparlanmanın başarısız olması, güçlü USD haber akışıyla birleşiyor; 1.2772 üzeri stop ile 1.2720 hed
-24.12 04:36 N  GPT news failed: OpenAI account problem: 429 credit_balance_exhausted: You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settin
 24.12 04:36 N  NEWS (8 new) score -0.30 conf 0.50: Sıcak PCE ve ABD enflasyonu Fed faiz artırımı beklentilerini canlı tutuyor, dolar Fed beklentileriyle destek buluyor; bu, altın için 1-4 saatlik görünümde baskı yaratıyor. Ukrayna'daki çatışmalar ve Çin-ABD ticaret ateşkesinin uzatılması jeopolitik korku talebini sınırlıyor; Trump'ın Fed'e düşük faiz çağrısı ise uzun vadede destekleyici ama kısa vadede etkisi sınırlı.
 24.12 04:48 N  GPT news failed: OpenAI account problem: 429 credit_balance_exhausted: You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settin
 24.12 04:48 N  NEWS (5 new) score -0.30 conf 0.50: Sıcak PCE enflasyonu ve Fed faiz artırımı beklentilerinin güçlenmesi, doları destekleyerek altın üzerinde baskı oluşturuyor; altın üç seans üst üste düştü. Buna karşılık Ukrayna'daki çatışmalar ve ABD-Çin ticaret ateşkesinin uzatılması güvenli liman talebini sınırlıyor, Trump'ın düşük faiz çağrısı ise bir miktar destek sunabilir; bu karışık tablo nedeniyle sinyal orta düzeyde negatif ve güven sınırlı.
@@ -172,6 +170,8 @@ Son işlemler:
 24.12 10:41 N  NEWS (11 new) score -0.15 conf 0.40: Fed'in tercih ettiği enflasyon ölçüsünün %3,8'e çıkması ve faiz artırımı olasılıklarının yükselmesi altın için baskılayıcı; dolardaki zayıflama ve Gold'un toparlanma haberleri ise destekleyici. Jeopolitik risk (İran savaşı, Husi saldırıları) güvenli liman talebini artırabilir, ancak haberler birbiriyle çelişiyor ve büyük bölümü zaten fiyatlanmış durumda, bu yüzden sinyal zayıf.
 24.12 10:53 N  GPT news failed: OpenAI account problem: 429 credit_balance_exhausted: You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settin
 24.12 10:53 N  NEWS (5 new) score -0.30 conf 0.45: Fed'in tercih ettiği enflasyon ölçüsünün %3,8'e çıkması ve Fed faiz artırımı beklentilerinin güçlenmesi altın için baskılayıcı (şahin). ABD-Çin ticaret ateşkesinin uzatılması ve Rusya-Ukrayna Noel ateşkesi risk iştahını artırıp güvenli liman talebini azaltıyor; Pazar ayrıca Noel arifesi ince likidite nedeniyle oynak olabilir.
+24.12 11:05 N  GPT news failed: OpenAI account problem: 429 credit_balance_exhausted: You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settin
+24.12 11:05 N  NEWS (7 new) score -0.20 conf 0.40: Yeni başlıklar karışık ama hafif negatif ağırlıklı: ABD-Çin ticaret ateşkesinin 6 ay uzatılması risk iştahını artırıp güvenli liman talebini azaltıyor, doların güçlenme beklentisi ve Fed'in faiz artırımı olasılıklarının yükselmesi (PCE enflasyonu %3,8) altın için baskılayıcı. Gümüşteki toparlanma ve İran savaşının sürmesi kısmen destekleyici olsa da bunlar zaten fiyatlanmış; Noel arifesi düşük likidite ve haftalık kayıp beklentisi güveni sınırlıyor.
 ```
 
 Günlük analiz raporları: `reports/` klasörü. Ayarlar: `config.yaml`.
