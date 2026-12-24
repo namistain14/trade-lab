@@ -236,10 +236,6 @@
   },
   "equity_curve": [
    [
-    1796306224,
-    5145.97
-   ],
-   [
     1796306404,
     5145.97
    ],
@@ -12234,6 +12230,10 @@
    [
     1798146648,
     5276.87
+   ],
+   [
+    1798146834,
+    5276.87
    ]
   ],
   "archive": [
@@ -15308,10 +15308,6 @@
   },
   "equity_curve": [
    [
-    1796306224,
-    4868.5
-   ],
-   [
     1796306404,
     4868.5
    ],
@@ -27306,15 +27302,19 @@
    [
     1798146648,
     4868.5
+   ],
+   [
+    1798146834,
+    4868.5
    ]
   ],
   "news": {
    "score": -0.1,
-   "confidence": 0.35,
-   "reason": "Alt\u0131n \u00fc\u00e7\u00fcnc\u00fc haftal\u0131k kayb\u0131na gidiyor ve Fed faiz art\u0131r\u0131m\u0131 endi\u015feleri bask\u0131 yarat\u0131yor (s\u0131k\u0131 para politikas\u0131 beklentisi, reel faiz y\u00fckseli\u015fi). Son haberdeki dolar zay\u0131flamas\u0131 ve hisse rallisi k\u0131sa vadeli destek sa\u011fl\u0131yor, ancak tatil nedeniyle likidite d\u00fc\u015f\u00fck ve haber ak\u0131\u015f\u0131n\u0131n b\u00fcy\u00fck k\u0131sm\u0131 yerel alt\u0131n fiyat\u0131 sayfalar\u0131 olup yeni bir bilgi i\u00e7ermiyor.",
+   "confidence": 0.4,
+   "reason": "Haberlerin \u00e7o\u011fu Noel arifesi ve ince i\u015flem hacmine ait; dolar zay\u0131flamas\u0131 ve Orta Do\u011fu gerilimlerinin azalma beklentisi alt\u0131n i\u00e7in kar\u0131\u015f\u0131k sinyal veriyor. Fed faiz art\u0131r\u0131m\u0131 spek\u00fclasyonlar\u0131 ve y\u00fcksek enflasyon beklentileri ise alt\u0131n a\u00e7\u0131s\u0131ndan bask\u0131 olu\u015fturuyor, bu y\u00fczden hafif negatif bir g\u00f6r\u00fcn\u00fcm var.",
    "n": 45,
-   "ts": 1798146110975,
-   "new_headlines": 31,
+   "ts": 1798146831288,
+   "new_headlines": 30,
    "key_events": [
     "\u00c7ekirdek PCE %3,4 ile \u00fc\u00e7 y\u0131l\u0131n zirvesinde; Ocak faiz art\u0131r\u0131m\u0131 bahisleri y\u00fckseldi",
     "Dolar g\u00fc\u00e7leniyor; ABD verileri Fed faiz art\u0131r\u0131m\u0131 beklentilerini destekliyor",
@@ -27325,15 +27325,6 @@
    "score_note": "none"
   },
   "news_history": [
-   {
-    "ts": 1796179263869,
-    "score": -0.6,
-    "confidence": 0.7,
-    "reason": "Dolar 21 ayl\u0131k zirveye yak\u0131n, tahvil getirileri y\u00fckseliyor ve faiz art\u0131r\u0131m\u0131 beklentileri g\u00fc\u00e7leniyor; bu ortam alt\u0131n i\u00e7in net olarak bask\u0131lay\u0131c\u0131. Meksika ve Ukrayna kaynakl\u0131 jeopolitik haberler s\u0131n\u0131rl\u0131 bir g\u00fcvenli liman talebi yaratabilir, ancak mevcut fiyatlamada etkileri zay\u0131f kal\u0131yor.",
-    "new": 5,
-    "gpt_score": null,
-    "gpt_confidence": null
-   },
    {
     "ts": 1796179983926,
     "score": -0.6,
@@ -30024,63 +30015,70 @@
     "new": 31,
     "gpt_score": null,
     "gpt_confidence": null
+   },
+   {
+    "ts": 1798146831288,
+    "score": -0.1,
+    "confidence": 0.4,
+    "reason": "Haberlerin \u00e7o\u011fu Noel arifesi ve ince i\u015flem hacmine ait; dolar zay\u0131flamas\u0131 ve Orta Do\u011fu gerilimlerinin azalma beklentisi alt\u0131n i\u00e7in kar\u0131\u015f\u0131k sinyal veriyor. Fed faiz art\u0131r\u0131m\u0131 spek\u00fclasyonlar\u0131 ve y\u00fcksek enflasyon beklentileri ise alt\u0131n a\u00e7\u0131s\u0131ndan bask\u0131 olu\u015fturuyor, bu y\u00fczden hafif negatif bir g\u00f6r\u00fcn\u00fcm var.",
+    "new": 30,
+    "gpt_score": null,
+    "gpt_confidence": null
    }
   ],
   "news_calls": {
    "date": "2026-12-25",
-   "n": 1
+   "n": 2
   },
   "news_seen": [
+   "Robert De Niro's 184-Minute Epic War Drama Loses Its Streaming Home - Comic Book Resources",
+   "Fed\u2019s Inflation Problem Runs Deeper Than the Iran War - Investing.com",
+   "Bitcoin climbs with higher US inflation expectations fueling Federal Reserve rate hike speculation - Traders Union",
    "Gold and silver gain as U.S. dollar eases, equities rally in Christmas Eve trading \u2013 Kitco PM Report - Kitco",
+   "T\u00fcrkiye starts moving Russian S-400 missile defense systems to Indonesia: Report - T\u00fcrkiye Today",
+   "Bethlehem celebrates Christmas with hopes for brighter post-war future - Al-Monitor",
+   "Turkey set to transfer Russian S-400 missile systems to Indonesia, sources say - The Mighty 790 KFGO",
+   "Gold Rate Today in Jaipur, 25 Dec 2026 - Live 18K, 22K & 24K Gold Prices - Kotak Neo",
+   "EXCLUSIVE: Turkey to begin transfer of Russian S-400s to Indonesia in coming hours, sources say - Reuters",
+   "Could temporary ceasefires lead to lasting peace in Ukraine? - Al Jazeera",
    "Gold looks to Fed minutes, jobless claims for direction in holiday-shortened week - Kitco",
+   "Is Israel on the Brink of Civil War? - The Times of Israel",
+   "Gold Rate Today in Boudh, 25 Dec 2026 - Live 18K, 22K & 24K Gold Prices - Kotak Neo",
    "Gold Rate Today in Uttar Pradesh, 25 Dec 2026 - Live 18K, 22K & 24K Gold Prices - Kotak Neo",
+   "NZD/USD Trades at 0.5384 as US Dollar Slips on Christmas Eve - PrimeXBT",
+   "No Christmas Ceasefire in ICE\u2019s War on Immigrants - Austin Kocher | Substack",
+   "Gold Rate Today in Ahmednagar (24 Dec 2026) - Kotak Neo",
+   "US says Iran war is nowhere near resolution, 8 countries call end to ship attacks - Shipping Telegraph",
    "Gold demand holds firm in India; China trade subdued ahead of holidays - Mining.com",
+   "Kevin Durant engages in war of words with 2016 Cavaliers championship team - Yahoo Sports",
+   "Trump says this US institution is America\u2019s \u2018biggest problem\u2019 \u2014 not China - AL.com",
+   "If Russia and Ukraine can stop fighting for three holidays, why not for good? A viral \u2018war outage schedule\u2019 mocks their on-again, off-again truces. - Meduza",
+   "Hegseth called to testify before new Congress on war in Iran - 13WMAZ",
+   "Gold Rate Today in Indore (24 Dec 2026) - Kotak Neo",
+   "Turkey Begins Giving Up Russian S-400 System to Lift US Sanctions - Enab Baladi - Enab Baladi",
    "Why talk of US military action against Cuba is growing",
-   "Gold Rate Today in Bangalore, 24 Dec 2026 - Live 18K, 22K & 24K Gold Prices - Kotak Neo",
+   "Gold prices catch their breath for the second consecutive day and the Federal Reserve threatens gains - \u0627\u0644\u0645\u062a\u062f\u0627\u0648\u0644 \u0627\u0644\u0639\u0631\u0628\u064a",
+   "Bethlehem celebrates Christmas with hopes for brighter post-war future - Courthouse News",
    "Gold Rate Today in Gwalior, 25 Dec 2026 - Live 18K, 22K & 24K Gold Prices - Kotak Neo",
    "Canadian banks seek to ease cash shortage concerns after cyber-attack warning",
-   "Gold Rate Today in Punjab, 25 Dec 2026 - Live 18K, 22K & 24K Gold Prices - Kotak Neo",
+   "Ukraine and Russia trade blame over violations as Christmas truce begins - Reuters",
    "Gold Price Today on December 24, 2026 - USA Today",
+   "The silent war behind a storied Roman guesthouse - The Pillar",
    "Prediction: What Would Bitcoin Be Worth if It Captured 25% of Gold\u2019s Market Value? - 24/7 Wall St.",
+   "Gold Holds Gain as Inflation Data Offers Clues to Fed Rate Path - Bloomberg.com",
+   "Dollar heads for best year since 2022 on Fed rate outlook, yuan gains - The Lufkin Daily News",
    "Gold Rate Today in Doda, 25 Dec 2026 - Live 18K, 22K & 24K Gold Prices - Kotak Neo",
    "Gold Rate Today in Raebareli (25 Dec 2026) - Kotak Neo",
    "Gold Rate Today in Kalahandi (24 Dec 2026) - Kotak Neo",
+   "\u2018MAGA has seen enough war\u2019: Conservatives warn Vance could face political blowback over Cuba - Politico",
+   "Two More Federal Reserve Hikes Could Derail His Bullish Forecast - Yahoo Finance",
+   "Gold Advances As U.S. Dollar Weakens Amid Easing Middle East War Concerns - Nasdaq",
+   "Some retailers cut costs to avoid holiday price hikes that might turn off US shoppers - Chicago Tribune",
    "Gold Rate Today in Ranchi, 24 Dec 2026 - Live 18K, 22K & 24K Gold Prices - Kotak Neo",
-   "Gold Rate Today in Andhra Pradesh, 24 Dec 2026 - Live 18K, 22K & 24K Gold Prices - Kotak Neo",
-   "Gold Rate Today in Bihar, 24 Dec 2026 - Live 18K, 22K & 24K Gold Prices - Kotak Neo",
-   "Gold Rate Today in Boudh, 24 Dec 2026 - Live 18K, 22K & 24K Gold Prices - Kotak Neo",
-   "Where's Santa? Follow his sleigh with US military's annual tracker",
-   "Gold Rate Today in Indore (24 Dec 2026) - Kotak Neo",
-   "Gold Rate Today in Jaipur, 24 Dec 2026 - Live 18K, 22K & 24K Gold Prices - Kotak Neo",
-   "Gold Rate Today in Guwahati, 24 Dec 2026 - Live 18K, 22K & 24K Gold Prices - Kotak Neo",
-   "Gold Rate Today in Aurangabad (24 Dec 2026) - Kotak Neo",
-   "Gold Rate Today in Jhargram (24 Dec 2026) - Kotak Neo",
-   "'Absolutely dumping': Australians revel in rare Christmas snowfall",
-   "Gold Rate Today in Ahmedabad (24 Dec 2026) - Kotak Neo",
-   "Billionaire John Paulson Had $1.14 Billion Riding on Just 3 Gold Stocks, and Their Value Climbed $99 Million Without Buying Another Share - 24/7 Wall St.",
-   "Gold Rate Today in Cuttack, 24 Dec 2026 - Live 18K, 22K & 24K Gold Prices - Kotak Neo",
-   "The record, the plunge and the heists: Most popular stories of gold\u2019s worst year since 2013 - Mining.com",
-   "Gold Price Forecast \u2014 XAU/USD ($3,635) $3,854 Upside Target on Triple $3,567 Hold and 106.17 Dollar Dip - TradingNEWS",
-   "Zelensky and Putin say truce largely holding as Ukraine and allies call for extension",
-   "Gold Rate Today in Jabalpur (24 Dec 2026) - Kotak Neo",
-   "Belgium's king uses Christmas message to call for end to political crisis",
-   "Gold price heads for third straight weekly loss - Mining.com.au",
-   "Sale of Meta smart glasses banned in Netherlands",
-   "Silver Price Today In The UK: 24 December, 2026 - Forbes",
-   "Gold heads for third straight weekly loss on Fed rate hike concerns - Reuters",
-   "LME further cuts aluminum backwardation cap in response to squeeze - Mining.com",
-   "Gold Rate Today in Chennai, 24 Dec 2026 - Live 18K, 22K & 24K Gold Prices - Kotak Neo",
-   "Gold Rate Today in Delhi, 24 Dec 2026 - Live 18K, 22K & 24K Gold Prices - Kotak Neo",
-   "Gold Rate Today in Bhubhaneswar (24 Dec 2026) - Kotak Neo",
-   "Gold Rate Today in Jalna (24 Dec 2026) - Kotak Neo",
-   "Gold Rate Today in Kozhikode (24 Dec 2026) - Kotak Neo",
-   "Gold heads for third straight weekly loss on Fed rate hike concerns - Kitco",
-   "Gold Rate Today in Haryana, 24 Dec 2026 - Live 18K, 22K & 24K Gold Prices - Kotak Neo"
+   "Gold Rate Today in Andhra Pradesh, 24 Dec 2026 - Live 18K, 22K & 24K Gold Prices - Kotak Neo"
   ]
  },
  "log": [
-  "20.12 14:20 ERROR B5P: No market data for BZ=F: https://query2.finance.yahoo.com: HTTP 200 {\"chart\":{\"result\":[{\"meta\":{\"currency\":\"USD\",\"symbol\":\"BZ=F\",\"exchangeName\":\"NYM\",\"isCMEFuture\":true,\"fullExchangeName\"",
-  "20.12 14:23 ERROR B5P: No market data for BZ=F: https://query2.finance.yahoo.com: HTTP 200 {\"chart\":{\"result\":[{\"meta\":{\"currency\":\"USD\",\"symbol\":\"BZ=F\",\"exchangeName\":\"NYM\",\"isCMEFuture\":true,\"fullExchangeName\"",
   "20.12 14:26 ERROR B5P: No market data for BZ=F: https://query2.finance.yahoo.com: HTTP 200 {\"chart\":{\"result\":[{\"meta\":{\"currency\":\"USD\",\"symbol\":\"BZ=F\",\"exchangeName\":\"NYM\",\"isCMEFuture\":true,\"fullExchangeName\"",
   "20.12 14:29 ERROR B5P: No market data for BZ=F: https://query2.finance.yahoo.com: HTTP 200 {\"chart\":{\"result\":[{\"meta\":{\"currency\":\"USD\",\"symbol\":\"BZ=F\",\"exchangeName\":\"NYM\",\"isCMEFuture\":true,\"fullExchangeName\"",
   "20.12 14:32 ERROR B5P: No market data for BZ=F: https://query2.finance.yahoo.com: HTTP 200 {\"chart\":{\"result\":[{\"meta\":{\"currency\":\"USD\",\"symbol\":\"BZ=F\",\"exchangeName\":\"NYM\",\"isCMEFuture\":true,\"fullExchangeName\"",
@@ -30378,7 +30376,9 @@
   "24.12 23:49 N  NEWS (9 new) score -0.15 conf 0.30: ",
   "24.12 23:58 AD  KAPANDI NVDA long time limit: +0.12 USD (g\u00f6lge hesap, bakiye 7.45)",
   "25.12 00:01 N  GPT news failed: OpenAI account problem: 429 credit_balance_exhausted: You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settin",
-  "25.12 00:01 N  NEWS (31 new) score -0.10 conf 0.35: Alt\u0131n \u00fc\u00e7\u00fcnc\u00fc haftal\u0131k kayb\u0131na gidiyor ve Fed faiz art\u0131r\u0131m\u0131 endi\u015feleri bask\u0131 yarat\u0131yor (s\u0131k\u0131 para politikas\u0131 beklentisi, reel faiz y\u00fckseli\u015fi). Son haberdeki dolar zay\u0131flamas\u0131 ve hisse rallisi k\u0131sa vadeli destek sa\u011fl\u0131yor, ancak tatil nedeniyle likidite d\u00fc\u015f\u00fck ve haber ak\u0131\u015f\u0131n\u0131n b\u00fcy\u00fck k\u0131sm\u0131 yerel alt\u0131n fiyat\u0131 sayfalar\u0131 olup yeni bir bilgi i\u00e7ermiyor."
+  "25.12 00:01 N  NEWS (31 new) score -0.10 conf 0.35: Alt\u0131n \u00fc\u00e7\u00fcnc\u00fc haftal\u0131k kayb\u0131na gidiyor ve Fed faiz art\u0131r\u0131m\u0131 endi\u015feleri bask\u0131 yarat\u0131yor (s\u0131k\u0131 para politikas\u0131 beklentisi, reel faiz y\u00fckseli\u015fi). Son haberdeki dolar zay\u0131flamas\u0131 ve hisse rallisi k\u0131sa vadeli destek sa\u011fl\u0131yor, ancak tatil nedeniyle likidite d\u00fc\u015f\u00fck ve haber ak\u0131\u015f\u0131n\u0131n b\u00fcy\u00fck k\u0131sm\u0131 yerel alt\u0131n fiyat\u0131 sayfalar\u0131 olup yeni bir bilgi i\u00e7ermiyor.",
+  "25.12 00:13 N  GPT news failed: OpenAI account problem: 429 credit_balance_exhausted: You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settin",
+  "25.12 00:13 N  NEWS (30 new) score -0.10 conf 0.40: Haberlerin \u00e7o\u011fu Noel arifesi ve ince i\u015flem hacmine ait; dolar zay\u0131flamas\u0131 ve Orta Do\u011fu gerilimlerinin azalma beklentisi alt\u0131n i\u00e7in kar\u0131\u015f\u0131k sinyal veriyor. Fed faiz art\u0131r\u0131m\u0131 spek\u00fclasyonlar\u0131 ve y\u00fcksek enflasyon beklentileri ise alt\u0131n a\u00e7\u0131s\u0131ndan bask\u0131 olu\u015fturuyor, bu y\u00fczden hafif negatif bir g\u00f6r\u00fcn\u00fcm var."
  ],
  "gold_big": {
   "account": {
@@ -30565,10 +30565,6 @@
   },
   "equity_curve": [
    [
-    1796306224,
-    4963.78
-   ],
-   [
     1796306404,
     4963.78
    ],
@@ -42562,6 +42558,10 @@
    ],
    [
     1798146648,
+    4963.78
+   ],
+   [
+    1798146834,
     4963.78
    ]
   ],
@@ -42677,10 +42677,6 @@
   },
   "equity_curve": [
    [
-    1796306224,
-    4975.18
-   ],
-   [
     1796306404,
     4975.18
    ],
@@ -54674,6 +54670,10 @@
    ],
    [
     1798146648,
+    4975.18
+   ],
+   [
+    1798146834,
     4975.18
    ]
   ],
@@ -54759,10 +54759,6 @@
   },
   "equity_curve": [
    [
-    1796306224,
-    4993.28
-   ],
-   [
     1796306404,
     4993.28
    ],
@@ -66756,6 +66752,10 @@
    ],
    [
     1798146648,
+    4993.28
+   ],
+   [
+    1798146834,
     4993.28
    ]
   ]
@@ -66966,10 +66966,6 @@
   },
   "equity_curve": [
    [
-    1796306224,
-    4969.22
-   ],
-   [
     1796306404,
     4969.22
    ],
@@ -78963,6 +78959,10 @@
    ],
    [
     1798146648,
+    4969.22
+   ],
+   [
+    1798146834,
     4969.22
    ]
   ],
@@ -83250,10 +83250,6 @@
    "last_check_ms": 0
   },
   "equity_curve": [
-   [
-    1796306224,
-    5297.35
-   ],
    [
     1796306404,
     5297.35
@@ -95249,6 +95245,10 @@
    [
     1798146648,
     4891.76
+   ],
+   [
+    1798146834,
+    4891.76
    ]
   ],
   "news_calls": {
@@ -96983,10 +96983,6 @@
    "equity": 124823.44
   },
   "equity_curve": [
-   [
-    1796306224,
-    128183.18
-   ],
    [
     1796306404,
     128183.18
@@ -108982,6 +108978,10 @@
    [
     1798146648,
     124823.44
+   ],
+   [
+    1798146834,
+    124823.44
    ]
   ],
   "open": {},
@@ -109164,10 +109164,6 @@
    "last_check_ms": 0
   },
   "equity_curve": [
-   [
-    1796306224,
-    4876.96
-   ],
    [
     1796306404,
     4876.96
@@ -121162,6 +121158,10 @@
    ],
    [
     1798146648,
+    4876.96
+   ],
+   [
+    1798146834,
     4876.96
    ]
   ],
@@ -121420,10 +121420,6 @@
   },
   "equity_curve": [
    [
-    1796306224,
-    100
-   ],
-   [
     1796306404,
     100
    ],
@@ -133417,6 +133413,10 @@
    ],
    [
     1798146648,
+    100
+   ],
+   [
+    1798146834,
     100
    ]
   ],
@@ -138434,6 +138434,10 @@
    [
     1798146648,
     6.1
+   ],
+   [
+    1798146834,
+    6.1
    ]
   ],
   "day": {
@@ -142834,6 +142838,10 @@
    ],
    [
     1798146648,
+    10
+   ],
+   [
+    1798146834,
     10
    ]
   ],
@@ -147384,6 +147392,10 @@
    ],
    [
     1798146648,
+    7.45
+   ],
+   [
+    1798146834,
     7.45
    ]
   ],
