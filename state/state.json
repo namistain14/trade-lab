@@ -236,10 +236,6 @@
   },
   "equity_curve": [
    [
-    1796305460,
-    5145.97
-   ],
-   [
     1796305640,
     5145.97
    ],
@@ -12234,6 +12230,10 @@
    [
     1798145748,
     5276.87
+   ],
+   [
+    1798145928,
+    5276.87
    ]
   ],
   "archive": [
@@ -15308,10 +15308,6 @@
   },
   "equity_curve": [
    [
-    1796305460,
-    4868.5
-   ],
-   [
     1796305640,
     4868.5
    ],
@@ -27305,6 +27301,10 @@
    ],
    [
     1798145748,
+    4868.5
+   ],
+   [
+    1798145928,
     4868.5
    ]
   ],
@@ -30079,7 +30079,6 @@
   ]
  },
  "log": [
-  "20.12 09:32 ERROR B5P: No market data for BZ=F: https://query2.finance.yahoo.com: HTTP 200 {\"chart\":{\"result\":[{\"meta\":{\"currency\":\"USD\",\"symbol\":\"BZ=F\",\"exchangeName\":\"NYM\",\"isCMEFuture\":true,\"fullExchangeName\"",
   "20.12 14:14 ERROR B5P: No market data for BZ=F: https://query2.finance.yahoo.com: HTTP 200 {\"chart\":{\"result\":[{\"meta\":{\"currency\":\"USD\",\"symbol\":\"BZ=F\",\"exchangeName\":\"NYM\",\"isCMEFuture\":true,\"fullExchangeName\"",
   "20.12 14:17 ERROR B5P: No market data for BZ=F: https://query2.finance.yahoo.com: HTTP 200 {\"chart\":{\"result\":[{\"meta\":{\"currency\":\"USD\",\"symbol\":\"BZ=F\",\"exchangeName\":\"NYM\",\"isCMEFuture\":true,\"fullExchangeName\"",
   "20.12 14:20 ERROR B5P: No market data for BZ=F: https://query2.finance.yahoo.com: HTTP 200 {\"chart\":{\"result\":[{\"meta\":{\"currency\":\"USD\",\"symbol\":\"BZ=F\",\"exchangeName\":\"NYM\",\"isCMEFuture\":true,\"fullExchangeName\"",
@@ -30378,7 +30377,8 @@
   "24.12 23:39 AG  GPT cevap vermedi: OpenAI account problem: 429 credit_balance_exhausted: You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settin",
   "24.12 23:39 AD  DeepSeek S\u0130NYAL NVDA ALI\u015e @ 140.716 (stop %0.75, hedef %1.4, g\u00fcven 0.55, risk 0.84 USD): 1 saatlik y\u00fckseli\u015f trendinde 15 dakikal\u0131k geri \u00e7ekilme RSI 39'dan 44'e d\u00f6n\u00fcyor; stop 139.61, hedef 142.63 ile risk/kazan\u00e7 uygun.",
   "24.12 23:49 N  GPT news failed: OpenAI account problem: 429 credit_balance_exhausted: You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settin",
-  "24.12 23:49 N  NEWS (9 new) score -0.15 conf 0.30: "
+  "24.12 23:49 N  NEWS (9 new) score -0.15 conf 0.30: ",
+  "24.12 23:58 AD  KAPANDI NVDA long time limit: +0.12 USD (g\u00f6lge hesap, bakiye 7.45)"
  ],
  "gold_big": {
   "account": {
@@ -30565,10 +30565,6 @@
   },
   "equity_curve": [
    [
-    1796305460,
-    4963.78
-   ],
-   [
     1796305640,
     4963.78
    ],
@@ -42562,6 +42558,10 @@
    ],
    [
     1798145748,
+    4963.78
+   ],
+   [
+    1798145928,
     4963.78
    ]
   ],
@@ -42677,10 +42677,6 @@
   },
   "equity_curve": [
    [
-    1796305460,
-    4975.18
-   ],
-   [
     1796305640,
     4975.18
    ],
@@ -54674,6 +54670,10 @@
    ],
    [
     1798145748,
+    4975.18
+   ],
+   [
+    1798145928,
     4975.18
    ]
   ],
@@ -54759,10 +54759,6 @@
   },
   "equity_curve": [
    [
-    1796305460,
-    4993.28
-   ],
-   [
     1796305640,
     4993.28
    ],
@@ -66756,6 +66752,10 @@
    ],
    [
     1798145748,
+    4993.28
+   ],
+   [
+    1798145928,
     4993.28
    ]
   ]
@@ -66966,10 +66966,6 @@
   },
   "equity_curve": [
    [
-    1796305460,
-    4969.22
-   ],
-   [
     1796305640,
     4969.22
    ],
@@ -78963,6 +78959,10 @@
    ],
    [
     1798145748,
+    4969.22
+   ],
+   [
+    1798145928,
     4969.22
    ]
   ],
@@ -83250,10 +83250,6 @@
    "last_check_ms": 0
   },
   "equity_curve": [
-   [
-    1796305460,
-    5297.35
-   ],
    [
     1796305640,
     5297.35
@@ -95249,6 +95245,10 @@
    [
     1798145748,
     4891.76
+   ],
+   [
+    1798145928,
+    4891.76
    ]
   ],
   "news_calls": {
@@ -96983,10 +96983,6 @@
    "equity": 124823.44
   },
   "equity_curve": [
-   [
-    1796305460,
-    128183.18
-   ],
    [
     1796305640,
     128183.18
@@ -108982,6 +108978,10 @@
    [
     1798145748,
     124823.44
+   ],
+   [
+    1798145928,
+    124823.44
    ]
   ],
   "open": {},
@@ -109164,10 +109164,6 @@
    "last_check_ms": 0
   },
   "equity_curve": [
-   [
-    1796305460,
-    4876.96
-   ],
    [
     1796305640,
     4876.96
@@ -121162,6 +121158,10 @@
    ],
    [
     1798145748,
+    4876.96
+   ],
+   [
+    1798145928,
     4876.96
    ]
   ],
@@ -121420,10 +121420,6 @@
   },
   "equity_curve": [
    [
-    1796305460,
-    100
-   ],
-   [
     1796305640,
     100
    ],
@@ -133417,6 +133413,10 @@
    ],
    [
     1798145748,
+    100
+   ],
+   [
+    1798145928,
     100
    ]
   ],
@@ -138414,6 +138414,10 @@
    [
     1798145748,
     6.1
+   ],
+   [
+    1798145928,
+    6.1
    ]
   ],
   "day": {
@@ -142795,6 +142799,10 @@
    [
     1798145748,
     10
+   ],
+   [
+    1798145928,
+    10
    ]
   ],
   "day": {
@@ -142852,24 +142860,9 @@
  },
  "arena_deepseek": {
   "account": {
-   "balance": 7.335852520497477,
+   "balance": 7.453746920497477,
    "start": 10,
-   "positions": [
-    {
-     "id": "8cbb937a",
-     "symbol": "NVDA",
-     "side": "long",
-     "qty": 0.8,
-     "entry": 140.716264,
-     "tp": 142.68629169599998,
-     "sl": 139.66089202,
-     "opened_ms": 1798144771937,
-     "entry_cost": 0.0,
-     "max_hold_min": 15,
-     "margin": 1.125730112,
-     "note": "1 saatlik y\u00fckseli\u015f trendinde 15 dakikal\u0131k geri \u00e7ekilme RSI 39'dan 44'e d\u00f6n\u00fcyor; stop 139.61, hedef 142.63 ile risk/kazan\u00e7 uygun."
-    }
-   ],
+   "positions": [],
    "trades": [
     {
      "id": "93c6d084",
@@ -143150,12 +143143,32 @@
      "gross": -1.086,
      "costs": 0.0,
      "pnl": -1.086
+    },
+    {
+     "id": "8cbb937a",
+     "symbol": "NVDA",
+     "side": "long",
+     "qty": 0.8,
+     "entry": 140.716264,
+     "tp": 142.68629169599998,
+     "sl": 139.66089202,
+     "opened_ms": 1798144771937,
+     "entry_cost": 0.0,
+     "max_hold_min": 15,
+     "margin": 1.125730112,
+     "note": "1 saatlik y\u00fckseli\u015f trendinde 15 dakikal\u0131k geri \u00e7ekilme RSI 39'dan 44'e d\u00f6n\u00fcyor; stop 139.61, hedef 142.63 ile risk/kazan\u00e7 uygun.",
+     "exit": 140.863632,
+     "closed_ms": 1798145760000,
+     "reason": "time limit",
+     "gross": 0.1179,
+     "costs": 0.0,
+     "pnl": 0.1179
     }
    ],
    "day": {
     "date": "2026-12-24",
     "trades": 2,
-    "pnl": -1.0859830997848796,
+    "pnl": -0.9680886997848794,
     "stopped": false
    },
    "last_check_ms": 0
@@ -147320,6 +147333,10 @@
    [
     1798145748,
     7.51
+   ],
+   [
+    1798145928,
+    7.45
    ]
   ],
   "day": {

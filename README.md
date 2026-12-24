@@ -1,7 +1,7 @@
 # trade-lab — SANAL işlem denemesi
 
 > ⚠️ Bu tamamen **sanal (paper) trading**. Hiçbir borsaya emir gitmez, gerçek para yoktur.
-> Son güncelleme: 24.12.2026 23:55 (İstanbul)
+> Son güncelleme: 24.12.2026 23:58 (İstanbul)
 
 ## Bot A — Kripto 1 saatlik trend (x1)
 
@@ -137,29 +137,26 @@ Son işlemler:
 
 | | Bugün | Toplam |
 |---|---|---|
-| Net kâr/zarar | -1.09 $ | -2.66 $ |
-| İşlem sayısı | 1 | 14 |
-| Kazanma oranı | %0.0 | %35.7 |
+| Net kâr/zarar | -0.97 $ | -2.55 $ |
+| İşlem sayısı | 2 | 15 |
+| Kazanma oranı | %50.0 | %40.0 |
 | Ödenen komisyon/spread | 0.00 $ | 0.00 $ |
 
-**Hesap değeri: 7.51 $** (başlangıç 10 $, -2.49 $ / %-24.85)
-
-Açık pozisyonlar: NVDA long @ 140.72 (TP 142.69 / SL 139.66)
+**Hesap değeri: 7.45 $** (başlangıç 10 $, -2.55 $ / %-25.46)
 
 Son işlemler:
 
 | Kapanış | Parite | Yön | Sonuç | Neden |
 |---|---|---|---|---|
+| 24.12 23:56 | NVDA | long | +0.12 $ | time limit |
 | 24.12 05:01 | GBPUSD | short | -1.09 $ | stop (gap) |
 | 23.12 16:22 | GOLD | short | +0.41 $ | time limit |
 | 22.12 11:57 | WTI | long | -0.86 $ | stop |
 | 22.12 11:32 | BRENT | long | +1.30 $ | take profit |
-| 16.12 21:54 | ETH | short | -1.05 $ | stop |
 
 ## Son olaylar
 
 ```
-24.12 18:40 B6  karar turu: Claude «Piyasa ılımlı pozitif ve sakin bir seyir izliyor; şirkete özel haber akışı NVDA üzerinde baskı oluşturuyor.» / GPT «-»
 24.12 18:46 AF  Fable EURUSD: işlem yok, bekle. 1 saatlik 'düşüş trendi' etiketi eskimiş; fiyat yükselen dipler yapıyor, haberler dolar zayıflığını gösteriyor ve Noel arifesi ince likidite
 24.12 18:52 N  GPT news failed: OpenAI account problem: 429 credit_balance_exhausted: You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settin
 24.12 18:52 N  NEWS (14 new) score -0.30 conf 0.40: Fed faiz artırımı beklentilerinin yükselmesi ve doların 2022'den bu yana en iyi yılına yaklaşması altın için baskı oluşturuyor. Ukrayna-Rusya Noel ateşkesi ve ABD-Çin ticaret ateşkesinin uzatılması jeopolitik korku talebini azaltıyor. Noel arifesi nedeniyle likidite düşük ve haberlerin çoğu eski veya yerel nitelikte olduğundan güven sınırlı.
@@ -174,6 +171,7 @@ Son işlemler:
 24.12 23:39 AD  DeepSeek SİNYAL NVDA ALIŞ @ 140.716 (stop %0.75, hedef %1.4, güven 0.55, risk 0.84 USD): 1 saatlik yükseliş trendinde 15 dakikalık geri çekilme RSI 39'dan 44'e dönüyor; stop 139.61, hedef 142.63 ile risk/kazanç uygun.
 24.12 23:49 N  GPT news failed: OpenAI account problem: 429 credit_balance_exhausted: You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settin
 24.12 23:49 N  NEWS (9 new) score -0.15 conf 0.30: 
+24.12 23:58 AD  KAPANDI NVDA long time limit: +0.12 USD (gölge hesap, bakiye 7.45)
 ```
 
 Günlük analiz raporları: `reports/` klasörü. Ayarlar: `config.yaml`.
