@@ -1,7 +1,7 @@
 # trade-lab — SANAL işlem denemesi
 
 > ⚠️ Bu tamamen **sanal (paper) trading**. Hiçbir borsaya emir gitmez, gerçek para yoktur.
-> Son güncelleme: 24.12.2026 04:27 (İstanbul)
+> Son güncelleme: 24.12.2026 04:31 (İstanbul)
 
 ## Bot A — Kripto 1 saatlik trend (x1)
 
@@ -110,7 +110,9 @@ Son işlemler:
 | Kazanma oranı | %0.0 | %12.5 |
 | Ödenen komisyon/spread | 0.00 $ | 0.00 $ |
 
-**Hesap değeri: 5.87 $** (başlangıç 10 $, -4.13 $ / %-41.33)
+**Hesap değeri: 5.85 $** (başlangıç 10 $, -4.15 $ / %-41.54)
+
+Açık pozisyonlar: GBPUSD short @ 1.28 (TP 1.27 / SL 1.28)
 
 Son işlemler:
 
@@ -142,7 +144,9 @@ Son işlemler:
 | Kazanma oranı | %0.0 | %38.5 |
 | Ödenen komisyon/spread | 0.00 $ | 0.00 $ |
 
-**Hesap değeri: 8.42 $** (başlangıç 10 $, -1.58 $ / %-15.78)
+**Hesap değeri: 8.39 $** (başlangıç 10 $, -1.61 $ / %-16.09)
+
+Açık pozisyonlar: GBPUSD short @ 1.28 (TP 1.27 / SL 1.28)
 
 Son işlemler:
 
@@ -157,9 +161,6 @@ Son işlemler:
 ## Son olaylar
 
 ```
-23.12 19:21 B6  karar turu: Claude «Piyasa hafif pozitif ve sakin seyrediyor; teknoloji öncülük ediyor, bu yüzden taze şirket haberleri olan TSLA ve NVDA'da long pozisyon tercih ediliyor.» / GPT «-»
-23.12 23:53 N  GPT news failed: OpenAI account problem: 429 credit_balance_exhausted: You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settin
-23.12 23:53 N  NEWS (45 new) score -0.60 conf 0.70: Sıcak PCE enflasyonu ve Fed faiz artırımı bahislerinin yükselmesi (Ocak'ta %88 olasılık) reel faiz ve doları destekleyerek altın için net olarak baskılayıcı. Altın zaten üst üste düşüyor ve "spot altın Salı dip seviyesini test ediyor" haberi momentumun aşağı yönlü olduğunu gösteriyor. İran'da yeni saldırı planı olmadığı yönündeki açıklama jeopolitik risk primini de azaltıyor; buna karşın savaş haberleri sürdüğü için güvenli liman talebi tamamen yok sayılamaz, bu da güveni biraz sınırlıyor.
 24.12 00:05 N  GPT news failed: OpenAI account problem: 429 credit_balance_exhausted: You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settin
 24.12 00:05 N  NEWS (10 new) score -0.45 conf 0.60: Sıcak PCE enflasyonu Ocak'ta faiz artırımı olasılığını (%88) yükseltti ve dolar güçleniyor; bu, reel faiz ve dolar kanallarıyla altın için baskılayıcı. Jeopolitik tarafta İran'a yeni saldırı planı olmadığı yönündeki açıklama güvenli liman talebini sınırlıyor. Altın dip bölgesinde toparlanma sinyali verse de, yıl sonu düşük likidite ve çelişkili haberler güveni sınırlıyor.
 24.12 00:17 N  GPT news failed: OpenAI account problem: 429 credit_balance_exhausted: You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settin
@@ -172,6 +173,9 @@ Son işlemler:
 24.12 04:12 N  NEWS (45 new) score -0.30 conf 0.50: Sıcak PCE enflasyonu Fed faiz artırımı beklentilerini güçlendirdiği için altın üzerinde baskı var; "Gold Slips As Traders Expect Further US Rate Hikes" ve "Spot Gold Tests Tuesday's Low" başlıkları bunu destekliyor. Buna karşın Ukrayna'daki füze saldırıları ve jeopolitik gerilim küçük bir güvenli liman talebi yaratabilir, ancak haberler çelişkili olduğu (FXStreet'te yumuşak PCE sonrası toparlanma) ve bir kısmı zaten fiyatlanmış olduğu için güven orta düzeyde tutuldu.
 24.12 04:24 N  GPT news failed: OpenAI account problem: 429 credit_balance_exhausted: You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settin
 24.12 04:24 N  NEWS (4 new) score -0.35 conf 0.50: Yüksek PCE enflasyonu ve Fed faiz artırımı beklentilerinin güçlenmesi altın için baskı yaratıyor; ABD-Çin ticaret ateşkesinin uzatılması ve Ukrayna'da geçici Noel ateşkesi jeopolitik güvenli liman talebini azaltıyor. Buna karşın altının 3600 doları üzerinde toparlanması ve Rusya-Ukrayna gerilimlerinin sürmesi düşüşü sınırlayabilir, bu yüzden güven orta düzeyde.
+24.12 04:31 AF  Fable SİNYAL GBPUSD SATIŞ @ 1.27529 (stop %0.15, hedef %0.25, güven 0.55, risk 0.69 USD): 1 saatlik trend aşağı, fiyat 1s EMA50 (1.2768) altında ve sıcak PCE verisi ile Fed faiz artışı beklentisi doları destekliyor; stop 12 saatli
+24.12 04:31 AG  GPT cevap vermedi: OpenAI account problem: 429 credit_balance_exhausted: You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settin
+24.12 04:31 AD  DeepSeek SİNYAL GBPUSD SATIŞ @ 1.27529 (stop %0.15, hedef %0.26, güven 0.62, risk 0.99 USD): 1 saatlik düşüş trendi ve 15 dakikalık toparlanmanın başarısız olması, güçlü USD haber akışıyla birleşiyor; 1.2772 üzeri stop ile 1.2720 hed
 ```
 
 Günlük analiz raporları: `reports/` klasörü. Ayarlar: `config.yaml`.

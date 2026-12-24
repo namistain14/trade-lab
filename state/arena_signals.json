@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated_ms": 1798075660481,
+ "updated_ms": 1798075896112,
  "start_usd": 10,
  "death_usd": 3,
  "risk_pct": 12,
@@ -128,6 +128,21 @@
      "close_by_ms": 1797972300000,
      "confidence": 0.6,
      "reason": "1 saatlik ve 15 dakikalık trend yukarı, fiyat 12 saatlik ve 5 günlük zirveyi kırdı; Hürmüz ve Basra'daki tanker saldırıları haber tarafında aynı yönü destekliyor. Stop kırılım seviyesinin (82.0) altın"
+    },
+    {
+     "id": "92bfaff0",
+     "member": "fable",
+     "t_ms": 1798075850386,
+     "expires_ms": 1798076750386,
+     "sym": "GBPUSD",
+     "mt5": "GBPUSDm#",
+     "side": "short",
+     "ref_price": 1.275348,
+     "stop_pct": 0.15,
+     "target_pct": 0.25,
+     "close_by_ms": 1798133437944,
+     "confidence": 0.55,
+     "reason": "1 saatlik trend aşağı, fiyat 1s EMA50 (1.2768) altında ve sıcak PCE verisi ile Fed faiz artışı beklentisi doları destekliyor; stop 12 saatlik zirvenin (1.2769) üstünde, hedef 5 günlük dip 1.2722 civar"
     }
    ]
   },
@@ -138,21 +153,6 @@
   "deepseek": {
    "dead": false,
    "signals": [
-    {
-     "id": "c41efffe",
-     "member": "deepseek",
-     "t_ms": 1796934099860,
-     "expires_ms": 1796934999860,
-     "sym": "GBPUSD",
-     "mt5": "GBPUSDm#",
-     "side": "short",
-     "ref_price": 1.290906,
-     "stop_pct": 0.32,
-     "target_pct": 0.52,
-     "close_by_ms": 1796935500000,
-     "confidence": 0.55,
-     "reason": "FED sonrası güçlü dolar ve 1 saatlik/15 dakikalık net düşüş trendi; 12 saatlik dip kırıldı. Stop 1.2950 üzerinde, hedef 1.2842 civarı, risk/kazanç uygun."
-    },
     {
      "id": "65752729",
      "member": "deepseek",
@@ -287,6 +287,21 @@
      "close_by_ms": 1798031905596,
      "confidence": 0.65,
      "reason": "1 saatlik düşüş trendinde 15 dakikalık tepki 3625-3628 direncinden dönüyor; güçlü dolar ve Fed faiz görünümü altını baskılıyor. Kısa pozisyon, stop 3628.5 üzeri, hedef 3600."
+    },
+    {
+     "id": "96c84af6",
+     "member": "deepseek",
+     "t_ms": 1798075896112,
+     "expires_ms": 1798076796112,
+     "sym": "GBPUSD",
+     "mt5": "GBPUSDm#",
+     "side": "short",
+     "ref_price": 1.275348,
+     "stop_pct": 0.15,
+     "target_pct": 0.26,
+     "close_by_ms": 1798140651056,
+     "confidence": 0.62,
+     "reason": "1 saatlik düşüş trendi ve 15 dakikalık toparlanmanın başarısız olması, güçlü USD haber akışıyla birleşiyor; 1.2772 üzeri stop ile 1.2720 hedefli kısa pozisyon."
     }
    ]
   }
