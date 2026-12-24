@@ -1,7 +1,7 @@
 # trade-lab — SANAL işlem denemesi
 
 > ⚠️ Bu tamamen **sanal (paper) trading**. Hiçbir borsaya emir gitmez, gerçek para yoktur.
-> Son güncelleme: 24.12.2026 23:58 (İstanbul)
+> Son güncelleme: 25.12.2026 00:01 (İstanbul)
 
 ## Bot A — Kripto 1 saatlik trend (x1)
 
@@ -35,7 +35,7 @@ Son işlemler:
 
 **Hesap değeri: 4,891.76 $** (başlangıç 5,000 $, -108.24 $ / %-2.16)
 
-Son haber analizi (24.12 23:49): Claude puan **-0.15**, güven 0.30 — Başlıkların çoğu tatil gündemi ve tekrar eden haberler; yeni jeopolitik şok yok. Dolar'ın 2022'den bu yana en iyi yılına gitmesi ve Fed'in sıkılaştırma beklentileri altın için olumsuz, Ukrayna'daki Noel ateşkesi ise güvenli liman talebini biraz azaltıyor. Tatil nedeniyle düşük likidite ve ince haber akışı güveni sınırlıyor.
+Son haber analizi (25.12 00:01): Claude puan **-0.10**, güven 0.35 — Altın üçüncü haftalık kaybına gidiyor ve Fed faiz artırımı endişeleri baskı yaratıyor (sıkı para politikası beklentisi, reel faiz yükselişi). Son haberdeki dolar zayıflaması ve hisse rallisi kısa vadeli destek sağlıyor, ancak tatil nedeniyle likidite düşük ve haber akışının büyük kısmı yerel altın fiyatı sayfaları olup yeni bir bilgi içermiyor.
 
 Son işlemler:
 
@@ -105,9 +105,9 @@ Son işlemler:
 
 | | Bugün | Toplam |
 |---|---|---|
-| Net kâr/zarar | +0.24 $ | -3.90 $ |
-| İşlem sayısı | 2 | 10 |
-| Kazanma oranı | %50.0 | %20.0 |
+| Net kâr/zarar | +0.00 $ | -3.90 $ |
+| İşlem sayısı | 0 | 10 |
+| Kazanma oranı | %0.0 | %20.0 |
 | Ödenen komisyon/spread | 0.00 $ | 0.00 $ |
 
 **Hesap değeri: 6.10 $** (başlangıç 10 $, -3.90 $ / %-38.96)
@@ -137,9 +137,9 @@ Son işlemler:
 
 | | Bugün | Toplam |
 |---|---|---|
-| Net kâr/zarar | -0.97 $ | -2.55 $ |
-| İşlem sayısı | 2 | 15 |
-| Kazanma oranı | %50.0 | %40.0 |
+| Net kâr/zarar | +0.00 $ | -2.55 $ |
+| İşlem sayısı | 0 | 15 |
+| Kazanma oranı | %0.0 | %40.0 |
 | Ödenen komisyon/spread | 0.00 $ | 0.00 $ |
 
 **Hesap değeri: 7.45 $** (başlangıç 10 $, -2.55 $ / %-25.46)
@@ -157,8 +157,6 @@ Son işlemler:
 ## Son olaylar
 
 ```
-24.12 18:46 AF  Fable EURUSD: işlem yok, bekle. 1 saatlik 'düşüş trendi' etiketi eskimiş; fiyat yükselen dipler yapıyor, haberler dolar zayıflığını gösteriyor ve Noel arifesi ince likidite
-24.12 18:52 N  GPT news failed: OpenAI account problem: 429 credit_balance_exhausted: You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settin
 24.12 18:52 N  NEWS (14 new) score -0.30 conf 0.40: Fed faiz artırımı beklentilerinin yükselmesi ve doların 2022'den bu yana en iyi yılına yaklaşması altın için baskı oluşturuyor. Ukrayna-Rusya Noel ateşkesi ve ABD-Çin ticaret ateşkesinin uzatılması jeopolitik korku talebini azaltıyor. Noel arifesi nedeniyle likidite düşük ve haberlerin çoğu eski veya yerel nitelikte olduğundan güven sınırlı.
 24.12 18:52 B6  GPT cevap vermedi: OpenAI account problem: 429 credit_balance_exhausted: You have no credits remaining. Add credits to continue using the A
 24.12 18:52 B6  karar turu: Claude «Piyasa ılımlı pozitif seyrediyor ancak öğle saatlerinde momentum zayıflamış durumda; hisse bazlı göreceli güç ve zayıflığa odaklanmak mantıklı.» / GPT «-»
@@ -172,6 +170,8 @@ Son işlemler:
 24.12 23:49 N  GPT news failed: OpenAI account problem: 429 credit_balance_exhausted: You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settin
 24.12 23:49 N  NEWS (9 new) score -0.15 conf 0.30: 
 24.12 23:58 AD  KAPANDI NVDA long time limit: +0.12 USD (gölge hesap, bakiye 7.45)
+25.12 00:01 N  GPT news failed: OpenAI account problem: 429 credit_balance_exhausted: You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settin
+25.12 00:01 N  NEWS (31 new) score -0.10 conf 0.35: Altın üçüncü haftalık kaybına gidiyor ve Fed faiz artırımı endişeleri baskı yaratıyor (sıkı para politikası beklentisi, reel faiz yükselişi). Son haberdeki dolar zayıflaması ve hisse rallisi kısa vadeli destek sağlıyor, ancak tatil nedeniyle likidite düşük ve haber akışının büyük kısmı yerel altın fiyatı sayfaları olup yeni bir bilgi içermiyor.
 ```
 
 Günlük analiz raporları: `reports/` klasörü. Ayarlar: `config.yaml`.
