@@ -1,7 +1,7 @@
 # trade-lab — SANAL işlem denemesi
 
 > ⚠️ Bu tamamen **sanal (paper) trading**. Hiçbir borsaya emir gitmez, gerçek para yoktur.
-> Son güncelleme: 24.12.2026 23:46 (İstanbul)
+> Son güncelleme: 24.12.2026 23:49 (İstanbul)
 
 ## Bot A — Kripto 1 saatlik trend (x1)
 
@@ -35,7 +35,7 @@ Son işlemler:
 
 **Hesap değeri: 4,891.76 $** (başlangıç 5,000 $, -108.24 $ / %-2.16)
 
-Son haber analizi (24.12 23:37): Claude puan **-0.20**, güven 0.30 — Başlıkların çoğu tatil gündemi ve tekrar eden haberler; yeni jeopolitik şok yok. Dolar'ın 2022'den bu yana en iyi yılına gitmesi ve Fed'in sıkılaştırma beklentileri altın için olumsuz, Ukrayna'daki Noel ateşkesi ise güvenli liman talebini biraz azaltıyor. Tatil nedeniyle düşük likidite ve ince haber akışı güveni sınırlıyor.
+Son haber analizi (24.12 23:49): Claude puan **-0.15**, güven 0.30 — Başlıkların çoğu tatil gündemi ve tekrar eden haberler; yeni jeopolitik şok yok. Dolar'ın 2022'den bu yana en iyi yılına gitmesi ve Fed'in sıkılaştırma beklentileri altın için olumsuz, Ukrayna'daki Noel ateşkesi ise güvenli liman talebini biraz azaltıyor. Tatil nedeniyle düşük likidite ve ince haber akışı güveni sınırlıyor.
 
 Son işlemler:
 
@@ -142,7 +142,7 @@ Son işlemler:
 | Kazanma oranı | %0.0 | %35.7 |
 | Ödenen komisyon/spread | 0.00 $ | 0.00 $ |
 
-**Hesap değeri: 7.46 $** (başlangıç 10 $, -2.54 $ / %-25.41)
+**Hesap değeri: 7.41 $** (başlangıç 10 $, -2.59 $ / %-25.85)
 
 Açık pozisyonlar: NVDA long @ 140.72 (TP 142.69 / SL 139.66)
 
@@ -159,8 +159,6 @@ Son işlemler:
 ## Son olaylar
 
 ```
-24.12 18:40 N  NEWS (7 new) score -0.25 conf 0.40: Fed faiz artırımı beklentileri yükselirken dolar yılın en iyi performansına yaklaşıyor ve tahvil getirileri sıkı politika beklentisiyle sabit seyrediyor; bu, altın için kısa vadede baskı yaratıyor. Savaş ve jeopolitik haberleri (Pakistan saldırısı, Ukrayna ateşkes ihlalleri, İran savaşı) güvenli liman talebini destekleyebilir, ancak çoğu fiyatlanmış veya eski; ABD-Çin ticaret ateşkesinin uzatılması ise risk iştahını artırarak güvenli liman etkisini sınırlıyor. Tatil öncesi düşük likidite nedeniyle sinyal zayıf.
-24.12 18:40 B6  GPT cevap vermedi: OpenAI account problem: 429 credit_balance_exhausted: You have no credits remaining. Add credits to continue using the A
 24.12 18:40 B6  karar turu: Claude «Piyasa ılımlı pozitif ve sakin bir seyir izliyor; şirkete özel haber akışı NVDA üzerinde baskı oluşturuyor.» / GPT «-»
 24.12 18:46 AF  Fable EURUSD: işlem yok, bekle. 1 saatlik 'düşüş trendi' etiketi eskimiş; fiyat yükselen dipler yapıyor, haberler dolar zayıflığını gösteriyor ve Noel arifesi ince likidite
 24.12 18:52 N  GPT news failed: OpenAI account problem: 429 credit_balance_exhausted: You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settin
@@ -174,6 +172,8 @@ Son işlemler:
 24.12 23:39 AF  Fable BTC: işlem yok, bekle. 1 saatlik trend yukarı ama son 2,5 saatte %3'lük sert satış var ve dönüş henüz teyitsiz: tek bir zayıf 15 dakikalık mum, fiyat hâlâ 15dk EMA
 24.12 23:39 AG  GPT cevap vermedi: OpenAI account problem: 429 credit_balance_exhausted: You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settin
 24.12 23:39 AD  DeepSeek SİNYAL NVDA ALIŞ @ 140.716 (stop %0.75, hedef %1.4, güven 0.55, risk 0.84 USD): 1 saatlik yükseliş trendinde 15 dakikalık geri çekilme RSI 39'dan 44'e dönüyor; stop 139.61, hedef 142.63 ile risk/kazanç uygun.
+24.12 23:49 N  GPT news failed: OpenAI account problem: 429 credit_balance_exhausted: You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settin
+24.12 23:49 N  NEWS (9 new) score -0.15 conf 0.30: 
 ```
 
 Günlük analiz raporları: `reports/` klasörü. Ayarlar: `config.yaml`.
