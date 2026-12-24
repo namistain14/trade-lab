@@ -1,7 +1,7 @@
 # trade-lab — SANAL işlem denemesi
 
 > ⚠️ Bu tamamen **sanal (paper) trading**. Hiçbir borsaya emir gitmez, gerçek para yoktur.
-> Son güncelleme: 24.12.2026 10:38 (İstanbul)
+> Son güncelleme: 24.12.2026 10:41 (İstanbul)
 
 ## Bot A — Kripto 1 saatlik trend (x1)
 
@@ -35,7 +35,7 @@ Son işlemler:
 
 **Hesap değeri: 4,891.76 $** (başlangıç 5,000 $, -108.24 $ / %-2.16)
 
-Son haber analizi (24.12 10:29): Claude puan **-0.25**, güven 0.40 — Faiz artırımı beklentilerinin güçlenmesi ve "yumuşak enflasyona rağmen faiz artırım bahisleri sürüyor" başlığı, reel faiz ve dolar tarafında altı baskılıyor. Savaş haberleri (Ukrayna Noel ateşkesi, İran savaşının petrol kârları) güvenli liman talebini sınırlı artırıyor; dolardaki duraklama ise kısa vadeli destek sağlıyor. Çelişkili ve büyük ölçüde fiyatlanmış haberler nedeniyle güven düşük.
+Son haber analizi (24.12 10:41): Claude puan **-0.15**, güven 0.40 — Fed'in tercih ettiği enflasyon ölçüsünün %3,8'e çıkması ve faiz artırımı olasılıklarının yükselmesi altın için baskılayıcı; dolardaki zayıflama ve Gold'un toparlanma haberleri ise destekleyici. Jeopolitik risk (İran savaşı, Husi saldırıları) güvenli liman talebini artırabilir, ancak haberler birbiriyle çelişiyor ve büyük bölümü zaten fiyatlanmış durumda, bu yüzden sinyal zayıf.
 
 Son işlemler:
 
@@ -157,8 +157,6 @@ Son işlemler:
 ## Son olaylar
 
 ```
-24.12 04:24 N  GPT news failed: OpenAI account problem: 429 credit_balance_exhausted: You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settin
-24.12 04:24 N  NEWS (4 new) score -0.35 conf 0.50: Yüksek PCE enflasyonu ve Fed faiz artırımı beklentilerinin güçlenmesi altın için baskı yaratıyor; ABD-Çin ticaret ateşkesinin uzatılması ve Ukrayna'da geçici Noel ateşkesi jeopolitik güvenli liman talebini azaltıyor. Buna karşın altının 3600 doları üzerinde toparlanması ve Rusya-Ukrayna gerilimlerinin sürmesi düşüşü sınırlayabilir, bu yüzden güven orta düzeyde.
 24.12 04:31 AF  Fable SİNYAL GBPUSD SATIŞ @ 1.27529 (stop %0.15, hedef %0.25, güven 0.55, risk 0.69 USD): 1 saatlik trend aşağı, fiyat 1s EMA50 (1.2768) altında ve sıcak PCE verisi ile Fed faiz artışı beklentisi doları destekliyor; stop 12 saatli
 24.12 04:31 AG  GPT cevap vermedi: OpenAI account problem: 429 credit_balance_exhausted: You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settin
 24.12 04:31 AD  DeepSeek SİNYAL GBPUSD SATIŞ @ 1.27529 (stop %0.15, hedef %0.26, güven 0.62, risk 0.99 USD): 1 saatlik düşüş trendi ve 15 dakikalık toparlanmanın başarısız olması, güçlü USD haber akışıyla birleşiyor; 1.2772 üzeri stop ile 1.2720 hed
@@ -172,6 +170,8 @@ Son işlemler:
 24.12 05:00 AD  KAPANDI GBPUSD short stop (gap): -1.09 USD (gölge hesap, bakiye 7.34)
 24.12 10:29 N  GPT news failed: OpenAI account problem: 429 credit_balance_exhausted: You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settin
 24.12 10:29 N  NEWS (43 new) score -0.25 conf 0.40: Faiz artırımı beklentilerinin güçlenmesi ve "yumuşak enflasyona rağmen faiz artırım bahisleri sürüyor" başlığı, reel faiz ve dolar tarafında altı baskılıyor. Savaş haberleri (Ukrayna Noel ateşkesi, İran savaşının petrol kârları) güvenli liman talebini sınırlı artırıyor; dolardaki duraklama ise kısa vadeli destek sağlıyor. Çelişkili ve büyük ölçüde fiyatlanmış haberler nedeniyle güven düşük.
+24.12 10:41 N  GPT news failed: OpenAI account problem: 429 credit_balance_exhausted: You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settin
+24.12 10:41 N  NEWS (11 new) score -0.15 conf 0.40: Fed'in tercih ettiği enflasyon ölçüsünün %3,8'e çıkması ve faiz artırımı olasılıklarının yükselmesi altın için baskılayıcı; dolardaki zayıflama ve Gold'un toparlanma haberleri ise destekleyici. Jeopolitik risk (İran savaşı, Husi saldırıları) güvenli liman talebini artırabilir, ancak haberler birbiriyle çelişiyor ve büyük bölümü zaten fiyatlanmış durumda, bu yüzden sinyal zayıf.
 ```
 
 Günlük analiz raporları: `reports/` klasörü. Ayarlar: `config.yaml`.
