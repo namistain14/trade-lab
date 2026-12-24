@@ -1,7 +1,7 @@
 # trade-lab — SANAL işlem denemesi
 
 > ⚠️ Bu tamamen **sanal (paper) trading**. Hiçbir borsaya emir gitmez, gerçek para yoktur.
-> Son güncelleme: 25.12.2026 00:22 (İstanbul)
+> Son güncelleme: 25.12.2026 00:25 (İstanbul)
 
 ## Bot A — Kripto 1 saatlik trend (x1)
 
@@ -35,7 +35,7 @@ Son işlemler:
 
 **Hesap değeri: 4,891.76 $** (başlangıç 5,000 $, -108.24 $ / %-2.16)
 
-Son haber analizi (25.12 00:13): Claude puan **-0.10**, güven 0.40 — Haberlerin çoğu Noel arifesi ve ince işlem hacmine ait; dolar zayıflaması ve Orta Doğu gerilimlerinin azalma beklentisi altın için karışık sinyal veriyor. Fed faiz artırımı spekülasyonları ve yüksek enflasyon beklentileri ise altın açısından baskı oluşturuyor, bu yüzden hafif negatif bir görünüm var.
+Son haber analizi (25.12 00:25): Claude puan **-0.10**, güven 0.30 — Haberlerin çoğu tatil dönemine (Noel) ve ince likiditeye ait, doğrudan altı etkileyecek yeni bir gelişme az. Dolar'ın yılın en iyi performansına yaklaşması ve Fed'in faiz artırımı beklentileri altı hafif baskılarken, İran savaşının çözülmediği haberleri ve Noel günü doların zayıflaması bunu dengeliyor; bu nedenle etki hafif negatif, düşük güvenle.
 
 Son işlemler:
 
@@ -157,8 +157,6 @@ Son işlemler:
 ## Son olaylar
 
 ```
-24.12 18:52 B6  karar turu: Claude «Piyasa ılımlı pozitif seyrediyor ancak öğle saatlerinde momentum zayıflamış durumda; hisse bazlı göreceli güç ve zayıflığa odaklanmak mantıklı.» / GPT «-»
-24.12 23:39 N  GPT news failed: OpenAI account problem: 429 credit_balance_exhausted: You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settin
 24.12 23:39 N  NEWS (40 new) score -0.20 conf 0.30: Başlıkların çoğu tatil gündemi ve tekrar eden haberler; yeni jeopolitik şok yok. Dolar'ın 2022'den bu yana en iyi yılına gitmesi ve Fed'in sıkılaştırma beklentileri altın için olumsuz, Ukrayna'daki Noel ateşkesi ise güvenli liman talebini biraz azaltıyor. Tatil nedeniyle düşük likidite ve ince haber akışı güveni sınırlıyor.
 24.12 23:39 S3  GPT: OpenAI account problem: 429 credit_balance_exhausted: You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settin
 24.12 23:39 S3  KURUL NVDA: işlem yok, üç üyeden biri cevap vermedi
@@ -172,6 +170,8 @@ Son işlemler:
 25.12 00:01 N  NEWS (31 new) score -0.10 conf 0.35: Altın üçüncü haftalık kaybına gidiyor ve Fed faiz artırımı endişeleri baskı yaratıyor (sıkı para politikası beklentisi, reel faiz yükselişi). Son haberdeki dolar zayıflaması ve hisse rallisi kısa vadeli destek sağlıyor, ancak tatil nedeniyle likidite düşük ve haber akışının büyük kısmı yerel altın fiyatı sayfaları olup yeni bir bilgi içermiyor.
 25.12 00:13 N  GPT news failed: OpenAI account problem: 429 credit_balance_exhausted: You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settin
 25.12 00:13 N  NEWS (30 new) score -0.10 conf 0.40: Haberlerin çoğu Noel arifesi ve ince işlem hacmine ait; dolar zayıflaması ve Orta Doğu gerilimlerinin azalma beklentisi altın için karışık sinyal veriyor. Fed faiz artırımı spekülasyonları ve yüksek enflasyon beklentileri ise altın açısından baskı oluşturuyor, bu yüzden hafif negatif bir görünüm var.
+25.12 00:25 N  GPT news failed: OpenAI account problem: 429 credit_balance_exhausted: You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settin
+25.12 00:25 N  NEWS (10 new) score -0.10 conf 0.30: Haberlerin çoğu tatil dönemine (Noel) ve ince likiditeye ait, doğrudan altı etkileyecek yeni bir gelişme az. Dolar'ın yılın en iyi performansına yaklaşması ve Fed'in faiz artırımı beklentileri altı hafif baskılarken, İran savaşının çözülmediği haberleri ve Noel günü doların zayıflaması bunu dengeliyor; bu nedenle etki hafif negatif, düşük güvenle.
 ```
 
 Günlük analiz raporları: `reports/` klasörü. Ayarlar: `config.yaml`.
