@@ -1,7 +1,7 @@
 # trade-lab — SANAL işlem denemesi
 
 > ⚠️ Bu tamamen **sanal (paper) trading**. Hiçbir borsaya emir gitmez, gerçek para yoktur.
-> Son güncelleme: 24.12.2026 05:00 (İstanbul)
+> Son güncelleme: 24.12.2026 10:30 (İstanbul)
 
 ## Bot A — Kripto 1 saatlik trend (x1)
 
@@ -35,7 +35,7 @@ Son işlemler:
 
 **Hesap değeri: 4,891.76 $** (başlangıç 5,000 $, -108.24 $ / %-2.16)
 
-Son haber analizi (24.12 05:00): Claude puan **-0.35**, güven 0.50 — Sıcak PCE enflasyonu ve Ocak'ta faiz artırımı beklentileri, ABD dolarını destekleyerek altın üzerinde baskı yaratıyor; altın üç gün üst üste düşüş gösterdi. Jeopolitik haberler (Houthi füzesi, Rusya-Ukrayna saldırıları) güvenli liman talebi yaratabilir, ancak ABD-Çin ticaret ateşkesinin uzatılması risk algısını azaltıyor ve bu etkiler sınırlı kalıyor.
+Son haber analizi (24.12 10:29): Claude puan **-0.25**, güven 0.40 — Faiz artırımı beklentilerinin güçlenmesi ve "yumuşak enflasyona rağmen faiz artırım bahisleri sürüyor" başlığı, reel faiz ve dolar tarafında altı baskılıyor. Savaş haberleri (Ukrayna Noel ateşkesi, İran savaşının petrol kârları) güvenli liman talebini sınırlı artırıyor; dolardaki duraklama ise kısa vadeli destek sağlıyor. Çelişkili ve büyük ölçüde fiyatlanmış haberler nedeniyle güven düşük.
 
 Son işlemler:
 
@@ -157,8 +157,6 @@ Son işlemler:
 ## Son olaylar
 
 ```
-24.12 04:12 N  GPT news failed: OpenAI account problem: 429 credit_balance_exhausted: You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settin
-24.12 04:12 N  NEWS (45 new) score -0.30 conf 0.50: Sıcak PCE enflasyonu Fed faiz artırımı beklentilerini güçlendirdiği için altın üzerinde baskı var; "Gold Slips As Traders Expect Further US Rate Hikes" ve "Spot Gold Tests Tuesday's Low" başlıkları bunu destekliyor. Buna karşın Ukrayna'daki füze saldırıları ve jeopolitik gerilim küçük bir güvenli liman talebi yaratabilir, ancak haberler çelişkili olduğu (FXStreet'te yumuşak PCE sonrası toparlanma) ve bir kısmı zaten fiyatlanmış olduğu için güven orta düzeyde tutuldu.
 24.12 04:24 N  GPT news failed: OpenAI account problem: 429 credit_balance_exhausted: You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settin
 24.12 04:24 N  NEWS (4 new) score -0.35 conf 0.50: Yüksek PCE enflasyonu ve Fed faiz artırımı beklentilerinin güçlenmesi altın için baskı yaratıyor; ABD-Çin ticaret ateşkesinin uzatılması ve Ukrayna'da geçici Noel ateşkesi jeopolitik güvenli liman talebini azaltıyor. Buna karşın altının 3600 doları üzerinde toparlanması ve Rusya-Ukrayna gerilimlerinin sürmesi düşüşü sınırlayabilir, bu yüzden güven orta düzeyde.
 24.12 04:31 AF  Fable SİNYAL GBPUSD SATIŞ @ 1.27529 (stop %0.15, hedef %0.25, güven 0.55, risk 0.69 USD): 1 saatlik trend aşağı, fiyat 1s EMA50 (1.2768) altında ve sıcak PCE verisi ile Fed faiz artışı beklentisi doları destekliyor; stop 12 saatli
@@ -172,6 +170,8 @@ Son işlemler:
 24.12 05:00 N  NEWS (8 new) score -0.35 conf 0.50: Sıcak PCE enflasyonu ve Ocak'ta faiz artırımı beklentileri, ABD dolarını destekleyerek altın üzerinde baskı yaratıyor; altın üç gün üst üste düşüş gösterdi. Jeopolitik haberler (Houthi füzesi, Rusya-Ukrayna saldırıları) güvenli liman talebi yaratabilir, ancak ABD-Çin ticaret ateşkesinin uzatılması risk algısını azaltıyor ve bu etkiler sınırlı kalıyor.
 24.12 05:00 AF  KAPANDI GBPUSD short stop (gap): -0.75 USD (gölge hesap, bakiye 5.12)
 24.12 05:00 AD  KAPANDI GBPUSD short stop (gap): -1.09 USD (gölge hesap, bakiye 7.34)
+24.12 10:29 N  GPT news failed: OpenAI account problem: 429 credit_balance_exhausted: You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settin
+24.12 10:29 N  NEWS (43 new) score -0.25 conf 0.40: Faiz artırımı beklentilerinin güçlenmesi ve "yumuşak enflasyona rağmen faiz artırım bahisleri sürüyor" başlığı, reel faiz ve dolar tarafında altı baskılıyor. Savaş haberleri (Ukrayna Noel ateşkesi, İran savaşının petrol kârları) güvenli liman talebini sınırlı artırıyor; dolardaki duraklama ise kısa vadeli destek sağlıyor. Çelişkili ve büyük ölçüde fiyatlanmış haberler nedeniyle güven düşük.
 ```
 
 Günlük analiz raporları: `reports/` klasörü. Ayarlar: `config.yaml`.
