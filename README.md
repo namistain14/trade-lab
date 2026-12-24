@@ -1,7 +1,7 @@
 # trade-lab — SANAL işlem denemesi
 
 > ⚠️ Bu tamamen **sanal (paper) trading**. Hiçbir borsaya emir gitmez, gerçek para yoktur.
-> Son güncelleme: 24.12.2026 18:43 (İstanbul)
+> Son güncelleme: 24.12.2026 18:46 (İstanbul)
 
 ## Bot A — Kripto 1 saatlik trend (x1)
 
@@ -157,7 +157,6 @@ Son işlemler:
 ## Son olaylar
 
 ```
-24.12 18:16 B6  GPT cevap vermedi: OpenAI account problem: 429 credit_balance_exhausted: You have no credits remaining. Add credits to continue using the A
 24.12 18:16 B6  karar turu: Claude «Piyasa genelinde ılımlı ve istikrarlı bir yükseliş eğilimi var, teknoloji hisseleri öncülük ediyor.» / GPT «-»
 24.12 18:16 AF  Fable AAPL: işlem yok, bekle. Trend yukarı ama Noel arifesinde seans yaklaşık 2,5 saat sonra kapanıyor; 5 günlük zirve (345.89) hemen üstte ve 1.5R hedefe bu sürede ulaşm
 24.12 18:28 N  GPT news failed: OpenAI account problem: 429 credit_balance_exhausted: You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settin
@@ -172,6 +171,7 @@ Son işlemler:
 24.12 18:40 N  NEWS (7 new) score -0.25 conf 0.40: Fed faiz artırımı beklentileri yükselirken dolar yılın en iyi performansına yaklaşıyor ve tahvil getirileri sıkı politika beklentisiyle sabit seyrediyor; bu, altın için kısa vadede baskı yaratıyor. Savaş ve jeopolitik haberleri (Pakistan saldırısı, Ukrayna ateşkes ihlalleri, İran savaşı) güvenli liman talebini destekleyebilir, ancak çoğu fiyatlanmış veya eski; ABD-Çin ticaret ateşkesinin uzatılması ise risk iştahını artırarak güvenli liman etkisini sınırlıyor. Tatil öncesi düşük likidite nedeniyle sinyal zayıf.
 24.12 18:40 B6  GPT cevap vermedi: OpenAI account problem: 429 credit_balance_exhausted: You have no credits remaining. Add credits to continue using the A
 24.12 18:40 B6  karar turu: Claude «Piyasa ılımlı pozitif ve sakin bir seyir izliyor; şirkete özel haber akışı NVDA üzerinde baskı oluşturuyor.» / GPT «-»
+24.12 18:46 AF  Fable EURUSD: işlem yok, bekle. 1 saatlik 'düşüş trendi' etiketi eskimiş; fiyat yükselen dipler yapıyor, haberler dolar zayıflığını gösteriyor ve Noel arifesi ince likidite
 ```
 
 Günlük analiz raporları: `reports/` klasörü. Ayarlar: `config.yaml`.
