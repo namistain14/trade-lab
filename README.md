@@ -1,7 +1,7 @@
 # trade-lab — SANAL işlem denemesi
 
 > ⚠️ Bu tamamen **sanal (paper) trading**. Hiçbir borsaya emir gitmez, gerçek para yoktur.
-> Son güncelleme: 24.12.2026 23:52 (İstanbul)
+> Son güncelleme: 24.12.2026 23:55 (İstanbul)
 
 ## Bot A — Kripto 1 saatlik trend (x1)
 
@@ -142,7 +142,7 @@ Son işlemler:
 | Kazanma oranı | %0.0 | %35.7 |
 | Ödenen komisyon/spread | 0.00 $ | 0.00 $ |
 
-**Hesap değeri: 7.52 $** (başlangıç 10 $, -2.48 $ / %-24.80)
+**Hesap değeri: 7.51 $** (başlangıç 10 $, -2.49 $ / %-24.85)
 
 Açık pozisyonlar: NVDA long @ 140.72 (TP 142.69 / SL 139.66)
 
