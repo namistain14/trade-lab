@@ -236,10 +236,6 @@
   },
   "equity_curve": [
    [
-    1796296159,
-    5145.97
-   ],
-   [
     1796296339,
     5145.97
    ],
@@ -12234,6 +12230,10 @@
    [
     1798075300,
     5276.87
+   ],
+   [
+    1798075486,
+    5276.87
    ]
   ],
   "archive": [
@@ -15308,10 +15308,6 @@
   },
   "equity_curve": [
    [
-    1796296159,
-    4868.5
-   ],
-   [
     1796296339,
     4868.5
    ],
@@ -27306,15 +27302,19 @@
    [
     1798075300,
     4868.5
+   ],
+   [
+    1798075486,
+    4868.5
    ]
   ],
   "news": {
-   "score": -0.3,
+   "score": -0.35,
    "confidence": 0.5,
-   "reason": "S\u0131cak PCE enflasyonu Fed faiz art\u0131r\u0131m\u0131 beklentilerini g\u00fc\u00e7lendirdi\u011fi i\u00e7in alt\u0131n \u00fczerinde bask\u0131 var; \"Gold Slips As Traders Expect Further US Rate Hikes\" ve \"Spot Gold Tests Tuesday's Low\" ba\u015fl\u0131klar\u0131 bunu destekliyor. Buna kar\u015f\u0131n Ukrayna'daki f\u00fcze sald\u0131r\u0131lar\u0131 ve jeopolitik gerilim k\u00fc\u00e7\u00fck bir g\u00fcvenli liman talebi yaratabilir, ancak haberler \u00e7eli\u015fkili oldu\u011fu (FXStreet'te yumu\u015fak PCE sonras\u0131 toparlanma) ve bir k\u0131sm\u0131 zaten fiyatlanm\u0131\u015f oldu\u011fu i\u00e7in g\u00fcven orta d\u00fczeyde tutuldu.",
+   "reason": "Y\u00fcksek PCE enflasyonu ve Fed faiz art\u0131r\u0131m\u0131 beklentilerinin g\u00fc\u00e7lenmesi alt\u0131n i\u00e7in bask\u0131 yarat\u0131yor; ABD-\u00c7in ticaret ate\u015fkesinin uzat\u0131lmas\u0131 ve Ukrayna'da ge\u00e7ici Noel ate\u015fkesi jeopolitik g\u00fcvenli liman talebini azalt\u0131yor. Buna kar\u015f\u0131n alt\u0131n\u0131n 3600 dolar\u0131 \u00fczerinde toparlanmas\u0131 ve Rusya-Ukrayna gerilimlerinin s\u00fcrmesi d\u00fc\u015f\u00fc\u015f\u00fc s\u0131n\u0131rlayabilir, bu y\u00fczden g\u00fcven orta d\u00fczeyde.",
    "n": 45,
-   "ts": 1798074761980,
-   "new_headlines": 45,
+   "ts": 1798075481400,
+   "new_headlines": 4,
    "key_events": [
     "\u00c7ekirdek PCE %3,4 ile \u00fc\u00e7 y\u0131l\u0131n zirvesinde; Ocak faiz art\u0131r\u0131m\u0131 bahisleri y\u00fckseldi",
     "Dolar g\u00fc\u00e7leniyor; ABD verileri Fed faiz art\u0131r\u0131m\u0131 beklentilerini destekliyor",
@@ -27325,15 +27325,6 @@
    "score_note": "none"
   },
   "news_history": [
-   {
-    "ts": 1796166882761,
-    "score": -0.4,
-    "confidence": 0.5,
-    "reason": "Yeni JOLTS verisinin beklentileri a\u015fmas\u0131 dolar\u0131 yeni zirvelere ta\u015f\u0131yor ve Fed'in s\u0131k\u0131 kalaca\u011f\u0131 beklentisini g\u00fc\u00e7lendiriyor; getiriler y\u00fckselirken alt\u0131n 3.600 dolara do\u011fru geriliyor. Bu tablo k\u0131sa vadede alt\u0131n i\u00e7in bask\u0131lay\u0131c\u0131, ancak \u0130ran sava\u015f\u0131 ve ABD'de fon/kapanma tart\u0131\u015fmalar\u0131 gibi jeopolitik risk ba\u015fl\u0131klar\u0131 g\u00fcvenli liman talebini k\u0131smen destekleyebilece\u011finden etki s\u0131n\u0131rl\u0131 kalabilir.",
-    "new": 8,
-    "gpt_score": null,
-    "gpt_confidence": null
-   },
    {
     "ts": 1796167602337,
     "score": -0.6,
@@ -30024,21 +30015,32 @@
     "new": 45,
     "gpt_score": null,
     "gpt_confidence": null
+   },
+   {
+    "ts": 1798075481400,
+    "score": -0.35,
+    "confidence": 0.5,
+    "reason": "Y\u00fcksek PCE enflasyonu ve Fed faiz art\u0131r\u0131m\u0131 beklentilerinin g\u00fc\u00e7lenmesi alt\u0131n i\u00e7in bask\u0131 yarat\u0131yor; ABD-\u00c7in ticaret ate\u015fkesinin uzat\u0131lmas\u0131 ve Ukrayna'da ge\u00e7ici Noel ate\u015fkesi jeopolitik g\u00fcvenli liman talebini azalt\u0131yor. Buna kar\u015f\u0131n alt\u0131n\u0131n 3600 dolar\u0131 \u00fczerinde toparlanmas\u0131 ve Rusya-Ukrayna gerilimlerinin s\u00fcrmesi d\u00fc\u015f\u00fc\u015f\u00fc s\u0131n\u0131rlayabilir, bu y\u00fczden g\u00fcven orta d\u00fczeyde.",
+    "new": 4,
+    "gpt_score": null,
+    "gpt_confidence": null
    }
   ],
   "news_calls": {
    "date": "2026-12-24",
-   "n": 5
+   "n": 6
   },
   "news_seen": [
+   "Gold (XAU/USD) Price Forecast: Buyers Defend Support as Recovery Looms - FXEmpire",
+   "British Pound holds steady near 1.2750, elevated US inflation sustains Fed hike bets - FXStreet",
    "The First US-China Trade War - E-International Relations",
+   "Gold Rate Today In Maharashtra, December 24: Check 18K, 22K And 24K Gold Prices In Mumbai, Pune, Nagpur And Other Cities - NDTV Profit",
    "Finland shoots down suspect drone or missile in its airspace - The Japan Times",
    "Gold Rate Today, December 24: Check 24K, 18K, 22K Gold Prices In Mumbai, Hyderabad, Chennai, Bengaluru, Kochi And Other Indian Cities - NDTV Profit",
    "Gold Slips As Traders Expect Further US Rate Hikes - Finimize",
    "Letter to the Editor: A rushed war is a lost war - Enumclaw Courier-Herald",
    "US-China trade truce extended by six months",
    "Russian missile and drone attacks kill 17 in Ukraine ahead of ceasefire - KGW",
-   "Treasuries Steady as PCE Inflation Affirms Outlook for Fed Hikes - The Spokesman-Review",
    "PIMCO: U.S. inflation is nearing its peak, with a potential decline faster than expected. - \u5bcc\u9014\u725b\u725b",
    "In Brief: Saudi Arabia Explores Ballistic Missile Warning Satellite Purchase - Aviation Week",
    "American Century Short Duration Inflation Protection Bond Q3 2026 Commentary (APOIX) - Seeking Alpha",
@@ -30046,7 +30048,6 @@
    "How central bank communication can affect bond yields amid geopolitical uncertainty - CEPR",
    "Secretary of War Pete Hegseth joins Fort Bliss soldiers for holiday meal - El Paso Times",
    "European Aquatics Responds To EU Sanctions Against Russia - Swimming World",
-   "Gold (XAU/USD) Price Forecast: Buyers Defend Support as Recovery Looms - FXEmpire",
    "Gold News: Spot Gold Tests Tuesday\u2019s Low as Hot PCE Keeps Rate Hike Bets Firm - FXEmpire",
    "Pete Hegseth serves Christmas meals to Fort Bliss border troops - El Paso Times",
    "Russian missile attacks on Ukraine kill at least 20 people, hours before Christmas ceasefire - Reuters",
@@ -30057,6 +30058,7 @@
    "Robert Kiyosaki Told CNN in February 2009 to Look at \u2018Buying Gold if You Have a Lot of Money.\u2019 $100,000 in Gold the Next Day Grew to About $370,600 - 24/7 Wall St.",
    "Gasoline tempers monthly US PCE inflation, but price pressures remain elevated - Reuters",
    "NYC\u2019s prices grew much faster than US average \u2014 but one city\u2019s inflation was even worse - New York Post",
+   "Hillary Clinton Predicts Trump\u2019s Next War Is Just Weeks Away - The Daily Beast",
    "Severe weather sweeps across US on busiest travel day before Christmas",
    "Australian And New Zealand Dollars Slip As US Inflation Rises - Finimize",
    "Despite higher inflation than expected, experts say economy is growing at healthy clip - NPR",
@@ -30064,8 +30066,8 @@
    "Two-day Christmas ceasefire between Ukraine and Russia begins - BBC",
    "Russia Ukraine War Starlink - chronicleonline.com",
    "Gold recovers above $3,600 despite soft US PCE inflation data - FXStreet",
-   "U.S. sanctions lose force as North Korea, China, Russia, Iran align - NewsBreak: Local News & Alerts",
    "Australian Shares Set To Rise As Gold Prices Edge Higher - Finimize",
+   "U.S. sanctions lose force as North Korea, China, Russia, Iran align - upi",
    "Fried chicken, strawberry cake and a date: Christmas, Japanese style",
    "Why Sheikh Hasina's vow to return is dividing Bangladesh",
    "Perps roundup: Tech stocks climb even as inflation keeps Fed rate hikes in play - Kalshi News",
@@ -30073,14 +30075,10 @@
    "Ukraine takes out first Russian target with homegrown ballistic missile - Military Times",
    "The doctor taking on India's healthcare giants to save children",
    "SpaceX Admits Starlink Curbs That Hamper Ukraine's War Effort As Kyiv Challenges Their Legality - Radio Free Europe/Radio Liberty",
-   "Canadian Dollar to US Dollar Exchange Rate December 28 2026 - Robinhood",
-   "US judge rules part of Trump's ICC sanctions violates First Amendment - Anadolu Ajans\u0131",
-   "Euro to US Dollar Exchange Rate December 28 2026 - Robinhood"
+   "US judge rules part of Trump's ICC sanctions violates First Amendment - Anadolu Ajans\u0131"
   ]
  },
  "log": [
-  "18.12 11:57 N  NEWS (43 new) score -0.45 conf 0.60: Fed faiz art\u0131r\u0131m\u0131 beklentileri ve g\u00fc\u00e7lenen dolar alt\u0131n\u0131 bask\u0131l\u0131yor; g\u00fcm\u00fc\u015f ve alt\u0131n haftal\u0131k kay\u0131p y\u00f6n\u00fcnde, \"Gold Holds Above $3,650 as Rate-Hike Views Weigh\" gibi ba\u015fl\u0131klar negatif. \u0130ran sava\u015f\u0131 ve Ukrayna geli\u015fmeleri g\u00fcvenli liman talebini destekleyebilir, ancak bu haberler b\u00fcy\u00fck \u00f6l\u00e7\u00fcde fiyatlanm\u0131\u015f ve yeni bir t\u0131rman\u0131\u015f sinyali zay\u0131f, bu nedenle etkisi s\u0131n\u0131rl\u0131.",
-  "18.12 12:09 N  GPT news failed: OpenAI account problem: 429 credit_balance_exhausted: You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settin",
   "18.12 12:09 N  NEWS (7 new) score -0.10 conf 0.35: Haberlerin \u00e7o\u011fu eski veya zaten fiyatlanm\u0131\u015f; Fed faiz art\u0131r\u0131m\u0131 beklentileri ve \"Fed r\u00e9torique\" kaynakl\u0131 g\u00fc\u00e7l\u00fc dolar/g\u00fcm\u00fc\u015fteki d\u00fc\u015f\u00fc\u015f alt\u0131n i\u00e7in hafif negatif. Buna kar\u015f\u0131l\u0131k dolar\u0131n son saatlerde zay\u0131flamas\u0131 ve \u0130ran sava\u015f\u0131/jeopolitik risklerin s\u00fcrmesi k\u0131smen destekleyici oldu\u011fundan etki s\u0131n\u0131rl\u0131 ve kar\u0131\u015f\u0131k.",
   "18.12 12:17 AF  Fable GOLD: short dedi ama en k\u00fc\u00e7\u00fck i\u015flem bile risk s\u0131n\u0131r\u0131n\u0131 a\u015f\u0131yor, a\u00e7\u0131lmad\u0131",
   "18.12 12:17 AG  GPT cevap vermedi: OpenAI account problem: 429 credit_balance_exhausted: You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settin",
@@ -30378,7 +30376,9 @@
   "24.12 00:41 N  GPT news failed: OpenAI account problem: 429 credit_balance_exhausted: You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settin",
   "24.12 00:41 N  NEWS (17 new) score -0.60 conf 0.70: \u00c7ekirdek PCE enflasyonunun 3 y\u0131l\u0131n zirvesine \u00e7\u0131kmas\u0131 ve Ocak ay\u0131nda Fed faiz art\u0131r\u0131m\u0131 olas\u0131l\u0131\u011f\u0131n\u0131n %88'e y\u00fckselmesi, reel faiz beklentilerini yukar\u0131 iterek alt\u0131n i\u00e7in bask\u0131lay\u0131c\u0131. Dolar g\u00fc\u00e7leniyor ve alt\u0131n bir ayl\u0131k dip yak\u0131n\u0131nda; \u0130ran'da yeni sald\u0131r\u0131 plan\u0131 olmad\u0131\u011f\u0131 y\u00f6n\u00fcndeki a\u00e7\u0131klama da jeopolitik g\u00fcvenli liman talebini azalt\u0131yor. Gold Edges Higher gibi eski veya \u00e7eli\u015fkili ba\u015fl\u0131klar g\u00fcveni biraz d\u00fc\u015f\u00fcr\u00fcyor.",
   "24.12 04:12 N  GPT news failed: OpenAI account problem: 429 credit_balance_exhausted: You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settin",
-  "24.12 04:12 N  NEWS (45 new) score -0.30 conf 0.50: S\u0131cak PCE enflasyonu Fed faiz art\u0131r\u0131m\u0131 beklentilerini g\u00fc\u00e7lendirdi\u011fi i\u00e7in alt\u0131n \u00fczerinde bask\u0131 var; \"Gold Slips As Traders Expect Further US Rate Hikes\" ve \"Spot Gold Tests Tuesday's Low\" ba\u015fl\u0131klar\u0131 bunu destekliyor. Buna kar\u015f\u0131n Ukrayna'daki f\u00fcze sald\u0131r\u0131lar\u0131 ve jeopolitik gerilim k\u00fc\u00e7\u00fck bir g\u00fcvenli liman talebi yaratabilir, ancak haberler \u00e7eli\u015fkili oldu\u011fu (FXStreet'te yumu\u015fak PCE sonras\u0131 toparlanma) ve bir k\u0131sm\u0131 zaten fiyatlanm\u0131\u015f oldu\u011fu i\u00e7in g\u00fcven orta d\u00fczeyde tutuldu."
+  "24.12 04:12 N  NEWS (45 new) score -0.30 conf 0.50: S\u0131cak PCE enflasyonu Fed faiz art\u0131r\u0131m\u0131 beklentilerini g\u00fc\u00e7lendirdi\u011fi i\u00e7in alt\u0131n \u00fczerinde bask\u0131 var; \"Gold Slips As Traders Expect Further US Rate Hikes\" ve \"Spot Gold Tests Tuesday's Low\" ba\u015fl\u0131klar\u0131 bunu destekliyor. Buna kar\u015f\u0131n Ukrayna'daki f\u00fcze sald\u0131r\u0131lar\u0131 ve jeopolitik gerilim k\u00fc\u00e7\u00fck bir g\u00fcvenli liman talebi yaratabilir, ancak haberler \u00e7eli\u015fkili oldu\u011fu (FXStreet'te yumu\u015fak PCE sonras\u0131 toparlanma) ve bir k\u0131sm\u0131 zaten fiyatlanm\u0131\u015f oldu\u011fu i\u00e7in g\u00fcven orta d\u00fczeyde tutuldu.",
+  "24.12 04:24 N  GPT news failed: OpenAI account problem: 429 credit_balance_exhausted: You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settin",
+  "24.12 04:24 N  NEWS (4 new) score -0.35 conf 0.50: Y\u00fcksek PCE enflasyonu ve Fed faiz art\u0131r\u0131m\u0131 beklentilerinin g\u00fc\u00e7lenmesi alt\u0131n i\u00e7in bask\u0131 yarat\u0131yor; ABD-\u00c7in ticaret ate\u015fkesinin uzat\u0131lmas\u0131 ve Ukrayna'da ge\u00e7ici Noel ate\u015fkesi jeopolitik g\u00fcvenli liman talebini azalt\u0131yor. Buna kar\u015f\u0131n alt\u0131n\u0131n 3600 dolar\u0131 \u00fczerinde toparlanmas\u0131 ve Rusya-Ukrayna gerilimlerinin s\u00fcrmesi d\u00fc\u015f\u00fc\u015f\u00fc s\u0131n\u0131rlayabilir, bu y\u00fczden g\u00fcven orta d\u00fczeyde."
  ],
  "gold_big": {
   "account": {
@@ -30565,10 +30565,6 @@
   },
   "equity_curve": [
    [
-    1796296159,
-    4963.78
-   ],
-   [
     1796296339,
     4963.78
    ],
@@ -42562,6 +42558,10 @@
    ],
    [
     1798075300,
+    4963.78
+   ],
+   [
+    1798075486,
     4963.78
    ]
   ],
@@ -42677,10 +42677,6 @@
   },
   "equity_curve": [
    [
-    1796296159,
-    4975.18
-   ],
-   [
     1796296339,
     4975.18
    ],
@@ -54674,6 +54670,10 @@
    ],
    [
     1798075300,
+    4975.18
+   ],
+   [
+    1798075486,
     4975.18
    ]
   ],
@@ -54759,10 +54759,6 @@
   },
   "equity_curve": [
    [
-    1796296159,
-    4993.28
-   ],
-   [
     1796296339,
     4993.28
    ],
@@ -66756,6 +66752,10 @@
    ],
    [
     1798075300,
+    4993.28
+   ],
+   [
+    1798075486,
     4993.28
    ]
   ]
@@ -66966,10 +66966,6 @@
   },
   "equity_curve": [
    [
-    1796296159,
-    4969.22
-   ],
-   [
     1796296339,
     4969.22
    ],
@@ -78963,6 +78959,10 @@
    ],
    [
     1798075300,
+    4969.22
+   ],
+   [
+    1798075486,
     4969.22
    ]
   ],
@@ -83250,10 +83250,6 @@
    "last_check_ms": 0
   },
   "equity_curve": [
-   [
-    1796296159,
-    5297.35
-   ],
    [
     1796296339,
     5297.35
@@ -95249,6 +95245,10 @@
    [
     1798075300,
     4891.76
+   ],
+   [
+    1798075486,
+    4891.76
    ]
   ],
   "news_calls": {
@@ -96983,10 +96983,6 @@
    "equity": 124823.44
   },
   "equity_curve": [
-   [
-    1796296159,
-    128183.18
-   ],
    [
     1796296339,
     128183.18
@@ -108982,6 +108978,10 @@
    [
     1798075300,
     124823.44
+   ],
+   [
+    1798075486,
+    124823.44
    ]
   ],
   "open": {},
@@ -109164,10 +109164,6 @@
    "last_check_ms": 0
   },
   "equity_curve": [
-   [
-    1796296159,
-    4876.96
-   ],
    [
     1796296339,
     4876.96
@@ -121162,6 +121158,10 @@
    ],
    [
     1798075300,
+    4876.96
+   ],
+   [
+    1798075486,
     4876.96
    ]
   ],
@@ -121420,10 +121420,6 @@
   },
   "equity_curve": [
    [
-    1796296159,
-    100
-   ],
-   [
     1796296339,
     100
    ],
@@ -133417,6 +133413,10 @@
    ],
    [
     1798075300,
+    100
+   ],
+   [
+    1798075486,
     100
    ]
   ],
@@ -138129,6 +138129,10 @@
    [
     1798075300,
     5.87
+   ],
+   [
+    1798075486,
+    5.87
    ]
   ],
   "day": {
@@ -142262,6 +142266,10 @@
    ],
    [
     1798075300,
+    10
+   ],
+   [
+    1798075486,
     10
    ]
   ],
@@ -146536,6 +146544,10 @@
    ],
    [
     1798075300,
+    8.42
+   ],
+   [
+    1798075486,
     8.42
    ]
   ],

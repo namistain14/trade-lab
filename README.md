@@ -1,7 +1,7 @@
 # trade-lab — SANAL işlem denemesi
 
 > ⚠️ Bu tamamen **sanal (paper) trading**. Hiçbir borsaya emir gitmez, gerçek para yoktur.
-> Son güncelleme: 24.12.2026 04:21 (İstanbul)
+> Son güncelleme: 24.12.2026 04:24 (İstanbul)
 
 ## Bot A — Kripto 1 saatlik trend (x1)
 
@@ -35,7 +35,7 @@ Son işlemler:
 
 **Hesap değeri: 4,891.76 $** (başlangıç 5,000 $, -108.24 $ / %-2.16)
 
-Son haber analizi (24.12 04:12): Claude puan **-0.30**, güven 0.50 — Sıcak PCE enflasyonu Fed faiz artırımı beklentilerini güçlendirdiği için altın üzerinde baskı var; "Gold Slips As Traders Expect Further US Rate Hikes" ve "Spot Gold Tests Tuesday's Low" başlıkları bunu destekliyor. Buna karşın Ukrayna'daki füze saldırıları ve jeopolitik gerilim küçük bir güvenli liman talebi yaratabilir, ancak haberler çelişkili olduğu (FXStreet'te yumuşak PCE sonrası toparlanma) ve bir kısmı zaten fiyatlanmış olduğu için güven orta düzeyde tutuldu.
+Son haber analizi (24.12 04:24): Claude puan **-0.35**, güven 0.50 — Yüksek PCE enflasyonu ve Fed faiz artırımı beklentilerinin güçlenmesi altın için baskı yaratıyor; ABD-Çin ticaret ateşkesinin uzatılması ve Ukrayna'da geçici Noel ateşkesi jeopolitik güvenli liman talebini azaltıyor. Buna karşın altının 3600 doları üzerinde toparlanması ve Rusya-Ukrayna gerilimlerinin sürmesi düşüşü sınırlayabilir, bu yüzden güven orta düzeyde.
 
 Son işlemler:
 
@@ -157,8 +157,6 @@ Son işlemler:
 ## Son olaylar
 
 ```
-23.12 19:21 N  NEWS (6 new) score -0.50 conf 0.60: Çekirdek PCE yıllık %3,4 ile üç yılın zirvesinde, piyasalar Fed'in Ocak'ta faiz artırma ihtimalini fiyatlıyor ve dolar güçleniyor; bu da altın için baskılayıcı. Ukrayna ve İran'daki savaş haberleri ise sınırlı bir güvenli liman talebi sağlayabilir, ancak ana etki hawkish Fed ve dolar gücünden geliyor.
-23.12 19:21 B6  GPT cevap vermedi: OpenAI account problem: 429 credit_balance_exhausted: You have no credits remaining. Add credits to continue using the A
 23.12 19:21 B6  karar turu: Claude «Piyasa hafif pozitif ve sakin seyrediyor; teknoloji öncülük ediyor, bu yüzden taze şirket haberleri olan TSLA ve NVDA'da long pozisyon tercih ediliyor.» / GPT «-»
 23.12 23:53 N  GPT news failed: OpenAI account problem: 429 credit_balance_exhausted: You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settin
 23.12 23:53 N  NEWS (45 new) score -0.60 conf 0.70: Sıcak PCE enflasyonu ve Fed faiz artırımı bahislerinin yükselmesi (Ocak'ta %88 olasılık) reel faiz ve doları destekleyerek altın için net olarak baskılayıcı. Altın zaten üst üste düşüyor ve "spot altın Salı dip seviyesini test ediyor" haberi momentumun aşağı yönlü olduğunu gösteriyor. İran'da yeni saldırı planı olmadığı yönündeki açıklama jeopolitik risk primini de azaltıyor; buna karşın savaş haberleri sürdüğü için güvenli liman talebi tamamen yok sayılamaz, bu da güveni biraz sınırlıyor.
@@ -172,6 +170,8 @@ Son işlemler:
 24.12 00:41 N  NEWS (17 new) score -0.60 conf 0.70: Çekirdek PCE enflasyonunun 3 yılın zirvesine çıkması ve Ocak ayında Fed faiz artırımı olasılığının %88'e yükselmesi, reel faiz beklentilerini yukarı iterek altın için baskılayıcı. Dolar güçleniyor ve altın bir aylık dip yakınında; İran'da yeni saldırı planı olmadığı yönündeki açıklama da jeopolitik güvenli liman talebini azaltıyor. Gold Edges Higher gibi eski veya çelişkili başlıklar güveni biraz düşürüyor.
 24.12 04:12 N  GPT news failed: OpenAI account problem: 429 credit_balance_exhausted: You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settin
 24.12 04:12 N  NEWS (45 new) score -0.30 conf 0.50: Sıcak PCE enflasyonu Fed faiz artırımı beklentilerini güçlendirdiği için altın üzerinde baskı var; "Gold Slips As Traders Expect Further US Rate Hikes" ve "Spot Gold Tests Tuesday's Low" başlıkları bunu destekliyor. Buna karşın Ukrayna'daki füze saldırıları ve jeopolitik gerilim küçük bir güvenli liman talebi yaratabilir, ancak haberler çelişkili olduğu (FXStreet'te yumuşak PCE sonrası toparlanma) ve bir kısmı zaten fiyatlanmış olduğu için güven orta düzeyde tutuldu.
+24.12 04:24 N  GPT news failed: OpenAI account problem: 429 credit_balance_exhausted: You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settin
+24.12 04:24 N  NEWS (4 new) score -0.35 conf 0.50: Yüksek PCE enflasyonu ve Fed faiz artırımı beklentilerinin güçlenmesi altın için baskı yaratıyor; ABD-Çin ticaret ateşkesinin uzatılması ve Ukrayna'da geçici Noel ateşkesi jeopolitik güvenli liman talebini azaltıyor. Buna karşın altının 3600 doları üzerinde toparlanması ve Rusya-Ukrayna gerilimlerinin sürmesi düşüşü sınırlayabilir, bu yüzden güven orta düzeyde.
 ```
 
 Günlük analiz raporları: `reports/` klasörü. Ayarlar: `config.yaml`.
