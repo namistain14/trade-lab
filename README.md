@@ -1,7 +1,7 @@
 # trade-lab — SANAL işlem denemesi
 
 > ⚠️ Bu tamamen **sanal (paper) trading**. Hiçbir borsaya emir gitmez, gerçek para yoktur.
-> Son güncelleme: 24.12.2026 04:33 (İstanbul)
+> Son güncelleme: 24.12.2026 04:36 (İstanbul)
 
 ## Bot A — Kripto 1 saatlik trend (x1)
 
@@ -35,7 +35,7 @@ Son işlemler:
 
 **Hesap değeri: 4,891.76 $** (başlangıç 5,000 $, -108.24 $ / %-2.16)
 
-Son haber analizi (24.12 04:24): Claude puan **-0.35**, güven 0.50 — Yüksek PCE enflasyonu ve Fed faiz artırımı beklentilerinin güçlenmesi altın için baskı yaratıyor; ABD-Çin ticaret ateşkesinin uzatılması ve Ukrayna'da geçici Noel ateşkesi jeopolitik güvenli liman talebini azaltıyor. Buna karşın altının 3600 doları üzerinde toparlanması ve Rusya-Ukrayna gerilimlerinin sürmesi düşüşü sınırlayabilir, bu yüzden güven orta düzeyde.
+Son haber analizi (24.12 04:36): Claude puan **-0.30**, güven 0.50 — Sıcak PCE ve ABD enflasyonu Fed faiz artırımı beklentilerini canlı tutuyor, dolar Fed beklentileriyle destek buluyor; bu, altın için 1-4 saatlik görünümde baskı yaratıyor. Ukrayna'daki çatışmalar ve Çin-ABD ticaret ateşkesinin uzatılması jeopolitik korku talebini sınırlıyor; Trump'ın Fed'e düşük faiz çağrısı ise uzun vadede destekleyici ama kısa vadede etkisi sınırlı.
 
 Son işlemler:
 
@@ -110,7 +110,7 @@ Son işlemler:
 | Kazanma oranı | %0.0 | %12.5 |
 | Ödenen komisyon/spread | 0.00 $ | 0.00 $ |
 
-**Hesap değeri: 5.82 $** (başlangıç 10 $, -4.18 $ / %-41.83)
+**Hesap değeri: 5.78 $** (başlangıç 10 $, -4.22 $ / %-42.24)
 
 Açık pozisyonlar: GBPUSD short @ 1.28 (TP 1.27 / SL 1.28)
 
@@ -144,7 +144,7 @@ Son işlemler:
 | Kazanma oranı | %0.0 | %38.5 |
 | Ödenen komisyon/spread | 0.00 $ | 0.00 $ |
 
-**Hesap değeri: 8.35 $** (başlangıç 10 $, -1.65 $ / %-16.51)
+**Hesap değeri: 8.29 $** (başlangıç 10 $, -1.71 $ / %-17.10)
 
 Açık pozisyonlar: GBPUSD short @ 1.28 (TP 1.27 / SL 1.28)
 
@@ -161,8 +161,6 @@ Son işlemler:
 ## Son olaylar
 
 ```
-24.12 00:05 N  GPT news failed: OpenAI account problem: 429 credit_balance_exhausted: You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settin
-24.12 00:05 N  NEWS (10 new) score -0.45 conf 0.60: Sıcak PCE enflasyonu Ocak'ta faiz artırımı olasılığını (%88) yükseltti ve dolar güçleniyor; bu, reel faiz ve dolar kanallarıyla altın için baskılayıcı. Jeopolitik tarafta İran'a yeni saldırı planı olmadığı yönündeki açıklama güvenli liman talebini sınırlıyor. Altın dip bölgesinde toparlanma sinyali verse de, yıl sonu düşük likidite ve çelişkili haberler güveni sınırlıyor.
 24.12 00:17 N  GPT news failed: OpenAI account problem: 429 credit_balance_exhausted: You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settin
 24.12 00:17 N  NEWS (12 new) score -0.60 conf 0.65: Çekirdek PCE'nin Kasım'da %3,4'e (üç yıllık zirve) yükselmesi, Ocak ayında faiz artırımı olasılığını (%88) yukarı çekti ve doların güçlenmesine yol açtı; bu da altın üzerinde baskı oluşturuyor. Altın bir aylık dibe yakın işlem görüyor; savaş haberleri (İran, Ukrayna) ise güvenli liman talebi yaratmadığı için sınırlı bir destek sağlıyor.
 24.12 00:29 N  GPT news failed: OpenAI account problem: 429 credit_balance_exhausted: You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settin
@@ -176,6 +174,8 @@ Son işlemler:
 24.12 04:31 AF  Fable SİNYAL GBPUSD SATIŞ @ 1.27529 (stop %0.15, hedef %0.25, güven 0.55, risk 0.69 USD): 1 saatlik trend aşağı, fiyat 1s EMA50 (1.2768) altında ve sıcak PCE verisi ile Fed faiz artışı beklentisi doları destekliyor; stop 12 saatli
 24.12 04:31 AG  GPT cevap vermedi: OpenAI account problem: 429 credit_balance_exhausted: You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settin
 24.12 04:31 AD  DeepSeek SİNYAL GBPUSD SATIŞ @ 1.27529 (stop %0.15, hedef %0.26, güven 0.62, risk 0.99 USD): 1 saatlik düşüş trendi ve 15 dakikalık toparlanmanın başarısız olması, güçlü USD haber akışıyla birleşiyor; 1.2772 üzeri stop ile 1.2720 hed
+24.12 04:36 N  GPT news failed: OpenAI account problem: 429 credit_balance_exhausted: You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settin
+24.12 04:36 N  NEWS (8 new) score -0.30 conf 0.50: Sıcak PCE ve ABD enflasyonu Fed faiz artırımı beklentilerini canlı tutuyor, dolar Fed beklentileriyle destek buluyor; bu, altın için 1-4 saatlik görünümde baskı yaratıyor. Ukrayna'daki çatışmalar ve Çin-ABD ticaret ateşkesinin uzatılması jeopolitik korku talebini sınırlıyor; Trump'ın Fed'e düşük faiz çağrısı ise uzun vadede destekleyici ama kısa vadede etkisi sınırlı.
 ```
 
 Günlük analiz raporları: `reports/` klasörü. Ayarlar: `config.yaml`.
