@@ -1,7 +1,7 @@
 # trade-lab — SANAL işlem denemesi
 
 > ⚠️ Bu tamamen **sanal (paper) trading**. Hiçbir borsaya emir gitmez, gerçek para yoktur.
-> Son güncelleme: 25.12.2026 23:38 (İstanbul)
+> Son güncelleme: 25.12.2026 23:41 (İstanbul)
 
 ## Bot A — Kripto 1 saatlik trend (x1)
 
@@ -35,7 +35,7 @@ Son işlemler:
 
 **Hesap değeri: 4,891.76 $** (başlangıç 5,000 $, -108.24 $ / %-2.16)
 
-Son haber analizi (25.12 23:29): Claude puan **-0.10**, güven 0.35 — Finlandiya'nın Rus seyir füzesini düşürmesi ve İran savaşına dair tehditler jeopolitik risk yaratıp altın için hafif destekleyici olabilir. Ancak "ABD faiz artırımı bahisleri doları destekliyor" başlığı ve Trump'ın Fed'i faiz artırımı tartışmasına çekmesi, reel faiz ve dolar tarafında altı baskılıyor. Gün Noel nedeniyle düşük likiditeli olduğu için etki sınırlı ve belirsiz kalıyor.
+Son haber analizi (25.12 23:41): Claude puan **-0.15**, güven 0.30 — Yeni başlıkların çoğu Noel günü haberleri ve düşük etkili; Finlandiya'nın Rus füzesini düşürmesi ve İran tehditleri kısa vadeli güvenli liman talebini hafif destekleyebilir. Ancak gold'un üç haftanın dibine yakın düştüğü ve ABD faiz artırım beklentilerinin doları desteklediği haber (17:53 UTC) baskın tabloyu oluşturuyor, bu da hafif negatif bir eğilim veriyor; düşük likidite ve eski haberlerin fiyatlanmış olması güveni sınırlıyor.
 
 Son işlemler:
 
@@ -157,8 +157,6 @@ Son işlemler:
 ## Son olaylar
 
 ```
-25.12 17:58 N  GPT news failed: OpenAI account problem: 429 credit_balance_exhausted: You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settin
-25.12 17:58 N  NEWS (5 new) score +0.10 conf 0.30: Finlandiya'nın Rus Kh-101 seyir füzesini düşürmesi ve NATO'nun tepkisi sınırlı bir jeopolitik risk artışı olarak altı hafif destekleyebilir. Ancak Zelenskiy'nin Ocak 8'e kadar ateşkes çağrısı ve "Fed faiz artırımları altın fiyatını baskılıyor" başlığı bu etkiyi dengeliyor; Noel gününün düşük likiditesi de hareketi sınırlayabilir.
 25.12 18:10 N  GPT news failed: OpenAI account problem: 429 credit_balance_exhausted: You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settin
 25.12 18:10 N  NEWS (15 new) score +0.08 conf 0.30: Finlandiya'nın Rus Kh-101 seyir füzesini düşürmesi jeopolitik gerilimi hafifçe artırarak sınırlı güvenli liman talebini destekliyor; ancak haber büyük ölçüde fiyatlanmış durumda. Zelensky'nin 8 Ocak'a kadar ateşkes çağrısı ve Fed sıkılaştırma beklentisi gibi unsurlar bu etkiyi dengeliyor, bu nedenle etki hafif pozitif ama düşük güvenle değerlendiriliyor.
 25.12 18:22 N  GPT news failed: OpenAI account problem: 429 credit_balance_exhausted: You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settin
@@ -172,6 +170,8 @@ Son işlemler:
 25.12 23:17 N  NEWS (43 new) score -0.15 conf 0.35: Finlandiya'nın Rus seyir füzesini düşürmesi jeopolitik risk yaratıyor ve sınırlı bir güvenli liman talebi destekleyebilir. Ancak "Gold Falls To Near Three-Week Low" başlığı, faiz artırımı beklentilerinin doların güçlenmesine yol açtığını gösteriyor; bu da altın için olumsuz. Ayrıca Noel gününde likidite düşük ve haberlerin çoğu tekrar eden fiyat tahmini içerik olduğundan güven düşük.
 25.12 23:29 N  GPT news failed: OpenAI account problem: 429 credit_balance_exhausted: You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settin
 25.12 23:29 N  NEWS (4 new) score -0.10 conf 0.35: Finlandiya'nın Rus seyir füzesini düşürmesi ve İran savaşına dair tehditler jeopolitik risk yaratıp altın için hafif destekleyici olabilir. Ancak "ABD faiz artırımı bahisleri doları destekliyor" başlığı ve Trump'ın Fed'i faiz artırımı tartışmasına çekmesi, reel faiz ve dolar tarafında altı baskılıyor. Gün Noel nedeniyle düşük likiditeli olduğu için etki sınırlı ve belirsiz kalıyor.
+25.12 23:41 N  GPT news failed: OpenAI account problem: 429 credit_balance_exhausted: You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settin
+25.12 23:41 N  NEWS (6 new) score -0.15 conf 0.30: Yeni başlıkların çoğu Noel günü haberleri ve düşük etkili; Finlandiya'nın Rus füzesini düşürmesi ve İran tehditleri kısa vadeli güvenli liman talebini hafif destekleyebilir. Ancak gold'un üç haftanın dibine yakın düştüğü ve ABD faiz artırım beklentilerinin doları desteklediği haber (17:53 UTC) baskın tabloyu oluşturuyor, bu da hafif negatif bir eğilim veriyor; düşük likidite ve eski haberlerin fiyatlanmış olması güveni sınırlıyor.
 ```
 
 Günlük analiz raporları: `reports/` klasörü. Ayarlar: `config.yaml`.
