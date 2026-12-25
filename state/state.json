@@ -236,10 +236,6 @@
   },
   "equity_curve": [
    [
-    1796317922,
-    5145.97
-   ],
-   [
     1796318102,
     5145.97
    ],
@@ -12234,6 +12230,10 @@
    [
     1798231830,
     5276.87
+   ],
+   [
+    1798232016,
+    5276.87
    ]
   ],
   "archive": [
@@ -15308,10 +15308,6 @@
   },
   "equity_curve": [
    [
-    1796317922,
-    4868.5
-   ],
-   [
     1796318102,
     4868.5
    ],
@@ -27306,15 +27302,19 @@
    [
     1798231830,
     4868.5
+   ],
+   [
+    1798232016,
+    4868.5
    ]
   ],
   "news": {
-   "score": -0.15,
+   "score": 0.1,
    "confidence": 0.3,
-   "reason": "Yeni ba\u015fl\u0131klar\u0131n \u00e7o\u011fu Noel g\u00fcn\u00fc haberleri ve d\u00fc\u015f\u00fck etkili; Finlandiya'n\u0131n Rus f\u00fczesini d\u00fc\u015f\u00fcrmesi ve \u0130ran tehditleri k\u0131sa vadeli g\u00fcvenli liman talebini hafif destekleyebilir. Ancak gold'un \u00fc\u00e7 haftan\u0131n dibine yak\u0131n d\u00fc\u015ft\u00fc\u011f\u00fc ve ABD faiz art\u0131r\u0131m beklentilerinin dolar\u0131 destekledi\u011fi haber (17:53 UTC) bask\u0131n tabloyu olu\u015fturuyor, bu da hafif negatif bir e\u011filim veriyor; d\u00fc\u015f\u00fck likidite ve eski haberlerin fiyatlanm\u0131\u015f olmas\u0131 g\u00fcveni s\u0131n\u0131rl\u0131yor.",
+   "reason": "Finlandiya'n\u0131n Rus f\u00fczesini d\u00fc\u015f\u00fcrmesi ve \u0130ran'la sava\u015f\u0131n yeniden ba\u015flayabilece\u011fi uyar\u0131lar\u0131 jeopolitik risk primini hafif\u00e7e destekliyor. Ancak alt\u0131n \u00fczerindeki etki s\u0131n\u0131rl\u0131; 17:53 UTC tarihli \"ABD faiz art\u0131r\u0131m beklentileri dolar\u0131 destekliyor, alt\u0131n \u00fc\u00e7 haftan\u0131n dibine yak\u0131n\" haberi ve Fed'in faiz art\u0131r\u0131m tart\u0131\u015fmas\u0131 bask\u0131c\u0131. Haberler a\u011f\u0131rl\u0131kl\u0131 olarak eski veya fiyatlanm\u0131\u015f nitelikte, bu y\u00fczden g\u00fcven d\u00fc\u015f\u00fck.",
    "n": 45,
-   "ts": 1798231294493,
-   "new_headlines": 6,
+   "ts": 1798232013748,
+   "new_headlines": 3,
    "key_events": [
     "Fed faiz art\u0131r\u0131m\u0131 beklentileri s\u00fcr\u00fcyor (s\u0131k\u0131 enflasyon), alt\u0131n i\u00e7in bask\u0131lay\u0131c\u0131",
     "Alt\u0131n \u00fcst \u00fcste \u00fc\u00e7\u00fcnc\u00fc haftal\u0131k kay\u0131p e\u011filiminde",
@@ -27325,15 +27325,6 @@
    "score_note": "none"
   },
   "news_history": [
-   {
-    "ts": 1796193845036,
-    "score": -0.5,
-    "confidence": 0.6,
-    "reason": "Haberlerin \u00e7o\u011fu s\u0131k\u0131la\u015fma beklentilerini ve g\u00fc\u00e7l\u00fc dolar\u0131 \u00f6ne \u00e7\u0131kar\u0131yor: Fed'in \u015fahin duru\u015fu, Ekim enflasyonunun Aral\u0131k faiz art\u0131r\u0131m\u0131n\u0131 desteklemesi ve dolar/yen'in g\u00fc\u00e7lenmesi alt\u0131n i\u00e7in olumsuz. \u0130ran sava\u015f\u0131 ve petrol risk primi k\u0131smen destekleyici olsa da bu etki bask\u0131n de\u011fil; ayr\u0131ca alt\u0131n\u0131n $3.571 deste\u011fine yakla\u015fmas\u0131 ve d\u00fc\u015f\u00fc\u015f haberleri k\u0131sa vadeli bask\u0131y\u0131 g\u00f6steriyor.",
-    "new": 11,
-    "gpt_score": null,
-    "gpt_confidence": null
-   },
    {
     "ts": 1796194565535,
     "score": -0.5,
@@ -30024,15 +30015,27 @@
     "new": 6,
     "gpt_score": null,
     "gpt_confidence": null
+   },
+   {
+    "ts": 1798232013748,
+    "score": 0.1,
+    "confidence": 0.3,
+    "reason": "Finlandiya'n\u0131n Rus f\u00fczesini d\u00fc\u015f\u00fcrmesi ve \u0130ran'la sava\u015f\u0131n yeniden ba\u015flayabilece\u011fi uyar\u0131lar\u0131 jeopolitik risk primini hafif\u00e7e destekliyor. Ancak alt\u0131n \u00fczerindeki etki s\u0131n\u0131rl\u0131; 17:53 UTC tarihli \"ABD faiz art\u0131r\u0131m beklentileri dolar\u0131 destekliyor, alt\u0131n \u00fc\u00e7 haftan\u0131n dibine yak\u0131n\" haberi ve Fed'in faiz art\u0131r\u0131m tart\u0131\u015fmas\u0131 bask\u0131c\u0131. Haberler a\u011f\u0131rl\u0131kl\u0131 olarak eski veya fiyatlanm\u0131\u015f nitelikte, bu y\u00fczden g\u00fcven d\u00fc\u015f\u00fck.",
+    "new": 3,
+    "gpt_score": null,
+    "gpt_confidence": null
    }
   ],
   "news_calls": {
    "date": "2026-12-25",
-   "n": 21
+   "n": 22
   },
   "news_seen": [
+   "Gold vs. Silver: Which Precious Metal Will Outperform in 2027? - FXEmpire",
+   "Coinbase Expects Federal Reserve Interest Rates and Quantum Computing Security to Impact Bitcoin Price in 2027 - Crowdfund Insider",
+   "Russia Slashes Anti-Poverty Funding by Two-Thirds, Prioritizes Ukraine War Veterans - UNITED24 Media",
+   "Finnish president says downed object probably Russian missile - wng.org",
    "Trump vs. the Fed: How Much Could America Save on Its $40.8T Debt? - Coinpaper",
-   "Iran Threatens to Destroy US AI Infrastructure If War Resumes - Caspian Post",
    "Neither at war nor at peace, NATO weighs security needs on its eastern flank as new challenges loom - Japan Today",
    "The Market That Underpins Global Finance Begins to Show Strain - International Business Times",
    "As Trump again threatens Iran, what are the war\u2019s prospects in 2027? - Al Jazeera",
@@ -30069,18 +30072,13 @@
    "Paws of War reunites Long Island Army veteran with cats in new home for Christmas - FOX 5 New York",
    "Wall Street Banks See Gold Rising More Than 20% Next Year - \ud30c\uc774\ub0b8\uc15c\ub274\uc2a4",
    "Gold Falls To Near Three-Week Low As US Rate Hike Bets Support Dollar - BW Businessworld",
-   "Gold vs. Silver: Which Precious Metal Will Outperform in 2027? - FXEmpire",
    "EU Council President affirms solidarity with Finland after Russian cruise missile incident - EUalive",
    "Gold Rate Today in Tikamgarh (25 Dec 2026) - Kotak Neo",
    "Why Iran\u2019s Missile Threats Could Backfire in Europe - The Geopolitics",
-   "Russia\u2019s Full-Scale War Has Damaged Nearly 5,000 Kyiv Residential Buildings Since 2022 - UNITED24 Media",
-   "Gold Rate Today in Alirajpur (25 Dec 2026) - Kotak Neo",
-   "Gold Rate Today in Haryana, 25 Dec 2026 - Live 18K, 22K & 24K Gold Prices - Kotak Neo"
+   "Russia\u2019s Full-Scale War Has Damaged Nearly 5,000 Kyiv Residential Buildings Since 2022 - UNITED24 Media"
   ]
  },
  "log": [
-  "20.12 23:52 ERROR B5P: No market data for BZ=F: https://query2.finance.yahoo.com: HTTP 200 {\"chart\":{\"result\":[{\"meta\":{\"currency\":\"USD\",\"symbol\":\"BZ=F\",\"exchangeName\":\"NYM\",\"isCMEFuture\":true,\"fullExchangeName\"",
-  "20.12 23:55 ERROR B5P: No market data for BZ=F: https://query2.finance.yahoo.com: HTTP 200 {\"chart\":{\"result\":[{\"meta\":{\"currency\":\"USD\",\"symbol\":\"BZ=F\",\"exchangeName\":\"NYM\",\"isCMEFuture\":true,\"fullExchangeName\"",
   "20.12 23:58 ERROR B5P: No market data for BZ=F: https://query2.finance.yahoo.com: HTTP 200 {\"chart\":{\"result\":[{\"meta\":{\"currency\":\"USD\",\"symbol\":\"BZ=F\",\"exchangeName\":\"NYM\",\"isCMEFuture\":true,\"fullExchangeName\"",
   "21.12 03:17 AF  Fable GOLD: i\u015flem yok, bekle. 1 saatlik trend a\u015fa\u011f\u0131 ve dolar g\u00fc\u00e7l\u00fc olsa da fiyat hafta a\u00e7\u0131l\u0131\u015f\u0131nda sert bir s\u0131\u00e7ramayla 1s EMA50'nin \u00fcst\u00fcne \u00e7\u0131k\u0131p 16 saatin en y\u00fcksek kapan\u0131",
   "21.12 03:17 AG  GPT cevap vermedi: OpenAI account problem: 429 credit_balance_exhausted: You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settin",
@@ -30378,7 +30376,9 @@
   "25.12 23:29 N  GPT news failed: OpenAI account problem: 429 credit_balance_exhausted: You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settin",
   "25.12 23:29 N  NEWS (4 new) score -0.10 conf 0.35: Finlandiya'n\u0131n Rus seyir f\u00fczesini d\u00fc\u015f\u00fcrmesi ve \u0130ran sava\u015f\u0131na dair tehditler jeopolitik risk yarat\u0131p alt\u0131n i\u00e7in hafif destekleyici olabilir. Ancak \"ABD faiz art\u0131r\u0131m\u0131 bahisleri dolar\u0131 destekliyor\" ba\u015fl\u0131\u011f\u0131 ve Trump'\u0131n Fed'i faiz art\u0131r\u0131m\u0131 tart\u0131\u015fmas\u0131na \u00e7ekmesi, reel faiz ve dolar taraf\u0131nda alt\u0131 bask\u0131l\u0131yor. G\u00fcn Noel nedeniyle d\u00fc\u015f\u00fck likiditeli oldu\u011fu i\u00e7in etki s\u0131n\u0131rl\u0131 ve belirsiz kal\u0131yor.",
   "25.12 23:41 N  GPT news failed: OpenAI account problem: 429 credit_balance_exhausted: You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settin",
-  "25.12 23:41 N  NEWS (6 new) score -0.15 conf 0.30: Yeni ba\u015fl\u0131klar\u0131n \u00e7o\u011fu Noel g\u00fcn\u00fc haberleri ve d\u00fc\u015f\u00fck etkili; Finlandiya'n\u0131n Rus f\u00fczesini d\u00fc\u015f\u00fcrmesi ve \u0130ran tehditleri k\u0131sa vadeli g\u00fcvenli liman talebini hafif destekleyebilir. Ancak gold'un \u00fc\u00e7 haftan\u0131n dibine yak\u0131n d\u00fc\u015ft\u00fc\u011f\u00fc ve ABD faiz art\u0131r\u0131m beklentilerinin dolar\u0131 destekledi\u011fi haber (17:53 UTC) bask\u0131n tabloyu olu\u015fturuyor, bu da hafif negatif bir e\u011filim veriyor; d\u00fc\u015f\u00fck likidite ve eski haberlerin fiyatlanm\u0131\u015f olmas\u0131 g\u00fcveni s\u0131n\u0131rl\u0131yor."
+  "25.12 23:41 N  NEWS (6 new) score -0.15 conf 0.30: Yeni ba\u015fl\u0131klar\u0131n \u00e7o\u011fu Noel g\u00fcn\u00fc haberleri ve d\u00fc\u015f\u00fck etkili; Finlandiya'n\u0131n Rus f\u00fczesini d\u00fc\u015f\u00fcrmesi ve \u0130ran tehditleri k\u0131sa vadeli g\u00fcvenli liman talebini hafif destekleyebilir. Ancak gold'un \u00fc\u00e7 haftan\u0131n dibine yak\u0131n d\u00fc\u015ft\u00fc\u011f\u00fc ve ABD faiz art\u0131r\u0131m beklentilerinin dolar\u0131 destekledi\u011fi haber (17:53 UTC) bask\u0131n tabloyu olu\u015fturuyor, bu da hafif negatif bir e\u011filim veriyor; d\u00fc\u015f\u00fck likidite ve eski haberlerin fiyatlanm\u0131\u015f olmas\u0131 g\u00fcveni s\u0131n\u0131rl\u0131yor.",
+  "25.12 23:53 N  GPT news failed: OpenAI account problem: 429 credit_balance_exhausted: You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settin",
+  "25.12 23:53 N  NEWS (3 new) score +0.10 conf 0.30: Finlandiya'n\u0131n Rus f\u00fczesini d\u00fc\u015f\u00fcrmesi ve \u0130ran'la sava\u015f\u0131n yeniden ba\u015flayabilece\u011fi uyar\u0131lar\u0131 jeopolitik risk primini hafif\u00e7e destekliyor. Ancak alt\u0131n \u00fczerindeki etki s\u0131n\u0131rl\u0131; 17:53 UTC tarihli \"ABD faiz art\u0131r\u0131m beklentileri dolar\u0131 destekliyor, alt\u0131n \u00fc\u00e7 haftan\u0131n dibine yak\u0131n\" haberi ve Fed'in faiz art\u0131r\u0131m tart\u0131\u015fmas\u0131 bask\u0131c\u0131. Haberler a\u011f\u0131rl\u0131kl\u0131 olarak eski veya fiyatlanm\u0131\u015f nitelikte, bu y\u00fczden g\u00fcven d\u00fc\u015f\u00fck."
  ],
  "gold_big": {
   "account": {
@@ -30565,10 +30565,6 @@
   },
   "equity_curve": [
    [
-    1796317922,
-    4963.78
-   ],
-   [
     1796318102,
     4963.78
    ],
@@ -42562,6 +42558,10 @@
    ],
    [
     1798231830,
+    4963.78
+   ],
+   [
+    1798232016,
     4963.78
    ]
   ],
@@ -42677,10 +42677,6 @@
   },
   "equity_curve": [
    [
-    1796317922,
-    4975.18
-   ],
-   [
     1796318102,
     4975.18
    ],
@@ -54674,6 +54670,10 @@
    ],
    [
     1798231830,
+    4975.18
+   ],
+   [
+    1798232016,
     4975.18
    ]
   ],
@@ -54759,10 +54759,6 @@
   },
   "equity_curve": [
    [
-    1796317922,
-    4993.28
-   ],
-   [
     1796318102,
     4993.28
    ],
@@ -66756,6 +66752,10 @@
    ],
    [
     1798231830,
+    4993.28
+   ],
+   [
+    1798232016,
     4993.28
    ]
   ]
@@ -66966,10 +66966,6 @@
   },
   "equity_curve": [
    [
-    1796317922,
-    4969.22
-   ],
-   [
     1796318102,
     4969.22
    ],
@@ -78963,6 +78959,10 @@
    ],
    [
     1798231830,
+    4969.22
+   ],
+   [
+    1798232016,
     4969.22
    ]
   ],
@@ -83250,10 +83250,6 @@
    "last_check_ms": 0
   },
   "equity_curve": [
-   [
-    1796317922,
-    5297.35
-   ],
    [
     1796318102,
     5297.35
@@ -95249,6 +95245,10 @@
    [
     1798231830,
     4891.76
+   ],
+   [
+    1798232016,
+    4891.76
    ]
   ],
   "news_calls": {
@@ -96983,10 +96983,6 @@
    "equity": 124823.44
   },
   "equity_curve": [
-   [
-    1796317922,
-    128183.18
-   ],
    [
     1796318102,
     128183.18
@@ -108982,6 +108978,10 @@
    [
     1798231830,
     124823.44
+   ],
+   [
+    1798232016,
+    124823.44
    ]
   ],
   "open": {},
@@ -109164,10 +109164,6 @@
    "last_check_ms": 0
   },
   "equity_curve": [
-   [
-    1796317922,
-    4876.96
-   ],
    [
     1796318102,
     4876.96
@@ -121162,6 +121158,10 @@
    ],
    [
     1798231830,
+    4876.96
+   ],
+   [
+    1798232016,
     4876.96
    ]
   ],
@@ -121420,10 +121420,6 @@
   },
   "equity_curve": [
    [
-    1796317922,
-    100
-   ],
-   [
     1796318102,
     100
    ],
@@ -133417,6 +133413,10 @@
    ],
    [
     1798231830,
+    100
+   ],
+   [
+    1798232016,
     100
    ]
   ],
@@ -138706,6 +138706,10 @@
    [
     1798231830,
     6.1
+   ],
+   [
+    1798232016,
+    6.1
    ]
   ],
   "day": {
@@ -143378,6 +143382,10 @@
    ],
    [
     1798231830,
+    10
+   ],
+   [
+    1798232016,
     10
    ]
   ],
@@ -148200,6 +148208,10 @@
    ],
    [
     1798231830,
+    7.45
+   ],
+   [
+    1798232016,
     7.45
    ]
   ],
