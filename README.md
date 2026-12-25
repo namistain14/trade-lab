@@ -1,7 +1,7 @@
 # trade-lab — SANAL işlem denemesi
 
 > ⚠️ Bu tamamen **sanal (paper) trading**. Hiçbir borsaya emir gitmez, gerçek para yoktur.
-> Son güncelleme: 25.12.2026 04:20 (İstanbul)
+> Son güncelleme: 25.12.2026 04:23 (İstanbul)
 
 ## Bot A — Kripto 1 saatlik trend (x1)
 
@@ -35,7 +35,7 @@ Son işlemler:
 
 **Hesap değeri: 4,891.76 $** (başlangıç 5,000 $, -108.24 $ / %-2.16)
 
-Son haber analizi (25.12 04:11): Claude puan **-0.20**, güven 0.35 — Fed faiz artırımı beklentilerinin sürmesi, güçlü doların ve altının üst üste üçüncü haftalık kayıp yaşaması altın için baskıdır. Ukrayna'daki Noel ateşkesi ve ihlal suçlamaları jeopolitik güvenli liman talebini sınırlı şekilde azaltırken, İran savaşı ve ABD hisselerindeki savaş kaygılı düşüş bu etkiyi kısmen dengeliyor. Haberlerin çoğu eski veya zaten fiyatlanmış nitelikte olduğu için güven düşük tutuldu.
+Son haber analizi (25.12 04:23): Claude puan **-0.25**, güven 0.40 — Altın üçüncü haftalık kayba gidiyor, dolar güçlü ve Fed faiz artırımı beklentileri sürüyor; bu da kısa vadede altın için baskılayıcı. Ukrayna'daki Noel ateşkesi jeopolitik risk primini biraz azaltıyor, ancak İran savaşı gibi önceki gerilim unsurları hâlâ güvenli liman talebini destekleyebilir; yıl sonu düşük likidite ve haberlerin çoğunun gürültü olması güveni sınırlıyor.
 
 Son işlemler:
 
@@ -157,8 +157,6 @@ Son işlemler:
 ## Son olaylar
 
 ```
-24.12 23:49 N  GPT news failed: OpenAI account problem: 429 credit_balance_exhausted: You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settin
-24.12 23:49 N  NEWS (9 new) score -0.15 conf 0.30: 
 24.12 23:58 AD  KAPANDI NVDA long time limit: +0.12 USD (gölge hesap, bakiye 7.45)
 25.12 00:01 N  GPT news failed: OpenAI account problem: 429 credit_balance_exhausted: You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settin
 25.12 00:01 N  NEWS (31 new) score -0.10 conf 0.35: Altın üçüncü haftalık kaybına gidiyor ve Fed faiz artırımı endişeleri baskı yaratıyor (sıkı para politikası beklentisi, reel faiz yükselişi). Son haberdeki dolar zayıflaması ve hisse rallisi kısa vadeli destek sağlıyor, ancak tatil nedeniyle likidite düşük ve haber akışının büyük kısmı yerel altın fiyatı sayfaları olup yeni bir bilgi içermiyor.
@@ -172,6 +170,8 @@ Son işlemler:
 25.12 03:59 N  NEWS (4 new) score -0.30 conf 0.40: Haberlerin çoğu altın için hafif negatif: Fed'de faiz artırımı beklentileri sürüyor, dolar 2026'da %8'den fazla değer kazandı ve 10 yıllık tahvil getirisi %5'in üzerinde. Ukrayna'da Noel ateşkesi jeopolitik risk primini azaltıyor; AI ve savaş kaygılı hisse düşüşü ise sınırlı bir güvenli liman desteği sağlayabilir. Birçok başlık eski veya genel nitelikli olduğu için güven düşük.
 25.12 04:11 N  GPT news failed: OpenAI account problem: 429 credit_balance_exhausted: You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settin
 25.12 04:11 N  NEWS (5 new) score -0.20 conf 0.35: Fed faiz artırımı beklentilerinin sürmesi, güçlü doların ve altının üst üste üçüncü haftalık kayıp yaşaması altın için baskıdır. Ukrayna'daki Noel ateşkesi ve ihlal suçlamaları jeopolitik güvenli liman talebini sınırlı şekilde azaltırken, İran savaşı ve ABD hisselerindeki savaş kaygılı düşüş bu etkiyi kısmen dengeliyor. Haberlerin çoğu eski veya zaten fiyatlanmış nitelikte olduğu için güven düşük tutuldu.
+25.12 04:23 N  GPT news failed: OpenAI account problem: 429 credit_balance_exhausted: You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settin
+25.12 04:23 N  NEWS (5 new) score -0.25 conf 0.40: Altın üçüncü haftalık kayba gidiyor, dolar güçlü ve Fed faiz artırımı beklentileri sürüyor; bu da kısa vadede altın için baskılayıcı. Ukrayna'daki Noel ateşkesi jeopolitik risk primini biraz azaltıyor, ancak İran savaşı gibi önceki gerilim unsurları hâlâ güvenli liman talebini destekleyebilir; yıl sonu düşük likidite ve haberlerin çoğunun gürültü olması güveni sınırlıyor.
 ```
 
 Günlük analiz raporları: `reports/` klasörü. Ayarlar: `config.yaml`.
