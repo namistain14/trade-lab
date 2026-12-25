@@ -236,10 +236,6 @@
   },
   "equity_curve": [
    [
-    1796315532,
-    5145.97
-   ],
-   [
     1796315712,
     5145.97
    ],
@@ -12234,6 +12230,10 @@
    [
     1798212526,
     5276.87
+   ],
+   [
+    1798212794,
+    5276.87
    ]
   ],
   "archive": [
@@ -15308,10 +15308,6 @@
   },
   "equity_curve": [
    [
-    1796315532,
-    4868.5
-   ],
-   [
     1796315712,
     4868.5
    ],
@@ -27305,6 +27301,10 @@
    ],
    [
     1798212526,
+    4868.5
+   ],
+   [
+    1798212794,
     4868.5
    ]
   ],
@@ -30079,9 +30079,6 @@
   ]
  },
  "log": [
-  "20.12 23:19 ERROR B5P: No market data for BZ=F: https://query2.finance.yahoo.com: HTTP 200 {\"chart\":{\"result\":[{\"meta\":{\"currency\":\"USD\",\"symbol\":\"BZ=F\",\"exchangeName\":\"NYM\",\"isCMEFuture\":true,\"fullExchangeName\"",
-  "20.12 23:22 ERROR B5P: No market data for BZ=F: https://query2.finance.yahoo.com: HTTP 200 {\"chart\":{\"result\":[{\"meta\":{\"currency\":\"USD\",\"symbol\":\"BZ=F\",\"exchangeName\":\"NYM\",\"isCMEFuture\":true,\"fullExchangeName\"",
-  "20.12 23:25 ERROR B5P: No market data for BZ=F: https://query2.finance.yahoo.com: HTTP 200 {\"chart\":{\"result\":[{\"meta\":{\"currency\":\"USD\",\"symbol\":\"BZ=F\",\"exchangeName\":\"NYM\",\"isCMEFuture\":true,\"fullExchangeName\"",
   "20.12 23:28 ERROR B5P: No market data for BZ=F: https://query2.finance.yahoo.com: HTTP 200 {\"chart\":{\"result\":[{\"meta\":{\"currency\":\"USD\",\"symbol\":\"BZ=F\",\"exchangeName\":\"NYM\",\"isCMEFuture\":true,\"fullExchangeName\"",
   "20.12 23:31 ERROR B5P: No market data for BZ=F: https://query2.finance.yahoo.com: HTTP 200 {\"chart\":{\"result\":[{\"meta\":{\"currency\":\"USD\",\"symbol\":\"BZ=F\",\"exchangeName\":\"NYM\",\"isCMEFuture\":true,\"fullExchangeName\"",
   "20.12 23:34 ERROR B5P: No market data for BZ=F: https://query2.finance.yahoo.com: HTTP 200 {\"chart\":{\"result\":[{\"meta\":{\"currency\":\"USD\",\"symbol\":\"BZ=F\",\"exchangeName\":\"NYM\",\"isCMEFuture\":true,\"fullExchangeName\"",
@@ -30378,7 +30375,10 @@
   "25.12 18:10 N  GPT news failed: OpenAI account problem: 429 credit_balance_exhausted: You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settin",
   "25.12 18:10 N  NEWS (15 new) score +0.08 conf 0.30: Finlandiya'n\u0131n Rus Kh-101 seyir f\u00fczesini d\u00fc\u015f\u00fcrmesi jeopolitik gerilimi hafif\u00e7e art\u0131rarak s\u0131n\u0131rl\u0131 g\u00fcvenli liman talebini destekliyor; ancak haber b\u00fcy\u00fck \u00f6l\u00e7\u00fcde fiyatlanm\u0131\u015f durumda. Zelensky'nin 8 Ocak'a kadar ate\u015fkes \u00e7a\u011fr\u0131s\u0131 ve Fed s\u0131k\u0131la\u015ft\u0131rma beklentisi gibi unsurlar bu etkiyi dengeliyor, bu nedenle etki hafif pozitif ama d\u00fc\u015f\u00fck g\u00fcvenle de\u011ferlendiriliyor.",
   "25.12 18:22 N  GPT news failed: OpenAI account problem: 429 credit_balance_exhausted: You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settin",
-  "25.12 18:22 N  NEWS (10 new) score +0.20 conf 0.35: Finlandiya'n\u0131n Rus Kh-101 seyir f\u00fczesini d\u00fc\u015f\u00fcrmesi ve NATO'nun tepkisi jeopolitik risk alg\u0131s\u0131n\u0131 hafif\u00e7e art\u0131rarak alt\u0131n i\u00e7in s\u0131n\u0131rl\u0131 g\u00fcvenli liman talebi yaratabilir. Ancak haberlerin \u00e7o\u011fu 13:40-15:11 UTC aras\u0131nda zaten yay\u0131lm\u0131\u015f durumda, alt\u0131n ise Fed faiz art\u0131r\u0131m\u0131 beklentileri ve dolar g\u00fcc\u00fc nedeniyle y\u0131l sonu sert d\u00fc\u015f\u00fc\u015fte; bu y\u00fczden etki zay\u0131f kalmal\u0131 ve Noel g\u00fcn\u00fcn\u00fcn d\u00fc\u015f\u00fck likiditesi sinyali daha da belirsiz k\u0131l\u0131yor."
+  "25.12 18:22 N  NEWS (10 new) score +0.20 conf 0.35: Finlandiya'n\u0131n Rus Kh-101 seyir f\u00fczesini d\u00fc\u015f\u00fcrmesi ve NATO'nun tepkisi jeopolitik risk alg\u0131s\u0131n\u0131 hafif\u00e7e art\u0131rarak alt\u0131n i\u00e7in s\u0131n\u0131rl\u0131 g\u00fcvenli liman talebi yaratabilir. Ancak haberlerin \u00e7o\u011fu 13:40-15:11 UTC aras\u0131nda zaten yay\u0131lm\u0131\u015f durumda, alt\u0131n ise Fed faiz art\u0131r\u0131m\u0131 beklentileri ve dolar g\u00fcc\u00fc nedeniyle y\u0131l sonu sert d\u00fc\u015f\u00fc\u015fte; bu y\u00fczden etki zay\u0131f kalmal\u0131 ve Noel g\u00fcn\u00fcn\u00fcn d\u00fc\u015f\u00fck likiditesi sinyali daha da belirsiz k\u0131l\u0131yor.",
+  "25.12 18:33 AF  Fable ETH: i\u015flem yok, bekle. Son 4 saatte %2,6 sert d\u00fc\u015f\u00fc\u015f var, 15 dakikal\u0131kta d\u00f6n\u00fc\u015f hen\u00fcz teyit edilmedi ve Fed faiz art\u0131r\u0131m\u0131 haberleri kriptoya kar\u015f\u0131; Noel g\u00fcn\u00fc ince li",
+  "25.12 18:33 AG  GPT cevap vermedi: OpenAI account problem: 429 credit_balance_exhausted: You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settin",
+  "25.12 18:33 AD  DeepSeek ETH: i\u015flem yok, g\u00fcven d\u00fc\u015f\u00fck (0.50). 1 saatlik y\u00fckseli\u015f trendinde fiyat 1557-1560 destek b\u00f6lgesine geldi, 15d RSI 30'dan d\u00f6nd\u00fc; stop 1557 alt\u0131nda, hedef 1591 civar\u0131."
  ],
  "gold_big": {
   "account": {
@@ -30565,10 +30565,6 @@
   },
   "equity_curve": [
    [
-    1796315532,
-    4963.78
-   ],
-   [
     1796315712,
     4963.78
    ],
@@ -42562,6 +42558,10 @@
    ],
    [
     1798212526,
+    4963.78
+   ],
+   [
+    1798212794,
     4963.78
    ]
   ],
@@ -42677,10 +42677,6 @@
   },
   "equity_curve": [
    [
-    1796315532,
-    4975.18
-   ],
-   [
     1796315712,
     4975.18
    ],
@@ -54674,6 +54670,10 @@
    ],
    [
     1798212526,
+    4975.18
+   ],
+   [
+    1798212794,
     4975.18
    ]
   ],
@@ -54759,10 +54759,6 @@
   },
   "equity_curve": [
    [
-    1796315532,
-    4993.28
-   ],
-   [
     1796315712,
     4993.28
    ],
@@ -66756,6 +66752,10 @@
    ],
    [
     1798212526,
+    4993.28
+   ],
+   [
+    1798212794,
     4993.28
    ]
   ]
@@ -66966,10 +66966,6 @@
   },
   "equity_curve": [
    [
-    1796315532,
-    4969.22
-   ],
-   [
     1796315712,
     4969.22
    ],
@@ -78963,6 +78959,10 @@
    ],
    [
     1798212526,
+    4969.22
+   ],
+   [
+    1798212794,
     4969.22
    ]
   ],
@@ -83250,10 +83250,6 @@
    "last_check_ms": 0
   },
   "equity_curve": [
-   [
-    1796315532,
-    5297.35
-   ],
    [
     1796315712,
     5297.35
@@ -95249,6 +95245,10 @@
    [
     1798212526,
     4891.76
+   ],
+   [
+    1798212794,
+    4891.76
    ]
   ],
   "news_calls": {
@@ -96983,10 +96983,6 @@
    "equity": 124823.44
   },
   "equity_curve": [
-   [
-    1796315532,
-    128183.18
-   ],
    [
     1796315712,
     128183.18
@@ -108982,6 +108978,10 @@
    [
     1798212526,
     124823.44
+   ],
+   [
+    1798212794,
+    124823.44
    ]
   ],
   "open": {},
@@ -109164,10 +109164,6 @@
    "last_check_ms": 0
   },
   "equity_curve": [
-   [
-    1796315532,
-    4876.96
-   ],
    [
     1796315712,
     4876.96
@@ -121162,6 +121158,10 @@
    ],
    [
     1798212526,
+    4876.96
+   ],
+   [
+    1798212794,
     4876.96
    ]
   ],
@@ -121420,10 +121420,6 @@
   },
   "equity_curve": [
    [
-    1796315532,
-    100
-   ],
-   [
     1796315712,
     100
    ],
@@ -133417,6 +133413,10 @@
    ],
    [
     1798212526,
+    100
+   ],
+   [
+    1798212794,
     100
    ]
   ],
@@ -138650,11 +138650,15 @@
    [
     1798212526,
     6.1
+   ],
+   [
+    1798212794,
+    6.1
    ]
   ],
   "day": {
    "date": "2026-12-25",
-   "asks": 1
+   "asks": 2
   },
   "seen": {
    "GOLD": 1798126200000,
@@ -138664,8 +138668,8 @@
    "BRENT": 1798126200000,
    "WTI": 1798126200000,
    "US500": 1798126200000,
-   "BTC": 1798210800000,
-   "ETH": 1798210800000,
+   "BTC": 1798211700000,
+   "ETH": 1798211700000,
    "NVDA": 1798146000000,
    "AAPL": 1798146000000,
    "TSLA": 1798146000000
@@ -138679,13 +138683,13 @@
    "GOLD": 1797812194698,
    "WTI": 1797929235002,
    "EURUSD": 1798127196728,
-   "ETH": 1798100281586,
+   "ETH": 1798212706555,
    "NVDA": 1797883399283,
    "TSLA": 1798040732846,
    "AAPL": 1798125411646
   },
   "cal": {
-   "ts": 1798183930752,
+   "ts": 1798212705593,
    "events": [
     {
      "t": 1798032600000,
@@ -138698,10 +138702,10 @@
    ],
    "ok": true
   },
-  "last_ask": 1798183931520,
+  "last_ask": 1798212706555,
   "view": {
-   "ts": 1798183935272,
-   "claude": "GBP/USD \u2014 wait (0.72): Noel g\u00fcn\u00fc likidite \u00e7ok ince, fiyat 1.2772-1.2806 aras\u0131nda y\u00f6ns\u00fcz s\u0131k\u0131\u015fm\u0131\u015f ve zaman dilimleri birbiriyle uyumlu de\u011fil; spread ve gap riski hedefe g\u00f6re fazla. Net bir avantaj yok, bekliyorum.",
+   "ts": 1798212710695,
+   "claude": "Ethereum \u2014 wait (0.30): Son 4 saatte %2,6 sert d\u00fc\u015f\u00fc\u015f var, 15 dakikal\u0131kta d\u00f6n\u00fc\u015f hen\u00fcz teyit edilmedi ve Fed faiz art\u0131r\u0131m\u0131 haberleri kriptoya kar\u015f\u0131; Noel g\u00fcn\u00fc ince likiditede d\u00fc\u015fen b\u0131\u00e7a\u011f\u0131 tutmak yerine beklemek daha do\u011fru.",
    "gpt": "claude-fable-5-2"
   },
   "signals": [
@@ -143267,11 +143271,15 @@
    [
     1798212526,
     10
+   ],
+   [
+    1798212794,
+    10
    ]
   ],
   "day": {
    "date": "2026-12-25",
-   "asks": 1
+   "asks": 2
   },
   "seen": {
    "GOLD": 1798126200000,
@@ -143281,8 +143289,8 @@
    "BRENT": 1798126200000,
    "WTI": 1798126200000,
    "US500": 1798126200000,
-   "BTC": 1798210800000,
-   "ETH": 1798210800000,
+   "BTC": 1798211700000,
+   "ETH": 1798211700000,
    "NVDA": 1798146000000,
    "AAPL": 1798146000000,
    "TSLA": 1798146000000
@@ -143297,12 +143305,12 @@
    "GBPUSD": 1798183935390,
    "BTC": 1798124719772,
    "WTI": 1797905787194,
-   "ETH": 1798100292494,
+   "ETH": 1798212711411,
    "NVDA": 1798144725746,
    "TSLA": 1798040737334
   },
   "cal": {
-   "ts": 1798183935310,
+   "ts": 1798212710760,
    "events": [
     {
      "t": 1798032600000,
@@ -143315,7 +143323,7 @@
    ],
    "ok": true
   },
-  "last_ask": 1798183935390,
+  "last_ask": 1798212711411,
   "view": {
    "ts": 1796986977007,
    "claude": "Brent crude oil \u2014 wait (0.90): Saatlik ve 15 dakikal\u0131k yap\u0131 d\u00fc\u015f\u00fc\u015f y\u00f6n\u00fcnde, ancak a\u015f\u0131r\u0131 d\u00fc\u015f\u00fck RSI ve fiyat\u0131n 83,03 dibine yak\u0131nl\u0131\u011f\u0131 yeni k\u0131sa pozisyonda sert tepki riskini art\u0131r\u0131yor. H\u00fcrm\u00fcz'deki tanker sald\u0131r\u0131s\u0131 haberleri arz riski yaratarak d\u00fc\u015f\u00fc\u015f tezine ters d\u00fc\u015f\u00fcyor; k\u0131r",
@@ -148033,11 +148041,15 @@
    [
     1798212526,
     7.45
+   ],
+   [
+    1798212794,
+    7.45
    ]
   ],
   "day": {
    "date": "2026-12-25",
-   "asks": 1
+   "asks": 2
   },
   "seen": {
    "GOLD": 1798126200000,
@@ -148047,8 +148059,8 @@
    "BRENT": 1798126200000,
    "WTI": 1798126200000,
    "US500": 1798126200000,
-   "BTC": 1798210800000,
-   "ETH": 1798210800000,
+   "BTC": 1798211700000,
+   "ETH": 1798211700000,
    "NVDA": 1798146000000,
    "AAPL": 1798146000000,
    "TSLA": 1798146000000
@@ -148062,12 +148074,12 @@
    "US500": 1797957953602,
    "GOLD": 1798013905750,
    "WTI": 1797929243450,
-   "ETH": 1798100293083,
+   "ETH": 1798212712805,
    "NVDA": 1798144726032,
    "TSLA": 1798040737890
   },
   "cal": {
-   "ts": 1798183935620,
+   "ts": 1798212712659,
    "events": [
     {
      "t": 1798032600000,
@@ -148080,10 +148092,10 @@
    ],
    "ok": false
   },
-  "last_ask": 1798183935701,
+  "last_ask": 1798212712805,
   "view": {
-   "ts": 1798184002938,
-   "claude": "GBP/USD \u2014 wait (0.55): Y\u00fcksek zaman dilimi belirsiz, 1 saatlik d\u00fc\u015f\u00fc\u015f ile 15 dakikal\u0131k tepki \u00e7eli\u015fiyor; net bir yap\u0131 ve haber uyumu yok, i\u015flem alm\u0131yorum.",
+   "ts": 1798212794711,
+   "claude": "Ethereum \u2014 long (0.50): 1 saatlik y\u00fckseli\u015f trendinde fiyat 1557-1560 destek b\u00f6lgesine geldi, 15d RSI 30'dan d\u00f6nd\u00fc; stop 1557 alt\u0131nda, hedef 1591 civar\u0131.",
    "gpt": "deepseek-v4-pro"
   },
   "signals": [
