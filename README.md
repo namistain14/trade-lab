@@ -1,7 +1,7 @@
 # trade-lab — SANAL işlem denemesi
 
 > ⚠️ Bu tamamen **sanal (paper) trading**. Hiçbir borsaya emir gitmez, gerçek para yoktur.
-> Son güncelleme: 25.12.2026 10:29 (İstanbul)
+> Son güncelleme: 25.12.2026 10:33 (İstanbul)
 
 ## Bot A — Kripto 1 saatlik trend (x1)
 
@@ -35,7 +35,7 @@ Son işlemler:
 
 **Hesap değeri: 4,891.76 $** (başlangıç 5,000 $, -108.24 $ / %-2.16)
 
-Son haber analizi (25.12 10:20): Claude puan **-0.30**, güven 0.50 — Yeni haberlerde dolar güçleniyor (2022'den bu yana en iyi yıl) ve Fed faiz artırımı endişeleri piyasaları baskılıyor; bu, altın için kısa vadede negatif. Ukrayna'da Noel ateşkesinin büyük ölçüde tutması ve İran savaşına dair haberlerin zaten fiyatlanmış olması jeopolitik güvenli liman talebini sınırlıyor. Noel tatili nedeniyle likidite düşük olduğundan sinyal gürültülü, bu yüzden güven orta düzeyde.
+Son haber analizi (25.12 10:32): Claude puan **-0.25**, güven 0.45 — Yeni haberlerde dolar güçleniyor (2022'den bu yana en iyi yıl) ve Fed faiz artırımı endişeleri piyasaları baskılıyor; bu, altın için kısa vadede negatif. Ukrayna'da Noel ateşkesinin büyük ölçüde tutması ve İran savaşına dair haberlerin zaten fiyatlanmış olması jeopolitik güvenli liman talebini sınırlıyor. Noel tatili nedeniyle likidite düşük olduğundan sinyal gürültülü, bu yüzden güven orta düzeyde.
 
 Son işlemler:
 
@@ -157,11 +157,6 @@ Son işlemler:
 ## Son olaylar
 
 ```
-25.12 00:25 N  NEWS (10 new) score -0.10 conf 0.30: Haberlerin çoğu tatil dönemine (Noel) ve ince likiditeye ait, doğrudan altı etkileyecek yeni bir gelişme az. Dolar'ın yılın en iyi performansına yaklaşması ve Fed'in faiz artırımı beklentileri altı hafif baskılarken, İran savaşının çözülmediği haberleri ve Noel günü doların zayıflaması bunu dengeliyor; bu nedenle etki hafif negatif, düşük güvenle.
-25.12 03:47 N  GPT news failed: OpenAI account problem: 429 credit_balance_exhausted: You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settin
-25.12 03:47 N  NEWS (44 new) score -0.30 conf 0.40: Başlıkların çoğu gürültü ya da tekrar eden fiyat sayfası haberleri. Faiz artırımı beklentilerinin ve 5% üzerindeki 10 yıllık tahvil getirisinin sürmesi altın için baskılayıcı, Ukrayna'da Noel ateşkesi ise jeopolitik güvenli liman talebini azaltıyor; buna karşılık doların bugün zayıf seyretmesi ve ABD-Çin ticaret ateşkesinin uzatılması sınırlı bir destek sağlıyor.
-25.12 03:59 N  GPT news failed: OpenAI account problem: 429 credit_balance_exhausted: You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settin
-25.12 03:59 N  NEWS (4 new) score -0.30 conf 0.40: Haberlerin çoğu altın için hafif negatif: Fed'de faiz artırımı beklentileri sürüyor, dolar 2026'da %8'den fazla değer kazandı ve 10 yıllık tahvil getirisi %5'in üzerinde. Ukrayna'da Noel ateşkesi jeopolitik risk primini azaltıyor; AI ve savaş kaygılı hisse düşüşü ise sınırlı bir güvenli liman desteği sağlayabilir. Birçok başlık eski veya genel nitelikli olduğu için güven düşük.
 25.12 04:11 N  GPT news failed: OpenAI account problem: 429 credit_balance_exhausted: You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settin
 25.12 04:11 N  NEWS (5 new) score -0.20 conf 0.35: Fed faiz artırımı beklentilerinin sürmesi, güçlü doların ve altının üst üste üçüncü haftalık kayıp yaşaması altın için baskıdır. Ukrayna'daki Noel ateşkesi ve ihlal suçlamaları jeopolitik güvenli liman talebini sınırlı şekilde azaltırken, İran savaşı ve ABD hisselerindeki savaş kaygılı düşüş bu etkiyi kısmen dengeliyor. Haberlerin çoğu eski veya zaten fiyatlanmış nitelikte olduğu için güven düşük tutuldu.
 25.12 04:23 N  GPT news failed: OpenAI account problem: 429 credit_balance_exhausted: You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settin
@@ -172,6 +167,11 @@ Son işlemler:
 25.12 10:08 N  NEWS (45 new) score -0.10 conf 0.30: Başlıkların çoğu Noel'e ait yerel altın fiyatı sayfaları ve alakasız haberler; ince piyasa koşullarında belirleyici bir makro tetikleyici yok. Fed faiz artırımı endişeleri (bearish) ile dolar kaynaklı hafif toparlanma (bullish) birbirini dengeliyor; Ukrayna'da Noel ateşkesi ve İran savaşı ise zaten fiyatlanmış, güvenli liman etkisi sınırlı görünüyor.
 25.12 10:20 N  GPT news failed: OpenAI account problem: 429 credit_balance_exhausted: You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settin
 25.12 10:20 N  NEWS (8 new) score -0.30 conf 0.50: Yeni haberlerde dolar güçleniyor (2022'den bu yana en iyi yıl) ve Fed faiz artırımı endişeleri piyasaları baskılıyor; bu, altın için kısa vadede negatif. Ukrayna'da Noel ateşkesinin büyük ölçüde tutması ve İran savaşına dair haberlerin zaten fiyatlanmış olması jeopolitik güvenli liman talebini sınırlıyor. Noel tatili nedeniyle likidite düşük olduğundan sinyal gürültülü, bu yüzden güven orta düzeyde.
+25.12 10:33 N  GPT news failed: OpenAI account problem: 429 credit_balance_exhausted: You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settin
+25.12 10:33 N  NEWS (17 new) score -0.25 conf 0.45: 
+25.12 10:33 AF  Fable GBPUSD: işlem yok, bekle. Noel günü likidite çok ince, fiyat 1.2772-1.2806 arasında yönsüz sıkışmış ve zaman dilimleri birbiriyle uyumlu değil; spread ve gap riski he
+25.12 10:33 AG  GPT cevap vermedi: OpenAI account problem: 429 credit_balance_exhausted: You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settin
+25.12 10:33 AD  DeepSeek GBPUSD: işlem yok, bekle. Yüksek zaman dilimi belirsiz, 1 saatlik düşüş ile 15 dakikalık tepki çelişiyor; net bir yapı ve haber uyumu yok, işlem almıyorum.
 ```
 
 Günlük analiz raporları: `reports/` klasörü. Ayarlar: `config.yaml`.
