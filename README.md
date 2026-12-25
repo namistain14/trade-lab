@@ -1,7 +1,7 @@
 # trade-lab — SANAL işlem denemesi
 
 > ⚠️ Bu tamamen **sanal (paper) trading**. Hiçbir borsaya emir gitmez, gerçek para yoktur.
-> Son güncelleme: 25.12.2026 10:41 (İstanbul)
+> Son güncelleme: 25.12.2026 10:44 (İstanbul)
 
 ## Bot A — Kripto 1 saatlik trend (x1)
 
@@ -35,7 +35,7 @@ Son işlemler:
 
 **Hesap değeri: 4,891.76 $** (başlangıç 5,000 $, -108.24 $ / %-2.16)
 
-Son haber analizi (25.12 10:32): Claude puan **-0.25**, güven 0.45 — Yeni haberlerde dolar güçleniyor (2022'den bu yana en iyi yıl) ve Fed faiz artırımı endişeleri piyasaları baskılıyor; bu, altın için kısa vadede negatif. Ukrayna'da Noel ateşkesinin büyük ölçüde tutması ve İran savaşına dair haberlerin zaten fiyatlanmış olması jeopolitik güvenli liman talebini sınırlıyor. Noel tatili nedeniyle likidite düşük olduğundan sinyal gürültülü, bu yüzden güven orta düzeyde.
+Son haber analizi (25.12 10:44): Claude puan **-0.15**, güven 0.30 — Başlıkların çoğu tekrar eden altın fiyatı listeleri ve Noel haberleri; yeni ve önemli bir jeopolitik veya merkez bankası şoku görünmüyor. Doların yılın en iyi performansına doğru gitmesi ve Fed beklentileri altın için hafif negatif, Ukrayna ateşkesinin büyük ölçüde tutması ise güvenli liman talebini azaltıyor. Altın ve gümüşün zirvelerden düşüşü zaten fiyatlanmış olduğundan etki sınırlı kalmalı.
 
 Son işlemler:
 
@@ -157,8 +157,6 @@ Son işlemler:
 ## Son olaylar
 
 ```
-25.12 04:11 N  GPT news failed: OpenAI account problem: 429 credit_balance_exhausted: You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settin
-25.12 04:11 N  NEWS (5 new) score -0.20 conf 0.35: Fed faiz artırımı beklentilerinin sürmesi, güçlü doların ve altının üst üste üçüncü haftalık kayıp yaşaması altın için baskıdır. Ukrayna'daki Noel ateşkesi ve ihlal suçlamaları jeopolitik güvenli liman talebini sınırlı şekilde azaltırken, İran savaşı ve ABD hisselerindeki savaş kaygılı düşüş bu etkiyi kısmen dengeliyor. Haberlerin çoğu eski veya zaten fiyatlanmış nitelikte olduğu için güven düşük tutuldu.
 25.12 04:23 N  GPT news failed: OpenAI account problem: 429 credit_balance_exhausted: You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settin
 25.12 04:23 N  NEWS (5 new) score -0.25 conf 0.40: Altın üçüncü haftalık kayba gidiyor, dolar güçlü ve Fed faiz artırımı beklentileri sürüyor; bu da kısa vadede altın için baskılayıcı. Ukrayna'daki Noel ateşkesi jeopolitik risk primini biraz azaltıyor, ancak İran savaşı gibi önceki gerilim unsurları hâlâ güvenli liman talebini destekleyebilir; yıl sonu düşük likidite ve haberlerin çoğunun gürültü olması güveni sınırlıyor.
 25.12 04:35 N  GPT news failed: OpenAI account problem: 429 credit_balance_exhausted: You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settin
@@ -172,6 +170,8 @@ Son işlemler:
 25.12 10:33 AF  Fable GBPUSD: işlem yok, bekle. Noel günü likidite çok ince, fiyat 1.2772-1.2806 arasında yönsüz sıkışmış ve zaman dilimleri birbiriyle uyumlu değil; spread ve gap riski he
 25.12 10:33 AG  GPT cevap vermedi: OpenAI account problem: 429 credit_balance_exhausted: You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settin
 25.12 10:33 AD  DeepSeek GBPUSD: işlem yok, bekle. Yüksek zaman dilimi belirsiz, 1 saatlik düşüş ile 15 dakikalık tepki çelişiyor; net bir yapı ve haber uyumu yok, işlem almıyorum.
+25.12 10:44 N  GPT news failed: OpenAI account problem: 429 credit_balance_exhausted: You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settin
+25.12 10:44 N  NEWS (19 new) score -0.15 conf 0.30: Başlıkların çoğu tekrar eden altın fiyatı listeleri ve Noel haberleri; yeni ve önemli bir jeopolitik veya merkez bankası şoku görünmüyor. Doların yılın en iyi performansına doğru gitmesi ve Fed beklentileri altın için hafif negatif, Ukrayna ateşkesinin büyük ölçüde tutması ise güvenli liman talebini azaltıyor. Altın ve gümüşün zirvelerden düşüşü zaten fiyatlanmış olduğundan etki sınırlı kalmalı.
 ```
 
 Günlük analiz raporları: `reports/` klasörü. Ayarlar: `config.yaml`.

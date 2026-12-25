@@ -236,10 +236,6 @@
   },
   "equity_curve": [
    [
-    1796312069,
-    5145.97
-   ],
-   [
     1796312249,
     5145.97
    ],
@@ -12234,6 +12230,10 @@
    [
     1798184464,
     5276.87
+   ],
+   [
+    1798184650,
+    5276.87
    ]
   ],
   "archive": [
@@ -15308,10 +15308,6 @@
   },
   "equity_curve": [
    [
-    1796312069,
-    4868.5
-   ],
-   [
     1796312249,
     4868.5
    ],
@@ -27306,15 +27302,19 @@
    [
     1798184464,
     4868.5
+   ],
+   [
+    1798184650,
+    4868.5
    ]
   ],
   "news": {
-   "score": -0.25,
-   "confidence": 0.45,
-   "reason": "Yeni haberlerde dolar g\u00fc\u00e7leniyor (2022'den bu yana en iyi y\u0131l) ve Fed faiz art\u0131r\u0131m\u0131 endi\u015feleri piyasalar\u0131 bask\u0131l\u0131yor; bu, alt\u0131n i\u00e7in k\u0131sa vadede negatif. Ukrayna'da Noel ate\u015fkesinin b\u00fcy\u00fck \u00f6l\u00e7\u00fcde tutmas\u0131 ve \u0130ran sava\u015f\u0131na dair haberlerin zaten fiyatlanm\u0131\u015f olmas\u0131 jeopolitik g\u00fcvenli liman talebini s\u0131n\u0131rl\u0131yor. Noel tatili nedeniyle likidite d\u00fc\u015f\u00fck oldu\u011fundan sinyal g\u00fcr\u00fclt\u00fcl\u00fc, bu y\u00fczden g\u00fcven orta d\u00fczeyde.",
+   "score": -0.15,
+   "confidence": 0.3,
+   "reason": "Ba\u015fl\u0131klar\u0131n \u00e7o\u011fu tekrar eden alt\u0131n fiyat\u0131 listeleri ve Noel haberleri; yeni ve \u00f6nemli bir jeopolitik veya merkez bankas\u0131 \u015foku g\u00f6r\u00fcnm\u00fcyor. Dolar\u0131n y\u0131l\u0131n en iyi performans\u0131na do\u011fru gitmesi ve Fed beklentileri alt\u0131n i\u00e7in hafif negatif, Ukrayna ate\u015fkesinin b\u00fcy\u00fck \u00f6l\u00e7\u00fcde tutmas\u0131 ise g\u00fcvenli liman talebini azalt\u0131yor. Alt\u0131n ve g\u00fcm\u00fc\u015f\u00fcn zirvelerden d\u00fc\u015f\u00fc\u015f\u00fc zaten fiyatlanm\u0131\u015f oldu\u011fundan etki s\u0131n\u0131rl\u0131 kalmal\u0131.",
    "n": 45,
-   "ts": 1798183928244,
-   "new_headlines": 17,
+   "ts": 1798184647628,
+   "new_headlines": 19,
    "key_events": [
     "Fed faiz art\u0131r\u0131m\u0131 beklentileri s\u00fcr\u00fcyor (s\u0131k\u0131 enflasyon), alt\u0131n i\u00e7in bask\u0131lay\u0131c\u0131",
     "Alt\u0131n \u00fcst \u00fcste \u00fc\u00e7\u00fcnc\u00fc haftal\u0131k kay\u0131p e\u011filiminde",
@@ -27325,15 +27325,6 @@
    "score_note": "none"
   },
   "news_history": [
-   {
-    "ts": 1796186578502,
-    "score": -0.6,
-    "confidence": 0.7,
-    "reason": "G\u00fc\u00e7l\u00fc ABD i\u015fg\u00fcc\u00fc verisi ve Fed'in faiz art\u0131r\u0131m\u0131 beklentileri (50 baz puanl\u0131k art\u0131\u015f olas\u0131l\u0131\u011f\u0131) dolar\u0131 21 ayl\u0131k zirvelere ta\u015f\u0131d\u0131 ve tahvil getirilerini y\u00fckseltti; bu da alt\u0131n\u0131 bask\u0131l\u0131yor. Jeopolitik haberler (\u0130ran sava\u015f\u0131, \u0130srail-L\u00fcbnan) g\u00fcvenli liman talebini s\u0131n\u0131rl\u0131 destekliyor, ancak dolar ve faiz etkisi bask\u0131n g\u00f6r\u00fcn\u00fcyor.",
-    "new": 10,
-    "gpt_score": null,
-    "gpt_confidence": null
-   },
    {
     "ts": 1796187299144,
     "score": -0.6,
@@ -30024,63 +30015,70 @@
     "new": 17,
     "gpt_score": null,
     "gpt_confidence": null
+   },
+   {
+    "ts": 1798184647628,
+    "score": -0.15,
+    "confidence": 0.3,
+    "reason": "Ba\u015fl\u0131klar\u0131n \u00e7o\u011fu tekrar eden alt\u0131n fiyat\u0131 listeleri ve Noel haberleri; yeni ve \u00f6nemli bir jeopolitik veya merkez bankas\u0131 \u015foku g\u00f6r\u00fcnm\u00fcyor. Dolar\u0131n y\u0131l\u0131n en iyi performans\u0131na do\u011fru gitmesi ve Fed beklentileri alt\u0131n i\u00e7in hafif negatif, Ukrayna ate\u015fkesinin b\u00fcy\u00fck \u00f6l\u00e7\u00fcde tutmas\u0131 ise g\u00fcvenli liman talebini azalt\u0131yor. Alt\u0131n ve g\u00fcm\u00fc\u015f\u00fcn zirvelerden d\u00fc\u015f\u00fc\u015f\u00fc zaten fiyatlanm\u0131\u015f oldu\u011fundan etki s\u0131n\u0131rl\u0131 kalmal\u0131.",
+    "new": 19,
+    "gpt_score": null,
+    "gpt_confidence": null
    }
   ],
   "news_calls": {
    "date": "2026-12-25",
-   "n": 11
+   "n": 12
   },
   "news_seen": [
+   "How a year of war, protests and blockade reshaped Iran's political landscape - Al-Monitor",
    "Russia launches blitz on Ukraine before ceasefire, insists it is winning - Al Jazeera",
    "Trump Claims War with Iran Has Cost the US \u201cNothing\u201d - WANA News Agency",
    "The German prisoner of war whose friendship with a British family has lasted 80 years - Yahoo Lifestyle Canada",
    "Ukraine War, Day 1,765: Zelensky \u2014 Ceasefire Largely Holds But Some Russian Violations - EA WorldView",
    "Democrats are calling Hegseth to testify about the Iran war - Now Georgia",
    "Russia expands entry ban list in response to EU sanctions - chinadailyhk",
+   "Newmont (NEM) Could Be 63% Overvalued On Gold Price Rebound And Margin Debate - Yahoo Finance",
    "Russia Ukraine War Christmas - WV News",
    "Iraq: The Cost of a War It Did Not Choose - CounterPunch.org",
    "Did Iran use smuggled Nvidia chips on its drones to target US bases? - Al Jazeera",
    "Iran Hails Uzbekistan for Support during US-Israeli War of Aggression - Tasnim",
+   "Gold rate in Hyderabad today, December 25: 24K gold remains above \u20b91.29 lakh per 10 grams; check 22K, 20K and 18K prices - Livemint",
    "Former commander criticises US 'hubris' over Iran war - The National",
    "Is Trump\u2019s New AI Chip Law About to Trigger Another US-China Trade War? - Modern Diplomacy",
    "Trump says Ukraine will receive new US Patriot missile shipment through NATO allies - Ukrinform",
+   "Gold Rate Today in Raigarh (25 Dec 2026) - Kotak Neo",
+   "Gold rises by Rs 300 per tola, silver by Rs 30 - OnlineKhabar English News",
    "Economic sanctions is a failed policy: FM Araghchi - Mehr News Agency",
+   "Gold Rate Today in Garhwa (25 Dec 2026) - Kotak Neo",
+   "Gold Rate Today in Korba, 25 Dec 2026 - Live 18K, 22K & 24K Gold Prices - Kotak Neo",
    "Is the Fed Fighting Inflation in the Wrong Economy? Bank of America\u2019s Credit Charts Raise an Uncomfortable Question - The Dark Side Of The Boom",
+   "Gold & Silver Tumbled From Record Highs. What Happens After Christmas? - Streetwise Reports",
    "Sentinel missile project\u2019s new price tag reaches at least $155 billion - Hagadone News Network",
    "Pope prays for 'peace of Christmas' as Ukraine and Russia truce holds",
    "Dollar heads for best year since 2022 on Fed rate outlook, yuan gains - The Lufkin Daily News",
    "US Inflation November 2026: CPI, PPI and What the Fed Does Next - www.mexc.co",
    "A Ukrainian soldier prays for peace on Christmas - Al Jazeera",
+   "1911 Gold secures $10M gold stream to advance True North project - TradingView",
    "Khartoum\u2019s Christians look to church for hope after years of Sudan war - Al Jazeera",
    "10 people who were so thirsty for war this year it was shameless - Responsible Statecraft",
+   "Gold rate on December 25, Christmas: How much does 22k gold cost at Tanishq, Malabar and Kalyan Jewellers across cities? - Livemint",
+   "Gold Rate Today in Hyderabad (25 Dec 2026) - Kotak Neo",
+   "Gold rate today in Vijayawada, December 25, 2026: Check 22K, 24K and 18K gold prices - Hyderabad Mail",
+   "Gold rate today in Hyderabad, December 25, 2026: Check 22K, 24K and 18K gold prices - Hyderabad Mail",
+   "Gold Rate Today in Bangalore, 25 Dec 2026 - Live 18K, 22K & 24K Gold Prices - Kotak Neo",
    "Netflix's Wild New \"Don't Breathe Meets 1917\" World War II Thriller Gets Tense First Look - IMDb",
    "Which new materials were used to make chairs after World War II? - Britannica",
+   "Gold Rate Today in Gorakhpur (25 Dec 2026) - Kotak Neo",
    "What Is L3Harris Technologies (LHX) Signaling With Its Missile And EW Progress? - Yahoo Finance",
-   "Peace on earth in a world at war - Mission Network News",
-   "What awaits Kevin Warsh and the US Fed in 2027 - Invezz",
-   "Jonah Goldberg: Democrats should be cautious about ending the Iran war - Daily Freeman",
-   "Threats, Sanctions Undermine Diplomacy: Iranian President - Tasnim",
-   "Markets decline in early trade amid rate hike fears by US Fed - bfsi.economictimes.indiatimes.com",
-   "US Dollar Gains Over 8% in 2026: Can the Rally Continue in 2027? - CryptoRank",
-   "Ukraine\u2019s FP-7: The homegrown ballistic missile that gives Kyiv much-needed boost - The Independent",
-   "Gold and Silver Extend Recovery as Dollar Eases: 7 outlets compared - NewsCord",
-   "Wall Street Expects Fed to Raise Rates Twice Starting January - \uc870\uc120\uc77c\ubcf4",
-   "US buyers bore 64 cents per tariff dollar, paper says - Fibre2Fashion",
-   "Trump welcomes Russia-Ukraine Christmas ceasefire - Al Jazeera",
-   "Haverhill\u2019s Louis Alter Brings Back Christmas Spirit Near End of World War II - WHAV",
-   "Jake Gyllenhaal\u2019s 2005 War Movie Is Leaving Netflix in Just a Week - Comic Book Resources",
-   "House passes bill banning prediction market wagers on death, military operations - WKRN News 2",
-   "Russia responds to the EU's 22nd sanctions package - VOV5.VN",
-   "Shooting down Russian targets over Ukraine would not constitute entry into war \u2013 Ukraine\u2019s Ambassador to Polan - Ukrinform",
-   "Gaza\u2019s Christians celebrate Christmas amid pain of war and hope for peace - Anadolu Ajans\u0131",
-   "US Dollar Set for Strongest Annual Gain in 4 Years, Up 7.9% This Year - news.sbs.co.kr",
-   "Ukraine war briefing: Christmas ceasefire a \u2018breath of fresh air\u2019 say soldiers on the frontline - The Guardian",
-   "How Governments Can Build Energy Security in an Era of Geopolitical Disruption - Modern Diplomacy"
+   "Gold Price Rebound Could Be A Game Changer For Newmont (NEM) - Yahoo Finance",
+   "Gold Rate Today in Uttar Pradesh, 25 Dec 2026 - Live 18K, 22K & 24K Gold Prices - Kotak Neo",
+   "Gold Rate Today in Patna, 25 Dec 2026 - Live 18K, 22K & 24K Gold Prices - Kotak Neo",
+   "Gold Rate Today in Bihar, 25 Dec 2026 - Live 18K, 22K & 24K Gold Prices - Kotak Neo",
+   "Peace on earth in a world at war - Mission Network News"
   ]
  },
  "log": [
-  "20.12 19:37 ERROR B5P: No market data for BZ=F: https://query2.finance.yahoo.com: HTTP 200 {\"chart\":{\"result\":[{\"meta\":{\"currency\":\"USD\",\"symbol\":\"BZ=F\",\"exchangeName\":\"NYM\",\"isCMEFuture\":true,\"fullExchangeName\"",
-  "20.12 19:40 ERROR B5P: No market data for BZ=F: https://query2.finance.yahoo.com: HTTP 200 {\"chart\":{\"result\":[{\"meta\":{\"currency\":\"USD\",\"symbol\":\"BZ=F\",\"exchangeName\":\"NYM\",\"isCMEFuture\":true,\"fullExchangeName\"",
   "20.12 19:43 ERROR B5P: No market data for BZ=F: https://query2.finance.yahoo.com: HTTP 200 {\"chart\":{\"result\":[{\"meta\":{\"currency\":\"USD\",\"symbol\":\"BZ=F\",\"exchangeName\":\"NYM\",\"isCMEFuture\":true,\"fullExchangeName\"",
   "20.12 19:46 ERROR B5P: No market data for BZ=F: https://query2.finance.yahoo.com: HTTP 200 {\"chart\":{\"result\":[{\"meta\":{\"currency\":\"USD\",\"symbol\":\"BZ=F\",\"exchangeName\":\"NYM\",\"isCMEFuture\":true,\"fullExchangeName\"",
   "20.12 19:49 ERROR B5P: No market data for BZ=F: https://query2.finance.yahoo.com: HTTP 200 {\"chart\":{\"result\":[{\"meta\":{\"currency\":\"USD\",\"symbol\":\"BZ=F\",\"exchangeName\":\"NYM\",\"isCMEFuture\":true,\"fullExchangeName\"",
@@ -30378,7 +30376,9 @@
   "25.12 10:33 N  NEWS (17 new) score -0.25 conf 0.45: ",
   "25.12 10:33 AF  Fable GBPUSD: i\u015flem yok, bekle. Noel g\u00fcn\u00fc likidite \u00e7ok ince, fiyat 1.2772-1.2806 aras\u0131nda y\u00f6ns\u00fcz s\u0131k\u0131\u015fm\u0131\u015f ve zaman dilimleri birbiriyle uyumlu de\u011fil; spread ve gap riski he",
   "25.12 10:33 AG  GPT cevap vermedi: OpenAI account problem: 429 credit_balance_exhausted: You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settin",
-  "25.12 10:33 AD  DeepSeek GBPUSD: i\u015flem yok, bekle. Y\u00fcksek zaman dilimi belirsiz, 1 saatlik d\u00fc\u015f\u00fc\u015f ile 15 dakikal\u0131k tepki \u00e7eli\u015fiyor; net bir yap\u0131 ve haber uyumu yok, i\u015flem alm\u0131yorum."
+  "25.12 10:33 AD  DeepSeek GBPUSD: i\u015flem yok, bekle. Y\u00fcksek zaman dilimi belirsiz, 1 saatlik d\u00fc\u015f\u00fc\u015f ile 15 dakikal\u0131k tepki \u00e7eli\u015fiyor; net bir yap\u0131 ve haber uyumu yok, i\u015flem alm\u0131yorum.",
+  "25.12 10:44 N  GPT news failed: OpenAI account problem: 429 credit_balance_exhausted: You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settin",
+  "25.12 10:44 N  NEWS (19 new) score -0.15 conf 0.30: Ba\u015fl\u0131klar\u0131n \u00e7o\u011fu tekrar eden alt\u0131n fiyat\u0131 listeleri ve Noel haberleri; yeni ve \u00f6nemli bir jeopolitik veya merkez bankas\u0131 \u015foku g\u00f6r\u00fcnm\u00fcyor. Dolar\u0131n y\u0131l\u0131n en iyi performans\u0131na do\u011fru gitmesi ve Fed beklentileri alt\u0131n i\u00e7in hafif negatif, Ukrayna ate\u015fkesinin b\u00fcy\u00fck \u00f6l\u00e7\u00fcde tutmas\u0131 ise g\u00fcvenli liman talebini azalt\u0131yor. Alt\u0131n ve g\u00fcm\u00fc\u015f\u00fcn zirvelerden d\u00fc\u015f\u00fc\u015f\u00fc zaten fiyatlanm\u0131\u015f oldu\u011fundan etki s\u0131n\u0131rl\u0131 kalmal\u0131."
  ],
  "gold_big": {
   "account": {
@@ -30565,10 +30565,6 @@
   },
   "equity_curve": [
    [
-    1796312069,
-    4963.78
-   ],
-   [
     1796312249,
     4963.78
    ],
@@ -42562,6 +42558,10 @@
    ],
    [
     1798184464,
+    4963.78
+   ],
+   [
+    1798184650,
     4963.78
    ]
   ],
@@ -42677,10 +42677,6 @@
   },
   "equity_curve": [
    [
-    1796312069,
-    4975.18
-   ],
-   [
     1796312249,
     4975.18
    ],
@@ -54674,6 +54670,10 @@
    ],
    [
     1798184464,
+    4975.18
+   ],
+   [
+    1798184650,
     4975.18
    ]
   ],
@@ -54759,10 +54759,6 @@
   },
   "equity_curve": [
    [
-    1796312069,
-    4993.28
-   ],
-   [
     1796312249,
     4993.28
    ],
@@ -66756,6 +66752,10 @@
    ],
    [
     1798184464,
+    4993.28
+   ],
+   [
+    1798184650,
     4993.28
    ]
   ]
@@ -66966,10 +66966,6 @@
   },
   "equity_curve": [
    [
-    1796312069,
-    4969.22
-   ],
-   [
     1796312249,
     4969.22
    ],
@@ -78963,6 +78959,10 @@
    ],
    [
     1798184464,
+    4969.22
+   ],
+   [
+    1798184650,
     4969.22
    ]
   ],
@@ -83250,10 +83250,6 @@
    "last_check_ms": 0
   },
   "equity_curve": [
-   [
-    1796312069,
-    5297.35
-   ],
    [
     1796312249,
     5297.35
@@ -95249,6 +95245,10 @@
    [
     1798184464,
     4891.76
+   ],
+   [
+    1798184650,
+    4891.76
    ]
   ],
   "news_calls": {
@@ -96983,10 +96983,6 @@
    "equity": 124823.44
   },
   "equity_curve": [
-   [
-    1796312069,
-    128183.18
-   ],
    [
     1796312249,
     128183.18
@@ -108982,6 +108978,10 @@
    [
     1798184464,
     124823.44
+   ],
+   [
+    1798184650,
+    124823.44
    ]
   ],
   "open": {},
@@ -109164,10 +109164,6 @@
    "last_check_ms": 0
   },
   "equity_curve": [
-   [
-    1796312069,
-    4876.96
-   ],
    [
     1796312249,
     4876.96
@@ -121162,6 +121158,10 @@
    ],
    [
     1798184464,
+    4876.96
+   ],
+   [
+    1798184650,
     4876.96
    ]
   ],
@@ -121420,10 +121420,6 @@
   },
   "equity_curve": [
    [
-    1796312069,
-    100
-   ],
-   [
     1796312249,
     100
    ],
@@ -133417,6 +133413,10 @@
    ],
    [
     1798184464,
+    100
+   ],
+   [
+    1798184650,
     100
    ]
   ],
@@ -138570,6 +138570,10 @@
    [
     1798184464,
     6.1
+   ],
+   [
+    1798184650,
+    6.1
    ]
   ],
   "day": {
@@ -143106,6 +143110,10 @@
    ],
    [
     1798184464,
+    10
+   ],
+   [
+    1798184650,
     10
    ]
   ],
@@ -147792,6 +147800,10 @@
    ],
    [
     1798184464,
+    7.45
+   ],
+   [
+    1798184650,
     7.45
    ]
   ],
