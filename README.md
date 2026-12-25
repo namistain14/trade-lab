@@ -1,7 +1,7 @@
 # trade-lab — SANAL işlem denemesi
 
 > ⚠️ Bu tamamen **sanal (paper) trading**. Hiçbir borsaya emir gitmez, gerçek para yoktur.
-> Son güncelleme: 25.12.2026 04:32 (İstanbul)
+> Son güncelleme: 25.12.2026 04:35 (İstanbul)
 
 ## Bot A — Kripto 1 saatlik trend (x1)
 
@@ -35,7 +35,7 @@ Son işlemler:
 
 **Hesap değeri: 4,891.76 $** (başlangıç 5,000 $, -108.24 $ / %-2.16)
 
-Son haber analizi (25.12 04:23): Claude puan **-0.25**, güven 0.40 — Altın üçüncü haftalık kayba gidiyor, dolar güçlü ve Fed faiz artırımı beklentileri sürüyor; bu da kısa vadede altın için baskılayıcı. Ukrayna'daki Noel ateşkesi jeopolitik risk primini biraz azaltıyor, ancak İran savaşı gibi önceki gerilim unsurları hâlâ güvenli liman talebini destekleyebilir; yıl sonu düşük likidite ve haberlerin çoğunun gürültü olması güveni sınırlıyor.
+Son haber analizi (25.12 04:35): Claude puan **-0.10**, güven 0.30 — Haberlerin çoğu Noel tatili dönemine ait ve piyasa etkisi düşük; Ukrayna'da Noel ateşkesi jeopolitik güvenli liman talebini biraz azaltıyor. Fed faiz artırımı beklentilerinin sürmesi ve dolar güçlülüğü altın için hafif olumsuz, İran savaşı ve ABD hisselerindeki düşüş ise sınırlı destekleyici etki sunuyor.
 
 Son işlemler:
 
@@ -157,8 +157,6 @@ Son işlemler:
 ## Son olaylar
 
 ```
-24.12 23:58 AD  KAPANDI NVDA long time limit: +0.12 USD (gölge hesap, bakiye 7.45)
-25.12 00:01 N  GPT news failed: OpenAI account problem: 429 credit_balance_exhausted: You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settin
 25.12 00:01 N  NEWS (31 new) score -0.10 conf 0.35: Altın üçüncü haftalık kaybına gidiyor ve Fed faiz artırımı endişeleri baskı yaratıyor (sıkı para politikası beklentisi, reel faiz yükselişi). Son haberdeki dolar zayıflaması ve hisse rallisi kısa vadeli destek sağlıyor, ancak tatil nedeniyle likidite düşük ve haber akışının büyük kısmı yerel altın fiyatı sayfaları olup yeni bir bilgi içermiyor.
 25.12 00:13 N  GPT news failed: OpenAI account problem: 429 credit_balance_exhausted: You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settin
 25.12 00:13 N  NEWS (30 new) score -0.10 conf 0.40: Haberlerin çoğu Noel arifesi ve ince işlem hacmine ait; dolar zayıflaması ve Orta Doğu gerilimlerinin azalma beklentisi altın için karışık sinyal veriyor. Fed faiz artırımı spekülasyonları ve yüksek enflasyon beklentileri ise altın açısından baskı oluşturuyor, bu yüzden hafif negatif bir görünüm var.
@@ -172,6 +170,8 @@ Son işlemler:
 25.12 04:11 N  NEWS (5 new) score -0.20 conf 0.35: Fed faiz artırımı beklentilerinin sürmesi, güçlü doların ve altının üst üste üçüncü haftalık kayıp yaşaması altın için baskıdır. Ukrayna'daki Noel ateşkesi ve ihlal suçlamaları jeopolitik güvenli liman talebini sınırlı şekilde azaltırken, İran savaşı ve ABD hisselerindeki savaş kaygılı düşüş bu etkiyi kısmen dengeliyor. Haberlerin çoğu eski veya zaten fiyatlanmış nitelikte olduğu için güven düşük tutuldu.
 25.12 04:23 N  GPT news failed: OpenAI account problem: 429 credit_balance_exhausted: You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settin
 25.12 04:23 N  NEWS (5 new) score -0.25 conf 0.40: Altın üçüncü haftalık kayba gidiyor, dolar güçlü ve Fed faiz artırımı beklentileri sürüyor; bu da kısa vadede altın için baskılayıcı. Ukrayna'daki Noel ateşkesi jeopolitik risk primini biraz azaltıyor, ancak İran savaşı gibi önceki gerilim unsurları hâlâ güvenli liman talebini destekleyebilir; yıl sonu düşük likidite ve haberlerin çoğunun gürültü olması güveni sınırlıyor.
+25.12 04:35 N  GPT news failed: OpenAI account problem: 429 credit_balance_exhausted: You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settin
+25.12 04:35 N  NEWS (3 new) score -0.10 conf 0.30: Haberlerin çoğu Noel tatili dönemine ait ve piyasa etkisi düşük; Ukrayna'da Noel ateşkesi jeopolitik güvenli liman talebini biraz azaltıyor. Fed faiz artırımı beklentilerinin sürmesi ve dolar güçlülüğü altın için hafif olumsuz, İran savaşı ve ABD hisselerindeki düşüş ise sınırlı destekleyici etki sunuyor.
 ```
 
 Günlük analiz raporları: `reports/` klasörü. Ayarlar: `config.yaml`.
