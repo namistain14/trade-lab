@@ -1,7 +1,7 @@
 # trade-lab — SANAL işlem denemesi
 
 > ⚠️ Bu tamamen **sanal (paper) trading**. Hiçbir borsaya emir gitmez, gerçek para yoktur.
-> Son güncelleme: 25.12.2026 18:19 (İstanbul)
+> Son güncelleme: 25.12.2026 18:22 (İstanbul)
 
 ## Bot A — Kripto 1 saatlik trend (x1)
 
@@ -35,7 +35,7 @@ Son işlemler:
 
 **Hesap değeri: 4,891.76 $** (başlangıç 5,000 $, -108.24 $ / %-2.16)
 
-Son haber analizi (25.12 18:10): Claude puan **+0.08**, güven 0.30 — Finlandiya'nın Rus Kh-101 seyir füzesini düşürmesi jeopolitik gerilimi hafifçe artırarak sınırlı güvenli liman talebini destekliyor; ancak haber büyük ölçüde fiyatlanmış durumda. Zelensky'nin 8 Ocak'a kadar ateşkes çağrısı ve Fed sıkılaştırma beklentisi gibi unsurlar bu etkiyi dengeliyor, bu nedenle etki hafif pozitif ama düşük güvenle değerlendiriliyor.
+Son haber analizi (25.12 18:22): Claude puan **+0.20**, güven 0.35 — Finlandiya'nın Rus Kh-101 seyir füzesini düşürmesi ve NATO'nun tepkisi jeopolitik risk algısını hafifçe artırarak altın için sınırlı güvenli liman talebi yaratabilir. Ancak haberlerin çoğu 13:40-15:11 UTC arasında zaten yayılmış durumda, altın ise Fed faiz artırımı beklentileri ve dolar gücü nedeniyle yıl sonu sert düşüşte; bu yüzden etki zayıf kalmalı ve Noel gününün düşük likiditesi sinyali daha da belirsiz kılıyor.
 
 Son işlemler:
 
@@ -157,8 +157,6 @@ Son işlemler:
 ## Son olaylar
 
 ```
-25.12 10:33 N  GPT news failed: OpenAI account problem: 429 credit_balance_exhausted: You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settin
-25.12 10:33 N  NEWS (17 new) score -0.25 conf 0.45: 
 25.12 10:33 AF  Fable GBPUSD: işlem yok, bekle. Noel günü likidite çok ince, fiyat 1.2772-1.2806 arasında yönsüz sıkışmış ve zaman dilimleri birbiriyle uyumlu değil; spread ve gap riski he
 25.12 10:33 AG  GPT cevap vermedi: OpenAI account problem: 429 credit_balance_exhausted: You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settin
 25.12 10:33 AD  DeepSeek GBPUSD: işlem yok, bekle. Yüksek zaman dilimi belirsiz, 1 saatlik düşüş ile 15 dakikalık tepki çelişiyor; net bir yapı ve haber uyumu yok, işlem almıyorum.
@@ -172,6 +170,8 @@ Son işlemler:
 25.12 17:58 N  NEWS (5 new) score +0.10 conf 0.30: Finlandiya'nın Rus Kh-101 seyir füzesini düşürmesi ve NATO'nun tepkisi sınırlı bir jeopolitik risk artışı olarak altı hafif destekleyebilir. Ancak Zelenskiy'nin Ocak 8'e kadar ateşkes çağrısı ve "Fed faiz artırımları altın fiyatını baskılıyor" başlığı bu etkiyi dengeliyor; Noel gününün düşük likiditesi de hareketi sınırlayabilir.
 25.12 18:10 N  GPT news failed: OpenAI account problem: 429 credit_balance_exhausted: You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settin
 25.12 18:10 N  NEWS (15 new) score +0.08 conf 0.30: Finlandiya'nın Rus Kh-101 seyir füzesini düşürmesi jeopolitik gerilimi hafifçe artırarak sınırlı güvenli liman talebini destekliyor; ancak haber büyük ölçüde fiyatlanmış durumda. Zelensky'nin 8 Ocak'a kadar ateşkes çağrısı ve Fed sıkılaştırma beklentisi gibi unsurlar bu etkiyi dengeliyor, bu nedenle etki hafif pozitif ama düşük güvenle değerlendiriliyor.
+25.12 18:22 N  GPT news failed: OpenAI account problem: 429 credit_balance_exhausted: You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settin
+25.12 18:22 N  NEWS (10 new) score +0.20 conf 0.35: Finlandiya'nın Rus Kh-101 seyir füzesini düşürmesi ve NATO'nun tepkisi jeopolitik risk algısını hafifçe artırarak altın için sınırlı güvenli liman talebi yaratabilir. Ancak haberlerin çoğu 13:40-15:11 UTC arasında zaten yayılmış durumda, altın ise Fed faiz artırımı beklentileri ve dolar gücü nedeniyle yıl sonu sert düşüşte; bu yüzden etki zayıf kalmalı ve Noel gününün düşük likiditesi sinyali daha da belirsiz kılıyor.
 ```
 
 Günlük analiz raporları: `reports/` klasörü. Ayarlar: `config.yaml`.
