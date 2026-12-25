@@ -1,7 +1,7 @@
 # trade-lab — SANAL işlem denemesi
 
 > ⚠️ Bu tamamen **sanal (paper) trading**. Hiçbir borsaya emir gitmez, gerçek para yoktur.
-> Son güncelleme: 25.12.2026 18:34 (İstanbul)
+> Son güncelleme: 25.12.2026 23:17 (İstanbul)
 
 ## Bot A — Kripto 1 saatlik trend (x1)
 
@@ -35,7 +35,7 @@ Son işlemler:
 
 **Hesap değeri: 4,891.76 $** (başlangıç 5,000 $, -108.24 $ / %-2.16)
 
-Son haber analizi (25.12 18:34): Claude puan **+0.10**, güven 0.35 — Finlandiya'nın Rus Kh-101 seyir füzesini düşürmesi ve NATO'nun tepkisi kısa vadede güvenli liman talebini hafifçe artırabilir. Ancak altın, Fed faiz artırımı beklentileri ve güçlü doların baskısı altında yıllık düşüşten sonra zayıf seyrediyor; ayrıca tatil dönemi likiditesi düşük olduğu için etki sınırlı kalabilir.
+Son haber analizi (25.12 23:17): Claude puan **-0.15**, güven 0.35 — Finlandiya'nın Rus seyir füzesini düşürmesi jeopolitik risk yaratıyor ve sınırlı bir güvenli liman talebi destekleyebilir. Ancak "Gold Falls To Near Three-Week Low" başlığı, faiz artırımı beklentilerinin doların güçlenmesine yol açtığını gösteriyor; bu da altın için olumsuz. Ayrıca Noel gününde likidite düşük ve haberlerin çoğu tekrar eden fiyat tahmini içerik olduğundan güven düşük.
 
 Son işlemler:
 
@@ -157,8 +157,6 @@ Son işlemler:
 ## Son olaylar
 
 ```
-25.12 10:56 N  GPT news failed: OpenAI account problem: 429 credit_balance_exhausted: You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settin
-25.12 10:56 N  NEWS (5 new) score -0.10 conf 0.30: 25 Aralık tatil günü olduğu için piyasalar ince ve yeni makro tetikleyici zayıf. Ukrayna'da ateşkesin büyük ölçüde tuttuğu haberi ve İran savaşının maliyetine dair yorumlar güvenli liman talebini artırmadığından jeopolitik etki sınırlı. Dolar'ın 2022'den bu yana en iyi yılına gidişi ve Fed beklentileri gibi bilinen baskılar hafif negatif, ancak bunlar büyük ölçüde fiyatlanmış durumda.
 25.12 17:46 N  GPT news failed: OpenAI account problem: 429 credit_balance_exhausted: You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settin
 25.12 17:46 N  NEWS (43 new) score +0.12 conf 0.40: Finlandiya'nın Rus Kh-101 seyir füzesini düşürmesi jeopolitik gerilimi artırıp kısa vadeli güvenli liman talebini hafif destekleyebilir. Ancak olay NATO-Rusya doğrudan çatışmasına dönüşmedi, AB ve NATO desteği sakin bir tepki sinyali veriyor. Dolar 2 yılın zirvesine yakın ve Fed faiz artırımı beklentileri altın üzerinde baskı yaratıyor, bu da etkiyi sınırlıyor.
 25.12 17:58 N  GPT news failed: OpenAI account problem: 429 credit_balance_exhausted: You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settin
@@ -172,6 +170,8 @@ Son işlemler:
 25.12 18:33 AD  DeepSeek ETH: işlem yok, güven düşük (0.50). 1 saatlik yükseliş trendinde fiyat 1557-1560 destek bölgesine geldi, 15d RSI 30'dan döndü; stop 1557 altında, hedef 1591 civarı.
 25.12 18:34 N  GPT news failed: OpenAI account problem: 429 credit_balance_exhausted: You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settin
 25.12 18:34 N  NEWS (13 new) score +0.10 conf 0.35: Finlandiya'nın Rus Kh-101 seyir füzesini düşürmesi ve NATO'nun tepkisi kısa vadede güvenli liman talebini hafifçe artırabilir. Ancak altın, Fed faiz artırımı beklentileri ve güçlü doların baskısı altında yıllık düşüşten sonra zayıf seyrediyor; ayrıca tatil dönemi likiditesi düşük olduğu için etki sınırlı kalabilir.
+25.12 23:17 N  GPT news failed: OpenAI account problem: 429 credit_balance_exhausted: You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settin
+25.12 23:17 N  NEWS (43 new) score -0.15 conf 0.35: Finlandiya'nın Rus seyir füzesini düşürmesi jeopolitik risk yaratıyor ve sınırlı bir güvenli liman talebi destekleyebilir. Ancak "Gold Falls To Near Three-Week Low" başlığı, faiz artırımı beklentilerinin doların güçlenmesine yol açtığını gösteriyor; bu da altın için olumsuz. Ayrıca Noel gününde likidite düşük ve haberlerin çoğu tekrar eden fiyat tahmini içerik olduğundan güven düşük.
 ```
 
 Günlük analiz raporları: `reports/` klasörü. Ayarlar: `config.yaml`.
