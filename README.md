@@ -1,7 +1,7 @@
 # trade-lab — SANAL işlem denemesi
 
 > ⚠️ Bu tamamen **sanal (paper) trading**. Hiçbir borsaya emir gitmez, gerçek para yoktur.
-> Son güncelleme: 25.12.2026 04:08 (İstanbul)
+> Son güncelleme: 25.12.2026 04:11 (İstanbul)
 
 ## Bot A — Kripto 1 saatlik trend (x1)
 
@@ -35,7 +35,7 @@ Son işlemler:
 
 **Hesap değeri: 4,891.76 $** (başlangıç 5,000 $, -108.24 $ / %-2.16)
 
-Son haber analizi (25.12 03:59): Claude puan **-0.30**, güven 0.40 — Haberlerin çoğu altın için hafif negatif: Fed'de faiz artırımı beklentileri sürüyor, dolar 2026'da %8'den fazla değer kazandı ve 10 yıllık tahvil getirisi %5'in üzerinde. Ukrayna'da Noel ateşkesi jeopolitik risk primini azaltıyor; AI ve savaş kaygılı hisse düşüşü ise sınırlı bir güvenli liman desteği sağlayabilir. Birçok başlık eski veya genel nitelikli olduğu için güven düşük.
+Son haber analizi (25.12 04:11): Claude puan **-0.20**, güven 0.35 — Fed faiz artırımı beklentilerinin sürmesi, güçlü doların ve altının üst üste üçüncü haftalık kayıp yaşaması altın için baskıdır. Ukrayna'daki Noel ateşkesi ve ihlal suçlamaları jeopolitik güvenli liman talebini sınırlı şekilde azaltırken, İran savaşı ve ABD hisselerindeki savaş kaygılı düşüş bu etkiyi kısmen dengeliyor. Haberlerin çoğu eski veya zaten fiyatlanmış nitelikte olduğu için güven düşük tutuldu.
 
 Son işlemler:
 
@@ -157,8 +157,6 @@ Son işlemler:
 ## Son olaylar
 
 ```
-24.12 23:39 AG  GPT cevap vermedi: OpenAI account problem: 429 credit_balance_exhausted: You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settin
-24.12 23:39 AD  DeepSeek SİNYAL NVDA ALIŞ @ 140.716 (stop %0.75, hedef %1.4, güven 0.55, risk 0.84 USD): 1 saatlik yükseliş trendinde 15 dakikalık geri çekilme RSI 39'dan 44'e dönüyor; stop 139.61, hedef 142.63 ile risk/kazanç uygun.
 24.12 23:49 N  GPT news failed: OpenAI account problem: 429 credit_balance_exhausted: You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settin
 24.12 23:49 N  NEWS (9 new) score -0.15 conf 0.30: 
 24.12 23:58 AD  KAPANDI NVDA long time limit: +0.12 USD (gölge hesap, bakiye 7.45)
@@ -172,6 +170,8 @@ Son işlemler:
 25.12 03:47 N  NEWS (44 new) score -0.30 conf 0.40: Başlıkların çoğu gürültü ya da tekrar eden fiyat sayfası haberleri. Faiz artırımı beklentilerinin ve 5% üzerindeki 10 yıllık tahvil getirisinin sürmesi altın için baskılayıcı, Ukrayna'da Noel ateşkesi ise jeopolitik güvenli liman talebini azaltıyor; buna karşılık doların bugün zayıf seyretmesi ve ABD-Çin ticaret ateşkesinin uzatılması sınırlı bir destek sağlıyor.
 25.12 03:59 N  GPT news failed: OpenAI account problem: 429 credit_balance_exhausted: You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settin
 25.12 03:59 N  NEWS (4 new) score -0.30 conf 0.40: Haberlerin çoğu altın için hafif negatif: Fed'de faiz artırımı beklentileri sürüyor, dolar 2026'da %8'den fazla değer kazandı ve 10 yıllık tahvil getirisi %5'in üzerinde. Ukrayna'da Noel ateşkesi jeopolitik risk primini azaltıyor; AI ve savaş kaygılı hisse düşüşü ise sınırlı bir güvenli liman desteği sağlayabilir. Birçok başlık eski veya genel nitelikli olduğu için güven düşük.
+25.12 04:11 N  GPT news failed: OpenAI account problem: 429 credit_balance_exhausted: You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settin
+25.12 04:11 N  NEWS (5 new) score -0.20 conf 0.35: Fed faiz artırımı beklentilerinin sürmesi, güçlü doların ve altının üst üste üçüncü haftalık kayıp yaşaması altın için baskıdır. Ukrayna'daki Noel ateşkesi ve ihlal suçlamaları jeopolitik güvenli liman talebini sınırlı şekilde azaltırken, İran savaşı ve ABD hisselerindeki savaş kaygılı düşüş bu etkiyi kısmen dengeliyor. Haberlerin çoğu eski veya zaten fiyatlanmış nitelikte olduğu için güven düşük tutuldu.
 ```
 
 Günlük analiz raporları: `reports/` klasörü. Ayarlar: `config.yaml`.
