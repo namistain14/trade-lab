@@ -1,7 +1,7 @@
 # trade-lab — SANAL işlem denemesi
 
 > ⚠️ Bu tamamen **sanal (paper) trading**. Hiçbir borsaya emir gitmez, gerçek para yoktur.
-> Son güncelleme: 25.12.2026 10:53 (İstanbul)
+> Son güncelleme: 25.12.2026 10:56 (İstanbul)
 
 ## Bot A — Kripto 1 saatlik trend (x1)
 
@@ -35,7 +35,7 @@ Son işlemler:
 
 **Hesap değeri: 4,891.76 $** (başlangıç 5,000 $, -108.24 $ / %-2.16)
 
-Son haber analizi (25.12 10:44): Claude puan **-0.15**, güven 0.30 — Başlıkların çoğu tekrar eden altın fiyatı listeleri ve Noel haberleri; yeni ve önemli bir jeopolitik veya merkez bankası şoku görünmüyor. Doların yılın en iyi performansına doğru gitmesi ve Fed beklentileri altın için hafif negatif, Ukrayna ateşkesinin büyük ölçüde tutması ise güvenli liman talebini azaltıyor. Altın ve gümüşün zirvelerden düşüşü zaten fiyatlanmış olduğundan etki sınırlı kalmalı.
+Son haber analizi (25.12 10:56): Claude puan **-0.10**, güven 0.30 — 25 Aralık tatil günü olduğu için piyasalar ince ve yeni makro tetikleyici zayıf. Ukrayna'da ateşkesin büyük ölçüde tuttuğu haberi ve İran savaşının maliyetine dair yorumlar güvenli liman talebini artırmadığından jeopolitik etki sınırlı. Dolar'ın 2022'den bu yana en iyi yılına gidişi ve Fed beklentileri gibi bilinen baskılar hafif negatif, ancak bunlar büyük ölçüde fiyatlanmış durumda.
 
 Son işlemler:
 
@@ -157,8 +157,6 @@ Son işlemler:
 ## Son olaylar
 
 ```
-25.12 04:23 N  GPT news failed: OpenAI account problem: 429 credit_balance_exhausted: You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settin
-25.12 04:23 N  NEWS (5 new) score -0.25 conf 0.40: Altın üçüncü haftalık kayba gidiyor, dolar güçlü ve Fed faiz artırımı beklentileri sürüyor; bu da kısa vadede altın için baskılayıcı. Ukrayna'daki Noel ateşkesi jeopolitik risk primini biraz azaltıyor, ancak İran savaşı gibi önceki gerilim unsurları hâlâ güvenli liman talebini destekleyebilir; yıl sonu düşük likidite ve haberlerin çoğunun gürültü olması güveni sınırlıyor.
 25.12 04:35 N  GPT news failed: OpenAI account problem: 429 credit_balance_exhausted: You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settin
 25.12 04:35 N  NEWS (3 new) score -0.10 conf 0.30: Haberlerin çoğu Noel tatili dönemine ait ve piyasa etkisi düşük; Ukrayna'da Noel ateşkesi jeopolitik güvenli liman talebini biraz azaltıyor. Fed faiz artırımı beklentilerinin sürmesi ve dolar güçlülüğü altın için hafif olumsuz, İran savaşı ve ABD hisselerindeki düşüş ise sınırlı destekleyici etki sunuyor.
 25.12 10:08 N  GPT news failed: OpenAI account problem: 429 credit_balance_exhausted: You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settin
@@ -172,6 +170,8 @@ Son işlemler:
 25.12 10:33 AD  DeepSeek GBPUSD: işlem yok, bekle. Yüksek zaman dilimi belirsiz, 1 saatlik düşüş ile 15 dakikalık tepki çelişiyor; net bir yapı ve haber uyumu yok, işlem almıyorum.
 25.12 10:44 N  GPT news failed: OpenAI account problem: 429 credit_balance_exhausted: You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settin
 25.12 10:44 N  NEWS (19 new) score -0.15 conf 0.30: Başlıkların çoğu tekrar eden altın fiyatı listeleri ve Noel haberleri; yeni ve önemli bir jeopolitik veya merkez bankası şoku görünmüyor. Doların yılın en iyi performansına doğru gitmesi ve Fed beklentileri altın için hafif negatif, Ukrayna ateşkesinin büyük ölçüde tutması ise güvenli liman talebini azaltıyor. Altın ve gümüşün zirvelerden düşüşü zaten fiyatlanmış olduğundan etki sınırlı kalmalı.
+25.12 10:56 N  GPT news failed: OpenAI account problem: 429 credit_balance_exhausted: You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settin
+25.12 10:56 N  NEWS (5 new) score -0.10 conf 0.30: 25 Aralık tatil günü olduğu için piyasalar ince ve yeni makro tetikleyici zayıf. Ukrayna'da ateşkesin büyük ölçüde tuttuğu haberi ve İran savaşının maliyetine dair yorumlar güvenli liman talebini artırmadığından jeopolitik etki sınırlı. Dolar'ın 2022'den bu yana en iyi yılına gidişi ve Fed beklentileri gibi bilinen baskılar hafif negatif, ancak bunlar büyük ölçüde fiyatlanmış durumda.
 ```
 
 Günlük analiz raporları: `reports/` klasörü. Ayarlar: `config.yaml`.
