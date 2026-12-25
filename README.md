@@ -1,7 +1,7 @@
 # trade-lab — SANAL işlem denemesi
 
 > ⚠️ Bu tamamen **sanal (paper) trading**. Hiçbir borsaya emir gitmez, gerçek para yoktur.
-> Son güncelleme: 25.12.2026 10:56 (İstanbul)
+> Son güncelleme: 25.12.2026 17:46 (İstanbul)
 
 ## Bot A — Kripto 1 saatlik trend (x1)
 
@@ -35,7 +35,7 @@ Son işlemler:
 
 **Hesap değeri: 4,891.76 $** (başlangıç 5,000 $, -108.24 $ / %-2.16)
 
-Son haber analizi (25.12 10:56): Claude puan **-0.10**, güven 0.30 — 25 Aralık tatil günü olduğu için piyasalar ince ve yeni makro tetikleyici zayıf. Ukrayna'da ateşkesin büyük ölçüde tuttuğu haberi ve İran savaşının maliyetine dair yorumlar güvenli liman talebini artırmadığından jeopolitik etki sınırlı. Dolar'ın 2022'den bu yana en iyi yılına gidişi ve Fed beklentileri gibi bilinen baskılar hafif negatif, ancak bunlar büyük ölçüde fiyatlanmış durumda.
+Son haber analizi (25.12 17:46): Claude puan **+0.12**, güven 0.40 — Finlandiya'nın Rus Kh-101 seyir füzesini düşürmesi jeopolitik gerilimi artırıp kısa vadeli güvenli liman talebini hafif destekleyebilir. Ancak olay NATO-Rusya doğrudan çatışmasına dönüşmedi, AB ve NATO desteği sakin bir tepki sinyali veriyor. Dolar 2 yılın zirvesine yakın ve Fed faiz artırımı beklentileri altın üzerinde baskı yaratıyor, bu da etkiyi sınırlıyor.
 
 Son işlemler:
 
@@ -157,8 +157,6 @@ Son işlemler:
 ## Son olaylar
 
 ```
-25.12 04:35 N  GPT news failed: OpenAI account problem: 429 credit_balance_exhausted: You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settin
-25.12 04:35 N  NEWS (3 new) score -0.10 conf 0.30: Haberlerin çoğu Noel tatili dönemine ait ve piyasa etkisi düşük; Ukrayna'da Noel ateşkesi jeopolitik güvenli liman talebini biraz azaltıyor. Fed faiz artırımı beklentilerinin sürmesi ve dolar güçlülüğü altın için hafif olumsuz, İran savaşı ve ABD hisselerindeki düşüş ise sınırlı destekleyici etki sunuyor.
 25.12 10:08 N  GPT news failed: OpenAI account problem: 429 credit_balance_exhausted: You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settin
 25.12 10:08 N  NEWS (45 new) score -0.10 conf 0.30: Başlıkların çoğu Noel'e ait yerel altın fiyatı sayfaları ve alakasız haberler; ince piyasa koşullarında belirleyici bir makro tetikleyici yok. Fed faiz artırımı endişeleri (bearish) ile dolar kaynaklı hafif toparlanma (bullish) birbirini dengeliyor; Ukrayna'da Noel ateşkesi ve İran savaşı ise zaten fiyatlanmış, güvenli liman etkisi sınırlı görünüyor.
 25.12 10:20 N  GPT news failed: OpenAI account problem: 429 credit_balance_exhausted: You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settin
@@ -172,6 +170,8 @@ Son işlemler:
 25.12 10:44 N  NEWS (19 new) score -0.15 conf 0.30: Başlıkların çoğu tekrar eden altın fiyatı listeleri ve Noel haberleri; yeni ve önemli bir jeopolitik veya merkez bankası şoku görünmüyor. Doların yılın en iyi performansına doğru gitmesi ve Fed beklentileri altın için hafif negatif, Ukrayna ateşkesinin büyük ölçüde tutması ise güvenli liman talebini azaltıyor. Altın ve gümüşün zirvelerden düşüşü zaten fiyatlanmış olduğundan etki sınırlı kalmalı.
 25.12 10:56 N  GPT news failed: OpenAI account problem: 429 credit_balance_exhausted: You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settin
 25.12 10:56 N  NEWS (5 new) score -0.10 conf 0.30: 25 Aralık tatil günü olduğu için piyasalar ince ve yeni makro tetikleyici zayıf. Ukrayna'da ateşkesin büyük ölçüde tuttuğu haberi ve İran savaşının maliyetine dair yorumlar güvenli liman talebini artırmadığından jeopolitik etki sınırlı. Dolar'ın 2022'den bu yana en iyi yılına gidişi ve Fed beklentileri gibi bilinen baskılar hafif negatif, ancak bunlar büyük ölçüde fiyatlanmış durumda.
+25.12 17:46 N  GPT news failed: OpenAI account problem: 429 credit_balance_exhausted: You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settin
+25.12 17:46 N  NEWS (43 new) score +0.12 conf 0.40: Finlandiya'nın Rus Kh-101 seyir füzesini düşürmesi jeopolitik gerilimi artırıp kısa vadeli güvenli liman talebini hafif destekleyebilir. Ancak olay NATO-Rusya doğrudan çatışmasına dönüşmedi, AB ve NATO desteği sakin bir tepki sinyali veriyor. Dolar 2 yılın zirvesine yakın ve Fed faiz artırımı beklentileri altın üzerinde baskı yaratıyor, bu da etkiyi sınırlıyor.
 ```
 
 Günlük analiz raporları: `reports/` klasörü. Ayarlar: `config.yaml`.
